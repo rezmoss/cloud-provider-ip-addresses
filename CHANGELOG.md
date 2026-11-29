@@ -2,6 +2,44 @@
 
 Daily IP range changes across all providers.
 
+## 2026-11-29
+
+### akamai
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### zoho
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### alibaba
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### ovhcloud
+- Added: 9 CIDRs
+- Removed: 0 CIDRs
+
+### aws
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### huawei
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### tor
+- Added: 6 CIDRs
+- Removed: 8 CIDRs
+
+### meta
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### gcore
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
 ## 2026-11-28
 
 ### akamai

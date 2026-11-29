@@ -1,23 +1,23 @@
 {
   "provider": "huawei",
-  "version": 60,
-  "generated_date": "2026-11-28",
-  "last_changed_date": "2026-11-25",
+  "version": 61,
+  "generated_date": "2026-11-29",
+  "last_changed_date": "2026-11-29",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 599,
-    "merged_cidrs": 200,
-    "addresses": 1152000
+    "cidrs": 600,
+    "merged_cidrs": 201,
+    "addresses": 1152256
   },
   "ipv6": {
     "cidrs": 94,
     "merged_cidrs": 34,
     "addresses": 324529432781877438831099201454080
   },
-  "total_entries": 693,
-  "content_sha256": "b48301b74e80f44fec9c69fa733497b5110116899d46d6c4887c5fae4463e332",
+  "total_entries": 694,
+  "content_sha256": "c32f03b7cd05a6feefbb55f1f5642b3bff25c603308617b8a94d228e221c4d25",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

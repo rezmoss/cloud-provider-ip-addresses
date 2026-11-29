@@ -470,7 +470,6 @@ ip_address,ip_type,service,region
 23.46.6.0/23,IPv4,akamai-as16625,global
 23.46.26.0/23,IPv4,akamai-as16625,global
 23.46.32.0/20,IPv4,akamai-as16625,global
-23.46.52.0/22,IPv4,akamai-as16625,global
 23.46.64.0/21,IPv4,akamai-as16625,global
 23.46.84.0/22,IPv4,akamai-as16625,global
 23.46.88.0/22,IPv4,akamai-as16625,global

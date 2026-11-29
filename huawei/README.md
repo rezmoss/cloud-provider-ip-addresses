@@ -1,6 +1,6 @@
 # Huawei Cloud IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-11-28** · Total CIDRs: **693** · IPv4: **599** · IPv6: **94** · Services: **6** · Regions: **1**
+> Last updated: **2026-11-29** · Total CIDRs: **694** · IPv4: **600** · IPv6: **94** · Services: **6** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Huawei Cloud**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

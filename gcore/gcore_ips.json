@@ -244,10 +244,6 @@
     "ip_type": "IPv4"
   },
   {
-    "ip_address": "37.239.145.2/32",
-    "ip_type": "IPv4"
-  },
-  {
     "ip_address": "37.239.145.5/32",
     "ip_type": "IPv4"
   },

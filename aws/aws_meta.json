@@ -1,23 +1,23 @@
 {
   "provider": "aws",
-  "version": 131,
-  "generated_date": "2026-11-28",
-  "last_changed_date": "2026-11-26",
+  "version": 132,
+  "generated_date": "2026-11-29",
+  "last_changed_date": "2026-11-29",
   "sources": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
   "ipv4": {
-    "cidrs": 10777,
-    "merged_cidrs": 1758,
-    "addresses": 102105515
+    "cidrs": 10775,
+    "merged_cidrs": 1757,
+    "addresses": 102105259
   },
   "ipv6": {
     "cidrs": 7063,
     "merged_cidrs": 2363,
     "addresses": 1772164010366515402260151795725
   },
-  "total_entries": 17840,
-  "content_sha256": "d05e2244b30ce1bcb8953c35ac7fafaf8e17e24481101d71c3951be72b491946",
+  "total_entries": 17838,
+  "content_sha256": "c08e0b1f15ad583a0fe2c371e33efaef3ee374647a9006e6acc6b7e389b14ba1",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }
