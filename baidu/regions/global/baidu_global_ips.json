@@ -1068,7 +1068,25 @@
     "region": "global"
   },
   {
+    "ip_address": "240c:409f:4::/47",
+    "ip_type": "IPv6",
+    "service": "baidu-as38365",
+    "region": "global"
+  },
+  {
+    "ip_address": "240c:409f:6::/47",
+    "ip_type": "IPv6",
+    "service": "baidu-as38365",
+    "region": "global"
+  },
+  {
     "ip_address": "240c:409f:1000::/47",
+    "ip_type": "IPv6",
+    "service": "baidu-as38365",
+    "region": "global"
+  },
+  {
+    "ip_address": "240c:409f:1002::/47",
     "ip_type": "IPv6",
     "service": "baidu-as38365",
     "region": "global"

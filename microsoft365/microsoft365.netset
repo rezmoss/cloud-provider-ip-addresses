@@ -1,6 +1,6 @@
 # microsoft365 IP ranges - ipset restore format (hash:net)
-# Version: 1 | Generated: 2026-11-29 | Last changed: 2026-07-12
-# IPv4: 31 merged subnets, 2514957 unique IPs
+# Version: 2 | Generated: 2026-11-30 | Last changed: 2026-11-30
+# IPv4: 30 merged subnets, 2510861 unique IPs
 # IPv6: 51 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -20,7 +20,6 @@ add microsoft365_v4 13.107.140.6/32
 add microsoft365_v4 20.20.32.0/19
 add microsoft365_v4 20.190.128.0/18
 add microsoft365_v4 20.231.128.0/19
-add microsoft365_v4 23.103.160.0/20
 add microsoft365_v4 40.92.0.0/15
 add microsoft365_v4 40.96.0.0/13
 add microsoft365_v4 40.104.0.0/15
@@ -41,7 +40,7 @@ add microsoft365_v4 150.171.40.0/22
 add microsoft365_v4 204.79.197.215/32
 create microsoft365_v6 hash:net family inet6 hashsize 4096 maxelem 1048576 -exist
 flush microsoft365_v6
-add microsoft365_v6 2603:1006::/40
+add microsoft365_v6 2603:1006::/36
 add microsoft365_v6 2603:1006:1400::/40
 add microsoft365_v6 2603:1006:2000::/48
 add microsoft365_v6 2603:1007:200::/48

@@ -1,23 +1,23 @@
 {
   "provider": "microsoft365",
-  "version": 1,
-  "generated_date": "2026-11-29",
-  "last_changed_date": "2026-07-12",
+  "version": 2,
+  "generated_date": "2026-11-30",
+  "last_changed_date": "2026-11-30",
   "sources": [
     "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7"
   ],
   "ipv4": {
-    "cidrs": 34,
-    "merged_cidrs": 31,
-    "addresses": 2514957
+    "cidrs": 33,
+    "merged_cidrs": 30,
+    "addresses": 2510861
   },
   "ipv6": {
     "cidrs": 59,
     "merged_cidrs": 51,
-    "addresses": 39734973839093631714242592786
+    "addresses": 44377248986413807745114308626
   },
-  "total_entries": 93,
-  "content_sha256": "4e80bf38e9abacf2b2fcf1127753dae31fbb1ec64b643c1cd29391cc4f1de643",
+  "total_entries": 92,
+  "content_sha256": "dda438cb949fdd2cc701e08ed20b1b69a15c1ac2f6a63727d0cc8c255e8eca9d",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

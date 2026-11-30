@@ -18,7 +18,6 @@ INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('13.107.140.6/3
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('20.20.32.0/19', 'IPv4');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('20.190.128.0/18', 'IPv4');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('20.231.128.0/19', 'IPv4');
-INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('23.103.160.0/20', 'IPv4');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('40.92.0.0/15', 'IPv4');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('40.96.0.0/13', 'IPv4');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('40.104.0.0/15', 'IPv4');
@@ -40,7 +39,7 @@ INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('132.245.0.0/16
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('150.171.32.0/22', 'IPv4');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('150.171.40.0/22', 'IPv4');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('204.79.197.215/32', 'IPv4');
-INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('2603:1006::/40', 'IPv6');
+INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('2603:1006::/36', 'IPv6');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('2603:1006:1400::/40', 'IPv6');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('2603:1006:2000::/48', 'IPv6');
 INSERT INTO `microsoft365_ips` (`ip_address`, `ip_type`) VALUES ('2603:1007:200::/48', 'IPv6');

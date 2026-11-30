@@ -1,6 +1,6 @@
 #!/bin/bash
 # Microsoft365 IP Ranges
-# Updated: 2026-07-12 03:46:18
+# Updated: 2026-11-30 02:22:48
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -19,7 +19,6 @@ iptables -A INPUT -s 13.107.140.6/32 -j DROP
 iptables -A INPUT -s 20.20.32.0/19 -j DROP
 iptables -A INPUT -s 20.190.128.0/18 -j DROP
 iptables -A INPUT -s 20.231.128.0/19 -j DROP
-iptables -A INPUT -s 23.103.160.0/20 -j DROP
 iptables -A INPUT -s 40.92.0.0/15 -j DROP
 iptables -A INPUT -s 40.96.0.0/13 -j DROP
 iptables -A INPUT -s 40.104.0.0/15 -j DROP
@@ -38,7 +37,7 @@ iptables -A INPUT -s 132.245.0.0/16 -j DROP
 iptables -A INPUT -s 150.171.32.0/22 -j DROP
 iptables -A INPUT -s 150.171.40.0/22 -j DROP
 iptables -A INPUT -s 204.79.197.215/32 -j DROP
-ip6tables -A INPUT -s 2603:1006::/40 -j DROP
+ip6tables -A INPUT -s 2603:1006::/36 -j DROP
 ip6tables -A INPUT -s 2603:1006:1400::/40 -j DROP
 ip6tables -A INPUT -s 2603:1006:2000::/48 -j DROP
 ip6tables -A INPUT -s 2603:1007:200::/48 -j DROP

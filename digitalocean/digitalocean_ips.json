@@ -5195,6 +5195,11 @@
     "region": "CA-ON"
   },
   {
+    "ip_address": "201.79.160.0/22",
+    "ip_type": "IPv4",
+    "region": "IN-KA"
+  },
+  {
     "ip_address": "204.48.16.0/20",
     "ip_type": "IPv4",
     "region": "US-NJ"

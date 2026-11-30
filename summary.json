@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-29T02:25:10.281704",
+  "generated": "2026-11-30T02:24:15.417033",
   "provider_count": 67,
-  "total_ipv4_addresses": 473770189,
-  "total_ipv6_addresses": 635305414277067510264649515447306,
+  "total_ipv4_addresses": 473767882,
+  "total_ipv6_addresses": 635310063805769748128455435400202,
   "ipv4_space_coverage_pct": 11.0308,
   "providers": {
     "cloudflare": {
@@ -15,10 +15,10 @@
       "regions": 0
     },
     "aws": {
-      "ipv4_cidrs": 10775,
+      "ipv4_cidrs": 10777,
       "ipv6_cidrs": 7063,
-      "total_cidrs": 17838,
-      "ipv4_addresses": 188944957,
+      "total_cidrs": 17840,
+      "ipv4_addresses": 188945469,
       "ipv6_addresses": 3649920442668092571699329892365,
       "services": 27,
       "regions": 43
@@ -51,10 +51,10 @@
       "regions": 79
     },
     "digitalocean": {
-      "ipv4_cidrs": 1094,
+      "ipv4_cidrs": 1095,
       "ipv6_cidrs": 149,
-      "total_cidrs": 1243,
-      "ipv4_addresses": 3159424,
+      "total_cidrs": 1244,
+      "ipv4_addresses": 3160448,
       "ipv6_addresses": 1211655937737538188345344,
       "services": 0,
       "regions": 14
@@ -402,10 +402,10 @@
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1262,
+      "ipv4_cidrs": 1259,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1262,
-      "ipv4_addresses": 1262,
+      "total_cidrs": 1259,
+      "ipv4_addresses": 1259,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1
@@ -420,11 +420,11 @@
       "regions": 50
     },
     "microsoft365": {
-      "ipv4_cidrs": 34,
+      "ipv4_cidrs": 33,
       "ipv6_cidrs": 59,
-      "total_cidrs": 93,
-      "ipv4_addresses": 2514957,
-      "ipv6_addresses": 39734973839093631714242592786,
+      "total_cidrs": 92,
+      "ipv4_addresses": 2510861,
+      "ipv6_addresses": 44377248986413807745114308626,
       "services": 0,
       "regions": 0
     },
@@ -474,10 +474,10 @@
       "regions": 0
     },
     "zoho": {
-      "ipv4_cidrs": 184,
+      "ipv4_cidrs": 185,
       "ipv6_cidrs": 22,
-      "total_cidrs": 206,
-      "ipv4_addresses": 82432,
+      "total_cidrs": 207,
+      "ipv4_addresses": 82688,
       "ipv6_addresses": 43521329506126650289422336,
       "services": 9,
       "regions": 1
@@ -520,10 +520,10 @@
     },
     "baidu": {
       "ipv4_cidrs": 164,
-      "ipv6_cidrs": 15,
-      "total_cidrs": 179,
+      "ipv6_cidrs": 18,
+      "total_cidrs": 182,
       "ipv4_addresses": 669696,
-      "ipv6_addresses": 81624824101727390722782052483072,
+      "ipv6_addresses": 81624831355282308410557100720128,
       "services": 2,
       "regions": 1
     },

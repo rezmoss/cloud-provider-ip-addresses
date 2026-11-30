@@ -184,4 +184,7 @@ INSERT INTO `baidu_global_ips` (`ip_address`, `ip_type`) VALUES ('240c:4085::/32
 INSERT INTO `baidu_global_ips` (`ip_address`, `ip_type`) VALUES ('240c:4088::/32', 'IPv6');
 INSERT INTO `baidu_global_ips` (`ip_address`, `ip_type`) VALUES ('240c:408d:2000::/36', 'IPv6');
 INSERT INTO `baidu_global_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:4::/46', 'IPv6');
+INSERT INTO `baidu_global_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:4::/47', 'IPv6');
+INSERT INTO `baidu_global_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:6::/47', 'IPv6');
 INSERT INTO `baidu_global_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:1000::/47', 'IPv6');
+INSERT INTO `baidu_global_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:1002::/47', 'IPv6');

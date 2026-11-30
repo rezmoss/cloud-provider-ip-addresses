@@ -1,8 +1,8 @@
 {
   "provider": "baidu",
-  "version": 20,
-  "generated_date": "2026-11-29",
-  "last_changed_date": "2026-11-28",
+  "version": 21,
+  "generated_date": "2026-11-30",
+  "last_changed_date": "2026-11-30",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
@@ -12,12 +12,12 @@
     "addresses": 389376
   },
   "ipv6": {
-    "cidrs": 15,
+    "cidrs": 18,
     "merged_cidrs": 5,
     "addresses": 81223721857592370596681338585088
   },
-  "total_entries": 179,
-  "content_sha256": "15c1b061e4bc224961ab8c1da747ce9ee1542286338315f8f2ead3c5ebd176d8",
+  "total_entries": 182,
+  "content_sha256": "5756626a49772cce36df53837f10be428207340a27a8255f02a1cc924ec598c2",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }
