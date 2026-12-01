@@ -994,5 +994,11 @@
     "ipv4_addresses": 473767882,
     "ipv6_addresses": 635310063805769748128455435400202,
     "providers": 67
+  },
+  {
+    "date": "2026-12-01",
+    "ipv4_addresses": 473781962,
+    "ipv6_addresses": 635230835643255483790861891449866,
+    "providers": 67
   }
 ]

@@ -1435,6 +1435,26 @@
     "region": "BR-SP"
   },
   {
+    "ip_address": "104.28.148.192/32",
+    "ip_type": "IPv4",
+    "region": "BR-SP"
+  },
+  {
+    "ip_address": "104.28.148.193/32",
+    "ip_type": "IPv4",
+    "region": "BR-SP"
+  },
+  {
+    "ip_address": "104.28.148.200/32",
+    "ip_type": "IPv4",
+    "region": "BR-SP"
+  },
+  {
+    "ip_address": "104.28.149.6/32",
+    "ip_type": "IPv4",
+    "region": "BR-SP"
+  },
+  {
     "ip_address": "104.28.149.69/32",
     "ip_type": "IPv4",
     "region": "BR-SP"

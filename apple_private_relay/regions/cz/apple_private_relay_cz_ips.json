@@ -160,6 +160,11 @@
     "region": "CZ"
   },
   {
+    "ip_address": "104.28.150.161/32",
+    "ip_type": "IPv4",
+    "region": "CZ"
+  },
+  {
     "ip_address": "140.248.34.32/31",
     "ip_type": "IPv4",
     "region": "CZ"

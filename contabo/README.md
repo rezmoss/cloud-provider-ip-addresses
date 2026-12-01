@@ -1,6 +1,6 @@
 # Contabo IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-11-30** · Total CIDRs: **812** · IPv4: **797** · IPv6: **15** · Services: **3** · Regions: **1**
+> Last updated: **2026-12-01** · Total CIDRs: **812** · IPv4: **797** · IPv6: **15** · Services: **3** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Contabo**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

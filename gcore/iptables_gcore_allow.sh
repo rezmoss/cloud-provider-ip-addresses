@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-11-29 02:23:42
+# Updated: 2026-12-01 02:28:14
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -289,9 +289,7 @@ iptables -A INPUT -s 92.223.107.136/29 -j ACCEPT
 iptables -A INPUT -s 92.223.107.144/30 -j ACCEPT
 iptables -A INPUT -s 92.223.107.149/32 -j ACCEPT
 iptables -A INPUT -s 92.223.107.150/31 -j ACCEPT
-iptables -A INPUT -s 92.223.107.152/32 -j ACCEPT
-iptables -A INPUT -s 92.223.107.154/31 -j ACCEPT
-iptables -A INPUT -s 92.223.107.156/30 -j ACCEPT
+iptables -A INPUT -s 92.223.107.152/29 -j ACCEPT
 iptables -A INPUT -s 92.223.107.166/31 -j ACCEPT
 iptables -A INPUT -s 92.223.116.200/31 -j ACCEPT
 iptables -A INPUT -s 92.223.116.204/30 -j ACCEPT

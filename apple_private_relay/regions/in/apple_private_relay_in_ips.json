@@ -330,6 +330,11 @@
     "region": "IN"
   },
   {
+    "ip_address": "104.28.149.11/32",
+    "ip_type": "IPv4",
+    "region": "IN"
+  },
+  {
     "ip_address": "104.28.149.59/32",
     "ip_type": "IPv4",
     "region": "IN"

@@ -1,6 +1,6 @@
 # gcore IP ranges - ipset restore format (hash:net)
-# Version: 87 | Generated: 2026-11-30 | Last changed: 2026-11-29
-# IPv4: 555 merged subnets, 979 unique IPs
+# Version: 88 | Generated: 2026-12-01 | Last changed: 2026-12-01
+# IPv4: 553 merged subnets, 980 unique IPs
 # IPv6: 455 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -290,9 +290,7 @@ add gcore_v4 92.223.107.136/29
 add gcore_v4 92.223.107.144/30
 add gcore_v4 92.223.107.149/32
 add gcore_v4 92.223.107.150/31
-add gcore_v4 92.223.107.152/32
-add gcore_v4 92.223.107.154/31
-add gcore_v4 92.223.107.156/30
+add gcore_v4 92.223.107.152/29
 add gcore_v4 92.223.107.166/31
 add gcore_v4 92.223.116.200/31
 add gcore_v4 92.223.116.204/30

@@ -360,11 +360,6 @@
     "region": "HK"
   },
   {
-    "ip_address": "104.28.139.160/32",
-    "ip_type": "IPv4",
-    "region": "HK"
-  },
-  {
     "ip_address": "104.28.141.23/32",
     "ip_type": "IPv4",
     "region": "HK"
@@ -426,16 +421,6 @@
   },
   {
     "ip_address": "104.28.142.82/32",
-    "ip_type": "IPv4",
-    "region": "HK"
-  },
-  {
-    "ip_address": "104.28.143.31/32",
-    "ip_type": "IPv4",
-    "region": "HK"
-  },
-  {
-    "ip_address": "104.28.143.32/32",
     "ip_type": "IPv4",
     "region": "HK"
   },
@@ -615,26 +600,6 @@
     "region": "HK"
   },
   {
-    "ip_address": "104.28.148.227/32",
-    "ip_type": "IPv4",
-    "region": "HK"
-  },
-  {
-    "ip_address": "104.28.148.228/32",
-    "ip_type": "IPv4",
-    "region": "HK"
-  },
-  {
-    "ip_address": "104.28.148.229/32",
-    "ip_type": "IPv4",
-    "region": "HK"
-  },
-  {
-    "ip_address": "104.28.148.230/32",
-    "ip_type": "IPv4",
-    "region": "HK"
-  },
-  {
     "ip_address": "104.28.148.231/32",
     "ip_type": "IPv4",
     "region": "HK"
@@ -646,11 +611,6 @@
   },
   {
     "ip_address": "104.28.148.233/32",
-    "ip_type": "IPv4",
-    "region": "HK"
-  },
-  {
-    "ip_address": "104.28.149.193/32",
     "ip_type": "IPv4",
     "region": "HK"
   },

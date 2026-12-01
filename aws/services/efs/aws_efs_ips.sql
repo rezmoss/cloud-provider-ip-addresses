@@ -8,6 +8,7 @@ CREATE TABLE IF NOT EXISTS `aws_efs_ips` (
 
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('3.103.180.128/25', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('3.103.244.0/22', 'IPv4');
+INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.185.168.0/23', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.196.148.0/22', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.196.152.0/22', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.196.156.0/22', 'IPv4');

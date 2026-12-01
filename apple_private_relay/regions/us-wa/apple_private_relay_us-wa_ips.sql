@@ -140,6 +140,7 @@ INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.163/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.164/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.165/32', 'IPv4');
+INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.10/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.187/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.188/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.189/32', 'IPv4');
@@ -176,6 +177,12 @@ INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.145.25/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.145.26/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.145.27/32', 'IPv4');
+INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.7/32', 'IPv4');
+INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.8/32', 'IPv4');
+INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.9/32', 'IPv4');
+INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.126/32', 'IPv4');
+INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.127/32', 'IPv4');
+INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.128/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.162/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.163/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.203/32', 'IPv4');

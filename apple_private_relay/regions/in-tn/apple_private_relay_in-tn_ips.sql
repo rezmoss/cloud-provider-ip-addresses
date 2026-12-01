@@ -121,7 +121,6 @@ INSERT INTO `apple_private_relay_in-tn_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_in-tn_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.49/32', 'IPv4');
 INSERT INTO `apple_private_relay_in-tn_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.50/32', 'IPv4');
 INSERT INTO `apple_private_relay_in-tn_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.51/32', 'IPv4');
-INSERT INTO `apple_private_relay_in-tn_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.52/32', 'IPv4');
 INSERT INTO `apple_private_relay_in-tn_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.53/32', 'IPv4');
 INSERT INTO `apple_private_relay_in-tn_ips` (`ip_address`, `ip_type`) VALUES ('104.28.150.84/32', 'IPv4');
 INSERT INTO `apple_private_relay_in-tn_ips` (`ip_address`, `ip_type`) VALUES ('104.28.150.85/32', 'IPv4');

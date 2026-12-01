@@ -88,6 +88,7 @@ INSERT INTO `apple_private_relay_ca-qc_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_ca-qc_ips` (`ip_address`, `ip_type`) VALUES ('104.28.146.64/32', 'IPv4');
 INSERT INTO `apple_private_relay_ca-qc_ips` (`ip_address`, `ip_type`) VALUES ('104.28.146.65/32', 'IPv4');
 INSERT INTO `apple_private_relay_ca-qc_ips` (`ip_address`, `ip_type`) VALUES ('104.28.146.66/32', 'IPv4');
+INSERT INTO `apple_private_relay_ca-qc_ips` (`ip_address`, `ip_type`) VALUES ('104.28.148.191/32', 'IPv4');
 INSERT INTO `apple_private_relay_ca-qc_ips` (`ip_address`, `ip_type`) VALUES ('146.75.188.60/31', 'IPv4');
 INSERT INTO `apple_private_relay_ca-qc_ips` (`ip_address`, `ip_type`) VALUES ('146.75.188.62/31', 'IPv4');
 INSERT INTO `apple_private_relay_ca-qc_ips` (`ip_address`, `ip_type`) VALUES ('146.75.188.64/31', 'IPv4');

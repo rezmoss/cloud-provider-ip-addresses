@@ -136,7 +136,16 @@ INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.142.254/32', 'IPv4');
 INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.142.255/32', 'IPv4');
 INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.144.94/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.148.185/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.10/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.12/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.55/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.58/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.99/32', 'IPv4');
 INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.100/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.129/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.130/32', 'IPv4');
+INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.135/32', 'IPv4');
 INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('140.248.25.40/31', 'IPv4');
 INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('146.75.179.40/31', 'IPv4');
 INSERT INTO `apple_private_relay_br-rj_ips` (`ip_address`, `ip_type`) VALUES ('146.75.191.40/31', 'IPv4');

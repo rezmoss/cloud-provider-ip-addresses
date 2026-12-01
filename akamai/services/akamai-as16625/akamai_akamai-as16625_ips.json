@@ -978,6 +978,12 @@
     "region": "global"
   },
   {
+    "ip_address": "23.3.32.0/20",
+    "ip_type": "IPv4",
+    "service": "akamai-as16625",
+    "region": "global"
+  },
+  {
     "ip_address": "23.3.48.0/20",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
@@ -1057,6 +1063,12 @@
   },
   {
     "ip_address": "23.4.176.0/20",
+    "ip_type": "IPv4",
+    "service": "akamai-as16625",
+    "region": "global"
+  },
+  {
+    "ip_address": "23.4.192.0/19",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
     "region": "global"

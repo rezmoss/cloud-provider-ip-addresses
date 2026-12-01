@@ -1,6 +1,6 @@
 # digitalocean IP ranges - ipset restore format (hash:net)
-# Version: 12 | Generated: 2026-11-30 | Last changed: 2026-11-30
-# IPv4: 188 merged subnets, 3159808 unique IPs
+# Version: 13 | Generated: 2026-12-01 | Last changed: 2026-12-01
+# IPv4: 189 merged subnets, 3160832 unique IPs
 # IPv6: 54 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -185,6 +185,7 @@ add digitalocean_v4 198.211.110.0/24
 add digitalocean_v4 198.211.112.0/20
 add digitalocean_v4 201.79.0.0/18
 add digitalocean_v4 201.79.64.0/21
+add digitalocean_v4 201.79.72.0/22
 add digitalocean_v4 201.79.80.0/20
 add digitalocean_v4 201.79.96.0/19
 add digitalocean_v4 201.79.128.0/19

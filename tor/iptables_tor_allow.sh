@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tor IP Ranges
-# Updated: 2026-11-30 02:22:46
+# Updated: 2026-12-01 02:28:11
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -8,6 +8,7 @@
 # iptables allow rules for tor
 
 iptables -A INPUT -s 2.29.201.23/32 -j ACCEPT
+iptables -A INPUT -s 2.56.10.36/32 -j ACCEPT
 iptables -A INPUT -s 2.56.119.122/32 -j ACCEPT
 iptables -A INPUT -s 5.2.67.226/32 -j ACCEPT
 iptables -A INPUT -s 5.2.69.82/31 -j ACCEPT
@@ -39,9 +40,8 @@ iptables -A INPUT -s 5.255.125.196/32 -j ACCEPT
 iptables -A INPUT -s 5.255.127.222/32 -j ACCEPT
 iptables -A INPUT -s 13.60.40.210/32 -j ACCEPT
 iptables -A INPUT -s 16.171.43.104/32 -j ACCEPT
-iptables -A INPUT -s 23.27.169.42/32 -j ACCEPT
-iptables -A INPUT -s 23.27.176.212/32 -j ACCEPT
 iptables -A INPUT -s 23.94.174.196/32 -j ACCEPT
+iptables -A INPUT -s 23.95.243.118/32 -j ACCEPT
 iptables -A INPUT -s 23.128.248.160/28 -j ACCEPT
 iptables -A INPUT -s 23.128.248.176/32 -j ACCEPT
 iptables -A INPUT -s 23.129.64.130/31 -j ACCEPT
@@ -106,6 +106,7 @@ iptables -A INPUT -s 45.9.168.192/32 -j ACCEPT
 iptables -A INPUT -s 45.12.3.80/32 -j ACCEPT
 iptables -A INPUT -s 45.13.225.69/32 -j ACCEPT
 iptables -A INPUT -s 45.13.225.78/32 -j ACCEPT
+iptables -A INPUT -s 45.43.62.103/32 -j ACCEPT
 iptables -A INPUT -s 45.61.188.15/32 -j ACCEPT
 iptables -A INPUT -s 45.63.59.217/32 -j ACCEPT
 iptables -A INPUT -s 45.66.35.13/32 -j ACCEPT
@@ -141,7 +142,6 @@ iptables -A INPUT -s 46.165.243.36/32 -j ACCEPT
 iptables -A INPUT -s 46.167.244.241/32 -j ACCEPT
 iptables -A INPUT -s 46.232.251.191/32 -j ACCEPT
 iptables -A INPUT -s 46.247.108.163/32 -j ACCEPT
-iptables -A INPUT -s 50.114.180.153/32 -j ACCEPT
 iptables -A INPUT -s 51.15.15.81/32 -j ACCEPT
 iptables -A INPUT -s 51.15.16.14/32 -j ACCEPT
 iptables -A INPUT -s 51.15.18.73/32 -j ACCEPT
@@ -196,7 +196,8 @@ iptables -A INPUT -s 82.39.155.148/32 -j ACCEPT
 iptables -A INPUT -s 82.39.155.191/32 -j ACCEPT
 iptables -A INPUT -s 82.118.248.205/32 -j ACCEPT
 iptables -A INPUT -s 82.153.138.184/32 -j ACCEPT
-iptables -A INPUT -s 82.163.7.220/30 -j ACCEPT
+iptables -A INPUT -s 82.163.7.220/32 -j ACCEPT
+iptables -A INPUT -s 82.163.7.222/32 -j ACCEPT
 iptables -A INPUT -s 82.197.182.161/32 -j ACCEPT
 iptables -A INPUT -s 82.221.100.12/32 -j ACCEPT
 iptables -A INPUT -s 82.221.100.134/32 -j ACCEPT
@@ -255,6 +256,7 @@ iptables -A INPUT -s 94.156.152.8/32 -j ACCEPT
 iptables -A INPUT -s 94.230.208.147/32 -j ACCEPT
 iptables -A INPUT -s 94.230.208.148/32 -j ACCEPT
 iptables -A INPUT -s 94.249.177.63/32 -j ACCEPT
+iptables -A INPUT -s 94.249.177.104/32 -j ACCEPT
 iptables -A INPUT -s 94.249.178.227/32 -j ACCEPT
 iptables -A INPUT -s 94.249.187.163/32 -j ACCEPT
 iptables -A INPUT -s 95.128.43.164/32 -j ACCEPT
@@ -267,6 +269,8 @@ iptables -A INPUT -s 96.44.159.204/32 -j ACCEPT
 iptables -A INPUT -s 96.44.160.134/32 -j ACCEPT
 iptables -A INPUT -s 96.44.167.209/32 -j ACCEPT
 iptables -A INPUT -s 96.44.167.216/32 -j ACCEPT
+iptables -A INPUT -s 100.42.29.161/32 -j ACCEPT
+iptables -A INPUT -s 100.42.29.162/31 -j ACCEPT
 iptables -A INPUT -s 102.68.99.63/32 -j ACCEPT
 iptables -A INPUT -s 102.130.113.9/32 -j ACCEPT
 iptables -A INPUT -s 102.130.117.167/32 -j ACCEPT
@@ -283,6 +287,7 @@ iptables -A INPUT -s 103.146.203.11/32 -j ACCEPT
 iptables -A INPUT -s 103.146.203.14/32 -j ACCEPT
 iptables -A INPUT -s 103.146.203.120/32 -j ACCEPT
 iptables -A INPUT -s 103.164.54.199/32 -j ACCEPT
+iptables -A INPUT -s 103.166.187.253/32 -j ACCEPT
 iptables -A INPUT -s 103.193.179.22/32 -j ACCEPT
 iptables -A INPUT -s 103.193.179.213/32 -j ACCEPT
 iptables -A INPUT -s 103.234.62.99/32 -j ACCEPT
@@ -354,7 +359,6 @@ iptables -A INPUT -s 142.249.174.14/32 -j ACCEPT
 iptables -A INPUT -s 142.254.112.221/32 -j ACCEPT
 iptables -A INPUT -s 143.20.166.14/32 -j ACCEPT
 iptables -A INPUT -s 143.20.185.77/32 -j ACCEPT
-iptables -A INPUT -s 146.59.231.4/32 -j ACCEPT
 iptables -A INPUT -s 147.90.234.30/32 -j ACCEPT
 iptables -A INPUT -s 147.90.234.34/32 -j ACCEPT
 iptables -A INPUT -s 147.90.234.63/32 -j ACCEPT
@@ -416,7 +420,6 @@ iptables -A INPUT -s 162.216.18.62/32 -j ACCEPT
 iptables -A INPUT -s 162.251.5.152/32 -j ACCEPT
 iptables -A INPUT -s 165.73.242.163/32 -j ACCEPT
 iptables -A INPUT -s 166.70.207.2/32 -j ACCEPT
-iptables -A INPUT -s 166.88.117.52/32 -j ACCEPT
 iptables -A INPUT -s 167.160.177.122/32 -j ACCEPT
 iptables -A INPUT -s 168.222.241.36/32 -j ACCEPT
 iptables -A INPUT -s 169.239.183.249/32 -j ACCEPT
@@ -451,6 +454,7 @@ iptables -A INPUT -s 176.65.148.3/32 -j ACCEPT
 iptables -A INPUT -s 176.65.148.133/32 -j ACCEPT
 iptables -A INPUT -s 176.65.149.96/32 -j ACCEPT
 iptables -A INPUT -s 176.118.193.33/32 -j ACCEPT
+iptables -A INPUT -s 176.121.81.51/32 -j ACCEPT
 iptables -A INPUT -s 178.17.170.225/32 -j ACCEPT
 iptables -A INPUT -s 178.17.171.88/32 -j ACCEPT
 iptables -A INPUT -s 178.17.171.102/32 -j ACCEPT
@@ -459,6 +463,7 @@ iptables -A INPUT -s 178.20.55.16/32 -j ACCEPT
 iptables -A INPUT -s 178.20.55.182/32 -j ACCEPT
 iptables -A INPUT -s 178.79.154.219/32 -j ACCEPT
 iptables -A INPUT -s 178.83.122.52/32 -j ACCEPT
+iptables -A INPUT -s 178.162.175.5/32 -j ACCEPT
 iptables -A INPUT -s 178.170.25.112/32 -j ACCEPT
 iptables -A INPUT -s 178.175.148.155/32 -j ACCEPT
 iptables -A INPUT -s 178.218.144.18/32 -j ACCEPT
@@ -478,7 +483,6 @@ iptables -A INPUT -s 185.42.170.203/32 -j ACCEPT
 iptables -A INPUT -s 185.56.171.94/32 -j ACCEPT
 iptables -A INPUT -s 185.67.82.114/32 -j ACCEPT
 iptables -A INPUT -s 185.82.219.109/32 -j ACCEPT
-iptables -A INPUT -s 185.93.89.96/32 -j ACCEPT
 iptables -A INPUT -s 185.100.85.24/31 -j ACCEPT
 iptables -A INPUT -s 185.100.85.132/32 -j ACCEPT
 iptables -A INPUT -s 185.100.87.41/32 -j ACCEPT
@@ -503,6 +507,7 @@ iptables -A INPUT -s 185.130.47.58/32 -j ACCEPT
 iptables -A INPUT -s 185.132.53.11/32 -j ACCEPT
 iptables -A INPUT -s 185.132.53.27/32 -j ACCEPT
 iptables -A INPUT -s 185.132.53.37/32 -j ACCEPT
+iptables -A INPUT -s 185.132.53.45/32 -j ACCEPT
 iptables -A INPUT -s 185.132.53.46/31 -j ACCEPT
 iptables -A INPUT -s 185.132.53.58/32 -j ACCEPT
 iptables -A INPUT -s 185.132.53.199/32 -j ACCEPT
@@ -510,9 +515,11 @@ iptables -A INPUT -s 185.150.28.13/32 -j ACCEPT
 iptables -A INPUT -s 185.154.110.16/31 -j ACCEPT
 iptables -A INPUT -s 185.154.110.142/32 -j ACCEPT
 iptables -A INPUT -s 185.165.171.84/32 -j ACCEPT
+iptables -A INPUT -s 185.170.114.25/32 -j ACCEPT
 iptables -A INPUT -s 185.181.60.204/32 -j ACCEPT
 iptables -A INPUT -s 185.181.61.203/32 -j ACCEPT
 iptables -A INPUT -s 185.183.157.214/32 -j ACCEPT
+iptables -A INPUT -s 185.186.76.110/32 -j ACCEPT
 iptables -A INPUT -s 185.191.204.254/32 -j ACCEPT
 iptables -A INPUT -s 185.193.52.180/32 -j ACCEPT
 iptables -A INPUT -s 185.195.71.244/32 -j ACCEPT
@@ -559,7 +566,6 @@ iptables -A INPUT -s 185.246.188.85/32 -j ACCEPT
 iptables -A INPUT -s 185.246.188.149/32 -j ACCEPT
 iptables -A INPUT -s 185.246.190.83/32 -j ACCEPT
 iptables -A INPUT -s 185.246.190.136/31 -j ACCEPT
-iptables -A INPUT -s 185.246.191.53/32 -j ACCEPT
 iptables -A INPUT -s 185.247.224.89/32 -j ACCEPT
 iptables -A INPUT -s 185.252.232.218/32 -j ACCEPT
 iptables -A INPUT -s 185.254.196.141/32 -j ACCEPT
@@ -608,9 +614,9 @@ iptables -A INPUT -s 192.255.201.6/32 -j ACCEPT
 iptables -A INPUT -s 193.26.115.229/32 -j ACCEPT
 iptables -A INPUT -s 193.36.132.21/32 -j ACCEPT
 iptables -A INPUT -s 193.105.134.150/32 -j ACCEPT
-iptables -A INPUT -s 193.105.134.155/32 -j ACCEPT
 iptables -A INPUT -s 193.105.134.254/32 -j ACCEPT
 iptables -A INPUT -s 193.200.229.243/32 -j ACCEPT
+iptables -A INPUT -s 193.218.118.85/32 -j ACCEPT
 iptables -A INPUT -s 193.218.118.89/32 -j ACCEPT
 iptables -A INPUT -s 193.218.118.128/32 -j ACCEPT
 iptables -A INPUT -s 193.218.118.137/32 -j ACCEPT
@@ -648,9 +654,9 @@ iptables -A INPUT -s 198.98.57.151/32 -j ACCEPT
 iptables -A INPUT -s 198.98.61.60/32 -j ACCEPT
 iptables -A INPUT -s 198.98.62.158/32 -j ACCEPT
 iptables -A INPUT -s 198.144.178.155/32 -j ACCEPT
+iptables -A INPUT -s 198.167.206.137/32 -j ACCEPT
 iptables -A INPUT -s 198.167.206.151/32 -j ACCEPT
 iptables -A INPUT -s 198.167.206.156/32 -j ACCEPT
-iptables -A INPUT -s 198.167.206.218/32 -j ACCEPT
 iptables -A INPUT -s 199.19.77.18/32 -j ACCEPT
 iptables -A INPUT -s 200.122.181.2/32 -j ACCEPT
 iptables -A INPUT -s 203.55.81.1/32 -j ACCEPT

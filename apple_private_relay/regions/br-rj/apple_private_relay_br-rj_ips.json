@@ -650,7 +650,52 @@
     "region": "BR-RJ"
   },
   {
+    "ip_address": "104.28.148.185/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
+    "ip_address": "104.28.149.10/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
+    "ip_address": "104.28.149.12/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
+    "ip_address": "104.28.149.55/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
+    "ip_address": "104.28.149.58/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
+    "ip_address": "104.28.149.99/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
     "ip_address": "104.28.149.100/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
+    "ip_address": "104.28.149.129/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
+    "ip_address": "104.28.149.130/32",
+    "ip_type": "IPv4",
+    "region": "BR-RJ"
+  },
+  {
+    "ip_address": "104.28.149.135/32",
     "ip_type": "IPv4",
     "region": "BR-RJ"
   },

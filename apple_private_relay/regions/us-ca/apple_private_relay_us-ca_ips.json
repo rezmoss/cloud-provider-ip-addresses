@@ -4285,6 +4285,11 @@
     "region": "US-CA"
   },
   {
+    "ip_address": "104.28.150.4/32",
+    "ip_type": "IPv4",
+    "region": "US-CA"
+  },
+  {
     "ip_address": "104.28.150.90/32",
     "ip_type": "IPv4",
     "region": "US-CA"
@@ -4301,6 +4306,16 @@
   },
   {
     "ip_address": "104.28.150.106/32",
+    "ip_type": "IPv4",
+    "region": "US-CA"
+  },
+  {
+    "ip_address": "104.28.150.150/32",
+    "ip_type": "IPv4",
+    "region": "US-CA"
+  },
+  {
+    "ip_address": "104.28.150.151/32",
     "ip_type": "IPv4",
     "region": "US-CA"
   },

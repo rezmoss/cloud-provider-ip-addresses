@@ -300,6 +300,11 @@
     "region": "US-MN"
   },
   {
+    "ip_address": "104.28.149.123/32",
+    "ip_type": "IPv4",
+    "region": "US-MN"
+  },
+  {
     "ip_address": "140.248.26.98/31",
     "ip_type": "IPv4",
     "region": "US-MN"

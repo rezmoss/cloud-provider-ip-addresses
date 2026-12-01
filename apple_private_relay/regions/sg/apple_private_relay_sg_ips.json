@@ -240,22 +240,7 @@
     "region": "SG"
   },
   {
-    "ip_address": "104.28.139.168/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.139.169/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
     "ip_address": "104.28.139.170/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.139.171/32",
     "ip_type": "IPv4",
     "region": "SG"
   },
@@ -301,11 +286,6 @@
   },
   {
     "ip_address": "104.28.141.17/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.141.128/32",
     "ip_type": "IPv4",
     "region": "SG"
   },
@@ -685,16 +665,6 @@
     "region": "SG"
   },
   {
-    "ip_address": "104.28.148.110/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.111/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
     "ip_address": "104.28.148.112/32",
     "ip_type": "IPv4",
     "region": "SG"
@@ -810,41 +780,6 @@
     "region": "SG"
   },
   {
-    "ip_address": "104.28.148.135/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.136/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.137/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.138/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.139/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.140/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.141/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
     "ip_address": "104.28.148.142/32",
     "ip_type": "IPv4",
     "region": "SG"
@@ -871,16 +806,6 @@
   },
   {
     "ip_address": "104.28.148.147/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.148/32",
-    "ip_type": "IPv4",
-    "region": "SG"
-  },
-  {
-    "ip_address": "104.28.148.149/32",
     "ip_type": "IPv4",
     "region": "SG"
   },

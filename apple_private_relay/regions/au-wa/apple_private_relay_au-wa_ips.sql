@@ -36,6 +36,8 @@ INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.125.19/32', 'IPv4');
 INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.125.25/32', 'IPv4');
 INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.125.26/32', 'IPv4');
+INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.139.160/32', 'IPv4');
+INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.139.168/32', 'IPv4');
 INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.35/32', 'IPv4');
 INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.36/32', 'IPv4');
 INSERT INTO `apple_private_relay_au-wa_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.37/32', 'IPv4');

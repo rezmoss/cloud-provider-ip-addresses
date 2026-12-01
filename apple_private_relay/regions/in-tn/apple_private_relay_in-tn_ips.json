@@ -575,11 +575,6 @@
     "region": "IN-TN"
   },
   {
-    "ip_address": "104.28.147.52/32",
-    "ip_type": "IPv4",
-    "region": "IN-TN"
-  },
-  {
     "ip_address": "104.28.147.53/32",
     "ip_type": "IPv4",
     "region": "IN-TN"

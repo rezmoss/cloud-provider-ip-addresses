@@ -1,6 +1,6 @@
 #!/bin/bash
 # Digitalocean IP Ranges
-# Updated: 2026-11-30 02:19:18
+# Updated: 2026-12-01 02:23:27
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -184,6 +184,7 @@ ufw allow from 198.211.110.0/24
 ufw allow from 198.211.112.0/20
 ufw allow from 201.79.0.0/18
 ufw allow from 201.79.64.0/21
+ufw allow from 201.79.72.0/22
 ufw allow from 201.79.80.0/20
 ufw allow from 201.79.96.0/19
 ufw allow from 201.79.128.0/19

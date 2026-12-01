@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-11-29 02:23:42
+# Updated: 2026-12-01 02:28:15
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -289,9 +289,7 @@ ufw deny from 92.223.107.136/29
 ufw deny from 92.223.107.144/30
 ufw deny from 92.223.107.149/32
 ufw deny from 92.223.107.150/31
-ufw deny from 92.223.107.152/32
-ufw deny from 92.223.107.154/31
-ufw deny from 92.223.107.156/30
+ufw deny from 92.223.107.152/29
 ufw deny from 92.223.107.166/31
 ufw deny from 92.223.116.200/31
 ufw deny from 92.223.116.204/30

@@ -125,6 +125,16 @@
     "region": "CH-ZH"
   },
   {
+    "ip_address": "104.28.149.124/32",
+    "ip_type": "IPv4",
+    "region": "CH-ZH"
+  },
+  {
+    "ip_address": "104.28.149.125/32",
+    "ip_type": "IPv4",
+    "region": "CH-ZH"
+  },
+  {
     "ip_address": "140.248.34.30/31",
     "ip_type": "IPv4",
     "region": "CH-ZH"

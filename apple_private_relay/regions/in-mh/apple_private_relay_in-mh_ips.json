@@ -1170,52 +1170,12 @@
     "region": "IN-MH"
   },
   {
-    "ip_address": "104.28.143.129/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.143.130/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
     "ip_address": "104.28.143.174/32",
     "ip_type": "IPv4",
     "region": "IN-MH"
   },
   {
     "ip_address": "104.28.143.200/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.147.15/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.147.16/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.147.17/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.147.18/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.147.19/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.147.20/32",
     "ip_type": "IPv4",
     "region": "IN-MH"
   },
@@ -1241,16 +1201,6 @@
   },
   {
     "ip_address": "104.28.147.25/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.147.26/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.147.27/32",
     "ip_type": "IPv4",
     "region": "IN-MH"
   },
@@ -1341,11 +1291,6 @@
   },
   {
     "ip_address": "104.28.149.143/32",
-    "ip_type": "IPv4",
-    "region": "IN-MH"
-  },
-  {
-    "ip_address": "104.28.149.144/32",
     "ip_type": "IPv4",
     "region": "IN-MH"
   },

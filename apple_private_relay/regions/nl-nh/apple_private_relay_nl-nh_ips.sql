@@ -101,6 +101,12 @@ INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.243/32', 'IPv4');
 INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.244/32', 'IPv4');
 INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.245/32', 'IPv4');
+INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.148.95/32', 'IPv4');
+INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.148.96/32', 'IPv4');
+INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.148.97/32', 'IPv4');
+INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.148.165/32', 'IPv4');
+INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.148.166/32', 'IPv4');
+INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.148.182/32', 'IPv4');
 INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.149.205/32', 'IPv4');
 INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.150.17/32', 'IPv4');
 INSERT INTO `apple_private_relay_nl-nh_ips` (`ip_address`, `ip_type`) VALUES ('104.28.150.18/32', 'IPv4');

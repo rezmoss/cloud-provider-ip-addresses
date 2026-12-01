@@ -320,51 +320,6 @@
     "region": "JP-12"
   },
   {
-    "ip_address": "104.28.140.82/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.140.83/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.140.92/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.140.93/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.140.94/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.140.139/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.140.140/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.140.141/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.140.142/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
     "ip_address": "104.28.140.143/32",
     "ip_type": "IPv4",
     "region": "JP-12"
@@ -416,16 +371,6 @@
   },
   {
     "ip_address": "104.28.140.162/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.141.136/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.141.137/32",
     "ip_type": "IPv4",
     "region": "JP-12"
   },
@@ -570,16 +515,6 @@
     "region": "JP-12"
   },
   {
-    "ip_address": "104.28.149.27/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.149.28/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
     "ip_address": "104.28.149.29/32",
     "ip_type": "IPv4",
     "region": "JP-12"
@@ -606,21 +541,6 @@
   },
   {
     "ip_address": "104.28.149.34/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.149.46/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.149.47/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.149.48/32",
     "ip_type": "IPv4",
     "region": "JP-12"
   },
@@ -656,16 +576,6 @@
   },
   {
     "ip_address": "104.28.149.96/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.149.204/32",
-    "ip_type": "IPv4",
-    "region": "JP-12"
-  },
-  {
-    "ip_address": "104.28.149.206/32",
     "ip_type": "IPv4",
     "region": "JP-12"
   },

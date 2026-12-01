@@ -35,27 +35,7 @@
     "region": "ID"
   },
   {
-    "ip_address": "104.28.139.165/32",
-    "ip_type": "IPv4",
-    "region": "ID"
-  },
-  {
     "ip_address": "104.28.139.233/32",
-    "ip_type": "IPv4",
-    "region": "ID"
-  },
-  {
-    "ip_address": "104.28.142.18/32",
-    "ip_type": "IPv4",
-    "region": "ID"
-  },
-  {
-    "ip_address": "104.28.142.19/32",
-    "ip_type": "IPv4",
-    "region": "ID"
-  },
-  {
-    "ip_address": "104.28.142.20/32",
     "ip_type": "IPv4",
     "region": "ID"
   },
@@ -76,21 +56,6 @@
   },
   {
     "ip_address": "104.28.143.88/32",
-    "ip_type": "IPv4",
-    "region": "ID"
-  },
-  {
-    "ip_address": "104.28.143.109/32",
-    "ip_type": "IPv4",
-    "region": "ID"
-  },
-  {
-    "ip_address": "104.28.143.118/32",
-    "ip_type": "IPv4",
-    "region": "ID"
-  },
-  {
-    "ip_address": "104.28.143.119/32",
     "ip_type": "IPv4",
     "region": "ID"
   },

@@ -2,6 +2,44 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-01
+
+### apple_private_relay
+- Added: 45 CIDRs
+- Removed: 66 CIDRs
+
+### ovhcloud
+- Added: 3 CIDRs
+- Removed: 0 CIDRs
+
+### aws
+- Added: 1 CIDRs
+- Removed: 1 CIDRs
+
+### circleci
+- Added: 16 CIDRs
+- Removed: 0 CIDRs
+
+### leaseweb
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### gcore
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### akamai
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### digitalocean
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### tor
+- Added: 15 CIDRs
+- Removed: 11 CIDRs
+
 ## 2026-11-30
 
 ### digitalocean

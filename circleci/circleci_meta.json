@@ -1,23 +1,23 @@
 {
   "provider": "circleci",
-  "version": 3,
-  "generated_date": "2026-11-30",
-  "last_changed_date": "2026-10-29",
+  "version": 4,
+  "generated_date": "2026-12-01",
+  "last_changed_date": "2026-12-01",
   "sources": [
     "https://circleci.com/docs/ip-ranges-list.json"
   ],
   "ipv4": {
-    "cidrs": 68,
-    "merged_cidrs": 60,
-    "addresses": 4047
+    "cidrs": 84,
+    "merged_cidrs": 76,
+    "addresses": 4063
   },
   "ipv6": {
     "cidrs": 0,
     "merged_cidrs": 0,
     "addresses": 0
   },
-  "total_entries": 68,
-  "content_sha256": "8c912e700cfa71d46f218e39f58bc317e5e64a2247766d38fecfb2e9432e98df",
+  "total_entries": 84,
+  "content_sha256": "6bd7522f67a74b52a07baee10abcfbbec9b5d0fb2a396f550ae402865fdd5ac3",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

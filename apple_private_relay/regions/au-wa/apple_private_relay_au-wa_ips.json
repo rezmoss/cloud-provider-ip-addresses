@@ -150,6 +150,16 @@
     "region": "AU-WA"
   },
   {
+    "ip_address": "104.28.139.160/32",
+    "ip_type": "IPv4",
+    "region": "AU-WA"
+  },
+  {
+    "ip_address": "104.28.139.168/32",
+    "ip_type": "IPv4",
+    "region": "AU-WA"
+  },
+  {
     "ip_address": "104.28.141.35/32",
     "ip_type": "IPv4",
     "region": "AU-WA"
