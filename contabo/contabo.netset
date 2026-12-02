@@ -1,6 +1,6 @@
 # contabo IP ranges - ipset restore format (hash:net)
-# Version: 9 | Generated: 2026-12-01 | Last changed: 2026-11-28
-# IPv4: 367 merged subnets, 822528 unique IPs
+# Version: 10 | Generated: 2026-12-02 | Last changed: 2026-12-02
+# IPv4: 368 merged subnets, 826624 unique IPs
 # IPv6: 6 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -348,6 +348,7 @@ add contabo_v4 195.88.87.0/24
 add contabo_v4 195.179.224.0/21
 add contabo_v4 195.191.65.0/24
 add contabo_v4 198.7.112.0/20
+add contabo_v4 204.57.32.0/20
 add contabo_v4 207.180.192.0/18
 add contabo_v4 207.244.224.0/19
 add contabo_v4 209.126.0.0/20

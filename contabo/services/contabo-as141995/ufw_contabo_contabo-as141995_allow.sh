@@ -1,6 +1,6 @@
 #!/bin/bash
 # Contabo IP Ranges
-# Updated: 2026-10-14 02:32:34
+# Updated: 2026-12-02 02:28:10
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -43,6 +43,7 @@ ufw allow from 194.61.31.0/24
 ufw allow from 194.180.177.0/24
 ufw allow from 194.195.90.0/24
 ufw allow from 194.233.64.0/19
+ufw allow from 204.57.32.0/20
 ufw allow from 217.15.160.0/21
 ufw allow from 217.216.32.0/21
 ufw allow from 217.216.58.0/23

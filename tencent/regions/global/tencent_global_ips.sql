@@ -2732,6 +2732,7 @@ INSERT INTO `tencent_global_ips` (`ip_address`, `ip_type`) VALUES ('150.158.0.0/
 INSERT INTO `tencent_global_ips` (`ip_address`, `ip_type`) VALUES ('150.158.64.0/18', 'IPv4');
 INSERT INTO `tencent_global_ips` (`ip_address`, `ip_type`) VALUES ('150.158.128.0/18', 'IPv4');
 INSERT INTO `tencent_global_ips` (`ip_address`, `ip_type`) VALUES ('150.158.192.0/18', 'IPv4');
+INSERT INTO `tencent_global_ips` (`ip_address`, `ip_type`) VALUES ('150.248.0.0/18', 'IPv4');
 INSERT INTO `tencent_global_ips` (`ip_address`, `ip_type`) VALUES ('150.248.128.0/20', 'IPv4');
 INSERT INTO `tencent_global_ips` (`ip_address`, `ip_type`) VALUES ('150.248.128.0/21', 'IPv4');
 INSERT INTO `tencent_global_ips` (`ip_address`, `ip_type`) VALUES ('150.248.136.0/21', 'IPv4');

@@ -348,6 +348,12 @@
     "region": "us-east-2"
   },
   {
+    "ip_address": "3.43.80.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "us-east-2"
+  },
+  {
     "ip_address": "3.128.0.0/15",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -3043,6 +3049,18 @@
   },
   {
     "ip_address": "99.150.0.0/21",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-east-2"
+  },
+  {
+    "ip_address": "103.14.4.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-east-2"
+  },
+  {
+    "ip_address": "103.14.4.0/23",
     "ip_type": "IPv4",
     "service": "EC2",
     "region": "us-east-2"

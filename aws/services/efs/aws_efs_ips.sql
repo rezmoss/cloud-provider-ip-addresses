@@ -13,6 +13,7 @@ INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.196.148.0/22', '
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.196.152.0/22', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.196.156.0/22', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.197.100.0/22', 'IPv4');
+INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('13.197.174.0/23', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('15.175.48.0/22', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('15.224.180.0/22', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('15.232.192.0/22', 'IPv4');
@@ -47,6 +48,8 @@ INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.187.188.0/22', '
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.187.192.0/22', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.187.196.0/22', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.202.228.0/22', 'IPv4');
+INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.202.232.0/23', 'IPv4');
+INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.202.234.0/23', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.236.146.128/25', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('35.42.175.0/25', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('35.42.228.0/22', 'IPv4');

@@ -468,6 +468,12 @@
     "region": "global"
   },
   {
+    "ip_address": "204.57.32.0/20",
+    "ip_type": "IPv4",
+    "service": "contabo-as141995",
+    "region": "global"
+  },
+  {
     "ip_address": "217.15.160.0/21",
     "ip_type": "IPv4",
     "service": "contabo-as141995",

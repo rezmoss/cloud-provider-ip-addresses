@@ -486,6 +486,18 @@
     "region": "GLOBAL"
   },
   {
+    "ip_address": "1.178.86.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-southeast-3"
+  },
+  {
+    "ip_address": "1.178.86.0/24",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "ap-southeast-3"
+  },
+  {
     "ip_address": "1.178.88.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -5346,6 +5358,12 @@
     "region": "us-east-2"
   },
   {
+    "ip_address": "3.43.80.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "us-east-2"
+  },
+  {
     "ip_address": "3.43.128.0/18",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -9607,6 +9625,12 @@
   },
   {
     "ip_address": "13.197.100.0/22",
+    "ip_type": "IPv4",
+    "service": "EFS",
+    "region": "ap-northeast-1"
+  },
+  {
+    "ip_address": "13.197.174.0/23",
     "ip_type": "IPv4",
     "service": "EFS",
     "region": "ap-northeast-1"
@@ -27403,6 +27427,18 @@
   },
   {
     "ip_address": "32.202.228.0/22",
+    "ip_type": "IPv4",
+    "service": "EFS",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "32.202.232.0/23",
+    "ip_type": "IPv4",
+    "service": "EFS",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "32.202.234.0/23",
     "ip_type": "IPv4",
     "service": "EFS",
     "region": "us-east-1"
@@ -56440,6 +56476,18 @@
     "ip_type": "IPv4",
     "service": "EC2",
     "region": "us-gov-east-1"
+  },
+  {
+    "ip_address": "103.14.4.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-east-2"
+  },
+  {
+    "ip_address": "103.14.4.0/23",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-east-2"
   },
   {
     "ip_address": "103.53.48.0/22",

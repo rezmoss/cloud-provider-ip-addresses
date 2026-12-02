@@ -84,6 +84,7 @@ INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('19
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('194.233.84.0/22', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('194.233.88.0/22', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('194.233.92.0/22', 'IPv4');
+INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('204.57.32.0/20', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.15.160.0/21', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.216.32.0/21', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.216.58.0/23', 'IPv4');

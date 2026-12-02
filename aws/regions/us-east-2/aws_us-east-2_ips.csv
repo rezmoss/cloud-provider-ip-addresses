@@ -57,6 +57,7 @@ ip_address,ip_type,service,region
 3.21.86.0/23,IPv4,API_GATEWAY,us-east-2
 3.43.64.0/18,IPv4,AMAZON,us-east-2
 3.43.64.0/18,IPv4,EC2,us-east-2
+3.43.80.0/25,IPv4,CODEBUILD,us-east-2
 3.128.0.0/15,IPv4,AMAZON,us-east-2
 3.128.0.0/15,IPv4,EC2,us-east-2
 3.128.56.64/26,IPv4,AMAZON,us-east-2
@@ -507,6 +508,8 @@ ip_address,ip_type,service,region
 99.78.216.0/22,IPv4,AMAZON,us-east-2
 99.150.0.0/21,IPv4,AMAZON,us-east-2
 99.150.0.0/21,IPv4,EC2,us-east-2
+103.14.4.0/23,IPv4,AMAZON,us-east-2
+103.14.4.0/23,IPv4,EC2,us-east-2
 104.255.57.0/32,IPv4,AMAZON,us-east-2
 104.255.57.41/32,IPv4,AMAZON,us-east-2
 104.255.57.164/32,IPv4,AMAZON,us-east-2

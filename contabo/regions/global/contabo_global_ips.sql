@@ -719,6 +719,7 @@ INSERT INTO `contabo_global_ips` (`ip_address`, `ip_type`) VALUES ('195.179.224.
 INSERT INTO `contabo_global_ips` (`ip_address`, `ip_type`) VALUES ('195.191.65.0/24', 'IPv4');
 INSERT INTO `contabo_global_ips` (`ip_address`, `ip_type`) VALUES ('198.7.112.0/21', 'IPv4');
 INSERT INTO `contabo_global_ips` (`ip_address`, `ip_type`) VALUES ('198.7.120.0/21', 'IPv4');
+INSERT INTO `contabo_global_ips` (`ip_address`, `ip_type`) VALUES ('204.57.32.0/20', 'IPv4');
 INSERT INTO `contabo_global_ips` (`ip_address`, `ip_type`) VALUES ('207.180.192.0/23', 'IPv4');
 INSERT INTO `contabo_global_ips` (`ip_address`, `ip_type`) VALUES ('207.180.194.0/23', 'IPv4');
 INSERT INTO `contabo_global_ips` (`ip_address`, `ip_type`) VALUES ('207.180.196.0/23', 'IPv4');

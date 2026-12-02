@@ -576,10 +576,6 @@
     "ip_type": "IPv4"
   },
   {
-    "ip_address": "80.15.243.5/32",
-    "ip_type": "IPv4"
-  },
-  {
     "ip_address": "80.15.243.17/32",
     "ip_type": "IPv4"
   },
@@ -1737,14 +1733,6 @@
   },
   {
     "ip_address": "92.223.76.140/32",
-    "ip_type": "IPv4"
-  },
-  {
-    "ip_address": "92.223.78.22/32",
-    "ip_type": "IPv4"
-  },
-  {
-    "ip_address": "92.223.78.23/32",
     "ip_type": "IPv4"
   },
   {
@@ -4384,10 +4372,6 @@
     "ip_type": "IPv6"
   },
   {
-    "ip_address": "2a01:c9c0:c012::5/128",
-    "ip_type": "IPv6"
-  },
-  {
     "ip_address": "2a01:c9c0:c012:100::5/128",
     "ip_type": "IPv6"
   },
@@ -5417,14 +5401,6 @@
   },
   {
     "ip_address": "2a03:90c0:f1:2801::136/128",
-    "ip_type": "IPv6"
-  },
-  {
-    "ip_address": "2a03:90c0:101:2801::22/128",
-    "ip_type": "IPv6"
-  },
-  {
-    "ip_address": "2a03:90c0:101:2801::23/128",
     "ip_type": "IPv6"
   },
   {

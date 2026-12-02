@@ -450,12 +450,6 @@
     "region": "global"
   },
   {
-    "ip_address": "57.144.114.0/23",
-    "ip_type": "IPv4",
-    "service": "meta-as32934",
-    "region": "global"
-  },
-  {
     "ip_address": "57.144.116.0/23",
     "ip_type": "IPv4",
     "service": "meta-as32934",
@@ -840,12 +834,6 @@
     "region": "global"
   },
   {
-    "ip_address": "57.145.10.0/23",
-    "ip_type": "IPv4",
-    "service": "meta-as32934",
-    "region": "global"
-  },
-  {
     "ip_address": "57.145.12.0/23",
     "ip_type": "IPv4",
     "service": "meta-as32934",
@@ -853,12 +841,6 @@
   },
   {
     "ip_address": "57.145.16.0/23",
-    "ip_type": "IPv4",
-    "service": "meta-as32934",
-    "region": "global"
-  },
-  {
-    "ip_address": "57.145.18.0/23",
     "ip_type": "IPv4",
     "service": "meta-as32934",
     "region": "global"
@@ -3378,12 +3360,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2a03:2880:f32f::/48",
-    "ip_type": "IPv6",
-    "service": "meta-as32934",
-    "region": "global"
-  },
-  {
     "ip_address": "2a03:2880:f330::/48",
     "ip_type": "IPv6",
     "service": "meta-as32934",
@@ -3792,12 +3768,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2a03:2880:f385::/48",
-    "ip_type": "IPv6",
-    "service": "meta-as32934",
-    "region": "global"
-  },
-  {
     "ip_address": "2a03:2880:f386::/48",
     "ip_type": "IPv6",
     "service": "meta-as32934",
@@ -3805,12 +3775,6 @@
   },
   {
     "ip_address": "2a03:2880:f388::/48",
-    "ip_type": "IPv6",
-    "service": "meta-as32934",
-    "region": "global"
-  },
-  {
-    "ip_address": "2a03:2880:f389::/48",
     "ip_type": "IPv6",
     "service": "meta-as32934",
     "region": "global"

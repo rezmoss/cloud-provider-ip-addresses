@@ -27,6 +27,7 @@ ip_address,ip_type,service,region
 1.178.64.0/24,IPv4,AMAZON,ap-northeast-1
 1.178.65.0/24,IPv4,AMAZON,us-west-2
 1.178.72.0/21,IPv4,AMAZON,GLOBAL
+1.178.86.0/24,IPv4,AMAZON,ap-southeast-3
 1.178.88.0/24,IPv4,AMAZON,ap-south-1
 1.178.89.0/24,IPv4,AMAZON,ap-southeast-1
 1.178.90.0/24,IPv4,AMAZON,eu-west-3
@@ -5126,6 +5127,7 @@ ip_address,ip_type,service,region
 103.8.172.0/22,IPv4,AMAZON,ap-southeast-2
 103.13.188.0/24,IPv4,AMAZON,us-gov-west-1
 103.13.189.0/24,IPv4,AMAZON,us-gov-east-1
+103.14.4.0/23,IPv4,AMAZON,us-east-2
 103.53.48.0/22,IPv4,AMAZON,GLOBAL
 103.246.148.0/23,IPv4,AMAZON,ap-southeast-1
 103.246.150.0/23,IPv4,AMAZON,ap-northeast-1

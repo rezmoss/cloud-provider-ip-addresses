@@ -1,6 +1,6 @@
 # Meta (Facebook / Instagram / WhatsApp) IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-01** · Total CIDRs: **754** · IPv4: **347** · IPv6: **407** · Services: **3** · Regions: **1**
+> Last updated: **2026-12-02** · Total CIDRs: **748** · IPv4: **344** · IPv6: **404** · Services: **3** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Meta (Facebook / Instagram / WhatsApp)**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

@@ -1,23 +1,23 @@
 {
   "provider": "alibaba",
-  "version": 88,
-  "generated_date": "2026-12-01",
-  "last_changed_date": "2026-11-29",
+  "version": 89,
+  "generated_date": "2026-12-02",
+  "last_changed_date": "2026-12-02",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 2191,
-    "merged_cidrs": 315,
-    "addresses": 15492608
+    "cidrs": 2192,
+    "merged_cidrs": 316,
+    "addresses": 15492864
   },
   "ipv6": {
     "cidrs": 273,
     "merged_cidrs": 30,
     "addresses": 83684848205460554212031472861184
   },
-  "total_entries": 2464,
-  "content_sha256": "837930ca74e73b910b7d01e0c883ac1bb00204a6093608b23fee23b70edeec29",
+  "total_entries": 2465,
+  "content_sha256": "d3fa6b0aabf01637ad80785ab309071389dd37e96eb4b9b13cf8e7b58aba2ed3",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

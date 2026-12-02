@@ -672,6 +672,24 @@
     "region": "se"
   },
   {
+    "ip_address": "48.102.140.0/23",
+    "ip_type": "IPv4",
+    "service": "play2go",
+    "region": "de"
+  },
+  {
+    "ip_address": "48.102.142.0/24",
+    "ip_type": "IPv4",
+    "service": "play2go",
+    "region": "fi"
+  },
+  {
+    "ip_address": "48.102.143.0/24",
+    "ip_type": "IPv4",
+    "service": "play2go",
+    "region": "se"
+  },
+  {
     "ip_address": "48.102.160.0/24",
     "ip_type": "IPv4",
     "service": "play2go",

@@ -1,23 +1,23 @@
 {
   "provider": "gcore",
-  "version": 88,
-  "generated_date": "2026-12-01",
-  "last_changed_date": "2026-12-01",
+  "version": 89,
+  "generated_date": "2026-12-02",
+  "last_changed_date": "2026-12-02",
   "sources": [
     "https://api.gcore.com/cdn/public-ip-list"
   ],
   "ipv4": {
-    "cidrs": 981,
-    "merged_cidrs": 553,
-    "addresses": 980
+    "cidrs": 978,
+    "merged_cidrs": 551,
+    "addresses": 977
   },
   "ipv6": {
-    "cidrs": 840,
-    "merged_cidrs": 455,
-    "addresses": 840
+    "cidrs": 837,
+    "merged_cidrs": 453,
+    "addresses": 837
   },
-  "total_entries": 1821,
-  "content_sha256": "a8e6a1e2fb646a8fb59d1ccfc44936ca1e25692645b2f90216722fbccc18e94f",
+  "total_entries": 1815,
+  "content_sha256": "7fa8d288e67da600f229eed9bad31a8fbb9c9acad2ff41e18a1ea46061d82f87",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-01 02:21:39
+# Updated: 2026-12-02 02:21:41
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -12,6 +12,7 @@ ufw allow from 1.178.4.0/22
 ufw allow from 1.178.8.0/22
 ufw allow from 1.178.16.0/20
 ufw allow from 1.178.64.0/23
+ufw allow from 1.178.86.0/24
 ufw allow from 1.178.88.0/21
 ufw allow from 1.178.100.0/22
 ufw allow from 1.178.174.0/24
@@ -632,6 +633,7 @@ ufw allow from 100.24.0.0/13
 ufw allow from 100.48.0.0/12
 ufw allow from 103.4.8.0/21
 ufw allow from 103.13.188.0/23
+ufw allow from 103.14.4.0/23
 ufw allow from 107.20.0.0/14
 ufw allow from 107.176.0.0/15
 ufw allow from 108.128.0.0/13

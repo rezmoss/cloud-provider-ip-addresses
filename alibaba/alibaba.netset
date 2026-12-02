@@ -1,6 +1,6 @@
 # alibaba IP ranges - ipset restore format (hash:net)
-# Version: 88 | Generated: 2026-12-01 | Last changed: 2026-11-29
-# IPv4: 315 merged subnets, 15492608 unique IPs
+# Version: 89 | Generated: 2026-12-02 | Last changed: 2026-12-02
+# IPv4: 316 merged subnets, 15492864 unique IPs
 # IPv6: 30 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -256,6 +256,7 @@ add alibaba_v4 149.134.179.0/24
 add alibaba_v4 155.102.71.0/24
 add alibaba_v4 155.102.102.0/24
 add alibaba_v4 155.102.105.0/24
+add alibaba_v4 156.227.20.0/24
 add alibaba_v4 156.236.17.0/24
 add alibaba_v4 161.117.0.0/16
 add alibaba_v4 163.181.41.0/24

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Play2go IP Ranges
-# Updated: 2026-11-22 02:23:30
+# Updated: 2026-12-02 02:28:11
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -39,7 +39,7 @@ iptables -A INPUT -s 45.8.93.0/24 -j DROP
 iptables -A INPUT -s 45.66.228.0/24 -j DROP
 iptables -A INPUT -s 45.84.222.0/24 -j DROP
 iptables -A INPUT -s 45.133.251.0/24 -j DROP
-iptables -A INPUT -s 48.102.136.0/22 -j DROP
+iptables -A INPUT -s 48.102.136.0/21 -j DROP
 iptables -A INPUT -s 48.102.160.0/21 -j DROP
 iptables -A INPUT -s 48.102.168.0/22 -j DROP
 iptables -A INPUT -s 48.102.172.0/23 -j DROP

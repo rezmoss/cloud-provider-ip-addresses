@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-01 02:28:14
+# Updated: 2026-12-02 02:27:56
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -110,7 +110,6 @@ iptables -A INPUT -s 80.15.235.17/32 -j ACCEPT
 iptables -A INPUT -s 80.15.235.19/32 -j ACCEPT
 iptables -A INPUT -s 80.15.235.25/32 -j ACCEPT
 iptables -A INPUT -s 80.15.235.27/32 -j ACCEPT
-iptables -A INPUT -s 80.15.243.5/32 -j ACCEPT
 iptables -A INPUT -s 80.15.243.17/32 -j ACCEPT
 iptables -A INPUT -s 80.15.244.5/32 -j ACCEPT
 iptables -A INPUT -s 80.15.244.17/32 -j ACCEPT
@@ -281,7 +280,6 @@ iptables -A INPUT -s 92.223.74.26/32 -j ACCEPT
 iptables -A INPUT -s 92.223.76.132/30 -j ACCEPT
 iptables -A INPUT -s 92.223.76.136/30 -j ACCEPT
 iptables -A INPUT -s 92.223.76.140/32 -j ACCEPT
-iptables -A INPUT -s 92.223.78.22/31 -j ACCEPT
 iptables -A INPUT -s 92.223.78.24/30 -j ACCEPT
 iptables -A INPUT -s 92.223.78.28/32 -j ACCEPT
 iptables -A INPUT -s 92.223.107.132/30 -j ACCEPT
@@ -666,7 +664,6 @@ ip6tables -A INPUT -s 2a01:c9c0:c006:600::7/128 -j ACCEPT
 ip6tables -A INPUT -s 2a01:c9c0:c006:600::9/128 -j ACCEPT
 ip6tables -A INPUT -s 2a01:c9c0:c006:3000::1/128 -j ACCEPT
 ip6tables -A INPUT -s 2a01:c9c0:c00a::1/128 -j ACCEPT
-ip6tables -A INPUT -s 2a01:c9c0:c012::5/128 -j ACCEPT
 ip6tables -A INPUT -s 2a01:c9c0:c012:100::5/128 -j ACCEPT
 ip6tables -A INPUT -s 2a01:c9c0:c014::5/128 -j ACCEPT
 ip6tables -A INPUT -s 2a01:c9c0:c014:100::5/128 -j ACCEPT
@@ -804,7 +801,6 @@ ip6tables -A INPUT -s 2a03:90c0:f1:2801::26/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:f1:2801::132/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:f1:2801::134/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:f1:2801::136/128 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:101:2801::22/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:101:2801::24/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:101:2801::28/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:111:2801::4/126 -j ACCEPT

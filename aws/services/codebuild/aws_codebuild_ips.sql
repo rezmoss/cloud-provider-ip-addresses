@@ -9,6 +9,7 @@ CREATE TABLE IF NOT EXISTS `aws_codebuild_ips` (
 INSERT INTO `aws_codebuild_ips` (`ip_address`, `ip_type`) VALUES ('3.26.127.24/29', 'IPv4');
 INSERT INTO `aws_codebuild_ips` (`ip_address`, `ip_type`) VALUES ('3.28.255.80/28', 'IPv4');
 INSERT INTO `aws_codebuild_ips` (`ip_address`, `ip_type`) VALUES ('3.38.90.8/29', 'IPv4');
+INSERT INTO `aws_codebuild_ips` (`ip_address`, `ip_type`) VALUES ('3.43.80.0/25', 'IPv4');
 INSERT INTO `aws_codebuild_ips` (`ip_address`, `ip_type`) VALUES ('3.68.251.232/29', 'IPv4');
 INSERT INTO `aws_codebuild_ips` (`ip_address`, `ip_type`) VALUES ('3.98.171.224/29', 'IPv4');
 INSERT INTO `aws_codebuild_ips` (`ip_address`, `ip_type`) VALUES ('3.101.177.48/29', 'IPv4');

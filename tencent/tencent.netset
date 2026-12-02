@@ -1,6 +1,6 @@
 # tencent IP ranges - ipset restore format (hash:net)
-# Version: 58 | Generated: 2026-12-01 | Last changed: 2026-11-28
-# IPv4: 241 merged subnets, 8386304 unique IPs
+# Version: 59 | Generated: 2026-12-02 | Last changed: 2026-12-02
+# IPv4: 242 merged subnets, 8402688 unique IPs
 # IPv6: 16 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -185,6 +185,7 @@ add tencent_v4 150.109.144.0/20
 add tencent_v4 150.109.160.0/19
 add tencent_v4 150.109.192.0/18
 add tencent_v4 150.158.0.0/16
+add tencent_v4 150.248.0.0/18
 add tencent_v4 150.248.128.0/19
 add tencent_v4 150.248.160.0/20
 add tencent_v4 152.136.0.0/16
