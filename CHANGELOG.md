@@ -2,6 +2,52 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-03
+
+### leaseweb
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### gcore
+- Added: 2 CIDRs
+- Removed: 8 CIDRs
+
+### ovhcloud
+- Added: 1 CIDRs
+- Removed: 5 CIDRs
+
+### vultr
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### zoho
+- Added: 0 CIDRs
+- Removed: 4 CIDRs
+
+### aws
+- Added: 28 CIDRs
+- Removed: 0 CIDRs
+
+### mullvad
+- Added: 4 CIDRs
+- Removed: 10 CIDRs
+
+### gabia
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### zscaler
+- Added: 3 CIDRs
+- Removed: 0 CIDRs
+
+### akamai
+- Added: 2 CIDRs
+- Removed: 7 CIDRs
+
+### tor
+- Added: 10 CIDRs
+- Removed: 6 CIDRs
+
 ## 2026-12-02
 
 ### gcore

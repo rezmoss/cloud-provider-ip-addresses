@@ -575,6 +575,16 @@
     "region": "US-IL"
   },
   {
+    "ip_address": "64.177.224.0/20",
+    "ip_type": "IPv4",
+    "region": "US-GA"
+  },
+  {
+    "ip_address": "64.177.240.0/20",
+    "ip_type": "IPv4",
+    "region": "CL-RM"
+  },
+  {
     "ip_address": "64.237.32.0/19",
     "ip_type": "IPv4",
     "region": "US-NJ"

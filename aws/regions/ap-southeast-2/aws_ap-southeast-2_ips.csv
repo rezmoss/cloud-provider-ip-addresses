@@ -163,6 +163,7 @@ ip_address,ip_type,service,region
 16.214.40.0/22,IPv4,EC2,ap-southeast-2
 18.98.192.0/19,IPv4,AMAZON,ap-southeast-2
 18.98.192.0/19,IPv4,EC2,ap-southeast-2
+18.98.207.0/25,IPv4,CODEBUILD,ap-southeast-2
 32.236.0.0/15,IPv4,AMAZON,ap-southeast-2
 32.236.0.0/15,IPv4,EC2,ap-southeast-2
 32.236.146.128/25,IPv4,EFS,ap-southeast-2

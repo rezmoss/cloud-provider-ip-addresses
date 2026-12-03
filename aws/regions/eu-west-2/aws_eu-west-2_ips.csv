@@ -40,6 +40,7 @@ ip_address,ip_type,service,region
 3.11.53.0/24,IPv4,CLOUDFRONT,eu-west-2
 3.41.0.0/17,IPv4,AMAZON,eu-west-2
 3.41.0.0/17,IPv4,EC2,eu-west-2
+3.41.22.0/25,IPv4,CODEBUILD,eu-west-2
 13.40.0.0/14,IPv4,AMAZON,eu-west-2
 13.40.0.0/14,IPv4,EC2,eu-west-2
 13.40.1.192/26,IPv4,AMAZON,eu-west-2

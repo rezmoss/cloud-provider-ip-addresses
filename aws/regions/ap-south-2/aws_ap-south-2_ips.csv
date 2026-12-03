@@ -59,6 +59,7 @@ ip_address,ip_type,service,region
 18.61.189.0/24,IPv4,API_GATEWAY,ap-south-2
 18.99.160.0/20,IPv4,AMAZON,ap-south-2
 18.99.160.0/20,IPv4,EC2,ap-south-2
+18.99.164.0/25,IPv4,CODEBUILD,ap-south-2
 35.54.56.0/24,IPv4,AMAZON,ap-south-2
 35.54.56.0/24,IPv4,EC2,ap-south-2
 35.71.108.0/24,IPv4,AMAZON,ap-south-2

@@ -1,6 +1,6 @@
 # Mullvad VPN IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-02** · Total CIDRs: **1,134** · IPv4: **572** · IPv6: **562** · Services: **2** · Regions: **50**
+> Last updated: **2026-12-03** · Total CIDRs: **1,128** · IPv4: **569** · IPv6: **559** · Services: **2** · Regions: **50**
 
 Machine-readable, daily-updated, validated public IP ranges for **Mullvad VPN**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.
@@ -32,7 +32,7 @@ Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and
 103.102.246.3/32
 103.102.247.127/32
 103.102.247.3/32
-103.108.231.50/32
+103.120.6.127/32
 ```
 
 ## Per-service breakdown

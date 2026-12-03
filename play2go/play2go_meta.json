@@ -1,7 +1,7 @@
 {
   "provider": "play2go",
   "version": 20,
-  "generated_date": "2026-12-02",
+  "generated_date": "2026-12-03",
   "last_changed_date": "2026-12-02",
   "sources": [
     "https://cdn.play2go.cloud/static/geofeed.csv"

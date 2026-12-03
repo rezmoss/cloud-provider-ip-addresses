@@ -24,8 +24,6 @@ INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.16
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.176.0/23', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.177.0/24', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.178.0/23', 'IPv4');
-INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.178.0/24', 'IPv4');
-INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.179.0/24', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.180.0/23', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.182.0/23', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('136.143.184.0/23', 'IPv4');
@@ -57,9 +55,7 @@ INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('165.173.18
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('199.67.64.0/23', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('199.67.64.0/24', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('204.141.32.0/23', 'IPv4');
-INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('204.141.33.0/24', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('204.141.42.0/23', 'IPv4');
-INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('204.141.43.0/24', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('204.141.160.0/24', 'IPv4');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c000::/47', 'IPv6');
 INSERT INTO `zoho_zoho-as2639_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c004::/47', 'IPv6');

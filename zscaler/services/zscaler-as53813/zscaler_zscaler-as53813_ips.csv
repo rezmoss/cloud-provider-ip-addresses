@@ -252,6 +252,7 @@ ip_address,ip_type,service,region
 167.103.124.0/23,IPv4,zscaler-as53813,global
 167.103.126.0/23,IPv4,zscaler-as53813,global
 167.103.128.0/23,IPv4,zscaler-as53813,global
+167.103.130.0/23,IPv4,zscaler-as53813,global
 167.103.132.0/23,IPv4,zscaler-as53813,global
 167.103.134.0/23,IPv4,zscaler-as53813,global
 167.103.136.0/23,IPv4,zscaler-as53813,global

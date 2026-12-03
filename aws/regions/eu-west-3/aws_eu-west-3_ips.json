@@ -606,6 +606,12 @@
     "region": "eu-west-3"
   },
   {
+    "ip_address": "18.98.68.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-west-3"
+  },
+  {
     "ip_address": "32.240.0.0/15",
     "ip_type": "IPv4",
     "service": "AMAZON",

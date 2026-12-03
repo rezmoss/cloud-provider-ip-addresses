@@ -360,6 +360,12 @@
     "region": "ap-south-2"
   },
   {
+    "ip_address": "18.99.164.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-south-2"
+  },
+  {
     "ip_address": "35.54.56.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",

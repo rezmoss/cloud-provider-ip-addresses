@@ -1,6 +1,6 @@
 #!/bin/bash
 # Vultr IP Ranges
-# Updated: 2026-09-20 02:30:05
+# Updated: 2026-12-03 02:26:48
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -14,6 +14,7 @@ iptables -A INPUT -s 45.76.60.0/22 -j ACCEPT
 iptables -A INPUT -s 45.76.248.0/21 -j ACCEPT
 iptables -A INPUT -s 64.177.40.0/21 -j ACCEPT
 iptables -A INPUT -s 64.177.48.0/20 -j ACCEPT
+iptables -A INPUT -s 64.177.224.0/20 -j ACCEPT
 iptables -A INPUT -s 66.42.80.0/20 -j ACCEPT
 iptables -A INPUT -s 68.232.178.0/23 -j ACCEPT
 iptables -A INPUT -s 96.30.192.0/20 -j ACCEPT

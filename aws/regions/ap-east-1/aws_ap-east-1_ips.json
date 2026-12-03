@@ -138,6 +138,12 @@
     "region": "ap-east-1"
   },
   {
+    "ip_address": "3.45.4.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-east-1"
+  },
+  {
     "ip_address": "13.248.32.0/20",
     "ip_type": "IPv4",
     "service": "AMAZON",

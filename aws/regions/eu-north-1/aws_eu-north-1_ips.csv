@@ -120,6 +120,7 @@ ip_address,ip_type,service,region
 18.99.96.0/20,IPv4,AMAZON,eu-north-1
 18.99.96.0/20,IPv4,EC2,eu-north-1
 18.99.100.128/25,IPv4,AURORA_DSQL,eu-north-1
+18.99.103.128/25,IPv4,CODEBUILD,eu-north-1
 35.55.40.0/24,IPv4,AMAZON,eu-north-1
 35.55.40.0/24,IPv4,EC2,eu-north-1
 35.55.40.0/24,IPv4,IVS_REALTIME,eu-north-1

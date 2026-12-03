@@ -7,4 +7,5 @@ CREATE TABLE IF NOT EXISTS `vultr_cl-rm_ips` (
 );
 
 INSERT INTO `vultr_cl-rm_ips` (`ip_address`, `ip_type`) VALUES ('64.176.0.0/19', 'IPv4');
+INSERT INTO `vultr_cl-rm_ips` (`ip_address`, `ip_type`) VALUES ('64.177.240.0/20', 'IPv4');
 INSERT INTO `vultr_cl-rm_ips` (`ip_address`, `ip_type`) VALUES ('2001:19f0:c800::/38', 'IPv6');

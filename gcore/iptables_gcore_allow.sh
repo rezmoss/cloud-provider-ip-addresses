@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-02 02:27:56
+# Updated: 2026-12-03 02:27:56
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -45,6 +45,7 @@ iptables -A INPUT -s 37.17.119.212/32 -j ACCEPT
 iptables -A INPUT -s 37.110.209.228/32 -j ACCEPT
 iptables -A INPUT -s 37.156.224.13/32 -j ACCEPT
 iptables -A INPUT -s 37.156.224.15/32 -j ACCEPT
+iptables -A INPUT -s 37.239.145.2/32 -j ACCEPT
 iptables -A INPUT -s 37.239.145.5/32 -j ACCEPT
 iptables -A INPUT -s 41.210.189.22/32 -j ACCEPT
 iptables -A INPUT -s 41.216.70.58/32 -j ACCEPT
@@ -200,7 +201,6 @@ iptables -A INPUT -s 85.234.74.8/32 -j ACCEPT
 iptables -A INPUT -s 85.234.75.4/30 -j ACCEPT
 iptables -A INPUT -s 85.234.75.8/29 -j ACCEPT
 iptables -A INPUT -s 85.234.75.16/28 -j ACCEPT
-iptables -A INPUT -s 85.234.77.4/30 -j ACCEPT
 iptables -A INPUT -s 85.234.77.8/29 -j ACCEPT
 iptables -A INPUT -s 85.234.77.16/31 -j ACCEPT
 iptables -A INPUT -s 85.234.83.177/32 -j ACCEPT
@@ -790,8 +790,7 @@ ip6tables -A INPUT -s 2a03:90c0:c1:2801::134/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:c1:2801::138/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:c1:2801::140/125 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:c1:2801::148/127 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:c1:2801::150/127 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:c1:2801::152/128 -j ACCEPT
+ip6tables -A INPUT -s 2a03:90c0:c1:2801::150/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:c1:2801::166/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:e1:2801::20/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:e1:2801::26/128 -j ACCEPT
@@ -859,7 +858,6 @@ ip6tables -A INPUT -s 2a03:90c0:271:2801:1::32/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:281:2801::10/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:291:2801::37/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:2f1:2801::4/128 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:311:2801::4/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:311:2801::8/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:311:2801::10/125 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::200/127 -j ACCEPT

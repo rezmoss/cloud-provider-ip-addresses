@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-01 02:27:53
+# Updated: 2026-12-03 02:27:37
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -1423,6 +1423,7 @@ ip6tables -A INPUT -s 2a12:f300::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a12:fd00::/36 -j ACCEPT
 ip6tables -A INPUT -s 2a13:d40:1::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:d40:2::/48 -j ACCEPT
+ip6tables -A INPUT -s 2a13:d46::/32 -j ACCEPT
 ip6tables -A INPUT -s 2a13:1380::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a13:18c0:1::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:18c6:a::/48 -j ACCEPT

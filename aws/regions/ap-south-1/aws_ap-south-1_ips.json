@@ -870,6 +870,12 @@
     "region": "ap-south-1"
   },
   {
+    "ip_address": "18.96.235.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-south-1"
+  },
+  {
     "ip_address": "31.220.235.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",

@@ -396,6 +396,12 @@
     "region": "ap-northeast-2"
   },
   {
+    "ip_address": "3.43.10.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-northeast-2"
+  },
+  {
     "ip_address": "13.124.0.0/16",
     "ip_type": "IPv4",
     "service": "AMAZON",

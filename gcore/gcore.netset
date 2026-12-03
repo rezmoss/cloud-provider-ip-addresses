@@ -1,7 +1,7 @@
 # gcore IP ranges - ipset restore format (hash:net)
-# Version: 89 | Generated: 2026-12-02 | Last changed: 2026-12-02
-# IPv4: 551 merged subnets, 977 unique IPs
-# IPv6: 453 merged subnets
+# Version: 90 | Generated: 2026-12-03 | Last changed: 2026-12-03
+# IPv4: 551 merged subnets, 974 unique IPs
+# IPv6: 451 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < gcore.netset
@@ -46,6 +46,7 @@ add gcore_v4 37.17.119.212/32
 add gcore_v4 37.110.209.228/32
 add gcore_v4 37.156.224.13/32
 add gcore_v4 37.156.224.15/32
+add gcore_v4 37.239.145.2/32
 add gcore_v4 37.239.145.5/32
 add gcore_v4 41.210.189.22/32
 add gcore_v4 41.216.70.58/32
@@ -201,7 +202,6 @@ add gcore_v4 85.234.74.8/32
 add gcore_v4 85.234.75.4/30
 add gcore_v4 85.234.75.8/29
 add gcore_v4 85.234.75.16/28
-add gcore_v4 85.234.77.4/30
 add gcore_v4 85.234.77.8/29
 add gcore_v4 85.234.77.16/31
 add gcore_v4 85.234.83.177/32
@@ -793,8 +793,7 @@ add gcore_v6 2a03:90c0:c1:2801::134/126
 add gcore_v6 2a03:90c0:c1:2801::138/127
 add gcore_v6 2a03:90c0:c1:2801::140/125
 add gcore_v6 2a03:90c0:c1:2801::148/127
-add gcore_v6 2a03:90c0:c1:2801::150/127
-add gcore_v6 2a03:90c0:c1:2801::152/128
+add gcore_v6 2a03:90c0:c1:2801::150/126
 add gcore_v6 2a03:90c0:c1:2801::166/128
 add gcore_v6 2a03:90c0:e1:2801::20/127
 add gcore_v6 2a03:90c0:e1:2801::26/128
@@ -862,7 +861,6 @@ add gcore_v6 2a03:90c0:271:2801:1::32/128
 add gcore_v6 2a03:90c0:281:2801::10/128
 add gcore_v6 2a03:90c0:291:2801::37/128
 add gcore_v6 2a03:90c0:2f1:2801::4/128
-add gcore_v6 2a03:90c0:311:2801::4/126
 add gcore_v6 2a03:90c0:311:2801::8/127
 add gcore_v6 2a03:90c0:311:2801::10/125
 add gcore_v6 2a03:90c0:321:2803::200/127

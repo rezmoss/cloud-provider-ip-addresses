@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-02T02:29:28.589485",
+  "generated": "2026-12-03T02:29:27.382017",
   "provider_count": 67,
-  "total_ipv4_addresses": 473806160,
-  "total_ipv6_addresses": 635230832016478024946974367331335,
-  "ipv4_space_coverage_pct": 11.0317,
+  "total_ipv4_addresses": 473802574,
+  "total_ipv6_addresses": 635310060178992289284567911281665,
+  "ipv4_space_coverage_pct": 11.0316,
   "providers": {
     "cloudflare": {
       "ipv4_cidrs": 15,
@@ -15,10 +15,10 @@
       "regions": 0
     },
     "aws": {
-      "ipv4_cidrs": 10784,
+      "ipv4_cidrs": 10812,
       "ipv6_cidrs": 7063,
-      "total_cidrs": 17847,
-      "ipv4_addresses": 188948669,
+      "total_cidrs": 17875,
+      "ipv4_addresses": 188952253,
       "ipv6_addresses": 3649920442668092571699329892365,
       "services": 27,
       "regions": 43
@@ -159,10 +159,10 @@
       "regions": 0
     },
     "vultr": {
-      "ipv4_cidrs": 442,
+      "ipv4_cidrs": 444,
       "ipv6_cidrs": 52,
-      "total_cidrs": 494,
-      "ipv4_addresses": 1046528,
+      "total_cidrs": 496,
+      "ipv4_addresses": 1054720,
       "ipv6_addresses": 61899419815908243003305623552,
       "services": 0,
       "regions": 35
@@ -321,10 +321,10 @@
       "regions": 1
     },
     "ovhcloud": {
-      "ipv4_cidrs": 775,
+      "ipv4_cidrs": 771,
       "ipv6_cidrs": 55,
-      "total_cidrs": 830,
-      "ipv4_addresses": 4671232,
+      "total_cidrs": 826,
+      "ipv4_addresses": 4670208,
       "ipv6_addresses": 318515685693866348659836190720,
       "services": 1,
       "regions": 1
@@ -339,20 +339,20 @@
       "regions": 1
     },
     "akamai": {
-      "ipv4_cidrs": 7734,
+      "ipv4_cidrs": 7729,
       "ipv6_cidrs": 3008,
-      "total_cidrs": 10742,
-      "ipv4_addresses": 21563344,
+      "total_cidrs": 10737,
+      "ipv4_addresses": 21548240,
       "ipv6_addresses": 23938042922531586682386936496128,
       "services": 18,
       "regions": 1
     },
     "leaseweb": {
       "ipv4_cidrs": 1708,
-      "ipv6_cidrs": 368,
-      "total_cidrs": 2076,
+      "ipv6_cidrs": 369,
+      "total_cidrs": 2077,
       "ipv4_addresses": 2398976,
-      "ipv6_addresses": 94193548322561942473678155415552,
+      "ipv6_addresses": 94272776485076206811271699365888,
       "services": 18,
       "regions": 1
     },
@@ -375,10 +375,10 @@
       "regions": 1
     },
     "zscaler": {
-      "ipv4_cidrs": 969,
+      "ipv4_cidrs": 972,
       "ipv6_cidrs": 81,
-      "total_cidrs": 1050,
-      "ipv4_addresses": 1088768,
+      "total_cidrs": 1053,
+      "ipv4_addresses": 1090048,
       "ipv6_addresses": 19519316283497802654805917696,
       "services": 3,
       "regions": 1
@@ -402,20 +402,20 @@
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1272,
+      "ipv4_cidrs": 1276,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1272,
-      "ipv4_addresses": 1272,
+      "total_cidrs": 1276,
+      "ipv4_addresses": 1276,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1
     },
     "mullvad": {
-      "ipv4_cidrs": 572,
-      "ipv6_cidrs": 562,
-      "total_cidrs": 1134,
-      "ipv4_addresses": 572,
-      "ipv6_addresses": 562,
+      "ipv4_cidrs": 569,
+      "ipv6_cidrs": 559,
+      "total_cidrs": 1128,
+      "ipv4_addresses": 569,
+      "ipv6_addresses": 559,
       "services": 2,
       "regions": 50
     },
@@ -438,11 +438,11 @@
       "regions": 0
     },
     "gcore": {
-      "ipv4_cidrs": 978,
-      "ipv6_cidrs": 837,
-      "total_cidrs": 1815,
-      "ipv4_addresses": 978,
-      "ipv6_addresses": 837,
+      "ipv4_cidrs": 975,
+      "ipv6_cidrs": 834,
+      "total_cidrs": 1809,
+      "ipv4_addresses": 975,
+      "ipv6_addresses": 834,
       "services": 0,
       "regions": 0
     },
@@ -474,10 +474,10 @@
       "regions": 0
     },
     "zoho": {
-      "ipv4_cidrs": 185,
+      "ipv4_cidrs": 181,
       "ipv6_cidrs": 22,
-      "total_cidrs": 207,
-      "ipv4_addresses": 82688,
+      "total_cidrs": 203,
+      "ipv4_addresses": 81664,
       "ipv6_addresses": 43521329506126650289422336,
       "services": 9,
       "regions": 1
@@ -555,10 +555,10 @@
       "regions": 1
     },
     "gabia": {
-      "ipv4_cidrs": 152,
+      "ipv4_cidrs": 154,
       "ipv6_cidrs": 0,
-      "total_cidrs": 152,
-      "ipv4_addresses": 54656,
+      "total_cidrs": 154,
+      "ipv4_addresses": 55168,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1

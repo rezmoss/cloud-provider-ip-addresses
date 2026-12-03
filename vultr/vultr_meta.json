@@ -1,23 +1,23 @@
 {
   "provider": "vultr",
-  "version": 20,
-  "generated_date": "2026-12-02",
-  "last_changed_date": "2026-11-27",
+  "version": 21,
+  "generated_date": "2026-12-03",
+  "last_changed_date": "2026-12-03",
   "sources": [
     "https://geofeed.constant.com/"
   ],
   "ipv4": {
-    "cidrs": 442,
-    "merged_cidrs": 122,
-    "addresses": 1046272
+    "cidrs": 444,
+    "merged_cidrs": 123,
+    "addresses": 1054464
   },
   "ipv6": {
     "cidrs": 52,
     "merged_cidrs": 21,
     "addresses": 61897001964269013744956211200
   },
-  "total_entries": 494,
-  "content_sha256": "ddc43c6c9d31d46d98707c6152a44dfd5bb11ebadb9510f69c89f65c4f9e4225",
+  "total_entries": 496,
+  "content_sha256": "064a48b4b4ec11592876a81e33d90ed56e2e1e832f8d5f104eaf0b0f5fe5c59a",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

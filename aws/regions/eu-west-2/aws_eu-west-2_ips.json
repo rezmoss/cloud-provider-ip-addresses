@@ -246,6 +246,12 @@
     "region": "eu-west-2"
   },
   {
+    "ip_address": "3.41.22.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-west-2"
+  },
+  {
     "ip_address": "13.40.0.0/14",
     "ip_type": "IPv4",
     "service": "AMAZON",

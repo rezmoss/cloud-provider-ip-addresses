@@ -169,6 +169,7 @@ ip_address,ip_type,service,region
 18.98.0.0/18,IPv4,AMAZON,us-west-2
 18.98.0.0/18,IPv4,EC2,us-west-2
 18.98.20.128/25,IPv4,AURORA_DSQL,us-west-2
+18.98.52.0/25,IPv4,CODEBUILD,us-west-2
 18.236.0.0/15,IPv4,AMAZON,us-west-2
 18.236.0.0/15,IPv4,EC2,us-west-2
 18.236.61.0/25,IPv4,AMAZON_CONNECT,us-west-2

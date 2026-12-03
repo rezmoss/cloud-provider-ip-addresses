@@ -90,6 +90,12 @@
     "region": "af-south-1"
   },
   {
+    "ip_address": "3.43.131.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "af-south-1"
+  },
+  {
     "ip_address": "13.244.0.0/15",
     "ip_type": "IPv4",
     "service": "AMAZON",

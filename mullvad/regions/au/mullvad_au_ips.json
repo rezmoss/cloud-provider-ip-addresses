@@ -1,17 +1,5 @@
 [
   {
-    "ip_address": "103.108.231.50/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "au"
-  },
-  {
-    "ip_address": "103.108.231.66/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "au"
-  },
-  {
     "ip_address": "103.120.6.2/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
@@ -205,18 +193,6 @@
   },
   {
     "ip_address": "2404:f780:4:def::f201/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "au"
-  },
-  {
-    "ip_address": "2404:f780:8:deb::a01f/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "au"
-  },
-  {
-    "ip_address": "2404:f780:8:dec::f001/128",
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
     "region": "au"

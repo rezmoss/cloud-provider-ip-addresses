@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-02 02:21:41
+# Updated: 2026-12-03 02:22:49
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -10,7 +10,17 @@
 iptables -A INPUT -s 3.26.127.24/29 -j DROP
 iptables -A INPUT -s 3.28.255.80/28 -j DROP
 iptables -A INPUT -s 3.38.90.8/29 -j DROP
+iptables -A INPUT -s 3.40.10.128/25 -j DROP
+iptables -A INPUT -s 3.40.146.128/25 -j DROP
+iptables -A INPUT -s 3.41.22.0/25 -j DROP
+iptables -A INPUT -s 3.41.224.0/25 -j DROP
+iptables -A INPUT -s 3.42.16.128/25 -j DROP
+iptables -A INPUT -s 3.43.10.128/25 -j DROP
 iptables -A INPUT -s 3.43.80.0/25 -j DROP
+iptables -A INPUT -s 3.43.131.0/25 -j DROP
+iptables -A INPUT -s 3.44.158.128/25 -j DROP
+iptables -A INPUT -s 3.44.196.128/25 -j DROP
+iptables -A INPUT -s 3.45.4.0/25 -j DROP
 iptables -A INPUT -s 3.68.251.232/29 -j DROP
 iptables -A INPUT -s 3.98.171.224/29 -j DROP
 iptables -A INPUT -s 3.101.177.48/29 -j DROP
@@ -18,6 +28,7 @@ iptables -A INPUT -s 3.103.24.192/28 -j DROP
 iptables -A INPUT -s 3.109.72.152/29 -j DROP
 iptables -A INPUT -s 3.143.206.104/29 -j DROP
 iptables -A INPUT -s 3.251.148.120/29 -j DROP
+iptables -A INPUT -s 5.60.33.128/25 -j DROP
 iptables -A INPUT -s 13.36.84.112/29 -j DROP
 iptables -A INPUT -s 13.48.4.192/29 -j DROP
 iptables -A INPUT -s 13.51.253.80/29 -j DROP
@@ -39,6 +50,23 @@ iptables -A INPUT -s 16.50.248.32/28 -j DROP
 iptables -A INPUT -s 16.62.188.224/28 -j DROP
 iptables -A INPUT -s 16.162.162.96/29 -j DROP
 iptables -A INPUT -s 18.60.78.240/28 -j DROP
+iptables -A INPUT -s 18.96.19.0/25 -j DROP
+iptables -A INPUT -s 18.96.161.128/25 -j DROP
+iptables -A INPUT -s 18.96.197.0/25 -j DROP
+iptables -A INPUT -s 18.96.235.128/25 -j DROP
+iptables -A INPUT -s 18.97.65.128/25 -j DROP
+iptables -A INPUT -s 18.97.82.128/25 -j DROP
+iptables -A INPUT -s 18.98.52.0/25 -j DROP
+iptables -A INPUT -s 18.98.68.128/25 -j DROP
+iptables -A INPUT -s 18.98.101.128/25 -j DROP
+iptables -A INPUT -s 18.98.207.0/25 -j DROP
+iptables -A INPUT -s 18.98.226.128/25 -j DROP
+iptables -A INPUT -s 18.99.9.128/25 -j DROP
+iptables -A INPUT -s 18.99.32.128/25 -j DROP
+iptables -A INPUT -s 18.99.103.128/25 -j DROP
+iptables -A INPUT -s 18.99.164.0/25 -j DROP
+iptables -A INPUT -s 18.99.194.128/25 -j DROP
+iptables -A INPUT -s 18.99.212.0/25 -j DROP
 iptables -A INPUT -s 18.100.209.192/28 -j DROP
 iptables -A INPUT -s 18.169.230.200/29 -j DROP
 iptables -A INPUT -s 18.231.194.8/29 -j DROP

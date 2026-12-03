@@ -1,6 +1,6 @@
 #!/bin/bash
 # Vultr IP Ranges
-# Updated: 2026-06-14 03:22:15
+# Updated: 2026-12-03 02:26:48
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -8,4 +8,5 @@
 # iptables deny rules for vultr
 
 iptables -A INPUT -s 64.176.0.0/19 -j DROP
+iptables -A INPUT -s 64.177.240.0/20 -j DROP
 ip6tables -A INPUT -s 2001:19f0:c800::/38 -j DROP

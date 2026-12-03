@@ -12246,6 +12246,12 @@
     "region": "global"
   },
   {
+    "ip_address": "2a13:d46::/32",
+    "ip_type": "IPv6",
+    "service": "leaseweb-as60781",
+    "region": "global"
+  },
+  {
     "ip_address": "2a13:1380::/29",
     "ip_type": "IPv6",
     "service": "leaseweb-as28753",

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-11-20 02:23:37
+# Updated: 2026-12-03 02:27:55
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -231,8 +231,6 @@ ufw allow from 103.102.246.3/32
 ufw allow from 103.102.246.127/32
 ufw allow from 103.102.247.3/32
 ufw allow from 103.102.247.127/32
-ufw allow from 103.108.231.50/32
-ufw allow from 103.108.231.66/32
 ufw allow from 103.120.6.2/32
 ufw allow from 103.120.6.127/32
 ufw allow from 103.125.233.18/32
@@ -474,7 +472,6 @@ ufw allow from 185.65.133.5/32
 ufw allow from 185.65.133.85/32
 ufw allow from 185.65.133.165/32
 ufw allow from 185.65.134.76/32
-ufw allow from 185.65.134.82/31
 ufw allow from 185.65.134.86/32
 ufw allow from 185.65.134.116/32
 ufw allow from 185.65.135.67/32
@@ -518,6 +515,7 @@ ufw allow from 185.213.193.3/32
 ufw allow from 185.213.193.127/32
 ufw allow from 185.242.4.34/32
 ufw allow from 185.244.213.2/32
+ufw allow from 185.254.75.2/32
 ufw allow from 188.241.176.194/32
 ufw allow from 193.19.207.195/32
 ufw allow from 193.19.207.225/32
@@ -529,7 +527,6 @@ ufw allow from 193.32.127.72/32
 ufw allow from 193.32.127.117/32
 ufw allow from 193.32.248.66/31
 ufw allow from 193.32.248.68/31
-ufw allow from 193.32.249.66/32
 ufw allow from 193.32.249.69/32
 ufw allow from 193.32.249.70/32
 ufw allow from 193.32.249.73/32
@@ -542,6 +539,7 @@ ufw allow from 193.138.218.80/32
 ufw allow from 193.138.218.82/31
 ufw allow from 193.138.218.130/32
 ufw allow from 193.138.218.220/32
+ufw allow from 194.36.25.2/32
 ufw allow from 194.110.115.2/32
 ufw allow from 194.110.115.34/32
 ufw allow from 194.126.179.3/32
@@ -619,6 +617,8 @@ ufw allow from 2001:ac8:9a:76::1f/128
 ufw allow from 2001:ac8:9a:78::3f/128
 ufw allow from 2403:2c81:1000::a06f/128
 ufw allow from 2403:2c81:1000::f301/128
+ufw allow from 2403:fbc0:7000::1:f001/128
+ufw allow from 2403:fbc0:7000::2:f001/128
 ufw allow from 2404:f780:0:deb::c1f/128
 ufw allow from 2404:f780:0:dec::c2f/128
 ufw allow from 2404:f780:0:def::f201/128
@@ -628,8 +628,6 @@ ufw allow from 2404:f780:4:def::f201/128
 ufw allow from 2404:f780:5:deb::f001/128
 ufw allow from 2404:f780:5:dec::c02f/128
 ufw allow from 2404:f780:5:def::f201/128
-ufw allow from 2404:f780:8:deb::a01f/128
-ufw allow from 2404:f780:8:dec::f001/128
 ufw allow from 2406:d501:f:dfa::f001/128
 ufw allow from 2406:d501:f:dfb::f001/128
 ufw allow from 2406:d501:f:dfc::f001/128
@@ -957,9 +955,6 @@ ufw allow from 2a03:1b20:1:f410::f101/128
 ufw allow from 2a03:1b20:1:f410::f201/128
 ufw allow from 2a03:1b20:1:f410::fa01/128
 ufw allow from 2a03:1b20:1:f410:40::a04f/128
-ufw allow from 2a03:1b20:3:f011::a02f/128
-ufw allow from 2a03:1b20:3:f011::f001/128
-ufw allow from 2a03:1b20:3:f011::f201/128
 ufw allow from 2a03:1b20:3:f011::f301/128
 ufw allow from 2a03:1b20:3:f011::f401/128
 ufw allow from 2a03:1b20:3:f011::f501/128

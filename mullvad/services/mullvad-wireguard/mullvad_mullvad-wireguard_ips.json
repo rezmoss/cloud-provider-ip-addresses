@@ -1338,18 +1338,6 @@
     "region": "us"
   },
   {
-    "ip_address": "103.108.231.50/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "au"
-  },
-  {
-    "ip_address": "103.108.231.66/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "au"
-  },
-  {
     "ip_address": "103.120.6.2/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
@@ -2796,18 +2784,6 @@
     "region": "nl"
   },
   {
-    "ip_address": "185.65.134.82/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "nl"
-  },
-  {
-    "ip_address": "185.65.134.83/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "nl"
-  },
-  {
     "ip_address": "185.65.134.86/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
@@ -3096,6 +3072,12 @@
     "region": "fr"
   },
   {
+    "ip_address": "185.254.75.2/32",
+    "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "jp"
+  },
+  {
     "ip_address": "188.241.176.194/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
@@ -3186,12 +3168,6 @@
     "region": "de"
   },
   {
-    "ip_address": "193.32.249.66/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "nl"
-  },
-  {
     "ip_address": "193.32.249.69/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
@@ -3262,6 +3238,12 @@
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
     "region": "se"
+  },
+  {
+    "ip_address": "194.36.25.2/32",
+    "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "jp"
   },
   {
     "ip_address": "194.110.115.2/32",
@@ -3702,6 +3684,18 @@
     "region": "hk"
   },
   {
+    "ip_address": "2403:fbc0:7000::1:f001/128",
+    "ip_type": "IPv6",
+    "service": "mullvad-wireguard",
+    "region": "jp"
+  },
+  {
+    "ip_address": "2403:fbc0:7000::2:f001/128",
+    "ip_type": "IPv6",
+    "service": "mullvad-wireguard",
+    "region": "jp"
+  },
+  {
     "ip_address": "2404:f780:0:deb::c1f/128",
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
@@ -3754,18 +3748,6 @@
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
     "region": "nz"
-  },
-  {
-    "ip_address": "2404:f780:8:deb::a01f/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "au"
-  },
-  {
-    "ip_address": "2404:f780:8:dec::f001/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "au"
   },
   {
     "ip_address": "2406:d501:f:dfa::f001/128",
@@ -5728,24 +5710,6 @@
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
     "region": "se"
-  },
-  {
-    "ip_address": "2a03:1b20:3:f011::a02f/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "nl"
-  },
-  {
-    "ip_address": "2a03:1b20:3:f011::f001/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "nl"
-  },
-  {
-    "ip_address": "2a03:1b20:3:f011::f201/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "nl"
   },
   {
     "ip_address": "2a03:1b20:3:f011::f301/128",

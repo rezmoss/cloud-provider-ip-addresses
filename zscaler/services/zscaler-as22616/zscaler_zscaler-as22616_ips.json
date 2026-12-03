@@ -2802,6 +2802,12 @@
     "region": "global"
   },
   {
+    "ip_address": "192.26.208.0/24",
+    "ip_type": "IPv4",
+    "service": "zscaler-as22616",
+    "region": "global"
+  },
+  {
     "ip_address": "198.14.64.0/18",
     "ip_type": "IPv4",
     "service": "zscaler-as22616",
@@ -3505,6 +3511,12 @@
   },
   {
     "ip_address": "220.42.0.0/16",
+    "ip_type": "IPv4",
+    "service": "zscaler-as22616",
+    "region": "global"
+  },
+  {
+    "ip_address": "220.42.0.0/23",
     "ip_type": "IPv4",
     "service": "zscaler-as22616",
     "region": "global"

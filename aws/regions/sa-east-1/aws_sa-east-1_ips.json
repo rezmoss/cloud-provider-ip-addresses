@@ -126,6 +126,12 @@
     "region": "sa-east-1"
   },
   {
+    "ip_address": "3.44.196.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "sa-east-1"
+  },
+  {
     "ip_address": "13.248.104.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",

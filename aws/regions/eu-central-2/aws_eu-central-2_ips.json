@@ -300,6 +300,12 @@
     "region": "eu-central-2"
   },
   {
+    "ip_address": "18.98.226.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-central-2"
+  },
+  {
     "ip_address": "35.54.61.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",

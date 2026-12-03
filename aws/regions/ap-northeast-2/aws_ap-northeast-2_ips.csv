@@ -65,6 +65,7 @@ ip_address,ip_type,service,region
 3.39.116.0/26,IPv4,API_GATEWAY,ap-northeast-2
 3.43.0.0/18,IPv4,AMAZON,ap-northeast-2
 3.43.0.0/18,IPv4,EC2,ap-northeast-2
+3.43.10.128/25,IPv4,CODEBUILD,ap-northeast-2
 13.124.0.0/16,IPv4,AMAZON,ap-northeast-2
 13.124.0.0/16,IPv4,EC2,ap-northeast-2
 13.124.145.16/29,IPv4,CODEBUILD,ap-northeast-2

@@ -1,14 +1,12 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-11-07 02:21:57
+# Updated: 2026-12-03 02:27:55
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # iptables allow rules for mullvad
 
-iptables -A INPUT -s 103.108.231.50/32 -j ACCEPT
-iptables -A INPUT -s 103.108.231.66/32 -j ACCEPT
 iptables -A INPUT -s 103.120.6.2/32 -j ACCEPT
 iptables -A INPUT -s 103.120.6.127/32 -j ACCEPT
 iptables -A INPUT -s 103.136.147.3/32 -j ACCEPT
@@ -42,8 +40,6 @@ ip6tables -A INPUT -s 2404:f780:0:def::f201/128 -j ACCEPT
 ip6tables -A INPUT -s 2404:f780:4:deb::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2404:f780:4:dec::a02f/128 -j ACCEPT
 ip6tables -A INPUT -s 2404:f780:4:def::f201/128 -j ACCEPT
-ip6tables -A INPUT -s 2404:f780:8:deb::a01f/128 -j ACCEPT
-ip6tables -A INPUT -s 2404:f780:8:dec::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2406:d501:f:dfa::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2406:d501:f:dfb::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2406:d501:f:dfc::f001/128 -j ACCEPT

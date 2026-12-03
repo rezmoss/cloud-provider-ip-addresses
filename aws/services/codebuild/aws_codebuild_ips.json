@@ -18,10 +18,70 @@
     "region": "ap-northeast-2"
   },
   {
+    "ip_address": "3.40.10.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-central-1"
+  },
+  {
+    "ip_address": "3.40.146.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-west-1"
+  },
+  {
+    "ip_address": "3.41.22.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-west-2"
+  },
+  {
+    "ip_address": "3.41.224.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "3.42.16.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "us-west-1"
+  },
+  {
+    "ip_address": "3.43.10.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-northeast-2"
+  },
+  {
     "ip_address": "3.43.80.0/25",
     "ip_type": "IPv4",
     "service": "CODEBUILD",
     "region": "us-east-2"
+  },
+  {
+    "ip_address": "3.43.131.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "af-south-1"
+  },
+  {
+    "ip_address": "3.44.158.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-northeast-1"
+  },
+  {
+    "ip_address": "3.44.196.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "sa-east-1"
+  },
+  {
+    "ip_address": "3.45.4.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-east-1"
   },
   {
     "ip_address": "3.68.251.232/29",
@@ -64,6 +124,12 @@
     "ip_type": "IPv4",
     "service": "CODEBUILD",
     "region": "eu-west-1"
+  },
+  {
+    "ip_address": "5.60.33.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-southeast-6"
   },
   {
     "ip_address": "13.36.84.112/29",
@@ -190,6 +256,108 @@
     "ip_type": "IPv4",
     "service": "CODEBUILD",
     "region": "ap-south-2"
+  },
+  {
+    "ip_address": "18.96.19.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-northeast-3"
+  },
+  {
+    "ip_address": "18.96.161.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "il-central-1"
+  },
+  {
+    "ip_address": "18.96.197.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-south-2"
+  },
+  {
+    "ip_address": "18.96.235.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-south-1"
+  },
+  {
+    "ip_address": "18.97.65.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-southeast-5"
+  },
+  {
+    "ip_address": "18.97.82.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-southeast-7"
+  },
+  {
+    "ip_address": "18.98.52.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "us-west-2"
+  },
+  {
+    "ip_address": "18.98.68.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-west-3"
+  },
+  {
+    "ip_address": "18.98.101.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-southeast-3"
+  },
+  {
+    "ip_address": "18.98.207.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-southeast-2"
+  },
+  {
+    "ip_address": "18.98.226.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-central-2"
+  },
+  {
+    "ip_address": "18.99.9.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ca-central-1"
+  },
+  {
+    "ip_address": "18.99.32.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-southeast-1"
+  },
+  {
+    "ip_address": "18.99.103.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-north-1"
+  },
+  {
+    "ip_address": "18.99.164.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-south-2"
+  },
+  {
+    "ip_address": "18.99.194.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "ap-southeast-4"
+  },
+  {
+    "ip_address": "18.99.212.0/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-south-1"
   },
   {
     "ip_address": "18.100.209.192/28",

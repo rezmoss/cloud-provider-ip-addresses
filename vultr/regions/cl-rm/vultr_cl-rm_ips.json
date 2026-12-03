@@ -5,6 +5,11 @@
     "region": "CL-RM"
   },
   {
+    "ip_address": "64.177.240.0/20",
+    "ip_type": "IPv4",
+    "region": "CL-RM"
+  },
+  {
     "ip_address": "2001:19f0:c800::/38",
     "ip_type": "IPv6",
     "region": "CL-RM"

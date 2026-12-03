@@ -34,6 +34,7 @@ ip_address,ip_type,service,region
 18.96.192.0/19,IPv4,AMAZON,eu-south-2
 18.96.192.0/19,IPv4,EC2,eu-south-2
 18.96.194.0/25,IPv4,AURORA_DSQL,eu-south-2
+18.96.197.0/25,IPv4,CODEBUILD,eu-south-2
 18.100.0.0/15,IPv4,AMAZON,eu-south-2
 18.100.0.0/15,IPv4,EC2,eu-south-2
 18.100.64.128/26,IPv4,ROUTE53_RESOLVER,eu-south-2

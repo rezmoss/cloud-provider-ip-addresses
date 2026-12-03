@@ -138,6 +138,12 @@
     "region": "us-west-1"
   },
   {
+    "ip_address": "3.42.16.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "us-west-1"
+  },
+  {
     "ip_address": "3.101.0.0/16",
     "ip_type": "IPv4",
     "service": "AMAZON",

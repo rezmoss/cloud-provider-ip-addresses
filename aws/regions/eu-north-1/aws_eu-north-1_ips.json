@@ -726,6 +726,12 @@
     "region": "eu-north-1"
   },
   {
+    "ip_address": "18.99.103.128/25",
+    "ip_type": "IPv4",
+    "service": "CODEBUILD",
+    "region": "eu-north-1"
+  },
+  {
     "ip_address": "35.55.40.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",

@@ -49,6 +49,7 @@ ip_address,ip_type,service,region
 16.63.92.0/23,IPv4,AMAZON,eu-central-2
 18.98.224.0/19,IPv4,AMAZON,eu-central-2
 18.98.224.0/19,IPv4,EC2,eu-central-2
+18.98.226.128/25,IPv4,CODEBUILD,eu-central-2
 35.54.61.0/24,IPv4,AMAZON,eu-central-2
 35.54.61.0/24,IPv4,EC2,eu-central-2
 35.71.121.0/24,IPv4,AMAZON,eu-central-2

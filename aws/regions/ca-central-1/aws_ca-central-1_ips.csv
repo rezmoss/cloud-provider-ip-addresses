@@ -108,6 +108,7 @@ ip_address,ip_type,service,region
 18.99.0.0/19,IPv4,AMAZON,ca-central-1
 18.99.0.0/19,IPv4,EC2,ca-central-1
 18.99.4.128/25,IPv4,AURORA_DSQL,ca-central-1
+18.99.9.128/25,IPv4,CODEBUILD,ca-central-1
 23.254.40.0/23,IPv4,AMAZON,ca-central-1
 23.254.40.0/23,IPv4,EC2,ca-central-1
 35.54.53.0/24,IPv4,AMAZON,ca-central-1

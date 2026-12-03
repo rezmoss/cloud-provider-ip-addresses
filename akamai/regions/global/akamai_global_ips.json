@@ -3156,6 +3156,12 @@
     "region": "global"
   },
   {
+    "ip_address": "2.20.232.0/22",
+    "ip_type": "IPv4",
+    "service": "akamai-as16625",
+    "region": "global"
+  },
+  {
     "ip_address": "2.20.236.0/22",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
@@ -4986,12 +4992,6 @@
     "region": "global"
   },
   {
-    "ip_address": "23.1.24.0/21",
-    "ip_type": "IPv4",
-    "service": "akamai-as16625",
-    "region": "global"
-  },
-  {
     "ip_address": "23.1.32.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as20940",
@@ -5568,12 +5568,6 @@
     "region": "global"
   },
   {
-    "ip_address": "23.4.32.0/20",
-    "ip_type": "IPv4",
-    "service": "akamai-as16625",
-    "region": "global"
-  },
-  {
     "ip_address": "23.4.48.0/20",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
@@ -5647,12 +5641,6 @@
   },
   {
     "ip_address": "23.5.96.0/20",
-    "ip_type": "IPv4",
-    "service": "akamai-as16625",
-    "region": "global"
-  },
-  {
-    "ip_address": "23.5.144.0/20",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
     "region": "global"
@@ -8851,12 +8839,6 @@
   },
   {
     "ip_address": "23.39.4.0/23",
-    "ip_type": "IPv4",
-    "service": "akamai-as16625",
-    "region": "global"
-  },
-  {
-    "ip_address": "23.39.6.0/23",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
     "region": "global"
@@ -23646,6 +23628,12 @@
     "region": "global"
   },
   {
+    "ip_address": "23.209.74.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as20940",
+    "region": "global"
+  },
+  {
     "ip_address": "23.209.75.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as35994",
@@ -33378,12 +33366,6 @@
     "region": "global"
   },
   {
-    "ip_address": "96.17.32.0/20",
-    "ip_type": "IPv4",
-    "service": "akamai-as16625",
-    "region": "global"
-  },
-  {
     "ip_address": "96.17.54.0/23",
     "ip_type": "IPv4",
     "service": "akamai-as20940",
@@ -41784,12 +41766,6 @@
     "region": "global"
   },
   {
-    "ip_address": "173.222.212.0/22",
-    "ip_type": "IPv4",
-    "service": "akamai-as16625",
-    "region": "global"
-  },
-  {
     "ip_address": "173.222.216.0/22",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
@@ -43621,12 +43597,6 @@
   },
   {
     "ip_address": "184.28.210.0/23",
-    "ip_type": "IPv4",
-    "service": "akamai-as16625",
-    "region": "global"
-  },
-  {
-    "ip_address": "184.28.212.0/23",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
     "region": "global"

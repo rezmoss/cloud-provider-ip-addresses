@@ -25,6 +25,7 @@ ip_address,ip_type,service,region
 16.12.44.0/24,IPv4,S3,ap-southeast-5
 18.97.64.0/20,IPv4,AMAZON,ap-southeast-5
 18.97.64.0/20,IPv4,EC2,ap-southeast-5
+18.97.65.128/25,IPv4,CODEBUILD,ap-southeast-5
 35.18.0.0/15,IPv4,AMAZON,ap-southeast-5
 35.71.124.0/24,IPv4,AMAZON,ap-southeast-5
 35.71.124.0/24,IPv4,DYNAMODB,ap-southeast-5

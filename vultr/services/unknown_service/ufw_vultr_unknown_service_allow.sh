@@ -1,6 +1,6 @@
 #!/bin/bash
 # Vultr IP Ranges
-# Updated: 2026-11-27 02:22:29
+# Updated: 2026-12-03 02:26:48
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -22,6 +22,7 @@ ufw allow from 64.176.144.0/21
 ufw allow from 64.176.160.0/19
 ufw allow from 64.176.192.0/18
 ufw allow from 64.177.0.0/17
+ufw allow from 64.177.224.0/19
 ufw allow from 64.237.32.0/19
 ufw allow from 65.20.64.0/18
 ufw allow from 66.42.32.0/19
