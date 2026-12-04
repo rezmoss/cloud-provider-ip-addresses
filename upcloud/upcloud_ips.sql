@@ -62,6 +62,12 @@ INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('95.111.212.0/22', '
 INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('95.111.216.0/21', 'IPv4');
 INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('109.71.54.0/24', 'IPv4');
 INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('109.71.55.0/24', 'IPv4');
+INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('145.225.68.0/22', 'IPv4');
+INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('145.225.72.0/22', 'IPv4');
+INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('145.225.76.0/22', 'IPv4');
+INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('145.225.88.0/22', 'IPv4');
+INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('145.225.92.0/22', 'IPv4');
+INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('145.225.96.0/22', 'IPv4');
 INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('152.44.32.0/21', 'IPv4');
 INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('152.44.40.0/22', 'IPv4');
 INSERT INTO `upcloud_ips` (`ip_address`, `ip_type`) VALUES ('152.44.44.0/22', 'IPv4');

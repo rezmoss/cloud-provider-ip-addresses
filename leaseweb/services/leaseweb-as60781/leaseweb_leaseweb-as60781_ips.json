@@ -3204,6 +3204,12 @@
     "region": "global"
   },
   {
+    "ip_address": "2a13:1480::/29",
+    "ip_type": "IPv6",
+    "service": "leaseweb-as60781",
+    "region": "global"
+  },
+  {
     "ip_address": "2a13:18c6:a::/48",
     "ip_type": "IPv6",
     "service": "leaseweb-as60781",

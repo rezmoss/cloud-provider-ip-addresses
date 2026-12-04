@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gptbot IP Ranges
-# Updated: 2026-11-26 02:18:42
+# Updated: 2026-12-04 02:20:25
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -321,7 +321,6 @@ iptables -A INPUT -s 135.116.136.160/28 -j DROP
 iptables -A INPUT -s 135.119.98.112/28 -j DROP
 iptables -A INPUT -s 135.220.73.208/28 -j DROP
 iptables -A INPUT -s 135.220.73.240/28 -j DROP
-iptables -A INPUT -s 135.222.99.32/28 -j DROP
 iptables -A INPUT -s 135.233.181.16/28 -j DROP
 iptables -A INPUT -s 135.234.64.0/24 -j DROP
 iptables -A INPUT -s 135.237.131.208/28 -j DROP

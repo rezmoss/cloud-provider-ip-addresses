@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-03 02:27:56
+# Updated: 2026-12-04 02:24:32
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -183,7 +183,7 @@ iptables -A INPUT -s 82.148.98.42/32 -j ACCEPT
 iptables -A INPUT -s 82.158.112.4/30 -j ACCEPT
 iptables -A INPUT -s 82.158.113.4/30 -j ACCEPT
 iptables -A INPUT -s 82.158.113.8/32 -j ACCEPT
-iptables -A INPUT -s 82.158.113.11/32 -j ACCEPT
+iptables -A INPUT -s 82.158.113.10/31 -j ACCEPT
 iptables -A INPUT -s 82.158.113.12/30 -j ACCEPT
 iptables -A INPUT -s 82.213.5.50/32 -j ACCEPT
 iptables -A INPUT -s 84.38.4.4/31 -j ACCEPT
@@ -201,7 +201,8 @@ iptables -A INPUT -s 85.234.74.8/32 -j ACCEPT
 iptables -A INPUT -s 85.234.75.4/30 -j ACCEPT
 iptables -A INPUT -s 85.234.75.8/29 -j ACCEPT
 iptables -A INPUT -s 85.234.75.16/28 -j ACCEPT
-iptables -A INPUT -s 85.234.77.8/29 -j ACCEPT
+iptables -A INPUT -s 85.234.77.11/32 -j ACCEPT
+iptables -A INPUT -s 85.234.77.12/30 -j ACCEPT
 iptables -A INPUT -s 85.234.77.16/31 -j ACCEPT
 iptables -A INPUT -s 85.234.83.177/32 -j ACCEPT
 iptables -A INPUT -s 85.234.83.224/32 -j ACCEPT
@@ -294,7 +295,10 @@ iptables -A INPUT -s 92.223.116.204/30 -j ACCEPT
 iptables -A INPUT -s 92.223.116.208/29 -j ACCEPT
 iptables -A INPUT -s 92.223.116.216/32 -j ACCEPT
 iptables -A INPUT -s 92.223.116.220/30 -j ACCEPT
-iptables -A INPUT -s 92.223.116.224/28 -j ACCEPT
+iptables -A INPUT -s 92.223.116.224/30 -j ACCEPT
+iptables -A INPUT -s 92.223.116.228/32 -j ACCEPT
+iptables -A INPUT -s 92.223.116.230/31 -j ACCEPT
+iptables -A INPUT -s 92.223.116.232/29 -j ACCEPT
 iptables -A INPUT -s 92.223.116.240/30 -j ACCEPT
 iptables -A INPUT -s 92.223.116.244/32 -j ACCEPT
 iptables -A INPUT -s 92.223.117.68/30 -j ACCEPT
@@ -858,15 +862,15 @@ ip6tables -A INPUT -s 2a03:90c0:271:2801:1::32/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:281:2801::10/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:291:2801::37/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:2f1:2801::4/128 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:311:2801::8/127 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:311:2801::10/125 -j ACCEPT
+ip6tables -A INPUT -s 2a03:90c0:311:2801::11/128 -j ACCEPT
+ip6tables -A INPUT -s 2a03:90c0:311:2801::12/127 -j ACCEPT
+ip6tables -A INPUT -s 2a03:90c0:311:2801::14/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::200/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::202/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::204/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::208/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::210/125 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::220/125 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:321:2803::229/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::230/125 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::238/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:321:2803::240/126 -j ACCEPT
@@ -955,8 +959,7 @@ ip6tables -A INPUT -s 2a03:90c0:661:2801::8/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:691:2801::4/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:6a1:2801::4/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:6a1:2801::8/128 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:6a1:2801::11/128 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:6a1:2801::12/127 -j ACCEPT
+ip6tables -A INPUT -s 2a03:90c0:6a1:2801::10/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:6a1:2801::14/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:6d1:2801::4/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:6d1:2801::8/127 -j ACCEPT

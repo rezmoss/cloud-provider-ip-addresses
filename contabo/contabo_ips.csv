@@ -218,6 +218,7 @@ ip_address,ip_type,service,region
 84.247.144.0/21,IPv4,contabo-as141995,global
 84.247.152.0/21,IPv4,contabo-as141995,global
 84.247.160.0/19,IPv4,contabo-as51167,global
+85.190.232.0/21,IPv4,contabo-as51167,global
 85.190.240.0/22,IPv4,contabo-as51167,global
 85.190.246.0/24,IPv4,contabo-as51167,global
 85.190.254.0/24,IPv4,contabo-as51167,global
@@ -794,7 +795,11 @@ ip_address,ip_type,service,region
 217.216.76.0/23,IPv4,contabo-as141995,global
 217.216.78.0/23,IPv4,contabo-as141995,global
 217.216.80.0/20,IPv4,contabo-as40021,global
+217.216.96.0/21,IPv4,contabo-as40021,global
 217.216.108.0/22,IPv4,contabo-as141995,global
+217.216.112.0/21,IPv4,contabo-as141995,global
+217.216.120.0/22,IPv4,contabo-as141995,global
+217.216.124.0/22,IPv4,contabo-as141995,global
 217.217.248.0/22,IPv4,contabo-as141995,global
 217.217.252.0/22,IPv4,contabo-as141995,global
 2400:d320::/32,IPv6,contabo-as141995,global

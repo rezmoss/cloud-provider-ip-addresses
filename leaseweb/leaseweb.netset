@@ -1,7 +1,7 @@
 # leaseweb IP ranges - ipset restore format (hash:net)
-# Version: 91 | Generated: 2026-12-03 | Last changed: 2026-12-03
+# Version: 92 | Generated: 2026-12-04 | Last changed: 2026-12-04
 # IPv4: 1137 merged subnets, 2345216 unique IPs
-# IPv6: 315 merged subnets
+# IPv6: 310 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < leaseweb.netset
@@ -1312,7 +1312,6 @@ add leaseweb_v6 2a0f:48c0::/29
 add leaseweb_v6 2a0f:68c0::/29
 add leaseweb_v6 2a0f:7d02:1::/48
 add leaseweb_v6 2a0f:7d06:33::/48
-add leaseweb_v6 2a0f:7d06:66::/48
 add leaseweb_v6 2a0f:8680::/29
 add leaseweb_v6 2a0f:a940::/29
 add leaseweb_v6 2a0f:d200::/29
@@ -1323,9 +1322,8 @@ add leaseweb_v6 2a0f:e040::/29
 add leaseweb_v6 2a0f:e0c0::/29
 add leaseweb_v6 2a0f:e1c1:11::/48
 add leaseweb_v6 2a0f:e1c6::/32
-add leaseweb_v6 2a0f:e1c7:1::/48
 add leaseweb_v6 2a0f:e1c7:2::/48
-add leaseweb_v6 2a0f:e1c7:22::/47
+add leaseweb_v6 2a0f:e1c7:23::/48
 add leaseweb_v6 2a0f:e1c7:33::/48
 add leaseweb_v6 2a0f:e1c7:44::/48
 add leaseweb_v6 2a0f:e200::/48
@@ -1428,6 +1426,7 @@ add leaseweb_v6 2a13:d40:1::/48
 add leaseweb_v6 2a13:d40:2::/48
 add leaseweb_v6 2a13:d46::/32
 add leaseweb_v6 2a13:1380::/29
+add leaseweb_v6 2a13:1480::/29
 add leaseweb_v6 2a13:18c0:1::/48
 add leaseweb_v6 2a13:18c6:a::/48
 add leaseweb_v6 2a13:18c6:66::/48
@@ -1443,7 +1442,6 @@ add leaseweb_v6 2a13:5c80::/29
 add leaseweb_v6 2a13:7900::/29
 add leaseweb_v6 2a13:7d80::/29
 add leaseweb_v6 2a13:8200::/29
-add leaseweb_v6 2a13:8c82:3::/48
 add leaseweb_v6 2a13:8c86:33::/48
 add leaseweb_v6 2a13:8c86:44::/48
 add leaseweb_v6 2a13:8c86:55::/48
@@ -1454,10 +1452,7 @@ add leaseweb_v6 2a13:c905::/32
 add leaseweb_v6 2a13:d100::/29
 add leaseweb_v6 2a13:d700::/29
 add leaseweb_v6 2a13:d900::/29
-add leaseweb_v6 2a13:e101:2::/48
-add leaseweb_v6 2a13:e102:3::/48
 add leaseweb_v6 2a13:e107:a::/48
-add leaseweb_v6 2a13:e107:22::/48
 add leaseweb_v6 2a13:e107:44::/48
 add leaseweb_v6 2a13:f900::/29
 add leaseweb_v6 2a13:fb00::/29

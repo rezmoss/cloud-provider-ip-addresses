@@ -1,6 +1,6 @@
 #!/bin/bash
 # Contabo IP Ranges
-# Updated: 2026-11-26 02:25:30
+# Updated: 2026-12-04 02:24:44
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -88,6 +88,7 @@ iptables -A INPUT -s 84.46.240.0/20 -j ACCEPT
 iptables -A INPUT -s 84.54.23.0/24 -j ACCEPT
 iptables -A INPUT -s 84.247.128.0/20 -j ACCEPT
 iptables -A INPUT -s 84.247.160.0/19 -j ACCEPT
+iptables -A INPUT -s 85.190.232.0/21 -j ACCEPT
 iptables -A INPUT -s 85.190.240.0/22 -j ACCEPT
 iptables -A INPUT -s 85.190.246.0/24 -j ACCEPT
 iptables -A INPUT -s 85.190.254.0/24 -j ACCEPT

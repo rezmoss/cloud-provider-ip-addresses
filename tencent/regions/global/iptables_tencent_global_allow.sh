@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tencent IP Ranges
-# Updated: 2026-12-02 02:26:29
+# Updated: 2026-12-04 02:23:28
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -55,15 +55,7 @@ iptables -A INPUT -s 43.160.192.0/18 -j ACCEPT
 iptables -A INPUT -s 43.161.0.0/18 -j ACCEPT
 iptables -A INPUT -s 43.161.128.0/17 -j ACCEPT
 iptables -A INPUT -s 43.162.0.0/15 -j ACCEPT
-iptables -A INPUT -s 43.164.0.0/18 -j ACCEPT
-iptables -A INPUT -s 43.164.64.0/19 -j ACCEPT
-iptables -A INPUT -s 43.164.98.0/23 -j ACCEPT
-iptables -A INPUT -s 43.164.100.0/22 -j ACCEPT
-iptables -A INPUT -s 43.164.104.0/21 -j ACCEPT
-iptables -A INPUT -s 43.164.112.0/20 -j ACCEPT
-iptables -A INPUT -s 43.164.128.0/17 -j ACCEPT
-iptables -A INPUT -s 43.165.0.0/16 -j ACCEPT
-iptables -A INPUT -s 43.166.0.0/15 -j ACCEPT
+iptables -A INPUT -s 43.164.0.0/14 -j ACCEPT
 iptables -A INPUT -s 43.171.128.0/18 -j ACCEPT
 iptables -A INPUT -s 43.172.0.0/17 -j ACCEPT
 iptables -A INPUT -s 43.172.128.0/18 -j ACCEPT

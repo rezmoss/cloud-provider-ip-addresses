@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tencent IP Ranges
-# Updated: 2026-12-02 02:26:29
+# Updated: 2026-12-04 02:23:28
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -55,15 +55,7 @@ ufw allow from 43.160.192.0/18
 ufw allow from 43.161.0.0/18
 ufw allow from 43.161.128.0/17
 ufw allow from 43.162.0.0/15
-ufw allow from 43.164.0.0/18
-ufw allow from 43.164.64.0/19
-ufw allow from 43.164.98.0/23
-ufw allow from 43.164.100.0/22
-ufw allow from 43.164.104.0/21
-ufw allow from 43.164.112.0/20
-ufw allow from 43.164.128.0/17
-ufw allow from 43.165.0.0/16
-ufw allow from 43.166.0.0/15
+ufw allow from 43.164.0.0/14
 ufw allow from 43.171.128.0/18
 ufw allow from 43.172.0.0/17
 ufw allow from 43.172.128.0/18

@@ -102,6 +102,7 @@ ip_address,ip_type,service,region
 217.216.62.0/24,IPv4,contabo-as40021,global
 217.216.64.0/22,IPv4,contabo-as40021,global
 217.216.80.0/20,IPv4,contabo-as40021,global
+217.216.96.0/21,IPv4,contabo-as40021,global
 2605:a140::/32,IPv6,contabo-as40021,global
 2605:a141::/32,IPv6,contabo-as40021,global
 2605:a142::/32,IPv6,contabo-as40021,global

@@ -954,6 +954,12 @@
     "region": "global"
   },
   {
+    "ip_address": "85.190.232.0/21",
+    "ip_type": "IPv4",
+    "service": "contabo-as51167",
+    "region": "global"
+  },
+  {
     "ip_address": "85.190.240.0/22",
     "ip_type": "IPv4",
     "service": "contabo-as51167",

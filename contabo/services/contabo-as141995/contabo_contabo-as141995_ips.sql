@@ -92,6 +92,9 @@ INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('21
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.216.76.0/23', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.216.78.0/23', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.216.108.0/22', 'IPv4');
+INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.216.112.0/21', 'IPv4');
+INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.216.120.0/22', 'IPv4');
+INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.216.124.0/22', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.217.248.0/22', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('217.217.252.0/22', 'IPv4');
 INSERT INTO `contabo_contabo-as141995_ips` (`ip_address`, `ip_type`) VALUES ('2400:d320::/32', 'IPv6');

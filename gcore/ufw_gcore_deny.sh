@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-03 02:27:56
+# Updated: 2026-12-04 02:24:32
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -183,7 +183,7 @@ ufw deny from 82.148.98.42/32
 ufw deny from 82.158.112.4/30
 ufw deny from 82.158.113.4/30
 ufw deny from 82.158.113.8/32
-ufw deny from 82.158.113.11/32
+ufw deny from 82.158.113.10/31
 ufw deny from 82.158.113.12/30
 ufw deny from 82.213.5.50/32
 ufw deny from 84.38.4.4/31
@@ -201,7 +201,8 @@ ufw deny from 85.234.74.8/32
 ufw deny from 85.234.75.4/30
 ufw deny from 85.234.75.8/29
 ufw deny from 85.234.75.16/28
-ufw deny from 85.234.77.8/29
+ufw deny from 85.234.77.11/32
+ufw deny from 85.234.77.12/30
 ufw deny from 85.234.77.16/31
 ufw deny from 85.234.83.177/32
 ufw deny from 85.234.83.224/32
@@ -294,7 +295,10 @@ ufw deny from 92.223.116.204/30
 ufw deny from 92.223.116.208/29
 ufw deny from 92.223.116.216/32
 ufw deny from 92.223.116.220/30
-ufw deny from 92.223.116.224/28
+ufw deny from 92.223.116.224/30
+ufw deny from 92.223.116.228/32
+ufw deny from 92.223.116.230/31
+ufw deny from 92.223.116.232/29
 ufw deny from 92.223.116.240/30
 ufw deny from 92.223.116.244/32
 ufw deny from 92.223.117.68/30
@@ -858,15 +862,15 @@ ufw deny from 2a03:90c0:271:2801:1::32/128
 ufw deny from 2a03:90c0:281:2801::10/128
 ufw deny from 2a03:90c0:291:2801::37/128
 ufw deny from 2a03:90c0:2f1:2801::4/128
-ufw deny from 2a03:90c0:311:2801::8/127
-ufw deny from 2a03:90c0:311:2801::10/125
+ufw deny from 2a03:90c0:311:2801::11/128
+ufw deny from 2a03:90c0:311:2801::12/127
+ufw deny from 2a03:90c0:311:2801::14/126
 ufw deny from 2a03:90c0:321:2803::200/127
 ufw deny from 2a03:90c0:321:2803::202/128
 ufw deny from 2a03:90c0:321:2803::204/126
 ufw deny from 2a03:90c0:321:2803::208/128
 ufw deny from 2a03:90c0:321:2803::210/125
 ufw deny from 2a03:90c0:321:2803::220/125
-ufw deny from 2a03:90c0:321:2803::229/128
 ufw deny from 2a03:90c0:321:2803::230/125
 ufw deny from 2a03:90c0:321:2803::238/127
 ufw deny from 2a03:90c0:321:2803::240/126
@@ -955,8 +959,7 @@ ufw deny from 2a03:90c0:661:2801::8/128
 ufw deny from 2a03:90c0:691:2801::4/127
 ufw deny from 2a03:90c0:6a1:2801::4/126
 ufw deny from 2a03:90c0:6a1:2801::8/128
-ufw deny from 2a03:90c0:6a1:2801::11/128
-ufw deny from 2a03:90c0:6a1:2801::12/127
+ufw deny from 2a03:90c0:6a1:2801::10/126
 ufw deny from 2a03:90c0:6a1:2801::14/127
 ufw deny from 2a03:90c0:6d1:2801::4/126
 ufw deny from 2a03:90c0:6d1:2801::8/127

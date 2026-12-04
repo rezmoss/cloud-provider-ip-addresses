@@ -109,6 +109,7 @@ INSERT INTO `contabo_contabo-as40021_ips` (`ip_address`, `ip_type`) VALUES ('217
 INSERT INTO `contabo_contabo-as40021_ips` (`ip_address`, `ip_type`) VALUES ('217.216.62.0/24', 'IPv4');
 INSERT INTO `contabo_contabo-as40021_ips` (`ip_address`, `ip_type`) VALUES ('217.216.64.0/22', 'IPv4');
 INSERT INTO `contabo_contabo-as40021_ips` (`ip_address`, `ip_type`) VALUES ('217.216.80.0/20', 'IPv4');
+INSERT INTO `contabo_contabo-as40021_ips` (`ip_address`, `ip_type`) VALUES ('217.216.96.0/21', 'IPv4');
 INSERT INTO `contabo_contabo-as40021_ips` (`ip_address`, `ip_type`) VALUES ('2605:a140::/32', 'IPv6');
 INSERT INTO `contabo_contabo-as40021_ips` (`ip_address`, `ip_type`) VALUES ('2605:a141::/32', 'IPv6');
 INSERT INTO `contabo_contabo-as40021_ips` (`ip_address`, `ip_type`) VALUES ('2605:a142::/32', 'IPv6');

@@ -1,5 +1,5 @@
 # quiccloud IP ranges - ipset restore format (hash:net)
-# Version: 5 | Generated: 2026-12-03 | Last changed: 2026-11-06
+# Version: 6 | Generated: 2026-12-04 | Last changed: 2026-12-04
 # IPv4: 151 merged subnets, 151 unique IPs
 # IPv6: 0 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
@@ -155,7 +155,7 @@ add quiccloud_v4 209.208.26.218/32
 add quiccloud_v4 211.23.143.87/32
 add quiccloud_v4 213.159.1.75/32
 add quiccloud_v4 213.184.85.245/32
-add quiccloud_v4 216.106.177.77/32
+add quiccloud_v4 216.106.177.231/32
 add quiccloud_v4 216.128.179.195/32
 add quiccloud_v4 216.238.71.13/32
 add quiccloud_v4 216.238.104.48/32

@@ -306,6 +306,42 @@
     "region": "global"
   },
   {
+    "ip_address": "145.225.68.0/22",
+    "ip_type": "IPv4",
+    "service": "upcloud-as202053",
+    "region": "global"
+  },
+  {
+    "ip_address": "145.225.72.0/22",
+    "ip_type": "IPv4",
+    "service": "upcloud-as202053",
+    "region": "global"
+  },
+  {
+    "ip_address": "145.225.76.0/22",
+    "ip_type": "IPv4",
+    "service": "upcloud-as202053",
+    "region": "global"
+  },
+  {
+    "ip_address": "145.225.88.0/22",
+    "ip_type": "IPv4",
+    "service": "upcloud-as202053",
+    "region": "global"
+  },
+  {
+    "ip_address": "145.225.92.0/22",
+    "ip_type": "IPv4",
+    "service": "upcloud-as202053",
+    "region": "global"
+  },
+  {
+    "ip_address": "145.225.96.0/22",
+    "ip_type": "IPv4",
+    "service": "upcloud-as202053",
+    "region": "global"
+  },
+  {
     "ip_address": "185.20.136.0/22",
     "ip_type": "IPv4",
     "service": "upcloud-as202053",

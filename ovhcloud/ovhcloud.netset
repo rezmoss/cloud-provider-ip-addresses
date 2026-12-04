@@ -1,6 +1,6 @@
 # ovhcloud IP ranges - ipset restore format (hash:net)
-# Version: 143 | Generated: 2026-12-03 | Last changed: 2026-12-03
-# IPv4: 657 merged subnets, 4634112 unique IPs
+# Version: 144 | Generated: 2026-12-04 | Last changed: 2026-12-04
+# IPv4: 654 merged subnets, 4633344 unique IPs
 # IPv6: 16 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -339,7 +339,6 @@ add ovhcloud_v4 141.11.39.0/24
 add ovhcloud_v4 141.11.40.0/24
 add ovhcloud_v4 141.11.45.0/24
 add ovhcloud_v4 141.11.74.0/23
-add ovhcloud_v4 141.11.94.0/24
 add ovhcloud_v4 141.11.96.0/24
 add ovhcloud_v4 141.11.107.0/24
 add ovhcloud_v4 141.11.175.0/24
@@ -464,7 +463,6 @@ add ovhcloud_v4 163.5.149.0/24
 add ovhcloud_v4 163.223.88.0/24
 add ovhcloud_v4 164.37.39.0/24
 add ovhcloud_v4 164.37.209.0/24
-add ovhcloud_v4 164.37.215.0/24
 add ovhcloud_v4 164.40.185.0/24
 add ovhcloud_v4 164.132.0.0/16
 add ovhcloud_v4 166.0.112.0/24
@@ -536,7 +534,6 @@ add ovhcloud_v4 185.241.50.0/23
 add ovhcloud_v4 185.250.41.0/24
 add ovhcloud_v4 185.251.234.0/24
 add ovhcloud_v4 185.252.160.0/23
-add ovhcloud_v4 185.255.28.0/24
 add ovhcloud_v4 187.7.198.0/24
 add ovhcloud_v4 188.68.164.0/22
 add ovhcloud_v4 188.165.0.0/16

@@ -1,8 +1,8 @@
 {
   "provider": "quiccloud",
-  "version": 5,
-  "generated_date": "2026-12-03",
-  "last_changed_date": "2026-11-06",
+  "version": 6,
+  "generated_date": "2026-12-04",
+  "last_changed_date": "2026-12-04",
   "sources": [
     "https://quic.cloud/ips"
   ],
@@ -17,7 +17,7 @@
     "addresses": 0
   },
   "total_entries": 151,
-  "content_sha256": "9b7133ccbb5a303227d02e9e262e873b5b62187c616fc4092eee15d27efaea9c",
+  "content_sha256": "50218a9e8d85be89cbb948ccc31af8290cab6e2e50b7094bcf1a0d83244e4128",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

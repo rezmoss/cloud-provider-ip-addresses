@@ -1314,6 +1314,12 @@
     "region": "global"
   },
   {
+    "ip_address": "85.190.232.0/21",
+    "ip_type": "IPv4",
+    "service": "contabo-as51167",
+    "region": "global"
+  },
+  {
     "ip_address": "85.190.240.0/22",
     "ip_type": "IPv4",
     "service": "contabo-as51167",
@@ -4770,7 +4776,31 @@
     "region": "global"
   },
   {
+    "ip_address": "217.216.96.0/21",
+    "ip_type": "IPv4",
+    "service": "contabo-as40021",
+    "region": "global"
+  },
+  {
     "ip_address": "217.216.108.0/22",
+    "ip_type": "IPv4",
+    "service": "contabo-as141995",
+    "region": "global"
+  },
+  {
+    "ip_address": "217.216.112.0/21",
+    "ip_type": "IPv4",
+    "service": "contabo-as141995",
+    "region": "global"
+  },
+  {
+    "ip_address": "217.216.120.0/22",
+    "ip_type": "IPv4",
+    "service": "contabo-as141995",
+    "region": "global"
+  },
+  {
+    "ip_address": "217.216.124.0/22",
     "ip_type": "IPv4",
     "service": "contabo-as141995",
     "region": "global"

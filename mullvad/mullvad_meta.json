@@ -1,23 +1,23 @@
 {
   "provider": "mullvad",
-  "version": 42,
-  "generated_date": "2026-12-03",
-  "last_changed_date": "2026-12-03",
+  "version": 43,
+  "generated_date": "2026-12-04",
+  "last_changed_date": "2026-12-04",
   "sources": [
     "https://api.mullvad.net/www/relays/all/"
   ],
   "ipv4": {
-    "cidrs": 569,
-    "merged_cidrs": 551,
-    "addresses": 569
+    "cidrs": 572,
+    "merged_cidrs": 554,
+    "addresses": 572
   },
   "ipv6": {
-    "cidrs": 559,
-    "merged_cidrs": 559,
-    "addresses": 559
+    "cidrs": 562,
+    "merged_cidrs": 562,
+    "addresses": 562
   },
-  "total_entries": 1128,
-  "content_sha256": "f1924b9855f35a92c1bcc403282158ebd3bc75dbbb81052abb378bb539adea89",
+  "total_entries": 1134,
+  "content_sha256": "14b28f8269ee3f9f377e1d944264c64e3c468a7d733279751a0a83615988c0cf",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

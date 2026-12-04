@@ -1,23 +1,23 @@
 {
   "provider": "contabo",
-  "version": 10,
-  "generated_date": "2026-12-03",
-  "last_changed_date": "2026-12-02",
+  "version": 11,
+  "generated_date": "2026-12-04",
+  "last_changed_date": "2026-12-04",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 798,
-    "merged_cidrs": 368,
-    "addresses": 826624
+    "cidrs": 803,
+    "merged_cidrs": 371,
+    "addresses": 834816
   },
   "ipv6": {
     "cidrs": 15,
     "merged_cidrs": 6,
     "addresses": 1188422437713965063903159255040
   },
-  "total_entries": 813,
-  "content_sha256": "3f85eb1901e50cc77e9783f5002e71ada23277ef5082a6954e4f707948d28ebe",
+  "total_entries": 818,
+  "content_sha256": "9f17b90f23d816b0b5afda115e055c71acb247e8d203273db946c0dc952aac59",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

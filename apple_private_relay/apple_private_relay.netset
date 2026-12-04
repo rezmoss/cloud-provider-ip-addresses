@@ -1,5 +1,5 @@
 # apple_private_relay IP ranges - ipset restore format (hash:net)
-# Version: 26 | Generated: 2026-12-03 | Last changed: 2026-12-01
+# Version: 26 | Generated: 2026-12-04 | Last changed: 2026-12-01
 # IPv4: 3416 merged subnets, 105755 unique IPs
 # IPv6: 10580 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

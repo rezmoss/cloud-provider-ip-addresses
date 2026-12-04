@@ -1,6 +1,6 @@
 #!/bin/bash
 # Alibaba IP Ranges
-# Updated: 2026-12-02 02:26:24
+# Updated: 2026-12-04 02:23:24
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -94,9 +94,7 @@ ufw allow from 43.96.104.0/23
 ufw allow from 43.96.107.0/24
 ufw allow from 43.96.109.0/24
 ufw allow from 43.96.110.0/23
-ufw allow from 43.96.112.0/22
-ufw allow from 43.96.116.0/24
-ufw allow from 43.96.118.0/23
+ufw allow from 43.96.112.0/21
 ufw allow from 43.96.120.0/24
 ufw allow from 43.96.122.0/24
 ufw allow from 43.96.124.0/23

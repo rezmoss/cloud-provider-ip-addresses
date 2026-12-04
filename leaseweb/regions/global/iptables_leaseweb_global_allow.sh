@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-03 02:27:37
+# Updated: 2026-12-04 02:24:15
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -1309,7 +1309,6 @@ ip6tables -A INPUT -s 2a0f:48c0::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:68c0::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:7d02:1::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:7d06:33::/48 -j ACCEPT
-ip6tables -A INPUT -s 2a0f:7d06:66::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:8680::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:a940::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:d200::/29 -j ACCEPT
@@ -1320,9 +1319,8 @@ ip6tables -A INPUT -s 2a0f:e040::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:e0c0::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:e1c1:11::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:e1c6::/32 -j ACCEPT
-ip6tables -A INPUT -s 2a0f:e1c7:1::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:e1c7:2::/48 -j ACCEPT
-ip6tables -A INPUT -s 2a0f:e1c7:22::/47 -j ACCEPT
+ip6tables -A INPUT -s 2a0f:e1c7:23::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:e1c7:33::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:e1c7:44::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0f:e200::/48 -j ACCEPT
@@ -1425,6 +1423,7 @@ ip6tables -A INPUT -s 2a13:d40:1::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:d40:2::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:d46::/32 -j ACCEPT
 ip6tables -A INPUT -s 2a13:1380::/29 -j ACCEPT
+ip6tables -A INPUT -s 2a13:1480::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a13:18c0:1::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:18c6:a::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:18c6:66::/48 -j ACCEPT
@@ -1440,7 +1439,6 @@ ip6tables -A INPUT -s 2a13:5c80::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a13:7900::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a13:7d80::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a13:8200::/29 -j ACCEPT
-ip6tables -A INPUT -s 2a13:8c82:3::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:8c86:33::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:8c86:44::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:8c86:55::/48 -j ACCEPT
@@ -1451,10 +1449,7 @@ ip6tables -A INPUT -s 2a13:c905::/32 -j ACCEPT
 ip6tables -A INPUT -s 2a13:d100::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a13:d700::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a13:d900::/29 -j ACCEPT
-ip6tables -A INPUT -s 2a13:e101:2::/48 -j ACCEPT
-ip6tables -A INPUT -s 2a13:e102:3::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:e107:a::/48 -j ACCEPT
-ip6tables -A INPUT -s 2a13:e107:22::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:e107:44::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:f900::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a13:fb00::/29 -j ACCEPT

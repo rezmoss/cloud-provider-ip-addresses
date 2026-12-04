@@ -26,7 +26,6 @@ ip_address,ip_type,service,region
 1.178.31.0/24,IPv4,EC2,ap-east-2
 1.178.64.0/24,IPv4,EC2,ap-northeast-1
 1.178.65.0/24,IPv4,EC2,us-west-2
-1.178.86.0/24,IPv4,EC2,ap-southeast-3
 1.178.88.0/24,IPv4,EC2,ap-south-1
 1.178.89.0/24,IPv4,EC2,ap-southeast-1
 1.178.90.0/24,IPv4,EC2,eu-west-3
@@ -556,6 +555,10 @@ ip_address,ip_type,service,region
 16.16.0.0/16,IPv4,EC2,eu-north-1
 16.18.0.0/16,IPv4,EC2,eu-central-2
 16.19.0.0/16,IPv4,EC2,eu-central-2
+16.21.96.0/22,IPv4,EC2,us-west-2
+16.21.100.0/22,IPv4,EC2,us-west-2
+16.21.104.0/22,IPv4,EC2,us-west-2
+16.21.108.0/22,IPv4,EC2,us-west-2
 16.22.0.0/16,IPv4,EC2,eu-south-1
 16.24.0.0/16,IPv4,EC2,me-south-1
 16.25.0.0/16,IPv4,EC2,me-south-1
@@ -3687,6 +3690,8 @@ ip_address,ip_type,service,region
 2600:f0fb:c804::/48,IPv6,EC2,us-west-1
 2600:f0fb:c805::/48,IPv6,EC2,us-east-1
 2600:f0fb:c806::/48,IPv6,EC2,eu-central-1
+2600:f0fb:c807::/48,IPv6,EC2,us-east-1
+2600:f0fb:c808::/48,IPv6,EC2,us-east-1
 2600:f0fb:c900::/52,IPv6,EC2,us-east-1
 2600:f0fb:c900:1000::/52,IPv6,EC2,us-east-1
 2600:f0fb:c900:2000::/52,IPv6,EC2,us-east-1

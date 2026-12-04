@@ -1,6 +1,6 @@
 #!/bin/bash
 # Contabo IP Ranges
-# Updated: 2026-11-28 02:22:47
+# Updated: 2026-12-04 02:24:44
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -75,5 +75,6 @@ iptables -A INPUT -s 217.216.48.0/21 -j DROP
 iptables -A INPUT -s 217.216.62.0/24 -j DROP
 iptables -A INPUT -s 217.216.64.0/22 -j DROP
 iptables -A INPUT -s 217.216.80.0/20 -j DROP
+iptables -A INPUT -s 217.216.96.0/21 -j DROP
 ip6tables -A INPUT -s 2605:a140::/30 -j DROP
 ip6tables -A INPUT -s 2605:a144::/31 -j DROP

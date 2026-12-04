@@ -1,6 +1,6 @@
 #!/bin/bash
 # Quiccloud IP Ranges
-# Updated: 2026-11-06 02:21:50
+# Updated: 2026-12-04 02:24:34
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -154,7 +154,7 @@ ufw deny from 209.208.26.218/32
 ufw deny from 211.23.143.87/32
 ufw deny from 213.159.1.75/32
 ufw deny from 213.184.85.245/32
-ufw deny from 216.106.177.77/32
+ufw deny from 216.106.177.231/32
 ufw deny from 216.128.179.195/32
 ufw deny from 216.238.71.13/32
 ufw deny from 216.238.104.48/32

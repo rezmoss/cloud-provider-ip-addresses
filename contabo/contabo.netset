@@ -1,6 +1,6 @@
 # contabo IP ranges - ipset restore format (hash:net)
-# Version: 10 | Generated: 2026-12-03 | Last changed: 2026-12-02
-# IPv4: 368 merged subnets, 826624 unique IPs
+# Version: 11 | Generated: 2026-12-04 | Last changed: 2026-12-04
+# IPv4: 371 merged subnets, 834816 unique IPs
 # IPv6: 6 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -113,6 +113,7 @@ add contabo_v4 84.39.150.0/24
 add contabo_v4 84.46.240.0/20
 add contabo_v4 84.54.23.0/24
 add contabo_v4 84.247.128.0/18
+add contabo_v4 85.190.232.0/21
 add contabo_v4 85.190.240.0/22
 add contabo_v4 85.190.246.0/24
 add contabo_v4 85.190.254.0/24
@@ -374,7 +375,9 @@ add contabo_v4 217.216.62.0/24
 add contabo_v4 217.216.64.0/22
 add contabo_v4 217.216.72.0/21
 add contabo_v4 217.216.80.0/20
+add contabo_v4 217.216.96.0/21
 add contabo_v4 217.216.108.0/22
+add contabo_v4 217.216.112.0/20
 add contabo_v4 217.217.248.0/21
 create contabo_v6 hash:net family inet6 hashsize 4096 maxelem 1048576 -exist
 flush contabo_v6

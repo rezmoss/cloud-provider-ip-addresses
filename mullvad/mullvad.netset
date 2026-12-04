@@ -1,7 +1,7 @@
 # mullvad IP ranges - ipset restore format (hash:net)
-# Version: 42 | Generated: 2026-12-03 | Last changed: 2026-12-03
-# IPv4: 551 merged subnets, 569 unique IPs
-# IPv6: 559 merged subnets
+# Version: 43 | Generated: 2026-12-04 | Last changed: 2026-12-04
+# IPv4: 554 merged subnets, 572 unique IPs
+# IPv6: 562 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < mullvad.netset
@@ -20,6 +20,9 @@ add mullvad_v4 23.162.40.3/32
 add mullvad_v4 23.162.40.127/32
 add mullvad_v4 23.165.8.3/32
 add mullvad_v4 23.165.56.3/32
+add mullvad_v4 23.166.200.3/32
+add mullvad_v4 23.167.40.2/32
+add mullvad_v4 23.167.56.2/32
 add mullvad_v4 23.168.216.3/32
 add mullvad_v4 23.168.216.127/32
 add mullvad_v4 23.234.68.2/32
@@ -159,7 +162,6 @@ add mullvad_v4 45.129.56.67/32
 add mullvad_v4 45.129.56.68/32
 add mullvad_v4 45.129.59.19/32
 add mullvad_v4 45.129.59.129/32
-add mullvad_v4 45.134.79.67/32
 add mullvad_v4 45.134.79.97/32
 add mullvad_v4 45.134.140.130/32
 add mullvad_v4 45.134.140.143/32
@@ -266,6 +268,7 @@ add mullvad_v4 129.227.46.130/32
 add mullvad_v4 129.227.46.162/32
 add mullvad_v4 129.227.118.162/32
 add mullvad_v4 130.195.213.130/32
+add mullvad_v4 134.49.82.3/32
 add mullvad_v4 135.136.4.130/32
 add mullvad_v4 135.136.16.130/32
 add mullvad_v4 135.136.18.194/32
@@ -639,6 +642,9 @@ add mullvad_v6 2406:d501:f:dff::f001/128
 add mullvad_v6 2406:d501:f:e00::f001/128
 add mullvad_v6 2602:f99d::f001/128
 add mullvad_v6 2602:f99d::f101/128
+add mullvad_v6 2602:f9cb::1:f001/128
+add mullvad_v6 2602:f9cb::2:f001/128
+add mullvad_v6 2602:f9cb::3:f001/128
 add mullvad_v6 2602:fa19::f001/128
 add mullvad_v6 2602:fa19::f101/128
 add mullvad_v6 2602:fa45::f001/128
@@ -1031,7 +1037,6 @@ add mullvad_v6 2a06:3040:2:210::f001/128
 add mullvad_v6 2a06:3040:2:210::f101/128
 add mullvad_v6 2a06:3040:3:210::f001/128
 add mullvad_v6 2a06:3040:3:210::f101/128
-add mullvad_v6 2a06:3040:4:610::f001/128
 add mullvad_v6 2a06:3040:4:610::f101/128
 add mullvad_v6 2a06:3040:7:210::f001/128
 add mullvad_v6 2a06:3040:7:210::f101/128
@@ -1057,6 +1062,7 @@ add mullvad_v6 2a06:3040:22:620::f001/128
 add mullvad_v6 2a06:3040:22:620::f101/128
 add mullvad_v6 2a06:3040:31:601::f001/128
 add mullvad_v6 2a06:3040:31:601::f101/128
+add mullvad_v6 2a07:bdc6::1:f001/128
 add mullvad_v6 2a07:d883:600:1::f001/128
 add mullvad_v6 2a07:d883:600:2::f001/128
 add mullvad_v6 2a07:d883:600:3::f001/128

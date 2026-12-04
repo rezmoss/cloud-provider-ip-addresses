@@ -225,6 +225,7 @@ INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('84.247.128.0/20', '
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('84.247.144.0/21', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('84.247.152.0/21', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('84.247.160.0/19', 'IPv4');
+INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('85.190.232.0/21', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('85.190.240.0/22', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('85.190.246.0/24', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('85.190.254.0/24', 'IPv4');
@@ -801,7 +802,11 @@ INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.72.0/22', '
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.76.0/23', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.78.0/23', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.80.0/20', 'IPv4');
+INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.96.0/21', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.108.0/22', 'IPv4');
+INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.112.0/21', 'IPv4');
+INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.120.0/22', 'IPv4');
+INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.216.124.0/22', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.217.248.0/22', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('217.217.252.0/22', 'IPv4');
 INSERT INTO `contabo_ips` (`ip_address`, `ip_type`) VALUES ('2400:d320::/32', 'IPv6');

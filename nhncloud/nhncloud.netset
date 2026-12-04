@@ -1,5 +1,5 @@
 # nhncloud IP ranges - ipset restore format (hash:net)
-# Version: 9 | Generated: 2026-12-03 | Last changed: 2026-11-28
+# Version: 9 | Generated: 2026-12-04 | Last changed: 2026-11-28
 # IPv4: 94 merged subnets, 100608 unique IPs
 # IPv6: 0 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-02 02:21:41
+# Updated: 2026-12-04 02:18:45
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -12,7 +12,6 @@ ufw allow from 1.178.4.0/22
 ufw allow from 1.178.8.0/22
 ufw allow from 1.178.16.0/20
 ufw allow from 1.178.64.0/23
-ufw allow from 1.178.86.0/24
 ufw allow from 1.178.88.0/21
 ufw allow from 1.178.100.0/22
 ufw allow from 1.178.174.0/24
@@ -176,6 +175,7 @@ ufw allow from 16.15.160.0/19
 ufw allow from 16.15.192.0/18
 ufw allow from 16.16.0.0/16
 ufw allow from 16.18.0.0/15
+ufw allow from 16.21.96.0/20
 ufw allow from 16.22.0.0/16
 ufw allow from 16.24.0.0/14
 ufw allow from 16.28.0.0/16
@@ -2017,9 +2017,8 @@ ufw allow from 2600:f0fb:c003::/48
 ufw allow from 2600:f0fb:c004::/46
 ufw allow from 2600:f0fb:c008::/48
 ufw allow from 2600:f0fb:c0ff::/56
-ufw allow from 2600:f0fb:c800::/46
-ufw allow from 2600:f0fb:c804::/47
-ufw allow from 2600:f0fb:c806::/48
+ufw allow from 2600:f0fb:c800::/45
+ufw allow from 2600:f0fb:c808::/48
 ufw allow from 2600:f0fb:c900::/49
 ufw allow from 2600:f0fb:c900:8000::/51
 ufw allow from 2600:f0fb:ca00::/50
