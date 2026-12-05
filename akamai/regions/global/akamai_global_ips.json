@@ -636,12 +636,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2.16.155.0/24",
-    "ip_type": "IPv4",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
     "ip_address": "2.16.156.0/23",
     "ip_type": "IPv4",
     "service": "akamai-as20940",

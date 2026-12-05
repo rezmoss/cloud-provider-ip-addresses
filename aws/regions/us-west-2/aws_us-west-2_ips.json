@@ -3336,6 +3336,18 @@
     "region": "us-west-2"
   },
   {
+    "ip_address": "64.113.200.0/21",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-west-2"
+  },
+  {
+    "ip_address": "64.113.200.0/21",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-west-2"
+  },
+  {
     "ip_address": "64.113.223.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",

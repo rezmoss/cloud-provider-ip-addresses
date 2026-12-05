@@ -1,6 +1,6 @@
 # UpCloud IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-04** · Total CIDRs: **116** · IPv4: **96** · IPv6: **20** · Services: **2** · Regions: **1**
+> Last updated: **2026-12-05** · Total CIDRs: **125** · IPv4: **104** · IPv6: **21** · Services: **2** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **UpCloud**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.
@@ -32,9 +32,9 @@ Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and
 ```
 109.71.54.0/24
 109.71.55.0/24
-145.225.68.0/22
-145.225.72.0/22
-145.225.76.0/22
+145.225.100.0/22
+145.225.104.0/22
+145.225.108.0/22
 ```
 
 ## Per-service breakdown

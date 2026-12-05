@@ -5538,6 +5538,18 @@
     "region": "me-west-1"
   },
   {
+    "ip_address": "3.45.144.0/20",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "sa-west-1"
+  },
+  {
+    "ip_address": "3.45.144.0/20",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "sa-west-1"
+  },
+  {
     "ip_address": "3.64.0.0/12",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -20074,6 +20086,12 @@
     "ip_type": "IPv4",
     "service": "AMAZON",
     "region": "us-east-2"
+  },
+  {
+    "ip_address": "15.248.192.0/31",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
   },
   {
     "ip_address": "15.248.193.0/31",
@@ -34980,6 +34998,18 @@
     "region": "eusc-de-east-1"
   },
   {
+    "ip_address": "51.0.248.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "51.0.248.0/24",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "eusc-de-east-1"
+  },
+  {
     "ip_address": "51.0.249.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -35365,6 +35395,12 @@
   },
   {
     "ip_address": "51.72.26.128/25",
+    "ip_type": "IPv4",
+    "service": "EFS",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "51.72.40.0/25",
     "ip_type": "IPv4",
     "service": "EFS",
     "region": "eusc-de-east-1"
@@ -50155,6 +50191,18 @@
   },
   {
     "ip_address": "64.113.192.0/22",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-west-2"
+  },
+  {
+    "ip_address": "64.113.200.0/21",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-west-2"
+  },
+  {
+    "ip_address": "64.113.200.0/21",
     "ip_type": "IPv4",
     "service": "EC2",
     "region": "us-west-2"
@@ -94813,6 +94861,18 @@
   },
   {
     "ip_address": "2600:f0fb:c808::/48",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "2600:f0fb:c809::/48",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "2600:f0fb:c809::/48",
     "ip_type": "IPv6",
     "service": "EC2",
     "region": "us-east-1"

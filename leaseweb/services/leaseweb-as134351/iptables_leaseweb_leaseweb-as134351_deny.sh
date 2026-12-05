@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-11-26 02:24:20
+# Updated: 2026-12-05 02:22:13
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -40,6 +40,7 @@ iptables -A INPUT -s 142.111.155.0/24 -j DROP
 iptables -A INPUT -s 142.111.208.0/24 -j DROP
 iptables -A INPUT -s 166.88.149.0/24 -j DROP
 iptables -A INPUT -s 173.234.64.0/22 -j DROP
+iptables -A INPUT -s 185.147.34.0/24 -j DROP
 iptables -A INPUT -s 188.116.6.0/23 -j DROP
 iptables -A INPUT -s 194.127.177.0/24 -j DROP
 iptables -A INPUT -s 194.127.181.0/24 -j DROP

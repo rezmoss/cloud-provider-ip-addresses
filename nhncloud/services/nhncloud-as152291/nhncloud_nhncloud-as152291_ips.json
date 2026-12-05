@@ -6,6 +6,18 @@
     "region": "global"
   },
   {
+    "ip_address": "59.150.20.0/24",
+    "ip_type": "IPv4",
+    "service": "nhncloud-as152291",
+    "region": "global"
+  },
+  {
+    "ip_address": "59.150.21.0/24",
+    "ip_type": "IPv4",
+    "service": "nhncloud-as152291",
+    "region": "global"
+  },
+  {
     "ip_address": "59.150.32.0/24",
     "ip_type": "IPv4",
     "service": "nhncloud-as152291",

@@ -125,7 +125,6 @@ INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('169.148.138.0/24', 'IP
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('169.148.139.0/24', 'IPv4');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('169.148.140.0/23', 'IPv4');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('169.148.142.0/23', 'IPv4');
-INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('169.148.142.0/24', 'IPv4');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('169.148.144.0/23', 'IPv4');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('169.148.146.0/23', 'IPv4');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('169.148.148.0/23', 'IPv4');
@@ -198,7 +197,6 @@ INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('2401:9ce0::/48', 'IPv6
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c000::/47', 'IPv6');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c004::/47', 'IPv6');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c006::/47', 'IPv6');
-INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c007::/48', 'IPv6');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c008::/47', 'IPv6');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c00a::/48', 'IPv6');
 INSERT INTO `zoho_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c00b::/48', 'IPv6');

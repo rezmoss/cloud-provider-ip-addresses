@@ -2,6 +2,52 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-05
+
+### tencent
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### tor
+- Added: 6 CIDRs
+- Removed: 5 CIDRs
+
+### upcloud
+- Added: 9 CIDRs
+- Removed: 0 CIDRs
+
+### nhncloud
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### akamai
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### meta
+- Added: 2 CIDRs
+- Removed: 5 CIDRs
+
+### leaseweb
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### mullvad
+- Added: 2 CIDRs
+- Removed: 8 CIDRs
+
+### aws
+- Added: 6 CIDRs
+- Removed: 0 CIDRs
+
+### ovhcloud
+- Added: 4 CIDRs
+- Removed: 0 CIDRs
+
+### zoho
+- Added: 0 CIDRs
+- Removed: 2 CIDRs
+
 ## 2026-12-04
 
 ### contabo

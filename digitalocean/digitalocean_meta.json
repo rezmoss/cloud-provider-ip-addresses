@@ -1,7 +1,7 @@
 {
   "provider": "digitalocean",
   "version": 13,
-  "generated_date": "2026-12-04",
+  "generated_date": "2026-12-05",
   "last_changed_date": "2026-12-01",
   "sources": [
     "https://digitalocean.com/geo/google.csv"

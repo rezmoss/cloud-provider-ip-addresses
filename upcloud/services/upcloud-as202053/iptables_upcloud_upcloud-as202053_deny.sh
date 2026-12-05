@@ -1,6 +1,6 @@
 #!/bin/bash
 # Upcloud IP Ranges
-# Updated: 2026-12-04 02:24:38
+# Updated: 2026-12-05 02:23:04
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -27,10 +27,9 @@ iptables -A INPUT -s 95.111.192.0/20 -j DROP
 iptables -A INPUT -s 95.111.208.0/22 -j DROP
 iptables -A INPUT -s 95.111.216.0/21 -j DROP
 iptables -A INPUT -s 109.71.54.0/23 -j DROP
-iptables -A INPUT -s 145.225.68.0/22 -j DROP
-iptables -A INPUT -s 145.225.72.0/21 -j DROP
+iptables -A INPUT -s 145.225.64.0/20 -j DROP
 iptables -A INPUT -s 145.225.88.0/21 -j DROP
-iptables -A INPUT -s 145.225.96.0/22 -j DROP
+iptables -A INPUT -s 145.225.96.0/19 -j DROP
 iptables -A INPUT -s 185.20.136.0/22 -j DROP
 iptables -A INPUT -s 185.26.48.0/22 -j DROP
 iptables -A INPUT -s 185.70.196.0/22 -j DROP

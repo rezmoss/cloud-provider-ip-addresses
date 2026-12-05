@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-04 02:24:31
+# Updated: 2026-12-05 02:22:57
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -160,7 +160,6 @@ ufw allow from 45.129.56.67/32
 ufw allow from 45.129.56.68/32
 ufw allow from 45.129.59.19/32
 ufw allow from 45.129.59.129/32
-ufw allow from 45.134.79.97/32
 ufw allow from 45.134.140.130/32
 ufw allow from 45.134.140.143/32
 ufw allow from 45.134.142.193/32
@@ -265,6 +264,7 @@ ufw allow from 129.227.46.162/32
 ufw allow from 129.227.118.162/32
 ufw allow from 130.195.213.130/32
 ufw allow from 134.49.82.3/32
+ufw allow from 134.49.82.126/32
 ufw allow from 135.136.4.130/32
 ufw allow from 135.136.16.130/32
 ufw allow from 135.136.18.194/32
@@ -367,9 +367,6 @@ ufw allow from 146.70.200.2/32
 ufw allow from 146.70.200.194/32
 ufw allow from 146.70.201.2/32
 ufw allow from 146.70.201.130/32
-ufw allow from 146.70.211.2/32
-ufw allow from 146.70.211.66/32
-ufw allow from 146.70.211.130/32
 ufw allow from 146.70.224.2/32
 ufw allow from 146.70.224.66/32
 ufw allow from 146.70.224.196/32
@@ -602,9 +599,6 @@ ufw allow from 2001:ac8:8b:104::f001/128
 ufw allow from 2001:ac8:8b:105::f001/128
 ufw allow from 2001:ac8:8b:106::f001/128
 ufw allow from 2001:ac8:8b:107::f001/128
-ufw allow from 2001:ac8:9a:75::2f/128
-ufw allow from 2001:ac8:9a:76::1f/128
-ufw allow from 2001:ac8:9a:78::3f/128
 ufw allow from 2403:2c81:1000::a06f/128
 ufw allow from 2403:2c81:1000::f301/128
 ufw allow from 2403:fbc0:7000::1:f001/128
@@ -1021,7 +1015,6 @@ ufw allow from 2a06:3040:2:210::f001/128
 ufw allow from 2a06:3040:2:210::f101/128
 ufw allow from 2a06:3040:3:210::f001/128
 ufw allow from 2a06:3040:3:210::f101/128
-ufw allow from 2a06:3040:4:610::f101/128
 ufw allow from 2a06:3040:7:210::f001/128
 ufw allow from 2a06:3040:7:210::f101/128
 ufw allow from 2a06:3040:9:610::f101/128
@@ -1047,6 +1040,7 @@ ufw allow from 2a06:3040:22:620::f101/128
 ufw allow from 2a06:3040:31:601::f001/128
 ufw allow from 2a06:3040:31:601::f101/128
 ufw allow from 2a07:bdc6::1:f001/128
+ufw allow from 2a07:bdc6::2:f001/128
 ufw allow from 2a07:d883:600:1::f001/128
 ufw allow from 2a07:d883:600:2::f001/128
 ufw allow from 2a07:d883:600:3::f001/128

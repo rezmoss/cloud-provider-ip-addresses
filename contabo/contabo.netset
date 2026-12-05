@@ -1,5 +1,5 @@
 # contabo IP ranges - ipset restore format (hash:net)
-# Version: 11 | Generated: 2026-12-04 | Last changed: 2026-12-04
+# Version: 11 | Generated: 2026-12-05 | Last changed: 2026-12-04
 # IPv4: 371 merged subnets, 834816 unique IPs
 # IPv6: 6 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

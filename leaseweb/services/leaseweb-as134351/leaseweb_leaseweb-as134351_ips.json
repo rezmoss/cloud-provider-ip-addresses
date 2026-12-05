@@ -210,6 +210,12 @@
     "region": "global"
   },
   {
+    "ip_address": "185.147.34.0/24",
+    "ip_type": "IPv4",
+    "service": "leaseweb-as134351",
+    "region": "global"
+  },
+  {
     "ip_address": "188.116.6.0/23",
     "ip_type": "IPv4",
     "service": "leaseweb-as134351",

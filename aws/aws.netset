@@ -1,6 +1,6 @@
 # aws IP ranges - ipset restore format (hash:net)
-# Version: 137 | Generated: 2026-12-04 | Last changed: 2026-12-04
-# IPv4: 1759 merged subnets, 102109867 unique IPs
+# Version: 138 | Generated: 2026-12-05 | Last changed: 2026-12-05
+# IPv4: 1761 merged subnets, 102116269 unique IPs
 # IPv6: 2362 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -104,7 +104,7 @@ add aws_v4 3.36.0.0/14
 add aws_v4 3.40.0.0/14
 add aws_v4 3.44.0.0/16
 add aws_v4 3.45.0.0/17
-add aws_v4 3.45.128.0/20
+add aws_v4 3.45.128.0/19
 add aws_v4 3.64.0.0/11
 add aws_v4 3.96.0.0/14
 add aws_v4 3.101.0.0/16
@@ -410,6 +410,7 @@ add aws_v4 15.248.167.0/28
 add aws_v4 15.248.167.16/29
 add aws_v4 15.248.168.0/21
 add aws_v4 15.248.176.0/20
+add aws_v4 15.248.192.0/31
 add aws_v4 15.248.193.0/31
 add aws_v4 15.248.194.0/23
 add aws_v4 15.248.198.0/24
@@ -688,7 +689,7 @@ add aws_v4 51.0.29.128/28
 add aws_v4 51.0.31.0/24
 add aws_v4 51.0.64.0/18
 add aws_v4 51.0.128.0/20
-add aws_v4 51.0.249.0/24
+add aws_v4 51.0.248.0/23
 add aws_v4 51.0.250.0/30
 add aws_v4 51.0.251.0/24
 add aws_v4 51.0.252.0/24
@@ -1283,6 +1284,7 @@ add aws_v4 64.66.164.0/24
 add aws_v4 64.73.192.0/19
 add aws_v4 64.91.192.0/19
 add aws_v4 64.113.192.0/22
+add aws_v4 64.113.200.0/21
 add aws_v4 64.113.223.0/24
 add aws_v4 64.187.128.0/20
 add aws_v4 64.232.0.0/16
@@ -3323,7 +3325,7 @@ add aws_v6 2600:f0fb:c004::/46
 add aws_v6 2600:f0fb:c008::/48
 add aws_v6 2600:f0fb:c0ff::/56
 add aws_v6 2600:f0fb:c800::/45
-add aws_v6 2600:f0fb:c808::/48
+add aws_v6 2600:f0fb:c808::/47
 add aws_v6 2600:f0fb:c900::/49
 add aws_v6 2600:f0fb:c900:8000::/51
 add aws_v6 2600:f0fb:ca00::/50

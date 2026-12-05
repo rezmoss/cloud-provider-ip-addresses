@@ -1457,6 +1457,7 @@ ip_address,ip_type,service,region
 185.135.202.0/24,IPv4,leaseweb-as60781,global
 185.140.164.0/24,IPv4,leaseweb-as60781,global
 185.145.60.0/22,IPv4,leaseweb-as60781,global
+185.147.34.0/24,IPv4,leaseweb-as134351,global
 185.155.52.0/24,IPv4,leaseweb-as60781,global
 185.155.201.0/24,IPv4,leaseweb-as60781,global
 185.155.202.0/24,IPv4,leaseweb-as60781,global
