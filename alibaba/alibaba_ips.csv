@@ -2041,6 +2041,8 @@ ip_address,ip_type,service,region
 198.11.144.0/24,IPv4,alibaba-as134963,global
 198.11.184.0/21,IPv4,alibaba-as45102,global
 202.144.199.0/24,IPv4,alibaba-as45102,global
+202.162.185.0/24,IPv4,alibaba-as134963,global
+203.78.5.0/24,IPv4,alibaba-as134963,global
 203.107.1.0/24,IPv4,alibaba-as37963,global
 203.107.2.0/24,IPv4,alibaba-as45102,global
 203.107.3.0/24,IPv4,alibaba-as45102,global
@@ -2178,7 +2180,6 @@ ip_address,ip_type,service,region
 218.244.128.0/19,IPv4,alibaba-as37963,global
 218.244.128.0/20,IPv4,alibaba-as37963,global
 218.244.144.0/20,IPv4,alibaba-as37963,global
-220.232.177.0/24,IPv4,alibaba-as134963,global
 223.4.0.0/14,IPv4,alibaba-as37963,global
 223.4.0.0/15,IPv4,alibaba-as37963,global
 223.4.0.0/16,IPv4,alibaba-as37963,global
@@ -2366,7 +2367,6 @@ ip_address,ip_type,service,region
 240b:4005::/33,IPv6,alibaba-as45102,global
 240b:4005:8000::/33,IPv6,alibaba-as45102,global
 240b:4005:fffe::/48,IPv6,alibaba-as45102,global
-240b:4005:ffff::/48,IPv6,alibaba-as45102,global
 240b:4006::/48,IPv6,alibaba-as45102,global
 240b:4006:1000::/44,IPv6,alibaba-as45102,global
 240b:4006:1000::/45,IPv6,alibaba-as45102,global

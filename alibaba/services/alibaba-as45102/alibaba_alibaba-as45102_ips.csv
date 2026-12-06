@@ -1263,7 +1263,6 @@ ip_address,ip_type,service,region
 240b:4005::/33,IPv6,alibaba-as45102,global
 240b:4005:8000::/33,IPv6,alibaba-as45102,global
 240b:4005:fffe::/48,IPv6,alibaba-as45102,global
-240b:4005:ffff::/48,IPv6,alibaba-as45102,global
 240b:4006::/48,IPv6,alibaba-as45102,global
 240b:4006:1000::/44,IPv6,alibaba-as45102,global
 240b:4006:1000::/45,IPv6,alibaba-as45102,global

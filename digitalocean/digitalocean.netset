@@ -1,5 +1,5 @@
 # digitalocean IP ranges - ipset restore format (hash:net)
-# Version: 13 | Generated: 2026-12-05 | Last changed: 2026-12-01
+# Version: 13 | Generated: 2026-12-06 | Last changed: 2026-12-01
 # IPv4: 189 merged subnets, 3160832 unique IPs
 # IPv6: 54 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

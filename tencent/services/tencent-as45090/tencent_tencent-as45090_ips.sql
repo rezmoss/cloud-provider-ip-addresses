@@ -2055,7 +2055,6 @@ INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('188
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('188.131.176.0/20', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('188.131.192.0/20', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('188.131.208.0/20', 'IPv4');
-INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('188.131.208.0/23', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('188.131.224.0/20', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('188.131.240.0/20', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('192.144.128.0/17', 'IPv4');

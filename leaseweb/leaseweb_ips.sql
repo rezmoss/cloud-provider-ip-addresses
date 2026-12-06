@@ -1328,8 +1328,6 @@ INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.172.0/22',
 INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.180.0/22', 'IPv4');
 INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.184.0/22', 'IPv4');
 INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.200.0/21', 'IPv4');
-INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.208.0/22', 'IPv4');
-INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.214.0/23', 'IPv4');
 INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.220.0/22', 'IPv4');
 INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.224.0/22', 'IPv4');
 INSERT INTO `leaseweb_ips` (`ip_address`, `ip_type`) VALUES ('173.234.225.0/24', 'IPv4');

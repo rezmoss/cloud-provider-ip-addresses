@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T02:24:30.381868",
+  "generated": "2026-12-06T02:24:47.953450",
   "provider_count": 67,
-  "total_ipv4_addresses": 473853639,
+  "total_ipv4_addresses": 473853381,
   "total_ipv6_addresses": 635963692519734970069714648871934,
   "ipv4_space_coverage_pct": 11.0328,
   "providers": {
@@ -15,10 +15,10 @@
       "regions": 0
     },
     "aws": {
-      "ipv4_cidrs": 10831,
+      "ipv4_cidrs": 10833,
       "ipv6_cidrs": 7069,
-      "total_cidrs": 17900,
-      "ipv4_addresses": 188977471,
+      "total_cidrs": 17902,
+      "ipv4_addresses": 188977983,
       "ipv6_addresses": 3649927696223010259474378129421,
       "services": 27,
       "regions": 43
@@ -276,28 +276,28 @@
       "regions": 0
     },
     "meta": {
-      "ipv4_cidrs": 340,
-      "ipv6_cidrs": 405,
-      "total_cidrs": 745,
-      "ipv4_addresses": 583168,
-      "ipv6_addresses": 119675193661110985891688480768,
+      "ipv4_cidrs": 341,
+      "ipv6_cidrs": 406,
+      "total_cidrs": 747,
+      "ipv4_addresses": 583680,
+      "ipv6_addresses": 119676402586930600520863186944,
       "services": 3,
       "regions": 1
     },
     "alibaba": {
-      "ipv4_cidrs": 2194,
-      "ipv6_cidrs": 273,
+      "ipv4_cidrs": 2195,
+      "ipv6_cidrs": 272,
       "total_cidrs": 2467,
-      "ipv4_addresses": 32380672,
-      "ipv6_addresses": 88513667860302185212335399895040,
+      "ipv4_addresses": 32380928,
+      "ipv6_addresses": 88513666651376365597706225188864,
       "services": 3,
       "regions": 1
     },
     "tencent": {
-      "ipv4_cidrs": 3359,
+      "ipv4_cidrs": 3358,
       "ipv6_cidrs": 72,
-      "total_cidrs": 3431,
-      "ipv4_addresses": 15034624,
+      "total_cidrs": 3430,
+      "ipv4_addresses": 15034112,
       "ipv6_addresses": 192332844345769813920704364544,
       "services": 2,
       "regions": 1
@@ -321,10 +321,10 @@
       "regions": 1
     },
     "ovhcloud": {
-      "ipv4_cidrs": 772,
+      "ipv4_cidrs": 773,
       "ipv6_cidrs": 55,
-      "total_cidrs": 827,
-      "ipv4_addresses": 4670464,
+      "total_cidrs": 828,
+      "ipv4_addresses": 4670720,
       "ipv6_addresses": 318515685693866348659836190720,
       "services": 1,
       "regions": 1
@@ -348,10 +348,10 @@
       "regions": 1
     },
     "leaseweb": {
-      "ipv4_cidrs": 1709,
+      "ipv4_cidrs": 1707,
       "ipv6_cidrs": 363,
-      "total_cidrs": 2072,
-      "ipv4_addresses": 2399232,
+      "total_cidrs": 2070,
+      "ipv4_addresses": 2397696,
       "ipv6_addresses": 94906593322709584209615828025344,
       "services": 18,
       "regions": 1
@@ -402,10 +402,10 @@
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1286,
+      "ipv4_cidrs": 1284,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1286,
-      "ipv4_addresses": 1286,
+      "total_cidrs": 1284,
+      "ipv4_addresses": 1284,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1
@@ -474,10 +474,10 @@
       "regions": 0
     },
     "zoho": {
-      "ipv4_cidrs": 179,
+      "ipv4_cidrs": 180,
       "ipv6_cidrs": 21,
-      "total_cidrs": 200,
-      "ipv4_addresses": 81152,
+      "total_cidrs": 201,
+      "ipv4_addresses": 81408,
       "ipv6_addresses": 42312403686512021114716160,
       "services": 9,
       "regions": 1

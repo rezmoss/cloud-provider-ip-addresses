@@ -12252,6 +12252,18 @@
     "region": "global"
   },
   {
+    "ip_address": "202.162.185.0/24",
+    "ip_type": "IPv4",
+    "service": "alibaba-as134963",
+    "region": "global"
+  },
+  {
+    "ip_address": "203.78.5.0/24",
+    "ip_type": "IPv4",
+    "service": "alibaba-as134963",
+    "region": "global"
+  },
+  {
     "ip_address": "203.107.1.0/24",
     "ip_type": "IPv4",
     "service": "alibaba-as37963",
@@ -13071,12 +13083,6 @@
     "ip_address": "218.244.144.0/20",
     "ip_type": "IPv4",
     "service": "alibaba-as37963",
-    "region": "global"
-  },
-  {
-    "ip_address": "220.232.177.0/24",
-    "ip_type": "IPv4",
-    "service": "alibaba-as134963",
     "region": "global"
   },
   {
@@ -14197,12 +14203,6 @@
   },
   {
     "ip_address": "240b:4005:fffe::/48",
-    "ip_type": "IPv6",
-    "service": "alibaba-as45102",
-    "region": "global"
-  },
-  {
-    "ip_address": "240b:4005:ffff::/48",
     "ip_type": "IPv6",
     "service": "alibaba-as45102",
     "region": "global"

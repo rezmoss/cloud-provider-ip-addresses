@@ -7584,12 +7584,6 @@
     "region": "global"
   },
   {
-    "ip_address": "240b:4005:ffff::/48",
-    "ip_type": "IPv6",
-    "service": "alibaba-as45102",
-    "region": "global"
-  },
-  {
     "ip_address": "240b:4006::/48",
     "ip_type": "IPv6",
     "service": "alibaba-as45102",

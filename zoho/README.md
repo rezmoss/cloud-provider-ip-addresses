@@ -1,6 +1,6 @@
 # Zoho IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-05** · Total CIDRs: **200** · IPv4: **179** · IPv6: **21** · Services: **9** · Regions: **1**
+> Last updated: **2026-12-06** · Total CIDRs: **201** · IPv4: **180** · IPv6: **21** · Services: **9** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Zoho**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.
@@ -32,9 +32,9 @@ Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and
 ```
 101.97.36.0/24
 103.103.196.0/23
+103.103.197.0/24
 103.103.198.0/23
 103.117.158.0/23
-103.138.128.0/23
 ```
 
 ## Per-service breakdown
