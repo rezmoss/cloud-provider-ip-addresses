@@ -1,6 +1,6 @@
 #!/bin/bash
 # Apple_private_relay IP Ranges
-# Updated: 2026-12-01 02:24:34
+# Updated: 2026-12-07 02:20:27
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -1766,12 +1766,7 @@ ufw deny from 104.28.139.8/29
 ufw deny from 104.28.139.16/28
 ufw deny from 104.28.139.32/27
 ufw deny from 104.28.139.64/26
-ufw deny from 104.28.139.128/27
-ufw deny from 104.28.139.160/29
-ufw deny from 104.28.139.168/32
-ufw deny from 104.28.139.170/32
-ufw deny from 104.28.139.172/30
-ufw deny from 104.28.139.176/28
+ufw deny from 104.28.139.128/26
 ufw deny from 104.28.139.192/27
 ufw deny from 104.28.139.224/28
 ufw deny from 104.28.139.240/29
@@ -1786,6 +1781,7 @@ ufw deny from 104.28.140.16/28
 ufw deny from 104.28.140.32/27
 ufw deny from 104.28.140.64/28
 ufw deny from 104.28.140.80/31
+ufw deny from 104.28.140.82/32
 ufw deny from 104.28.140.84/30
 ufw deny from 104.28.140.88/30
 ufw deny from 104.28.140.95/32
@@ -13962,6 +13958,7 @@ ufw deny from 2a09:bac2:d000::/38
 ufw deny from 2a09:bac2:d400::/40
 ufw deny from 2a09:bac2:d500::/41
 ufw deny from 2a09:bac2:d580::/43
+ufw deny from 2a09:bac2:d5a0::/45
 ufw deny from 2a09:bac3::/35
 ufw deny from 2a09:bac3:2000::/38
 ufw deny from 2a09:bac3:2400::/39
@@ -14003,3 +14000,4 @@ ufw deny from 2a09:bac3:d000::/38
 ufw deny from 2a09:bac3:d400::/40
 ufw deny from 2a09:bac3:d500::/41
 ufw deny from 2a09:bac3:d580::/43
+ufw deny from 2a09:bac3:d5a0::/45

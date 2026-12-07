@@ -16,6 +16,8 @@ INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('104.28.91.86/32', 'IPv4');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('104.28.111.34/32', 'IPv4');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('104.28.111.35/32', 'IPv4');
+INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('104.28.139.169/32', 'IPv4');
+INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('104.28.139.171/32', 'IPv4');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('146.75.152.14/31', 'IPv4');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('146.75.164.12/31', 'IPv4');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('172.224.232.16/31', 'IPv4');
@@ -92,6 +94,8 @@ INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('2a09:bac2:4b08::/45', 'IPv6');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('2a09:bac2:4b10::/45', 'IPv6');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('2a09:bac2:4b18::/45', 'IPv6');
+INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('2a09:bac2:d5a0::/45', 'IPv6');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('2a09:bac3:4b08::/45', 'IPv6');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('2a09:bac3:4b10::/45', 'IPv6');
 INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('2a09:bac3:4b18::/45', 'IPv6');
+INSERT INTO `apple_private_relay_mx-nle_ips` (`ip_address`, `ip_type`) VALUES ('2a09:bac3:d5a0::/45', 'IPv6');

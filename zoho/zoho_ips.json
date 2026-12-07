@@ -216,49 +216,13 @@
     "region": "global"
   },
   {
-    "ip_address": "135.84.82.0/24",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
-    "ip_address": "135.84.83.0/24",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
     "ip_address": "136.143.160.0/23",
     "ip_type": "IPv4",
     "service": "zoho-as2639",
     "region": "global"
   },
   {
-    "ip_address": "136.143.160.0/24",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
-    "ip_address": "136.143.161.0/24",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
     "ip_address": "136.143.162.0/23",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
-    "ip_address": "136.143.162.0/24",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
-    "ip_address": "136.143.163.0/24",
     "ip_type": "IPv4",
     "service": "zoho-as2639",
     "region": "global"
@@ -492,18 +456,6 @@
     "region": "global"
   },
   {
-    "ip_address": "165.173.128.0/24",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
-    "ip_address": "165.173.129.0/24",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
     "ip_address": "165.173.160.0/23",
     "ip_type": "IPv4",
     "service": "zoho-as139006",
@@ -535,12 +487,6 @@
   },
   {
     "ip_address": "165.173.176.0/23",
-    "ip_type": "IPv4",
-    "service": "zoho-as2639",
-    "region": "global"
-  },
-  {
-    "ip_address": "165.173.176.0/24",
     "ip_type": "IPv4",
     "service": "zoho-as2639",
     "region": "global"

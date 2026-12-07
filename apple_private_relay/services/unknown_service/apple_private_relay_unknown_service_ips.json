@@ -83860,9 +83860,19 @@
     "region": "AU-WA"
   },
   {
+    "ip_address": "104.28.139.169/32",
+    "ip_type": "IPv4",
+    "region": "MX-NLE"
+  },
+  {
     "ip_address": "104.28.139.170/32",
     "ip_type": "IPv4",
     "region": "SG"
+  },
+  {
+    "ip_address": "104.28.139.171/32",
+    "ip_type": "IPv4",
+    "region": "MX-NLE"
   },
   {
     "ip_address": "104.28.139.172/32",
@@ -84683,6 +84693,11 @@
     "ip_address": "104.28.140.81/32",
     "ip_type": "IPv4",
     "region": "TH"
+  },
+  {
+    "ip_address": "104.28.140.82/32",
+    "ip_type": "IPv4",
+    "region": "US-OR"
   },
   {
     "ip_address": "104.28.140.84/32",
@@ -1391900,6 +1391915,11 @@
     "region": "IN-AS"
   },
   {
+    "ip_address": "2a09:bac2:d5a0::/45",
+    "ip_type": "IPv6",
+    "region": "MX-NLE"
+  },
+  {
     "ip_address": "2a09:bac3::/45",
     "ip_type": "IPv6",
     "region": "AD-07"
@@ -1426023,5 +1426043,10 @@
     "ip_address": "2a09:bac3:d598::/45",
     "ip_type": "IPv6",
     "region": "IN-AS"
+  },
+  {
+    "ip_address": "2a09:bac3:d5a0::/45",
+    "ip_type": "IPv6",
+    "region": "MX-NLE"
   }
 ]

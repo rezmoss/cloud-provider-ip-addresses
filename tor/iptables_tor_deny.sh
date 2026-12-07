@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tor IP Ranges
-# Updated: 2026-12-06 02:23:29
+# Updated: 2026-12-07 02:27:35
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -194,6 +194,7 @@ iptables -A INPUT -s 80.67.172.162/32 -j DROP
 iptables -A INPUT -s 80.241.60.207/32 -j DROP
 iptables -A INPUT -s 81.16.33.42/32 -j DROP
 iptables -A INPUT -s 81.17.28.95/32 -j DROP
+iptables -A INPUT -s 81.90.116.150/32 -j DROP
 iptables -A INPUT -s 81.172.149.212/32 -j DROP
 iptables -A INPUT -s 81.181.104.22/32 -j DROP
 iptables -A INPUT -s 81.235.248.94/32 -j DROP
@@ -321,6 +322,7 @@ iptables -A INPUT -s 107.173.9.76/32 -j DROP
 iptables -A INPUT -s 107.173.47.117/32 -j DROP
 iptables -A INPUT -s 107.174.63.120/32 -j DROP
 iptables -A INPUT -s 107.175.92.69/32 -j DROP
+iptables -A INPUT -s 107.175.92.78/32 -j DROP
 iptables -A INPUT -s 107.175.123.189/32 -j DROP
 iptables -A INPUT -s 107.175.202.162/32 -j DROP
 iptables -A INPUT -s 107.175.218.3/32 -j DROP
@@ -350,7 +352,6 @@ iptables -A INPUT -s 125.212.241.131/32 -j DROP
 iptables -A INPUT -s 128.31.0.13/32 -j DROP
 iptables -A INPUT -s 130.12.182.73/32 -j DROP
 iptables -A INPUT -s 136.244.111.163/32 -j DROP
-iptables -A INPUT -s 137.220.120.168/32 -j DROP
 iptables -A INPUT -s 138.59.18.110/32 -j DROP
 iptables -A INPUT -s 138.197.124.121/32 -j DROP
 iptables -A INPUT -s 138.226.243.223/32 -j DROP
@@ -408,7 +409,6 @@ iptables -A INPUT -s 150.40.127.237/32 -j DROP
 iptables -A INPUT -s 150.40.127.243/32 -j DROP
 iptables -A INPUT -s 151.240.100.189/32 -j DROP
 iptables -A INPUT -s 151.240.100.190/32 -j DROP
-iptables -A INPUT -s 151.242.30.113/32 -j DROP
 iptables -A INPUT -s 151.242.242.45/32 -j DROP
 iptables -A INPUT -s 152.53.32.167/32 -j DROP
 iptables -A INPUT -s 152.53.150.12/32 -j DROP
@@ -426,6 +426,7 @@ iptables -A INPUT -s 161.97.160.86/32 -j DROP
 iptables -A INPUT -s 161.129.68.162/32 -j DROP
 iptables -A INPUT -s 162.19.7.11/32 -j DROP
 iptables -A INPUT -s 162.208.125.10/32 -j DROP
+iptables -A INPUT -s 162.208.127.115/32 -j DROP
 iptables -A INPUT -s 162.210.173.17/32 -j DROP
 iptables -A INPUT -s 162.216.18.62/32 -j DROP
 iptables -A INPUT -s 162.251.5.152/32 -j DROP
@@ -434,7 +435,6 @@ iptables -A INPUT -s 165.154.241.8/32 -j DROP
 iptables -A INPUT -s 166.70.207.2/32 -j DROP
 iptables -A INPUT -s 167.160.177.122/32 -j DROP
 iptables -A INPUT -s 168.222.241.36/32 -j DROP
-iptables -A INPUT -s 169.239.183.249/32 -j DROP
 iptables -A INPUT -s 170.64.129.106/32 -j DROP
 iptables -A INPUT -s 171.25.193.20/32 -j DROP
 iptables -A INPUT -s 171.25.193.25/32 -j DROP
@@ -669,9 +669,8 @@ iptables -A INPUT -s 198.98.57.151/32 -j DROP
 iptables -A INPUT -s 198.98.61.60/32 -j DROP
 iptables -A INPUT -s 198.98.62.158/32 -j DROP
 iptables -A INPUT -s 198.144.178.155/32 -j DROP
-iptables -A INPUT -s 198.167.206.142/32 -j DROP
-iptables -A INPUT -s 198.167.206.152/32 -j DROP
 iptables -A INPUT -s 198.167.206.235/32 -j DROP
+iptables -A INPUT -s 198.167.206.238/32 -j DROP
 iptables -A INPUT -s 199.19.77.18/32 -j DROP
 iptables -A INPUT -s 200.122.181.2/32 -j DROP
 iptables -A INPUT -s 203.55.81.1/32 -j DROP

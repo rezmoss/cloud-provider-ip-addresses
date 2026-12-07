@@ -2,6 +2,28 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-07
+
+### huawei
+- Added: 0 CIDRs
+- Removed: 3 CIDRs
+
+### ovhcloud
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### zoho
+- Added: 0 CIDRs
+- Removed: 9 CIDRs
+
+### apple_private_relay
+- Added: 5 CIDRs
+- Removed: 0 CIDRs
+
+### tor
+- Added: 4 CIDRs
+- Removed: 5 CIDRs
+
 ## 2026-12-06
 
 ### meta

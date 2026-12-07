@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-06T02:24:47.953450",
+  "generated": "2026-12-07T02:29:22.812856",
   "provider_count": 67,
-  "total_ipv4_addresses": 473853381,
-  "total_ipv6_addresses": 635963692519734970069714648871934,
-  "ipv4_space_coverage_pct": 11.0328,
+  "total_ipv4_addresses": 473850823,
+  "total_ipv6_addresses": 635963711862548083903781444170750,
+  "ipv4_space_coverage_pct": 11.0327,
   "providers": {
     "cloudflare": {
       "ipv4_cidrs": 15,
@@ -141,11 +141,11 @@
       "regions": 0
     },
     "apple_private_relay": {
-      "ipv4_cidrs": 41842,
-      "ipv6_cidrs": 243363,
-      "total_cidrs": 285205,
-      "ipv4_addresses": 105755,
-      "ipv6_addresses": 218739027220654961382880444416,
+      "ipv4_cidrs": 41845,
+      "ipv6_cidrs": 243365,
+      "total_cidrs": 285210,
+      "ipv4_addresses": 105758,
+      "ipv6_addresses": 218758370033768795449675743232,
       "services": 0,
       "regions": 1284
     },
@@ -321,10 +321,10 @@
       "regions": 1
     },
     "ovhcloud": {
-      "ipv4_cidrs": 773,
+      "ipv4_cidrs": 775,
       "ipv6_cidrs": 55,
-      "total_cidrs": 828,
-      "ipv4_addresses": 4670720,
+      "total_cidrs": 830,
+      "ipv4_addresses": 4671232,
       "ipv6_addresses": 318515685693866348659836190720,
       "services": 1,
       "regions": 1
@@ -393,19 +393,19 @@
       "regions": 1
     },
     "huawei": {
-      "ipv4_cidrs": 602,
+      "ipv4_cidrs": 599,
       "ipv6_cidrs": 94,
-      "total_cidrs": 696,
-      "ipv4_addresses": 1173248,
+      "total_cidrs": 693,
+      "ipv4_addresses": 1172480,
       "ipv6_addresses": 324531063622808098965855880085504,
       "services": 6,
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1284,
+      "ipv4_cidrs": 1283,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1284,
-      "ipv4_addresses": 1284,
+      "total_cidrs": 1283,
+      "ipv4_addresses": 1283,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1
@@ -474,10 +474,10 @@
       "regions": 0
     },
     "zoho": {
-      "ipv4_cidrs": 180,
+      "ipv4_cidrs": 171,
       "ipv6_cidrs": 21,
-      "total_cidrs": 201,
-      "ipv4_addresses": 81408,
+      "total_cidrs": 192,
+      "ipv4_addresses": 79104,
       "ipv6_addresses": 42312403686512021114716160,
       "services": 9,
       "regions": 1

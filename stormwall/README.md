@@ -1,6 +1,6 @@
 # StormWall IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-06** · Total CIDRs: **26** · IPv4: **20** · IPv6: **6** · Services: **1** · Regions: **1**
+> Last updated: **2026-12-07** · Total CIDRs: **26** · IPv4: **20** · IPv6: **6** · Services: **1** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **StormWall**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

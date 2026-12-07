@@ -1,6 +1,6 @@
 #!/bin/bash
 # Apple_private_relay IP Ranges
-# Updated: 2026-12-01 02:24:05
+# Updated: 2026-12-07 02:19:58
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -1766,12 +1766,7 @@ iptables -A INPUT -s 104.28.139.8/29 -j ACCEPT
 iptables -A INPUT -s 104.28.139.16/28 -j ACCEPT
 iptables -A INPUT -s 104.28.139.32/27 -j ACCEPT
 iptables -A INPUT -s 104.28.139.64/26 -j ACCEPT
-iptables -A INPUT -s 104.28.139.128/27 -j ACCEPT
-iptables -A INPUT -s 104.28.139.160/29 -j ACCEPT
-iptables -A INPUT -s 104.28.139.168/32 -j ACCEPT
-iptables -A INPUT -s 104.28.139.170/32 -j ACCEPT
-iptables -A INPUT -s 104.28.139.172/30 -j ACCEPT
-iptables -A INPUT -s 104.28.139.176/28 -j ACCEPT
+iptables -A INPUT -s 104.28.139.128/26 -j ACCEPT
 iptables -A INPUT -s 104.28.139.192/27 -j ACCEPT
 iptables -A INPUT -s 104.28.139.224/28 -j ACCEPT
 iptables -A INPUT -s 104.28.139.240/29 -j ACCEPT
@@ -1786,6 +1781,7 @@ iptables -A INPUT -s 104.28.140.16/28 -j ACCEPT
 iptables -A INPUT -s 104.28.140.32/27 -j ACCEPT
 iptables -A INPUT -s 104.28.140.64/28 -j ACCEPT
 iptables -A INPUT -s 104.28.140.80/31 -j ACCEPT
+iptables -A INPUT -s 104.28.140.82/32 -j ACCEPT
 iptables -A INPUT -s 104.28.140.84/30 -j ACCEPT
 iptables -A INPUT -s 104.28.140.88/30 -j ACCEPT
 iptables -A INPUT -s 104.28.140.95/32 -j ACCEPT
@@ -13962,6 +13958,7 @@ ip6tables -A INPUT -s 2a09:bac2:d000::/38 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac2:d400::/40 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac2:d500::/41 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac2:d580::/43 -j ACCEPT
+ip6tables -A INPUT -s 2a09:bac2:d5a0::/45 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac3::/35 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac3:2000::/38 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac3:2400::/39 -j ACCEPT
@@ -14003,3 +14000,4 @@ ip6tables -A INPUT -s 2a09:bac3:d000::/38 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac3:d400::/40 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac3:d500::/41 -j ACCEPT
 ip6tables -A INPUT -s 2a09:bac3:d580::/43 -j ACCEPT
+ip6tables -A INPUT -s 2a09:bac3:d5a0::/45 -j ACCEPT

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Apple_private_relay IP Ranges
-# Updated: 2026-06-25 03:22:21
+# Updated: 2026-12-07 02:21:47
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -14,6 +14,8 @@ iptables -A INPUT -s 104.28.50.26/32 -j DROP
 iptables -A INPUT -s 104.28.91.85/32 -j DROP
 iptables -A INPUT -s 104.28.91.86/32 -j DROP
 iptables -A INPUT -s 104.28.111.34/31 -j DROP
+iptables -A INPUT -s 104.28.139.169/32 -j DROP
+iptables -A INPUT -s 104.28.139.171/32 -j DROP
 iptables -A INPUT -s 146.75.152.14/31 -j DROP
 iptables -A INPUT -s 146.75.164.12/31 -j DROP
 iptables -A INPUT -s 172.224.232.16/31 -j DROP
@@ -60,5 +62,7 @@ ip6tables -A INPUT -s 2a04:4e41:2c00:4000::/52 -j DROP
 ip6tables -A INPUT -s 2a04:4e41:2e00:4000::/52 -j DROP
 ip6tables -A INPUT -s 2a09:bac2:4b08::/45 -j DROP
 ip6tables -A INPUT -s 2a09:bac2:4b10::/44 -j DROP
+ip6tables -A INPUT -s 2a09:bac2:d5a0::/45 -j DROP
 ip6tables -A INPUT -s 2a09:bac3:4b08::/45 -j DROP
 ip6tables -A INPUT -s 2a09:bac3:4b10::/44 -j DROP
+ip6tables -A INPUT -s 2a09:bac3:d5a0::/45 -j DROP

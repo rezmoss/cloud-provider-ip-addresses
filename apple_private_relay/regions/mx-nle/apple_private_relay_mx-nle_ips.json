@@ -50,6 +50,16 @@
     "region": "MX-NLE"
   },
   {
+    "ip_address": "104.28.139.169/32",
+    "ip_type": "IPv4",
+    "region": "MX-NLE"
+  },
+  {
+    "ip_address": "104.28.139.171/32",
+    "ip_type": "IPv4",
+    "region": "MX-NLE"
+  },
+  {
     "ip_address": "146.75.152.14/31",
     "ip_type": "IPv4",
     "region": "MX-NLE"
@@ -430,6 +440,11 @@
     "region": "MX-NLE"
   },
   {
+    "ip_address": "2a09:bac2:d5a0::/45",
+    "ip_type": "IPv6",
+    "region": "MX-NLE"
+  },
+  {
     "ip_address": "2a09:bac3:4b08::/45",
     "ip_type": "IPv6",
     "region": "MX-NLE"
@@ -441,6 +456,11 @@
   },
   {
     "ip_address": "2a09:bac3:4b18::/45",
+    "ip_type": "IPv6",
+    "region": "MX-NLE"
+  },
+  {
+    "ip_address": "2a09:bac3:d5a0::/45",
     "ip_type": "IPv6",
     "region": "MX-NLE"
   }

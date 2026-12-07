@@ -66,6 +66,7 @@ INSERT INTO `apple_private_relay_us-or_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_us-or_ips` (`ip_address`, `ip_type`) VALUES ('104.28.138.121/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-or_ips` (`ip_address`, `ip_type`) VALUES ('104.28.138.122/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-or_ips` (`ip_address`, `ip_type`) VALUES ('104.28.139.166/32', 'IPv4');
+INSERT INTO `apple_private_relay_us-or_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.82/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-or_ips` (`ip_address`, `ip_type`) VALUES ('104.28.143.171/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-or_ips` (`ip_address`, `ip_type`) VALUES ('104.28.144.85/32', 'IPv4');
 INSERT INTO `apple_private_relay_us-or_ips` (`ip_address`, `ip_type`) VALUES ('104.28.144.86/32', 'IPv4');

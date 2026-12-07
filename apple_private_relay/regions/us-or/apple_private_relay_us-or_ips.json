@@ -300,6 +300,11 @@
     "region": "US-OR"
   },
   {
+    "ip_address": "104.28.140.82/32",
+    "ip_type": "IPv4",
+    "region": "US-OR"
+  },
+  {
     "ip_address": "104.28.143.171/32",
     "ip_type": "IPv4",
     "region": "US-OR"

@@ -1,5 +1,5 @@
 # aws IP ranges - ipset restore format (hash:net)
-# Version: 139 | Generated: 2026-12-06 | Last changed: 2026-12-06
+# Version: 139 | Generated: 2026-12-07 | Last changed: 2026-12-06
 # IPv4: 1762 merged subnets, 102116525 unique IPs
 # IPv6: 2362 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
