@@ -1,6 +1,6 @@
 #!/bin/bash
 # Meta IP Ranges
-# Updated: 2026-11-27 02:22:38
+# Updated: 2026-12-08 02:22:22
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -90,5 +90,6 @@ ufw allow from 2c0f:ef78:3::/48
 ufw allow from 2c0f:ef78:5::/48
 ufw allow from 2c0f:ef78:9::/48
 ufw allow from 2c0f:ef78:c::/47
+ufw allow from 2c0f:ef78:e::/48
 ufw allow from 2c0f:ef78:10::/47
 ufw allow from 2c0f:ef78:12::/48

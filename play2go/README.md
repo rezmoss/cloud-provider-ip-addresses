@@ -1,6 +1,6 @@
 # Play2Go IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-07** · Total CIDRs: **244** · IPv4: **244** · IPv6: **0** · Services: **1** · Regions: **5**
+> Last updated: **2026-12-08** · Total CIDRs: **245** · IPv4: **245** · IPv6: **0** · Services: **1** · Regions: **5**
 
 Machine-readable, daily-updated, validated public IP ranges for **Play2Go**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

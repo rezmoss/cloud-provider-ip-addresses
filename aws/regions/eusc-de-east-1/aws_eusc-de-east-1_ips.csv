@@ -27,8 +27,7 @@ ip_address,ip_type,service,region
 51.0.142.0/23,IPv4,AMAZON,eusc-de-east-1
 51.0.142.0/23,IPv4,EC2,eusc-de-east-1
 51.0.142.0/23,IPv4,ROUTE53,eusc-de-east-1
-51.0.248.0/24,IPv4,AMAZON,eusc-de-east-1
-51.0.248.0/24,IPv4,EC2,eusc-de-east-1
+51.0.248.0/31,IPv4,AMAZON,eusc-de-east-1
 51.0.249.0/24,IPv4,AMAZON,eusc-de-east-1
 51.0.250.0/31,IPv4,AMAZON,eusc-de-east-1
 51.0.250.2/31,IPv4,AMAZON,eusc-de-east-1

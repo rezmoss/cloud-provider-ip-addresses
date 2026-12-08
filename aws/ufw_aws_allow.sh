@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-06 02:16:46
+# Updated: 2026-12-08 02:16:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -623,8 +623,7 @@ ufw allow from 40.35.0.0/16
 ufw allow from 40.38.0.0/15
 ufw allow from 40.138.216.0/22
 ufw allow from 40.143.64.0/21
-ufw allow from 40.163.0.0/22
-ufw allow from 40.163.4.0/23
+ufw allow from 40.163.0.0/21
 ufw allow from 40.164.0.0/14
 ufw allow from 40.168.224.0/21
 ufw allow from 40.168.255.0/24
@@ -689,7 +688,8 @@ ufw allow from 51.0.29.128/28
 ufw allow from 51.0.31.0/24
 ufw allow from 51.0.64.0/18
 ufw allow from 51.0.128.0/20
-ufw allow from 51.0.248.0/23
+ufw allow from 51.0.248.0/31
+ufw allow from 51.0.249.0/24
 ufw allow from 51.0.250.0/30
 ufw allow from 51.0.251.0/24
 ufw allow from 51.0.252.0/24
@@ -1287,6 +1287,7 @@ ufw allow from 64.113.192.0/22
 ufw allow from 64.113.200.0/21
 ufw allow from 64.113.223.0/24
 ufw allow from 64.187.128.0/20
+ufw allow from 64.190.112.0/24
 ufw allow from 64.232.0.0/16
 ufw allow from 64.252.64.0/18
 ufw allow from 64.252.128.0/18
@@ -3320,7 +3321,8 @@ ufw allow from 2600:f0fb:c000::/47
 ufw allow from 2600:f0fb:c002::/56
 ufw allow from 2600:f0fb:c003::/48
 ufw allow from 2600:f0fb:c004::/46
-ufw allow from 2600:f0fb:c008::/48
+ufw allow from 2600:f0fb:c008::/46
+ufw allow from 2600:f0fb:c00c::/48
 ufw allow from 2600:f0fb:c0ff::/56
 ufw allow from 2600:f0fb:c800::/45
 ufw allow from 2600:f0fb:c808::/47

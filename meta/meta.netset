@@ -1,7 +1,7 @@
 # meta IP ranges - ipset restore format (hash:net)
-# Version: 64 | Generated: 2026-12-07 | Last changed: 2026-12-06
+# Version: 65 | Generated: 2026-12-08 | Last changed: 2026-12-08
 # IPv4: 81 merged subnets, 478976 unique IPs
-# IPv6: 43 merged subnets
+# IPv6: 44 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < meta.netset
@@ -132,5 +132,6 @@ add meta_v6 2c0f:ef78:3::/48
 add meta_v6 2c0f:ef78:5::/48
 add meta_v6 2c0f:ef78:9::/48
 add meta_v6 2c0f:ef78:c::/47
+add meta_v6 2c0f:ef78:e::/48
 add meta_v6 2c0f:ef78:10::/47
 add meta_v6 2c0f:ef78:12::/48

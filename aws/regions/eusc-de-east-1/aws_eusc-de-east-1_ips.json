@@ -168,15 +168,9 @@
     "region": "eusc-de-east-1"
   },
   {
-    "ip_address": "51.0.248.0/24",
+    "ip_address": "51.0.248.0/31",
     "ip_type": "IPv4",
     "service": "AMAZON",
-    "region": "eusc-de-east-1"
-  },
-  {
-    "ip_address": "51.0.248.0/24",
-    "ip_type": "IPv4",
-    "service": "EC2",
     "region": "eusc-de-east-1"
   },
   {

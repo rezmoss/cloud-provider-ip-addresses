@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-04 02:24:32
+# Updated: 2026-12-08 02:24:00
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -103,8 +103,6 @@ ufw deny from 80.15.231.1/32
 ufw deny from 80.15.231.3/32
 ufw deny from 80.15.232.1/32
 ufw deny from 80.15.232.3/32
-ufw deny from 80.15.233.1/32
-ufw deny from 80.15.233.3/32
 ufw deny from 80.15.235.5/32
 ufw deny from 80.15.235.7/32
 ufw deny from 80.15.235.17/32
@@ -562,6 +560,8 @@ ufw deny from 217.76.64.195/32
 ufw deny from 217.195.193.4/30
 ufw deny from 217.195.193.8/30
 ufw deny from 217.195.193.12/31
+ufw deny from 2001:67c:3ac:2801::4/127
+ufw deny from 2001:67c:3ac:2801::6/128
 ufw deny from 2001:67c:2700:7ff2::2/128
 ufw deny from 2001:fe0:4775::147/128
 ufw deny from 2001:1670::130:0:0:e2/128
@@ -684,8 +684,6 @@ ufw deny from 2a01:c9c0:c020::1/128
 ufw deny from 2a01:c9c0:c020::3/128
 ufw deny from 2a01:c9c0:c022::1/128
 ufw deny from 2a01:c9c0:c022::3/128
-ufw deny from 2a01:c9c0:c026::1/128
-ufw deny from 2a01:c9c0:c026::3/128
 ufw deny from 2a01:c9c0:c040::1/128
 ufw deny from 2a01:c9c0:c040::3/128
 ufw deny from 2a01:c9c0:c062::5/128

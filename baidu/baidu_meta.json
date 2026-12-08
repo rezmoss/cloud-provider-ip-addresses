@@ -1,7 +1,7 @@
 {
   "provider": "baidu",
   "version": 21,
-  "generated_date": "2026-12-07",
+  "generated_date": "2026-12-08",
   "last_changed_date": "2026-11-30",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"

@@ -33,6 +33,7 @@ INSERT INTO `play2go_nl_ips` (`ip_address`, `ip_type`) VALUES ('31.77.146.0/24',
 INSERT INTO `play2go_nl_ips` (`ip_address`, `ip_type`) VALUES ('31.77.149.0/24', 'IPv4');
 INSERT INTO `play2go_nl_ips` (`ip_address`, `ip_type`) VALUES ('31.77.157.0/24', 'IPv4');
 INSERT INTO `play2go_nl_ips` (`ip_address`, `ip_type`) VALUES ('45.84.222.0/24', 'IPv4');
+INSERT INTO `play2go_nl_ips` (`ip_address`, `ip_type`) VALUES ('48.102.32.0/23', 'IPv4');
 INSERT INTO `play2go_nl_ips` (`ip_address`, `ip_type`) VALUES ('48.102.137.0/24', 'IPv4');
 INSERT INTO `play2go_nl_ips` (`ip_address`, `ip_type`) VALUES ('48.102.160.0/24', 'IPv4');
 INSERT INTO `play2go_nl_ips` (`ip_address`, `ip_type`) VALUES ('48.102.167.0/24', 'IPv4');

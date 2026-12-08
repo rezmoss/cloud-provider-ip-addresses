@@ -1,7 +1,7 @@
 {
   "provider": "circleci",
   "version": 4,
-  "generated_date": "2026-12-07",
+  "generated_date": "2026-12-08",
   "last_changed_date": "2026-12-01",
   "sources": [
     "https://circleci.com/docs/ip-ranges-list.json"

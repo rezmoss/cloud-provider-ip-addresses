@@ -1692,6 +1692,12 @@
     "region": "global"
   },
   {
+    "ip_address": "43.164.96.0/23",
+    "ip_type": "IPv4",
+    "service": "tencent-as132203",
+    "region": "global"
+  },
+  {
     "ip_address": "43.164.98.0/23",
     "ip_type": "IPv4",
     "service": "tencent-as132203",
@@ -1807,12 +1813,6 @@
   },
   {
     "ip_address": "43.164.124.0/23",
-    "ip_type": "IPv4",
-    "service": "tencent-as132203",
-    "region": "global"
-  },
-  {
-    "ip_address": "43.164.124.0/24",
     "ip_type": "IPv4",
     "service": "tencent-as132203",
     "region": "global"

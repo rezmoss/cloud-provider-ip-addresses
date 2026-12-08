@@ -1939,6 +1939,7 @@ ip_address,ip_type,service,region
 16.171.80.0/22,IPv4,AMAZON,eu-north-1
 16.174.0.0/16,IPv4,AMAZON,ca-west-1
 16.174.54.0/23,IPv4,AMAZON,ca-west-1
+16.174.214.0/23,IPv4,AMAZON,ca-west-1
 16.175.0.0/16,IPv4,AMAZON,ca-west-1
 16.176.0.0/16,IPv4,AMAZON,ap-southeast-2
 16.176.35.128/25,IPv4,AMAZON,ap-southeast-2
@@ -2227,6 +2228,7 @@ ip_address,ip_type,service,region
 32.200.0.0/13,IPv4,AMAZON,us-east-1
 32.201.88.0/23,IPv4,AMAZON,us-east-1
 32.201.196.0/23,IPv4,AMAZON,us-east-1
+32.202.236.0/23,IPv4,AMAZON,us-east-1
 32.232.0.0/16,IPv4,AMAZON,ap-northeast-1
 32.236.0.0/15,IPv4,AMAZON,ap-southeast-2
 32.236.198.0/23,IPv4,AMAZON,ap-southeast-2
@@ -2462,6 +2464,8 @@ ip_address,ip_type,service,region
 40.163.3.0/24,IPv4,AMAZON,us-west-1
 40.163.4.0/24,IPv4,AMAZON,us-east-1
 40.163.5.0/24,IPv4,AMAZON,eu-central-1
+40.163.6.0/24,IPv4,AMAZON,us-east-1
+40.163.7.0/24,IPv4,AMAZON,us-east-1
 40.164.0.0/16,IPv4,AMAZON,us-west-1
 40.164.2.0/23,IPv4,AMAZON,us-west-1
 40.165.0.0/16,IPv4,AMAZON,us-west-1
@@ -2694,7 +2698,7 @@ ip_address,ip_type,service,region
 51.0.138.0/23,IPv4,AMAZON,eusc-de-east-1
 51.0.140.0/23,IPv4,AMAZON,eusc-de-east-1
 51.0.142.0/23,IPv4,AMAZON,eusc-de-east-1
-51.0.248.0/24,IPv4,AMAZON,eusc-de-east-1
+51.0.248.0/31,IPv4,AMAZON,eusc-de-east-1
 51.0.249.0/24,IPv4,AMAZON,eusc-de-east-1
 51.0.250.0/31,IPv4,AMAZON,eusc-de-east-1
 51.0.250.2/31,IPv4,AMAZON,eusc-de-east-1
@@ -4506,6 +4510,7 @@ ip_address,ip_type,service,region
 64.113.200.0/21,IPv4,AMAZON,us-west-2
 64.113.223.0/24,IPv4,AMAZON,us-west-2
 64.187.128.0/20,IPv4,AMAZON,us-east-1
+64.190.112.0/24,IPv4,AMAZON,us-east-1
 64.232.0.0/16,IPv4,AMAZON,ap-southeast-3
 64.252.64.0/18,IPv4,AMAZON,GLOBAL
 64.252.64.0/24,IPv4,AMAZON,us-east-1
@@ -8364,6 +8369,10 @@ ip_address,ip_type,service,region
 2600:f0fb:c006::/48,IPv6,AMAZON,us-west-1
 2600:f0fb:c007::/48,IPv6,AMAZON,us-east-1
 2600:f0fb:c008::/48,IPv6,AMAZON,eu-central-1
+2600:f0fb:c009::/48,IPv6,AMAZON,us-east-1
+2600:f0fb:c00a::/48,IPv6,AMAZON,us-east-1
+2600:f0fb:c00b::/48,IPv6,AMAZON,us-east-1
+2600:f0fb:c00c::/48,IPv6,AMAZON,us-west-2
 2600:f0fb:c0ff::/56,IPv6,AMAZON,us-east-1
 2600:f0fb:c800::/48,IPv6,AMAZON,us-east-1
 2600:f0fb:c801::/48,IPv6,AMAZON,us-east-1

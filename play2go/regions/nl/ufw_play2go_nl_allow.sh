@@ -1,6 +1,6 @@
 #!/bin/bash
 # Play2go IP Ranges
-# Updated: 2026-11-22 02:23:30
+# Updated: 2026-12-08 02:24:19
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -30,6 +30,7 @@ ufw allow from 31.77.146.0/24
 ufw allow from 31.77.149.0/24
 ufw allow from 31.77.157.0/24
 ufw allow from 45.84.222.0/24
+ufw allow from 48.102.32.0/23
 ufw allow from 48.102.137.0/24
 ufw allow from 48.102.160.0/24
 ufw allow from 48.102.167.0/24

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-12-03 02:27:28
+# Updated: 2026-12-08 02:23:28
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -63,6 +63,7 @@ iptables -A INPUT -s 2.20.32.0/22 -j ACCEPT
 iptables -A INPUT -s 2.20.52.0/22 -j ACCEPT
 iptables -A INPUT -s 2.20.56.0/22 -j ACCEPT
 iptables -A INPUT -s 2.20.92.0/22 -j ACCEPT
+iptables -A INPUT -s 2.20.116.0/22 -j ACCEPT
 iptables -A INPUT -s 2.20.124.0/22 -j ACCEPT
 iptables -A INPUT -s 2.20.128.0/22 -j ACCEPT
 iptables -A INPUT -s 2.20.140.0/23 -j ACCEPT
@@ -123,6 +124,7 @@ iptables -A INPUT -s 23.0.244.0/23 -j ACCEPT
 iptables -A INPUT -s 23.0.248.0/22 -j ACCEPT
 iptables -A INPUT -s 23.1.8.0/22 -j ACCEPT
 iptables -A INPUT -s 23.1.16.0/22 -j ACCEPT
+iptables -A INPUT -s 23.1.24.0/21 -j ACCEPT
 iptables -A INPUT -s 23.1.44.0/22 -j ACCEPT
 iptables -A INPUT -s 23.1.48.0/20 -j ACCEPT
 iptables -A INPUT -s 23.1.64.0/19 -j ACCEPT
@@ -143,14 +145,14 @@ iptables -A INPUT -s 23.3.140.0/22 -j ACCEPT
 iptables -A INPUT -s 23.3.176.0/20 -j ACCEPT
 iptables -A INPUT -s 23.3.192.0/20 -j ACCEPT
 iptables -A INPUT -s 23.3.240.0/20 -j ACCEPT
-iptables -A INPUT -s 23.4.0.0/19 -j ACCEPT
-iptables -A INPUT -s 23.4.48.0/20 -j ACCEPT
+iptables -A INPUT -s 23.4.0.0/18 -j ACCEPT
 iptables -A INPUT -s 23.4.64.0/20 -j ACCEPT
 iptables -A INPUT -s 23.4.128.0/19 -j ACCEPT
 iptables -A INPUT -s 23.4.176.0/20 -j ACCEPT
 iptables -A INPUT -s 23.4.192.0/19 -j ACCEPT
 iptables -A INPUT -s 23.5.0.0/19 -j ACCEPT
 iptables -A INPUT -s 23.5.96.0/20 -j ACCEPT
+iptables -A INPUT -s 23.5.144.0/20 -j ACCEPT
 iptables -A INPUT -s 23.5.240.0/20 -j ACCEPT
 iptables -A INPUT -s 23.6.0.0/20 -j ACCEPT
 iptables -A INPUT -s 23.6.64.0/20 -j ACCEPT
@@ -313,7 +315,7 @@ iptables -A INPUT -s 23.38.160.0/22 -j ACCEPT
 iptables -A INPUT -s 23.38.168.0/21 -j ACCEPT
 iptables -A INPUT -s 23.38.208.0/20 -j ACCEPT
 iptables -A INPUT -s 23.38.224.0/20 -j ACCEPT
-iptables -A INPUT -s 23.39.4.0/23 -j ACCEPT
+iptables -A INPUT -s 23.39.4.0/22 -j ACCEPT
 iptables -A INPUT -s 23.39.8.0/21 -j ACCEPT
 iptables -A INPUT -s 23.39.16.0/20 -j ACCEPT
 iptables -A INPUT -s 23.39.40.0/22 -j ACCEPT
@@ -1107,6 +1109,7 @@ iptables -A INPUT -s 96.16.212.0/23 -j ACCEPT
 iptables -A INPUT -s 96.16.240.0/21 -j ACCEPT
 iptables -A INPUT -s 96.17.0.0/21 -j ACCEPT
 iptables -A INPUT -s 96.17.16.0/20 -j ACCEPT
+iptables -A INPUT -s 96.17.32.0/20 -j ACCEPT
 iptables -A INPUT -s 96.17.80.0/21 -j ACCEPT
 iptables -A INPUT -s 96.17.208.0/20 -j ACCEPT
 iptables -A INPUT -s 103.95.84.0/22 -j ACCEPT
@@ -1318,6 +1321,7 @@ iptables -A INPUT -s 173.222.144.0/22 -j ACCEPT
 iptables -A INPUT -s 173.222.152.0/21 -j ACCEPT
 iptables -A INPUT -s 173.222.168.0/22 -j ACCEPT
 iptables -A INPUT -s 173.222.200.0/21 -j ACCEPT
+iptables -A INPUT -s 173.222.212.0/22 -j ACCEPT
 iptables -A INPUT -s 173.222.216.0/22 -j ACCEPT
 iptables -A INPUT -s 173.222.224.0/22 -j ACCEPT
 iptables -A INPUT -s 173.223.0.0/22 -j ACCEPT
@@ -1414,6 +1418,7 @@ iptables -A INPUT -s 184.28.184.0/22 -j ACCEPT
 iptables -A INPUT -s 184.28.196.0/23 -j ACCEPT
 iptables -A INPUT -s 184.28.206.0/23 -j ACCEPT
 iptables -A INPUT -s 184.28.210.0/23 -j ACCEPT
+iptables -A INPUT -s 184.28.212.0/23 -j ACCEPT
 iptables -A INPUT -s 184.28.216.0/23 -j ACCEPT
 iptables -A INPUT -s 184.28.230.0/23 -j ACCEPT
 iptables -A INPUT -s 184.28.240.0/21 -j ACCEPT

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-05 02:22:57
+# Updated: 2026-12-08 02:23:58
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -19,6 +19,8 @@ ufw deny from 23.162.40.3/32
 ufw deny from 23.162.40.127/32
 ufw deny from 23.165.8.3/32
 ufw deny from 23.165.56.3/32
+ufw deny from 23.165.232.2/32
+ufw deny from 23.166.8.2/32
 ufw deny from 23.166.200.3/32
 ufw deny from 23.167.40.2/32
 ufw deny from 23.167.56.2/32
@@ -174,9 +176,11 @@ ufw deny from 104.36.50.33/32
 ufw deny from 135.136.36.2/32
 ufw deny from 135.136.54.2/32
 ufw deny from 135.136.54.130/32
+ufw deny from 135.136.101.2/32
 ufw deny from 138.199.43.65/32
 ufw deny from 138.199.43.78/32
 ufw deny from 138.199.43.91/32
+ufw deny from 142.249.242.2/32
 ufw deny from 143.244.47.65/32
 ufw deny from 143.244.47.78/32
 ufw deny from 143.244.47.91/32
@@ -199,6 +203,7 @@ ufw deny from 146.70.174.2/32
 ufw deny from 146.70.185.2/32
 ufw deny from 146.70.187.2/32
 ufw deny from 146.70.187.130/32
+ufw deny from 146.70.211.130/32
 ufw deny from 149.40.50.98/32
 ufw deny from 149.40.50.112/32
 ufw deny from 155.2.191.3/32
@@ -226,11 +231,16 @@ ufw deny from 185.213.193.3/32
 ufw deny from 185.213.193.127/32
 ufw deny from 194.126.179.3/32
 ufw deny from 212.103.48.226/32
+ufw deny from 2001:ac8:9a:75::f001/128
+ufw deny from 2001:ac8:9a:82::f001/128
 ufw deny from 2602:f99d::f001/128
 ufw deny from 2602:f99d::f101/128
 ufw deny from 2602:f9cb::1:f001/128
 ufw deny from 2602:f9cb::2:f001/128
 ufw deny from 2602:f9cb::3:f001/128
+ufw deny from 2602:f9d5::1:f001/128
+ufw deny from 2602:f9d5::2:f001/128
+ufw deny from 2602:f9d5::3:f001/128
 ufw deny from 2602:fa19::f001/128
 ufw deny from 2602:fa19::f101/128
 ufw deny from 2602:fa45::f001/128

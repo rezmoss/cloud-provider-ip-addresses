@@ -5664,6 +5664,18 @@
     "region": "eu-central-1"
   },
   {
+    "ip_address": "40.163.6.0/24",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "40.163.7.0/24",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-east-1"
+  },
+  {
     "ip_address": "40.164.0.0/16",
     "ip_type": "IPv4",
     "service": "EC2",
@@ -6067,12 +6079,6 @@
   },
   {
     "ip_address": "51.0.142.0/23",
-    "ip_type": "IPv4",
-    "service": "EC2",
-    "region": "eusc-de-east-1"
-  },
-  {
-    "ip_address": "51.0.248.0/24",
     "ip_type": "IPv4",
     "service": "EC2",
     "region": "eusc-de-east-1"
@@ -8221,6 +8227,12 @@
   },
   {
     "ip_address": "64.187.128.0/20",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "64.190.112.0/24",
     "ip_type": "IPv4",
     "service": "EC2",
     "region": "us-east-1"
@@ -22120,6 +22132,30 @@
     "ip_type": "IPv6",
     "service": "EC2",
     "region": "eu-central-1"
+  },
+  {
+    "ip_address": "2600:f0fb:c009::/48",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "2600:f0fb:c00a::/48",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "2600:f0fb:c00b::/48",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "2600:f0fb:c00c::/48",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "us-west-2"
   },
   {
     "ip_address": "2600:f0fb:c0ff::/56",

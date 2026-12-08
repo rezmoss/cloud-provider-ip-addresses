@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-06 02:16:50
+# Updated: 2026-12-08 02:16:58
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -323,8 +323,7 @@ iptables -A INPUT -s 37.203.157.0/24 -j ACCEPT
 iptables -A INPUT -s 40.32.0.0/16 -j ACCEPT
 iptables -A INPUT -s 40.35.0.0/16 -j ACCEPT
 iptables -A INPUT -s 40.38.0.0/15 -j ACCEPT
-iptables -A INPUT -s 40.163.0.0/22 -j ACCEPT
-iptables -A INPUT -s 40.163.4.0/23 -j ACCEPT
+iptables -A INPUT -s 40.163.0.0/21 -j ACCEPT
 iptables -A INPUT -s 40.164.0.0/16 -j ACCEPT
 iptables -A INPUT -s 40.168.224.0/21 -j ACCEPT
 iptables -A INPUT -s 40.168.255.0/24 -j ACCEPT
@@ -370,7 +369,6 @@ iptables -A INPUT -s 51.0.29.128/28 -j ACCEPT
 iptables -A INPUT -s 51.0.31.0/24 -j ACCEPT
 iptables -A INPUT -s 51.0.64.0/18 -j ACCEPT
 iptables -A INPUT -s 51.0.128.0/20 -j ACCEPT
-iptables -A INPUT -s 51.0.248.0/24 -j ACCEPT
 iptables -A INPUT -s 51.0.251.0/24 -j ACCEPT
 iptables -A INPUT -s 51.0.252.0/24 -j ACCEPT
 iptables -A INPUT -s 51.16.0.0/15 -j ACCEPT
@@ -525,6 +523,7 @@ iptables -A INPUT -s 64.113.192.0/22 -j ACCEPT
 iptables -A INPUT -s 64.113.200.0/21 -j ACCEPT
 iptables -A INPUT -s 64.113.223.0/24 -j ACCEPT
 iptables -A INPUT -s 64.187.128.0/20 -j ACCEPT
+iptables -A INPUT -s 64.190.112.0/24 -j ACCEPT
 iptables -A INPUT -s 64.252.64.0/20 -j ACCEPT
 iptables -A INPUT -s 64.252.80.0/21 -j ACCEPT
 iptables -A INPUT -s 64.252.88.0/23 -j ACCEPT
@@ -2018,7 +2017,8 @@ ip6tables -A INPUT -s 2600:f0fb:c000::/47 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c002::/56 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c003::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c004::/46 -j ACCEPT
-ip6tables -A INPUT -s 2600:f0fb:c008::/48 -j ACCEPT
+ip6tables -A INPUT -s 2600:f0fb:c008::/46 -j ACCEPT
+ip6tables -A INPUT -s 2600:f0fb:c00c::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c0ff::/56 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c800::/45 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c808::/47 -j ACCEPT
