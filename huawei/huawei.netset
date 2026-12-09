@@ -1,5 +1,5 @@
 # huawei IP ranges - ipset restore format (hash:net)
-# Version: 64 | Generated: 2026-12-08 | Last changed: 2026-12-08
+# Version: 64 | Generated: 2026-12-09 | Last changed: 2026-12-08
 # IPv4: 199 merged subnets, 1150208 unique IPs
 # IPv6: 34 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

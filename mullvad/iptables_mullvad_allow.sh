@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-08 02:23:57
+# Updated: 2026-12-09 02:21:00
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -173,6 +173,7 @@ iptables -A INPUT -s 45.134.212.79/32 -j ACCEPT
 iptables -A INPUT -s 45.134.212.92/32 -j ACCEPT
 iptables -A INPUT -s 45.134.213.194/32 -j ACCEPT
 iptables -A INPUT -s 45.134.213.207/32 -j ACCEPT
+iptables -A INPUT -s 45.136.184.3/32 -j ACCEPT
 iptables -A INPUT -s 45.142.26.2/32 -j ACCEPT
 iptables -A INPUT -s 45.142.26.126/32 -j ACCEPT
 iptables -A INPUT -s 45.153.102.3/32 -j ACCEPT
@@ -214,8 +215,8 @@ iptables -A INPUT -s 89.37.63.129/32 -j ACCEPT
 iptables -A INPUT -s 89.37.63.190/32 -j ACCEPT
 iptables -A INPUT -s 89.45.4.130/32 -j ACCEPT
 iptables -A INPUT -s 91.90.123.2/32 -j ACCEPT
-iptables -A INPUT -s 93.115.0.3/32 -j ACCEPT
-iptables -A INPUT -s 93.115.0.33/32 -j ACCEPT
+iptables -A INPUT -s 92.118.189.2/32 -j ACCEPT
+iptables -A INPUT -s 92.118.191.2/32 -j ACCEPT
 iptables -A INPUT -s 95.173.222.2/32 -j ACCEPT
 iptables -A INPUT -s 95.173.222.31/32 -j ACCEPT
 iptables -A INPUT -s 95.173.223.130/32 -j ACCEPT
@@ -270,6 +271,9 @@ iptables -A INPUT -s 129.227.118.162/32 -j ACCEPT
 iptables -A INPUT -s 130.195.213.130/32 -j ACCEPT
 iptables -A INPUT -s 134.49.82.3/32 -j ACCEPT
 iptables -A INPUT -s 134.49.82.126/32 -j ACCEPT
+iptables -A INPUT -s 134.49.84.3/32 -j ACCEPT
+iptables -A INPUT -s 134.49.84.126/32 -j ACCEPT
+iptables -A INPUT -s 134.49.89.126/32 -j ACCEPT
 iptables -A INPUT -s 135.136.4.130/32 -j ACCEPT
 iptables -A INPUT -s 135.136.16.130/32 -j ACCEPT
 iptables -A INPUT -s 135.136.18.194/32 -j ACCEPT
@@ -522,8 +526,6 @@ iptables -A INPUT -s 185.242.4.34/32 -j ACCEPT
 iptables -A INPUT -s 185.244.213.2/32 -j ACCEPT
 iptables -A INPUT -s 185.254.75.2/32 -j ACCEPT
 iptables -A INPUT -s 188.241.176.194/32 -j ACCEPT
-iptables -A INPUT -s 193.19.207.195/32 -j ACCEPT
-iptables -A INPUT -s 193.19.207.225/32 -j ACCEPT
 iptables -A INPUT -s 193.32.126.66/31 -j ACCEPT
 iptables -A INPUT -s 193.32.126.68/31 -j ACCEPT
 iptables -A INPUT -s 193.32.127.69/32 -j ACCEPT
@@ -1036,10 +1038,6 @@ ip6tables -A INPUT -s 2a06:3040:0:1410::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a06:3040:0:1410::f101/128 -j ACCEPT
 ip6tables -A INPUT -s 2a06:3040:2:210::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a06:3040:2:210::f101/128 -j ACCEPT
-ip6tables -A INPUT -s 2a06:3040:3:210::f001/128 -j ACCEPT
-ip6tables -A INPUT -s 2a06:3040:3:210::f101/128 -j ACCEPT
-ip6tables -A INPUT -s 2a06:3040:7:210::f001/128 -j ACCEPT
-ip6tables -A INPUT -s 2a06:3040:7:210::f101/128 -j ACCEPT
 ip6tables -A INPUT -s 2a06:3040:9:610::f101/128 -j ACCEPT
 ip6tables -A INPUT -s 2a06:3040:9:610::f201/128 -j ACCEPT
 ip6tables -A INPUT -s 2a06:3040:d:410::f001/128 -j ACCEPT
@@ -1064,6 +1062,8 @@ ip6tables -A INPUT -s 2a06:3040:31:601::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a06:3040:31:601::f101/128 -j ACCEPT
 ip6tables -A INPUT -s 2a07:bdc6::1:f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a07:bdc6::2:f001/128 -j ACCEPT
+ip6tables -A INPUT -s 2a07:bdc7::1:f001/128 -j ACCEPT
+ip6tables -A INPUT -s 2a07:bdc7::2:f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a07:d883:600:1::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a07:d883:600:2::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a07:d883:600:3::f001/128 -j ACCEPT
@@ -1085,6 +1085,9 @@ ip6tables -A INPUT -s 2a07:d883:704:3::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a07:d883:705:1::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a07:d883:705:2::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a07:d883:705:3::f001/128 -j ACCEPT
+ip6tables -A INPUT -s 2a07:d883:706::1:f001/128 -j ACCEPT
+ip6tables -A INPUT -s 2a07:d883:706::2:f001/128 -j ACCEPT
+ip6tables -A INPUT -s 2a07:d883:706::3:f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a0c:f040:0:2790::a01f/128 -j ACCEPT
 ip6tables -A INPUT -s 2a0c:f040:0:2790::a02f/128 -j ACCEPT
 ip6tables -A INPUT -s 2a0c:f040:0:2790::a03f/128 -j ACCEPT
@@ -1127,3 +1130,4 @@ ip6tables -A INPUT -s 2a11:3:500::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a11:3:500::f101/128 -j ACCEPT
 ip6tables -A INPUT -s 2a11:3:500::f201/128 -j ACCEPT
 ip6tables -A INPUT -s 2a11:3:500::f301/128 -j ACCEPT
+ip6tables -A INPUT -s 2a12:601::2:f001/128 -j ACCEPT

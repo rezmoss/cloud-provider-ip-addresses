@@ -557,10 +557,6 @@ ip_address,ip_type,service,region
 16.16.0.0/16,IPv4,EC2,eu-north-1
 16.18.0.0/16,IPv4,EC2,eu-central-2
 16.19.0.0/16,IPv4,EC2,eu-central-2
-16.21.96.0/22,IPv4,EC2,us-west-2
-16.21.100.0/22,IPv4,EC2,us-west-2
-16.21.104.0/22,IPv4,EC2,us-west-2
-16.21.108.0/22,IPv4,EC2,us-west-2
 16.22.0.0/16,IPv4,EC2,eu-south-1
 16.24.0.0/16,IPv4,EC2,me-south-1
 16.25.0.0/16,IPv4,EC2,me-south-1

@@ -24,6 +24,12 @@
     "region": "koreasouth"
   },
   {
+    "ip_address": "4.243.202.128/25",
+    "ip_type": "IPv4",
+    "service": "PowerPlatformPlex.KoreaSouth",
+    "region": "koreasouth"
+  },
+  {
     "ip_address": "20.200.160.28/30",
     "ip_type": "IPv4",
     "service": "PowerPlatformPlex.KoreaSouth",

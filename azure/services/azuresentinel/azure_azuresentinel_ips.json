@@ -1566,6 +1566,36 @@
     "region": ""
   },
   {
+    "ip_address": "51.57.233.109/32",
+    "ip_type": "IPv4",
+    "service": "AzureSentinel",
+    "region": ""
+  },
+  {
+    "ip_address": "51.57.235.48/28",
+    "ip_type": "IPv4",
+    "service": "AzureSentinel",
+    "region": ""
+  },
+  {
+    "ip_address": "51.57.235.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSentinel",
+    "region": ""
+  },
+  {
+    "ip_address": "51.57.235.96/30",
+    "ip_type": "IPv4",
+    "service": "AzureSentinel",
+    "region": ""
+  },
+  {
+    "ip_address": "51.57.235.100/31",
+    "ip_type": "IPv4",
+    "service": "AzureSentinel",
+    "region": ""
+  },
+  {
     "ip_address": "51.58.29.48/28",
     "ip_type": "IPv4",
     "service": "AzureSentinel",

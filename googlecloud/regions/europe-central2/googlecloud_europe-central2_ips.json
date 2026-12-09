@@ -48,6 +48,18 @@
     "region": "europe-central2"
   },
   {
+    "ip_address": "34.183.176.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "europe-central2"
+  },
+  {
+    "ip_address": "34.184.175.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "europe-central2"
+  },
+  {
     "ip_address": "179.69.192.0/19",
     "ip_type": "IPv4",
     "service": "Google Cloud",

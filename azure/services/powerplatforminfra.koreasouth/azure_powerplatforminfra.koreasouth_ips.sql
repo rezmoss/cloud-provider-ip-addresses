@@ -8,6 +8,8 @@ CREATE TABLE IF NOT EXISTS `azure_powerplatforminfra.koreasouth_ips` (
 
 INSERT INTO `azure_powerplatforminfra.koreasouth_ips` (`ip_address`, `ip_type`) VALUES ('4.243.45.128/26', 'IPv4');
 INSERT INTO `azure_powerplatforminfra.koreasouth_ips` (`ip_address`, `ip_type`) VALUES ('4.243.46.0/25', 'IPv4');
+INSERT INTO `azure_powerplatforminfra.koreasouth_ips` (`ip_address`, `ip_type`) VALUES ('4.243.202.0/25', 'IPv4');
+INSERT INTO `azure_powerplatforminfra.koreasouth_ips` (`ip_address`, `ip_type`) VALUES ('4.243.217.0/25', 'IPv4');
 INSERT INTO `azure_powerplatforminfra.koreasouth_ips` (`ip_address`, `ip_type`) VALUES ('52.147.113.88/29', 'IPv4');
 INSERT INTO `azure_powerplatforminfra.koreasouth_ips` (`ip_address`, `ip_type`) VALUES ('52.147.116.192/26', 'IPv4');
 INSERT INTO `azure_powerplatforminfra.koreasouth_ips` (`ip_address`, `ip_type`) VALUES ('52.147.117.0/27', 'IPv4');

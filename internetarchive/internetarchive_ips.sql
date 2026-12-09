@@ -9,6 +9,10 @@ CREATE TABLE IF NOT EXISTS `internetarchive_ips` (
 INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('204.62.246.0/23', 'IPv4');
 INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('204.62.248.0/23', 'IPv4');
 INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('207.241.224.0/20', 'IPv4');
+INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('207.241.226.0/24', 'IPv4');
+INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('207.241.229.0/24', 'IPv4');
+INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('207.241.231.0/24', 'IPv4');
+INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('207.241.232.0/24', 'IPv4');
 INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('207.241.233.0/24', 'IPv4');
 INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('207.241.234.0/24', 'IPv4');
 INSERT INTO `internetarchive_ips` (`ip_address`, `ip_type`) VALUES ('207.241.236.0/24', 'IPv4');

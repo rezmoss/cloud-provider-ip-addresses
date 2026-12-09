@@ -426,6 +426,12 @@
     "region": "global"
   },
   {
+    "ip_address": "128.229.200.0/24",
+    "ip_type": "IPv4",
+    "service": "zscaler-as22616",
+    "region": "global"
+  },
+  {
     "ip_address": "129.127.226.0/24",
     "ip_type": "IPv4",
     "service": "zscaler-as53813",

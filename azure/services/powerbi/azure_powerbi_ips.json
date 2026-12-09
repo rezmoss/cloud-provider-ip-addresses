@@ -2616,6 +2616,12 @@
     "region": ""
   },
   {
+    "ip_address": "48.197.167.64/28",
+    "ip_type": "IPv4",
+    "service": "PowerBI",
+    "region": ""
+  },
+  {
     "ip_address": "48.198.92.112/28",
     "ip_type": "IPv4",
     "service": "PowerBI",

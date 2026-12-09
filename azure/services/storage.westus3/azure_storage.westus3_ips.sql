@@ -53,6 +53,7 @@ INSERT INTO `azure_storage.westus3_ips` (`ip_address`, `ip_type`) VALUES ('57.16
 INSERT INTO `azure_storage.westus3_ips` (`ip_address`, `ip_type`) VALUES ('57.163.82.0/23', 'IPv4');
 INSERT INTO `azure_storage.westus3_ips` (`ip_address`, `ip_type`) VALUES ('57.163.92.0/23', 'IPv4');
 INSERT INTO `azure_storage.westus3_ips` (`ip_address`, `ip_type`) VALUES ('57.163.98.0/23', 'IPv4');
+INSERT INTO `azure_storage.westus3_ips` (`ip_address`, `ip_type`) VALUES ('57.163.122.0/23', 'IPv4');
 INSERT INTO `azure_storage.westus3_ips` (`ip_address`, `ip_type`) VALUES ('135.130.54.0/23', 'IPv4');
 INSERT INTO `azure_storage.westus3_ips` (`ip_address`, `ip_type`) VALUES ('135.130.80.0/23', 'IPv4');
 INSERT INTO `azure_storage.westus3_ips` (`ip_address`, `ip_type`) VALUES ('135.130.86.0/24', 'IPv4');

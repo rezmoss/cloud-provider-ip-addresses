@@ -1,6 +1,6 @@
 #!/bin/bash
 # Googleservices IP Ranges
-# Updated: 2026-11-08 02:16:10
+# Updated: 2026-12-09 02:16:04
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -41,10 +41,10 @@ iptables -A INPUT -s 34.4.101.0/24 -j DROP
 iptables -A INPUT -s 34.4.112.0/20 -j DROP
 iptables -A INPUT -s 34.4.193.0/24 -j DROP
 iptables -A INPUT -s 34.4.194.0/23 -j DROP
-iptables -A INPUT -s 34.4.196.0/22 -j DROP
-iptables -A INPUT -s 34.4.200.0/21 -j DROP
-iptables -A INPUT -s 34.4.224.0/19 -j DROP
-iptables -A INPUT -s 34.5.0.0/16 -j DROP
+iptables -A INPUT -s 34.5.16.0/20 -j DROP
+iptables -A INPUT -s 34.5.32.0/19 -j DROP
+iptables -A INPUT -s 34.5.64.0/18 -j DROP
+iptables -A INPUT -s 34.5.128.0/17 -j DROP
 iptables -A INPUT -s 34.13.64.0/22 -j DROP
 iptables -A INPUT -s 34.13.80.0/20 -j DROP
 iptables -A INPUT -s 34.13.96.0/20 -j DROP
@@ -158,8 +158,9 @@ iptables -A INPUT -s 34.183.62.0/23 -j DROP
 iptables -A INPUT -s 34.183.64.0/23 -j DROP
 iptables -A INPUT -s 34.183.126.0/23 -j DROP
 iptables -A INPUT -s 34.183.134.0/23 -j DROP
-iptables -A INPUT -s 34.183.175.0/24 -j DROP
-iptables -A INPUT -s 34.183.176.0/20 -j DROP
+iptables -A INPUT -s 34.183.178.0/23 -j DROP
+iptables -A INPUT -s 34.183.180.0/22 -j DROP
+iptables -A INPUT -s 34.183.184.0/21 -j DROP
 iptables -A INPUT -s 34.183.192.0/18 -j DROP
 iptables -A INPUT -s 34.184.10.0/23 -j DROP
 iptables -A INPUT -s 34.184.20.0/23 -j DROP
@@ -168,8 +169,10 @@ iptables -A INPUT -s 34.184.36.0/22 -j DROP
 iptables -A INPUT -s 34.184.60.0/22 -j DROP
 iptables -A INPUT -s 34.184.124.0/23 -j DROP
 iptables -A INPUT -s 34.184.140.0/23 -j DROP
-iptables -A INPUT -s 34.184.174.0/23 -j DROP
-iptables -A INPUT -s 34.184.176.0/20 -j DROP
+iptables -A INPUT -s 34.184.177.0/24 -j DROP
+iptables -A INPUT -s 34.184.178.0/23 -j DROP
+iptables -A INPUT -s 34.184.180.0/22 -j DROP
+iptables -A INPUT -s 34.184.184.0/21 -j DROP
 iptables -A INPUT -s 34.184.192.0/18 -j DROP
 iptables -A INPUT -s 34.185.0.0/18 -j DROP
 iptables -A INPUT -s 34.188.0.0/14 -j DROP

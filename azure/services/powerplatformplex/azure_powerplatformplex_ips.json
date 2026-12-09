@@ -366,6 +366,12 @@
     "region": ""
   },
   {
+    "ip_address": "4.230.192.0/25",
+    "ip_type": "IPv4",
+    "service": "PowerPlatformPlex",
+    "region": ""
+  },
+  {
     "ip_address": "4.232.50.144/28",
     "ip_type": "IPv4",
     "service": "PowerPlatformPlex",
@@ -415,6 +421,12 @@
   },
   {
     "ip_address": "4.243.127.128/26",
+    "ip_type": "IPv4",
+    "service": "PowerPlatformPlex",
+    "region": ""
+  },
+  {
+    "ip_address": "4.243.202.128/25",
     "ip_type": "IPv4",
     "service": "PowerPlatformPlex",
     "region": ""

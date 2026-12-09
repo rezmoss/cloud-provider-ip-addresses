@@ -189,6 +189,8 @@ INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061
 INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1011:2c::/63', 'IPv6');
 INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1011:2e::/64', 'IPv6');
 INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1312:5400::/54', 'IPv6');
+INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:b100::/60', 'IPv6');
 INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1746::/62', 'IPv6');
+INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1746:4::/64', 'IPv6');
 INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2011:46::/64', 'IPv6');
 INSERT INTO `azure_southeastus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2200:34::/64', 'IPv6');

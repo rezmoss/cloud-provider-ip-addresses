@@ -14,6 +14,8 @@ INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES (
 INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.124.52.0/22', 'IPv4');
 INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.128.208.0/20', 'IPv4');
 INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.158.224.0/20', 'IPv4');
+INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.183.176.0/24', 'IPv4');
+INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.184.175.0/24', 'IPv4');
 INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES ('179.69.192.0/19', 'IPv4');
 INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES ('2600:1900:4140::/44', 'IPv6');
 INSERT INTO `googlecloud_europe-central2_ips` (`ip_address`, `ip_type`) VALUES ('2600:1902:d0::/44', 'IPv6');

@@ -42,6 +42,7 @@ INSERT INTO `azure_storage.westcentralus_ips` (`ip_address`, `ip_type`) VALUES (
 INSERT INTO `azure_storage.westcentralus_ips` (`ip_address`, `ip_type`) VALUES ('57.163.30.0/23', 'IPv4');
 INSERT INTO `azure_storage.westcentralus_ips` (`ip_address`, `ip_type`) VALUES ('57.163.50.0/23', 'IPv4');
 INSERT INTO `azure_storage.westcentralus_ips` (`ip_address`, `ip_type`) VALUES ('57.163.84.0/23', 'IPv4');
+INSERT INTO `azure_storage.westcentralus_ips` (`ip_address`, `ip_type`) VALUES ('57.163.118.0/23', 'IPv4');
 INSERT INTO `azure_storage.westcentralus_ips` (`ip_address`, `ip_type`) VALUES ('135.130.34.192/27', 'IPv4');
 INSERT INTO `azure_storage.westcentralus_ips` (`ip_address`, `ip_type`) VALUES ('135.130.34.224/27', 'IPv4');
 INSERT INTO `azure_storage.westcentralus_ips` (`ip_address`, `ip_type`) VALUES ('135.130.60.0/23', 'IPv4');

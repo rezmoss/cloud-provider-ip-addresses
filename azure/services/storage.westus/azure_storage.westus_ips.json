@@ -552,6 +552,12 @@
     "region": "westus"
   },
   {
+    "ip_address": "145.190.211.0/24",
+    "ip_type": "IPv4",
+    "service": "Storage.WestUS",
+    "region": "westus"
+  },
+  {
     "ip_address": "168.62.0.0/26",
     "ip_type": "IPv4",
     "service": "Storage.WestUS",

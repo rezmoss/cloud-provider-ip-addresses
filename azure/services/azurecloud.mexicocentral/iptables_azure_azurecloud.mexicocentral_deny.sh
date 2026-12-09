@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-10-30 02:19:43
+# Updated: 2026-12-09 02:16:56
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -74,7 +74,82 @@ iptables -A INPUT -s 158.23.0.0/16 -j DROP
 iptables -A INPUT -s 172.195.0.0/16 -j DROP
 iptables -A INPUT -s 216.220.208.0/24 -j DROP
 ip6tables -A INPUT -s 2603:1030:701::/48 -j DROP
-ip6tables -A INPUT -s 2603:1030:702::/47 -j DROP
+ip6tables -A INPUT -s 2603:1030:702::/61 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:8::/62 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::/118 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::400/119 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::600/122 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::660/123 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::680/121 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::700/120 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::800/117 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::1000/116 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::2000/115 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::4000/114 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::8000/113 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::1:0/112 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::2:0/111 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::4:0/110 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::8:0/109 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::10:0/108 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::20:0/107 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::40:0/106 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::80:0/105 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::100:0/104 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::200:0/103 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::400:0/102 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::800:0/101 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::1000:0/100 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::2000:0/99 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::4000:0/98 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c::8000:0/97 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:1::/96 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:2::/95 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:4::/94 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:8::/93 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:10::/92 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:20::/91 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:40::/90 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:80::/89 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:100::/88 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:200::/87 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:400::/86 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:800::/85 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:1000::/84 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:2000::/83 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:4000::/82 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:0:8000::/81 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:1::/80 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:2::/79 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:4::/78 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:8::/77 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:10::/76 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:20::/75 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:40::/74 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:80::/73 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:100::/72 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:200::/71 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:400::/70 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:800::/69 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:1000::/68 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:2000::/67 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:4000::/66 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:c:8000::/65 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:d::/64 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:e::/63 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:10::/60 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:20::/59 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:40::/58 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:80::/57 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:100::/56 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:200::/55 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:400::/54 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:800::/53 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:1000::/52 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:2000::/51 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:4000::/50 -j DROP
+ip6tables -A INPUT -s 2603:1030:702:8000::/49 -j DROP
+ip6tables -A INPUT -s 2603:1030:703::/48 -j DROP
 ip6tables -A INPUT -s 2603:1030:704::/47 -j DROP
 ip6tables -A INPUT -s 2603:1036:2411::/48 -j DROP
 ip6tables -A INPUT -s 2603:1036:2500:3c::/64 -j DROP
@@ -90,6 +165,7 @@ ip6tables -A INPUT -s 2603:1061:100c:c0::/59 -j DROP
 ip6tables -A INPUT -s 2603:1061:100c:e0::/61 -j DROP
 ip6tables -A INPUT -s 2603:1061:100c:e8::/63 -j DROP
 ip6tables -A INPUT -s 2603:1061:1312:1400::/54 -j DROP
+ip6tables -A INPUT -s 2603:1061:1600:b0a0::/60 -j DROP
 ip6tables -A INPUT -s 2603:1061:1736::/48 -j DROP
 ip6tables -A INPUT -s 2603:1061:2002:dc00::/57 -j DROP
 ip6tables -A INPUT -s 2603:1061:2004:d800::/57 -j DROP

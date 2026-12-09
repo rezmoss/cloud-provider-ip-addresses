@@ -1,31 +1,13 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-11-25 02:18:41
+# Updated: 2026-12-09 02:16:50
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # iptables allow rules for azure
 
-iptables -A INPUT -s 4.182.0.0/17 -j ACCEPT
-iptables -A INPUT -s 4.182.128.0/21 -j ACCEPT
-iptables -A INPUT -s 4.182.136.0/22 -j ACCEPT
-iptables -A INPUT -s 4.182.140.0/24 -j ACCEPT
-iptables -A INPUT -s 4.182.141.0/25 -j ACCEPT
-iptables -A INPUT -s 4.182.141.128/26 -j ACCEPT
-iptables -A INPUT -s 4.182.141.192/27 -j ACCEPT
-iptables -A INPUT -s 4.182.141.240/28 -j ACCEPT
-iptables -A INPUT -s 4.182.142.0/23 -j ACCEPT
-iptables -A INPUT -s 4.182.144.0/21 -j ACCEPT
-iptables -A INPUT -s 4.182.152.0/23 -j ACCEPT
-iptables -A INPUT -s 4.182.154.0/25 -j ACCEPT
-iptables -A INPUT -s 4.182.154.128/27 -j ACCEPT
-iptables -A INPUT -s 4.182.154.160/28 -j ACCEPT
-iptables -A INPUT -s 4.182.154.192/26 -j ACCEPT
-iptables -A INPUT -s 4.182.155.0/24 -j ACCEPT
-iptables -A INPUT -s 4.182.156.0/22 -j ACCEPT
-iptables -A INPUT -s 4.182.160.0/19 -j ACCEPT
-iptables -A INPUT -s 4.182.192.0/18 -j ACCEPT
+iptables -A INPUT -s 4.182.0.0/16 -j ACCEPT
 iptables -A INPUT -s 4.184.56.0/21 -j ACCEPT
 iptables -A INPUT -s 4.184.64.0/18 -j ACCEPT
 iptables -A INPUT -s 4.184.128.0/17 -j ACCEPT
@@ -115,16 +97,7 @@ iptables -A INPUT -s 40.119.92.0/22 -j ACCEPT
 iptables -A INPUT -s 40.126.62.64/26 -j ACCEPT
 iptables -A INPUT -s 40.126.197.0/24 -j ACCEPT
 iptables -A INPUT -s 48.201.0.0/16 -j ACCEPT
-iptables -A INPUT -s 48.203.0.0/17 -j ACCEPT
-iptables -A INPUT -s 48.203.128.0/21 -j ACCEPT
-iptables -A INPUT -s 48.203.136.0/22 -j ACCEPT
-iptables -A INPUT -s 48.203.140.0/24 -j ACCEPT
-iptables -A INPUT -s 48.203.141.0/25 -j ACCEPT
-iptables -A INPUT -s 48.203.141.192/26 -j ACCEPT
-iptables -A INPUT -s 48.203.142.0/23 -j ACCEPT
-iptables -A INPUT -s 48.203.144.0/20 -j ACCEPT
-iptables -A INPUT -s 48.203.160.0/19 -j ACCEPT
-iptables -A INPUT -s 48.203.192.0/18 -j ACCEPT
+iptables -A INPUT -s 48.203.0.0/16 -j ACCEPT
 iptables -A INPUT -s 48.208.31.0/24 -j ACCEPT
 iptables -A INPUT -s 48.212.28.0/24 -j ACCEPT
 iptables -A INPUT -s 48.212.154.0/24 -j ACCEPT
@@ -172,82 +145,7 @@ iptables -A INPUT -s 151.206.138.0/24 -j ACCEPT
 iptables -A INPUT -s 172.154.0.0/17 -j ACCEPT
 ip6tables -A INPUT -s 2603:1020:c00::/47 -j ACCEPT
 ip6tables -A INPUT -s 2603:1020:c03::/48 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04::/60 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:10::/63 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:12::/64 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::/119 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::200/121 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::2a0/123 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::2c0/122 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::300/120 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::400/118 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::800/117 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::1000/116 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::2000/115 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::4000/114 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::8000/113 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::1:0/112 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::2:0/111 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::4:0/110 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::8:0/109 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::10:0/108 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::20:0/107 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::40:0/106 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::80:0/105 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::100:0/104 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::200:0/103 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::400:0/102 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::800:0/101 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::1000:0/100 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::2000:0/99 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::4000:0/98 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13::8000:0/97 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:1::/96 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:2::/95 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:4::/94 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:8::/93 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:10::/92 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:20::/91 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:40::/90 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:80::/89 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:100::/88 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:200::/87 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:400::/86 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:800::/85 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:1000::/84 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:2000::/83 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:4000::/82 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:0:8000::/81 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:1::/80 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:2::/79 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:4::/78 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:8::/77 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:10::/76 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:20::/75 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:40::/74 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:80::/73 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:100::/72 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:200::/71 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:400::/70 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:800::/69 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:1000::/68 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:2000::/67 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:4000::/66 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:13:8000::/65 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:14::/62 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:18::/61 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:20::/59 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:40::/58 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:80::/57 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:100::/56 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:200::/55 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:400::/54 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:800::/53 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:1000::/52 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:2000::/51 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:4000::/50 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c04:8000::/49 -j ACCEPT
-ip6tables -A INPUT -s 2603:1020:c05::/48 -j ACCEPT
+ip6tables -A INPUT -s 2603:1020:c04::/47 -j ACCEPT
 ip6tables -A INPUT -s 2603:1020:c07::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1020:c40::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1020:c80::/56 -j ACCEPT
@@ -264,6 +162,7 @@ ip6tables -A INPUT -s 2603:102c:5:4200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:102c:5:8200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:102c:5:c200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1311:1800::/54 -j ACCEPT
+ip6tables -A INPUT -s 2603:1061:1600:a060::/60 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1729::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:2000:6c8::/62 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:2002:5100::/57 -j ACCEPT

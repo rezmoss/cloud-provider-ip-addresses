@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-08 02:24:00
+# Updated: 2026-12-09 02:21:01
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -30,8 +30,7 @@ iptables -A INPUT -s 5.188.133.6/32 -j DROP
 iptables -A INPUT -s 5.188.133.10/31 -j DROP
 iptables -A INPUT -s 5.188.133.13/32 -j DROP
 iptables -A INPUT -s 5.189.207.4/31 -j DROP
-iptables -A INPUT -s 31.184.207.4/32 -j DROP
-iptables -A INPUT -s 31.184.207.6/31 -j DROP
+iptables -A INPUT -s 31.184.207.4/30 -j DROP
 iptables -A INPUT -s 31.184.207.8/30 -j DROP
 iptables -A INPUT -s 31.184.207.12/32 -j DROP
 iptables -A INPUT -s 37.9.33.122/32 -j DROP
@@ -86,9 +85,7 @@ iptables -A INPUT -s 79.133.108.4/30 -j DROP
 iptables -A INPUT -s 79.133.108.13/32 -j DROP
 iptables -A INPUT -s 79.133.108.14/31 -j DROP
 iptables -A INPUT -s 79.133.108.16/31 -j DROP
-iptables -A INPUT -s 79.133.108.24/32 -j DROP
-iptables -A INPUT -s 79.133.108.26/31 -j DROP
-iptables -A INPUT -s 79.133.108.28/30 -j DROP
+iptables -A INPUT -s 79.133.108.24/29 -j DROP
 iptables -A INPUT -s 79.133.108.32/32 -j DROP
 iptables -A INPUT -s 79.133.126.166/32 -j DROP
 iptables -A INPUT -s 80.15.228.1/32 -j DROP
@@ -279,7 +276,8 @@ iptables -A INPUT -s 92.223.74.26/32 -j DROP
 iptables -A INPUT -s 92.223.76.132/30 -j DROP
 iptables -A INPUT -s 92.223.76.136/30 -j DROP
 iptables -A INPUT -s 92.223.76.140/32 -j DROP
-iptables -A INPUT -s 92.223.78.24/30 -j DROP
+iptables -A INPUT -s 92.223.78.25/32 -j DROP
+iptables -A INPUT -s 92.223.78.26/31 -j DROP
 iptables -A INPUT -s 92.223.78.28/32 -j DROP
 iptables -A INPUT -s 92.223.107.132/30 -j DROP
 iptables -A INPUT -s 92.223.107.136/29 -j DROP
@@ -436,6 +434,7 @@ iptables -A INPUT -s 109.107.159.241/32 -j DROP
 iptables -A INPUT -s 109.230.114.2/32 -j DROP
 iptables -A INPUT -s 118.103.136.245/32 -j DROP
 iptables -A INPUT -s 120.28.10.46/32 -j DROP
+iptables -A INPUT -s 125.24.213.210/32 -j DROP
 iptables -A INPUT -s 125.214.171.164/32 -j DROP
 iptables -A INPUT -s 128.75.231.2/31 -j DROP
 iptables -A INPUT -s 128.75.231.4/30 -j DROP
@@ -563,6 +562,7 @@ iptables -A INPUT -s 217.195.193.12/31 -j DROP
 ip6tables -A INPUT -s 2001:67c:3ac:2801::4/127 -j DROP
 ip6tables -A INPUT -s 2001:67c:3ac:2801::6/128 -j DROP
 ip6tables -A INPUT -s 2001:67c:2700:7ff2::2/128 -j DROP
+ip6tables -A INPUT -s 2001:ec0:800:0:125:24:213:20a/128 -j DROP
 ip6tables -A INPUT -s 2001:fe0:4775::147/128 -j DROP
 ip6tables -A INPUT -s 2001:1670::130:0:0:e2/128 -j DROP
 ip6tables -A INPUT -s 2001:1670::130:0:0:107/128 -j DROP
@@ -802,7 +802,8 @@ ip6tables -A INPUT -s 2a03:90c0:f1:2801::26/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:f1:2801::132/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:f1:2801::134/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:f1:2801::136/128 -j DROP
-ip6tables -A INPUT -s 2a03:90c0:101:2801::24/126 -j DROP
+ip6tables -A INPUT -s 2a03:90c0:101:2801::25/128 -j DROP
+ip6tables -A INPUT -s 2a03:90c0:101:2801::26/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:101:2801::28/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:111:2801::4/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:111:2801::8/127 -j DROP
@@ -852,8 +853,7 @@ ip6tables -A INPUT -s 2a03:90c0:251:2801::24/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::4/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::13/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::14/126 -j DROP
-ip6tables -A INPUT -s 2a03:90c0:271:2801:1::24/128 -j DROP
-ip6tables -A INPUT -s 2a03:90c0:271:2801:1::26/127 -j DROP
+ip6tables -A INPUT -s 2a03:90c0:271:2801:1::24/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::28/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::30/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::32/128 -j DROP
@@ -898,8 +898,7 @@ ip6tables -A INPUT -s 2a03:90c0:3d1:2801::6/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:3f1:2801::4/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:3f1:2801::8/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:421:2801::4/127 -j DROP
-ip6tables -A INPUT -s 2a03:90c0:460:2801::4/128 -j DROP
-ip6tables -A INPUT -s 2a03:90c0:460:2801::6/127 -j DROP
+ip6tables -A INPUT -s 2a03:90c0:460:2801::4/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:460:2801::8/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:460:2801::10/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:460:2801::12/128 -j DROP

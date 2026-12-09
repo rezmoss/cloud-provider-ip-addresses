@@ -35,6 +35,7 @@ ip_address,ip_type,service,region
 57.163.30.0/23,IPv4,Storage.WestCentralUS,westcentralus
 57.163.50.0/23,IPv4,Storage.WestCentralUS,westcentralus
 57.163.84.0/23,IPv4,Storage.WestCentralUS,westcentralus
+57.163.118.0/23,IPv4,Storage.WestCentralUS,westcentralus
 135.130.34.192/27,IPv4,Storage.WestCentralUS,westcentralus
 135.130.34.224/27,IPv4,Storage.WestCentralUS,westcentralus
 135.130.60.0/23,IPv4,Storage.WestCentralUS,westcentralus

@@ -2,6 +2,76 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-09
+
+### aws
+- Added: 6 CIDRs
+- Removed: 4 CIDRs
+
+### azure
+- Added: 1944 CIDRs
+- Removed: 6150 CIDRs
+
+### meta
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### mullvad
+- Added: 12 CIDRs
+- Removed: 8 CIDRs
+
+### tencent
+- Added: 12 CIDRs
+- Removed: 0 CIDRs
+
+### zscaler
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### zoho
+- Added: 0 CIDRs
+- Removed: 7 CIDRs
+
+### alibaba
+- Added: 1 CIDRs
+- Removed: 2 CIDRs
+
+### akamai
+- Added: 3 CIDRs
+- Removed: 6 CIDRs
+
+### internetarchive
+- Added: 4 CIDRs
+- Removed: 0 CIDRs
+
+### gcore
+- Added: 6 CIDRs
+- Removed: 2 CIDRs
+
+### baidu
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### googleservices
+- Added: 11 CIDRs
+- Removed: 8 CIDRs
+
+### ovhcloud
+- Added: 4 CIDRs
+- Removed: 1 CIDRs
+
+### leaseweb
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### googlecloud
+- Added: 10 CIDRs
+- Removed: 0 CIDRs
+
+### tor
+- Added: 6 CIDRs
+- Removed: 3 CIDRs
+
 ## 2026-12-08
 
 ### play2go

@@ -1,6 +1,6 @@
 # Microsoft Azure IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-08** · Total CIDRs: **112,580** · IPv4: **77,084** · IPv6: **35,496** · Services: **3398** · Regions: **79**
+> Last updated: **2026-12-09** · Total CIDRs: **104,009** · IPv4: **73,654** · IPv6: **30,355** · Services: **3398** · Regions: **79**
 
 Machine-readable, daily-updated, validated public IP ranges for **Microsoft Azure**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

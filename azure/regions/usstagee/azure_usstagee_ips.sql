@@ -312,6 +312,7 @@ INSERT INTO `azure_usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1036:25
 INSERT INTO `azure_usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1036:3000:a0::/59', 'IPv6');
 INSERT INTO `azure_usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1037:1:a0::/59', 'IPv6');
 INSERT INTO `azure_usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1312:4800::/54', 'IPv6');
+INSERT INTO `azure_usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:b090::/60', 'IPv6');
 INSERT INTO `azure_usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1700::/48', 'IPv6');
 INSERT INTO `azure_usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2010:27::/64', 'IPv6');
 INSERT INTO `azure_usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2010:27::/117', 'IPv6');

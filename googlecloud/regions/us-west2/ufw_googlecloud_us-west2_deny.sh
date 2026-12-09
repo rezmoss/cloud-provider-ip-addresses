@@ -1,6 +1,6 @@
 #!/bin/bash
 # Googlecloud IP Ranges
-# Updated: 2026-10-25 02:25:06
+# Updated: 2026-12-09 02:16:03
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -10,6 +10,7 @@
 ufw deny from 34.2.76.0/23
 ufw deny from 34.4.28.0/22
 ufw deny from 34.4.192.0/24
+ufw deny from 34.4.200.0/21
 ufw deny from 34.20.128.0/17
 ufw deny from 34.94.0.0/16
 ufw deny from 34.102.0.0/17

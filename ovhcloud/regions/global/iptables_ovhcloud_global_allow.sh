@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-08 02:22:41
+# Updated: 2026-12-09 02:20:00
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -79,7 +79,6 @@ iptables -A INPUT -s 37.60.48.0/20 -j ACCEPT
 iptables -A INPUT -s 37.187.0.0/16 -j ACCEPT
 iptables -A INPUT -s 37.221.79.0/24 -j ACCEPT
 iptables -A INPUT -s 37.235.154.0/24 -j ACCEPT
-iptables -A INPUT -s 37.235.193.0/24 -j ACCEPT
 iptables -A INPUT -s 37.235.245.0/24 -j ACCEPT
 iptables -A INPUT -s 38.4.232.0/24 -j ACCEPT
 iptables -A INPUT -s 40.27.29.0/24 -j ACCEPT
@@ -171,6 +170,7 @@ iptables -A INPUT -s 72.244.243.0/24 -j ACCEPT
 iptables -A INPUT -s 72.251.0.0/17 -j ACCEPT
 iptables -A INPUT -s 74.0.7.0/24 -j ACCEPT
 iptables -A INPUT -s 74.0.44.0/24 -j ACCEPT
+iptables -A INPUT -s 74.1.0.0/24 -j ACCEPT
 iptables -A INPUT -s 76.9.104.0/23 -j ACCEPT
 iptables -A INPUT -s 77.73.34.0/24 -j ACCEPT
 iptables -A INPUT -s 77.74.120.0/23 -j ACCEPT
@@ -287,6 +287,7 @@ iptables -A INPUT -s 103.170.116.0/23 -j ACCEPT
 iptables -A INPUT -s 103.189.191.0/24 -j ACCEPT
 iptables -A INPUT -s 103.199.80.0/24 -j ACCEPT
 iptables -A INPUT -s 103.206.156.0/23 -j ACCEPT
+iptables -A INPUT -s 103.223.186.0/23 -j ACCEPT
 iptables -A INPUT -s 103.239.50.0/24 -j ACCEPT
 iptables -A INPUT -s 103.244.227.0/24 -j ACCEPT
 iptables -A INPUT -s 104.143.214.0/24 -j ACCEPT
@@ -441,6 +442,7 @@ iptables -A INPUT -s 152.228.128.0/17 -j ACCEPT
 iptables -A INPUT -s 153.52.115.0/24 -j ACCEPT
 iptables -A INPUT -s 153.52.116.0/24 -j ACCEPT
 iptables -A INPUT -s 153.76.180.0/24 -j ACCEPT
+iptables -A INPUT -s 153.76.203.0/24 -j ACCEPT
 iptables -A INPUT -s 155.117.5.0/24 -j ACCEPT
 iptables -A INPUT -s 155.117.6.0/24 -j ACCEPT
 iptables -A INPUT -s 155.117.11.0/24 -j ACCEPT
@@ -683,5 +685,6 @@ ip6tables -A INPUT -s 2a03:bf80::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a03:bf80:3::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a03:bf80:4::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0b:4e07:b80::/48 -j ACCEPT
+ip6tables -A INPUT -s 2a10:ccc0:ccc0::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:9500:203::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a13:9500:205::/48 -j ACCEPT

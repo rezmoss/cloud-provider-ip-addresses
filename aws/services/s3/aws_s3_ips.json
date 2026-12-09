@@ -1722,30 +1722,6 @@
     "region": "us-east-1"
   },
   {
-    "ip_address": "16.21.96.0/22",
-    "ip_type": "IPv4",
-    "service": "S3",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.100.0/22",
-    "ip_type": "IPv4",
-    "service": "S3",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.104.0/22",
-    "ip_type": "IPv4",
-    "service": "S3",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.108.0/22",
-    "ip_type": "IPv4",
-    "service": "S3",
-    "region": "us-west-2"
-  },
-  {
     "ip_address": "16.50.69.192/28",
     "ip_type": "IPv4",
     "service": "S3",

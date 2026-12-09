@@ -24,6 +24,12 @@
     "region": "southwestus"
   },
   {
+    "ip_address": "20.20.112.168/30",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southwestus",
+    "region": "southwestus"
+  },
+  {
     "ip_address": "20.33.98.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.southwestus",
@@ -222,7 +228,19 @@
     "region": "southwestus"
   },
   {
+    "ip_address": "2603:1061:1014:4c::/63",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southwestus",
+    "region": "southwestus"
+  },
+  {
     "ip_address": "2603:1061:1312:6000::/54",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southwestus",
+    "region": "southwestus"
+  },
+  {
+    "ip_address": "2603:1061:1600:b130::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.southwestus",
     "region": "southwestus"

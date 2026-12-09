@@ -162,6 +162,12 @@
     "region": "us-east4"
   },
   {
+    "ip_address": "34.183.175.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-east4"
+  },
+  {
     "ip_address": "34.184.12.0/22",
     "ip_type": "IPv4",
     "service": "Google Cloud",
@@ -187,6 +193,12 @@
   },
   {
     "ip_address": "34.184.130.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-east4"
+  },
+  {
+    "ip_address": "34.184.174.0/24",
     "ip_type": "IPv4",
     "service": "Google Cloud",
     "region": "us-east4"

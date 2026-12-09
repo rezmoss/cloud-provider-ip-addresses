@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-08 02:24:00
+# Updated: 2026-12-09 02:21:01
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -30,8 +30,7 @@ ufw allow from 5.188.133.6/32
 ufw allow from 5.188.133.10/31
 ufw allow from 5.188.133.13/32
 ufw allow from 5.189.207.4/31
-ufw allow from 31.184.207.4/32
-ufw allow from 31.184.207.6/31
+ufw allow from 31.184.207.4/30
 ufw allow from 31.184.207.8/30
 ufw allow from 31.184.207.12/32
 ufw allow from 37.9.33.122/32
@@ -86,9 +85,7 @@ ufw allow from 79.133.108.4/30
 ufw allow from 79.133.108.13/32
 ufw allow from 79.133.108.14/31
 ufw allow from 79.133.108.16/31
-ufw allow from 79.133.108.24/32
-ufw allow from 79.133.108.26/31
-ufw allow from 79.133.108.28/30
+ufw allow from 79.133.108.24/29
 ufw allow from 79.133.108.32/32
 ufw allow from 79.133.126.166/32
 ufw allow from 80.15.228.1/32
@@ -279,7 +276,8 @@ ufw allow from 92.223.74.26/32
 ufw allow from 92.223.76.132/30
 ufw allow from 92.223.76.136/30
 ufw allow from 92.223.76.140/32
-ufw allow from 92.223.78.24/30
+ufw allow from 92.223.78.25/32
+ufw allow from 92.223.78.26/31
 ufw allow from 92.223.78.28/32
 ufw allow from 92.223.107.132/30
 ufw allow from 92.223.107.136/29
@@ -436,6 +434,7 @@ ufw allow from 109.107.159.241/32
 ufw allow from 109.230.114.2/32
 ufw allow from 118.103.136.245/32
 ufw allow from 120.28.10.46/32
+ufw allow from 125.24.213.210/32
 ufw allow from 125.214.171.164/32
 ufw allow from 128.75.231.2/31
 ufw allow from 128.75.231.4/30
@@ -563,6 +562,7 @@ ufw allow from 217.195.193.12/31
 ufw allow from 2001:67c:3ac:2801::4/127
 ufw allow from 2001:67c:3ac:2801::6/128
 ufw allow from 2001:67c:2700:7ff2::2/128
+ufw allow from 2001:ec0:800:0:125:24:213:20a/128
 ufw allow from 2001:fe0:4775::147/128
 ufw allow from 2001:1670::130:0:0:e2/128
 ufw allow from 2001:1670::130:0:0:107/128
@@ -802,7 +802,8 @@ ufw allow from 2a03:90c0:f1:2801::26/127
 ufw allow from 2a03:90c0:f1:2801::132/127
 ufw allow from 2a03:90c0:f1:2801::134/127
 ufw allow from 2a03:90c0:f1:2801::136/128
-ufw allow from 2a03:90c0:101:2801::24/126
+ufw allow from 2a03:90c0:101:2801::25/128
+ufw allow from 2a03:90c0:101:2801::26/127
 ufw allow from 2a03:90c0:101:2801::28/128
 ufw allow from 2a03:90c0:111:2801::4/126
 ufw allow from 2a03:90c0:111:2801::8/127
@@ -852,8 +853,7 @@ ufw allow from 2a03:90c0:251:2801::24/126
 ufw allow from 2a03:90c0:271:2801:1::4/126
 ufw allow from 2a03:90c0:271:2801:1::13/128
 ufw allow from 2a03:90c0:271:2801:1::14/126
-ufw allow from 2a03:90c0:271:2801:1::24/128
-ufw allow from 2a03:90c0:271:2801:1::26/127
+ufw allow from 2a03:90c0:271:2801:1::24/126
 ufw allow from 2a03:90c0:271:2801:1::28/127
 ufw allow from 2a03:90c0:271:2801:1::30/127
 ufw allow from 2a03:90c0:271:2801:1::32/128
@@ -898,8 +898,7 @@ ufw allow from 2a03:90c0:3d1:2801::6/128
 ufw allow from 2a03:90c0:3f1:2801::4/126
 ufw allow from 2a03:90c0:3f1:2801::8/128
 ufw allow from 2a03:90c0:421:2801::4/127
-ufw allow from 2a03:90c0:460:2801::4/128
-ufw allow from 2a03:90c0:460:2801::6/127
+ufw allow from 2a03:90c0:460:2801::4/126
 ufw allow from 2a03:90c0:460:2801::8/127
 ufw allow from 2a03:90c0:460:2801::10/127
 ufw allow from 2a03:90c0:460:2801::12/128

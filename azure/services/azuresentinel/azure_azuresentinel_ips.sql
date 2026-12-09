@@ -267,6 +267,11 @@ INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.53.1
 INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.53.139.88/30', 'IPv4');
 INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.56.233.208/28', 'IPv4');
 INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.56.233.224/27', 'IPv4');
+INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.57.233.109/32', 'IPv4');
+INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.57.235.48/28', 'IPv4');
+INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.57.235.64/27', 'IPv4');
+INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.57.235.96/30', 'IPv4');
+INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.57.235.100/31', 'IPv4');
 INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.58.29.48/28', 'IPv4');
 INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.58.56.96/27', 'IPv4');
 INSERT INTO `azure_azuresentinel_ips` (`ip_address`, `ip_type`) VALUES ('51.58.56.156/30', 'IPv4');

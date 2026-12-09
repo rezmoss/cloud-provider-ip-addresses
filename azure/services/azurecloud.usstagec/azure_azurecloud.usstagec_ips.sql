@@ -87,6 +87,7 @@ INSERT INTO `azure_azurecloud.usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2
 INSERT INTO `azure_azurecloud.usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1036:3000:1a0::/59', 'IPv6');
 INSERT INTO `azure_azurecloud.usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1037:1:1a0::/59', 'IPv6');
 INSERT INTO `azure_azurecloud.usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1312:5000::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:b0f0::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1701::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2010:25::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2011:25::/64', 'IPv6');

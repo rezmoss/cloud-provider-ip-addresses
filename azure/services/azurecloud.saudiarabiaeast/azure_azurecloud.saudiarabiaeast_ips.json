@@ -96,6 +96,12 @@
     "region": "saudiarabiaeast"
   },
   {
+    "ip_address": "40.93.90.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
     "ip_address": "40.98.29.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.saudiarabiaeast",
@@ -109,6 +115,36 @@
   },
   {
     "ip_address": "48.197.0.0/16",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "52.101.248.0/22",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "52.101.252.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "52.102.209.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "52.103.81.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "52.103.209.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.saudiarabiaeast",
     "region": "saudiarabiaeast"
@@ -222,7 +258,457 @@
     "region": "saudiarabiaeast"
   },
   {
-    "ip_address": "2603:1040:1a02::/47",
+    "ip_address": "2603:1040:1a02::/62",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:4::/63",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:6::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::/120",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::100/121",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::180/122",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::1c0/123",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::200/119",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::400/118",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::800/117",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::1000/116",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::2000/115",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::4000/114",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::8000/113",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::1:0/112",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::2:0/111",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::4:0/110",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::8:0/109",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::10:0/108",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::20:0/107",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::40:0/106",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::80:0/105",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::100:0/104",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::200:0/103",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::400:0/102",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::800:0/101",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::1000:0/100",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::2000:0/99",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::4000:0/98",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7::8000:0/97",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:1::/96",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:2::/95",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:4::/94",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:8::/93",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:10::/92",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:20::/91",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:40::/90",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:80::/89",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:100::/88",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:200::/87",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:400::/86",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:800::/85",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:1000::/84",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:2000::/83",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:4000::/82",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:0:8000::/81",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:1::/80",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:2::/79",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:4::/78",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:8::/77",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:10::/76",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:20::/75",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:40::/74",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:80::/73",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:100::/72",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:200::/71",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:400::/70",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:800::/69",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:1000::/68",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:2000::/67",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:4000::/66",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:7:8000::/65",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:8::/61",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:10::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:20::/59",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:40::/58",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:80::/57",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:100::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:200::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:400::/54",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:800::/53",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:1000::/52",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:2000::/51",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:4000::/50",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a02:8000::/49",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1040:1a03::/48",
     "ip_type": "IPv6",
     "service": "AzureCloud.saudiarabiaeast",
     "region": "saudiarabiaeast"
@@ -276,6 +762,12 @@
     "region": "saudiarabiaeast"
   },
   {
+    "ip_address": "2603:1061:1600:90f0::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
     "ip_address": "2603:1061:174e::/62",
     "ip_type": "IPv6",
     "service": "AzureCloud.saudiarabiaeast",
@@ -301,6 +793,48 @@
   },
   {
     "ip_address": "2603:1063:2206:5c::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2a01:111:f403:c217::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2a01:111:f403:ca76::/63",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2a01:111:f403:ca78::/63",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2a01:111:f403:ca7a::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2a01:111:f403:d217::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2a01:111:f403:da17::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.saudiarabiaeast",
+    "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2a01:111:f403:e217::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.saudiarabiaeast",
     "region": "saudiarabiaeast"

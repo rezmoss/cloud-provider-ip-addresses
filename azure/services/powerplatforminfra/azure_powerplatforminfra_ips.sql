@@ -70,6 +70,7 @@ INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.222.197.0/25', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.225.8.119/32', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.225.59.193/32', 'IPv4');
+INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.230.63.128/25', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.230.162.0/25', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.232.50.136/29', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.232.50.160/27', 'IPv4');
@@ -83,6 +84,8 @@ INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.237.138.0/24', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.243.45.128/26', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.243.46.0/25', 'IPv4');
+INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.243.202.0/25', 'IPv4');
+INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.243.217.0/25', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.244.9.200/29', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.244.10.0/26', 'IPv4');
 INSERT INTO `azure_powerplatforminfra_ips` (`ip_address`, `ip_type`) VALUES ('4.247.0.0/25', 'IPv4');

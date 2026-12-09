@@ -77,6 +77,7 @@ INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('128.177.125.0/24', 
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('128.177.129.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('128.177.135.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('128.177.136.0/24', 'IPv4');
+INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('128.229.200.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('129.127.226.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('129.127.227.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('129.176.208.0/24', 'IPv4');

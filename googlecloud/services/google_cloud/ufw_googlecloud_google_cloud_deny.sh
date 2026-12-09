@@ -1,6 +1,6 @@
 #!/bin/bash
 # Googlecloud IP Ranges
-# Updated: 2026-11-08 02:16:09
+# Updated: 2026-12-09 02:16:03
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -57,7 +57,11 @@ ufw deny from 34.4.102.0/23
 ufw deny from 34.4.104.0/21
 ufw deny from 34.4.128.0/18
 ufw deny from 34.4.192.0/24
+ufw deny from 34.4.196.0/22
+ufw deny from 34.4.200.0/21
 ufw deny from 34.4.208.0/20
+ufw deny from 34.4.224.0/19
+ufw deny from 34.5.0.0/20
 ufw deny from 34.6.0.0/15
 ufw deny from 34.8.0.0/14
 ufw deny from 34.12.0.0/16
@@ -290,10 +294,8 @@ ufw deny from 34.183.128.0/22
 ufw deny from 34.183.132.0/23
 ufw deny from 34.183.136.0/21
 ufw deny from 34.183.144.0/20
-ufw deny from 34.183.160.0/21
-ufw deny from 34.183.168.0/22
-ufw deny from 34.183.172.0/23
-ufw deny from 34.183.174.0/24
+ufw deny from 34.183.160.0/20
+ufw deny from 34.183.176.0/23
 ufw deny from 34.184.0.0/21
 ufw deny from 34.184.8.0/23
 ufw deny from 34.184.12.0/22
@@ -314,9 +316,8 @@ ufw deny from 34.184.128.0/21
 ufw deny from 34.184.136.0/22
 ufw deny from 34.184.142.0/23
 ufw deny from 34.184.144.0/20
-ufw deny from 34.184.160.0/21
-ufw deny from 34.184.168.0/22
-ufw deny from 34.184.172.0/23
+ufw deny from 34.184.160.0/20
+ufw deny from 34.184.176.0/24
 ufw deny from 34.185.64.0/18
 ufw deny from 34.185.128.0/17
 ufw deny from 34.186.0.0/15

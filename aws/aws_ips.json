@@ -20136,6 +20136,30 @@
     "region": "ap-south-1"
   },
   {
+    "ip_address": "15.248.200.64/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-south-1"
+  },
+  {
+    "ip_address": "15.248.200.65/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-south-1"
+  },
+  {
+    "ip_address": "15.248.200.66/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-south-1"
+  },
+  {
+    "ip_address": "15.248.200.67/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-south-1"
+  },
+  {
     "ip_address": "15.248.208.0/26",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -21726,78 +21750,6 @@
     "region": "eu-central-2"
   },
   {
-    "ip_address": "16.21.96.0/22",
-    "ip_type": "IPv4",
-    "service": "AMAZON",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.96.0/22",
-    "ip_type": "IPv4",
-    "service": "EC2",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.96.0/22",
-    "ip_type": "IPv4",
-    "service": "S3",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.100.0/22",
-    "ip_type": "IPv4",
-    "service": "AMAZON",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.100.0/22",
-    "ip_type": "IPv4",
-    "service": "EC2",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.100.0/22",
-    "ip_type": "IPv4",
-    "service": "S3",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.104.0/22",
-    "ip_type": "IPv4",
-    "service": "AMAZON",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.104.0/22",
-    "ip_type": "IPv4",
-    "service": "EC2",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.104.0/22",
-    "ip_type": "IPv4",
-    "service": "S3",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.108.0/22",
-    "ip_type": "IPv4",
-    "service": "AMAZON",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.108.0/22",
-    "ip_type": "IPv4",
-    "service": "EC2",
-    "region": "us-west-2"
-  },
-  {
-    "ip_address": "16.21.108.0/22",
-    "ip_type": "IPv4",
-    "service": "S3",
-    "region": "us-west-2"
-  },
-  {
     "ip_address": "16.22.0.0/16",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -21963,6 +21915,12 @@
     "ip_address": "16.27.108.0/22",
     "ip_type": "IPv4",
     "service": "EFS",
+    "region": "ap-southeast-4"
+  },
+  {
+    "ip_address": "16.27.196.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
     "region": "ap-southeast-4"
   },
   {
@@ -100561,6 +100519,12 @@
   },
   {
     "ip_address": "2620:107:4000:8b00::/56",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "2620:107:4000:8c00::/56",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "us-east-1"

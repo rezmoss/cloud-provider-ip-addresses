@@ -91,6 +91,7 @@ ip_address,ip_type,service,region
 138.91.128.128/26,IPv4,Storage.WestUS,westus
 138.91.129.0/26,IPv4,Storage.WestUS,westus
 145.190.141.0/24,IPv4,Storage.WestUS,westus
+145.190.211.0/24,IPv4,Storage.WestUS,westus
 168.62.0.0/26,IPv4,Storage.WestUS,westus
 168.62.1.128/26,IPv4,Storage.WestUS,westus
 168.63.89.64/26,IPv4,Storage.WestUS,westus

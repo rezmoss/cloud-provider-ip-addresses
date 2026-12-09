@@ -534,6 +534,12 @@
     "region": "newzealandnorth"
   },
   {
+    "ip_address": "2603:1061:1600:c040::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.newzealandnorth",
+    "region": "newzealandnorth"
+  },
+  {
     "ip_address": "2603:1061:1739::/48",
     "ip_type": "IPv6",
     "service": "AzureCloud.newzealandnorth",

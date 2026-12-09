@@ -5868,6 +5868,12 @@
     "region": "global"
   },
   {
+    "ip_address": "23.9.128.0/18",
+    "ip_type": "IPv4",
+    "service": "akamai-as16625",
+    "region": "global"
+  },
+  {
     "ip_address": "23.9.192.0/20",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
@@ -23130,12 +23136,6 @@
     "region": "global"
   },
   {
-    "ip_address": "23.207.201.0/24",
-    "ip_type": "IPv4",
-    "service": "akamai-as21342",
-    "region": "global"
-  },
-  {
     "ip_address": "23.207.202.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as20940",
@@ -24876,6 +24876,12 @@
     "region": "global"
   },
   {
+    "ip_address": "23.212.63.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as20940",
+    "region": "global"
+  },
+  {
     "ip_address": "23.212.84.0/22",
     "ip_type": "IPv4",
     "service": "akamai-as16625",
@@ -25129,6 +25135,12 @@
   },
   {
     "ip_address": "23.213.16.0/23",
+    "ip_type": "IPv4",
+    "service": "akamai-as20940",
+    "region": "global"
+  },
+  {
+    "ip_address": "23.213.18.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as20940",
     "region": "global"
@@ -45840,18 +45852,6 @@
     "region": "global"
   },
   {
-    "ip_address": "204.237.186.0/23",
-    "ip_type": "IPv4",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
-    "ip_address": "204.237.188.0/24",
-    "ip_type": "IPv4",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
     "ip_address": "205.167.188.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as32787",
@@ -46507,12 +46507,6 @@
   },
   {
     "ip_address": "2001:668:108:400::/56",
-    "ip_type": "IPv6",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
-    "ip_address": "2001:668:108:6000::/64",
     "ip_type": "IPv6",
     "service": "akamai-as20940",
     "region": "global"
@@ -48060,12 +48054,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2600:1405:2000::/48",
-    "ip_type": "IPv6",
-    "service": "akamai-as21342",
-    "region": "global"
-  },
-  {
     "ip_address": "2600:1405:2400::/48",
     "ip_type": "IPv6",
     "service": "akamai-as21342",
@@ -49231,12 +49219,6 @@
   },
   {
     "ip_address": "2600:1409:5000::/48",
-    "ip_type": "IPv6",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
-    "ip_address": "2600:1409:5800::/48",
     "ip_type": "IPv6",
     "service": "akamai-as20940",
     "region": "global"

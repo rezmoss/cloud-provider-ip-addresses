@@ -576,7 +576,31 @@
     "region": "us-west2"
   },
   {
+    "ip_address": "34.4.196.0/22",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-west1"
+  },
+  {
+    "ip_address": "34.4.200.0/21",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-west2"
+  },
+  {
     "ip_address": "34.4.208.0/20",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-west1"
+  },
+  {
+    "ip_address": "34.4.224.0/19",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-west1"
+  },
+  {
+    "ip_address": "34.5.0.0/20",
     "ip_type": "IPv4",
     "service": "Google Cloud",
     "region": "us-west1"
@@ -3672,6 +3696,24 @@
     "region": "northamerica-northeast1"
   },
   {
+    "ip_address": "34.183.175.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-east4"
+  },
+  {
+    "ip_address": "34.183.176.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "europe-central2"
+  },
+  {
+    "ip_address": "34.183.177.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "me-central2"
+  },
+  {
     "ip_address": "34.184.0.0/24",
     "ip_type": "IPv4",
     "service": "Google Cloud",
@@ -4168,6 +4210,24 @@
     "ip_type": "IPv4",
     "service": "Google Cloud",
     "region": "asia-northeast3"
+  },
+  {
+    "ip_address": "34.184.174.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-east4"
+  },
+  {
+    "ip_address": "34.184.175.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "europe-central2"
+  },
+  {
+    "ip_address": "34.184.176.0/24",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "me-central2"
   },
   {
     "ip_address": "34.185.64.0/18",

@@ -1,5 +1,5 @@
 # baidu IP ranges - ipset restore format (hash:net)
-# Version: 21 | Generated: 2026-12-08 | Last changed: 2026-11-30
+# Version: 22 | Generated: 2026-12-09 | Last changed: 2026-12-09
 # IPv4: 47 merged subnets, 389376 unique IPs
 # IPv6: 5 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

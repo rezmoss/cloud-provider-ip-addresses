@@ -18,19 +18,7 @@
     "region": "southcentralus2"
   },
   {
-    "ip_address": "20.20.73.64/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.southcentralus2",
-    "region": "southcentralus2"
-  },
-  {
-    "ip_address": "20.20.73.80/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.southcentralus2",
-    "region": "southcentralus2"
-  },
-  {
-    "ip_address": "20.20.73.88/31",
+    "ip_address": "20.20.73.64/27",
     "ip_type": "IPv4",
     "service": "AzureCloud.southcentralus2",
     "region": "southcentralus2"
@@ -216,19 +204,19 @@
     "region": "southcentralus2"
   },
   {
-    "ip_address": "2603:1061:1012:a0::/62",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.southcentralus2",
-    "region": "southcentralus2"
-  },
-  {
-    "ip_address": "2603:1061:1012:a4::/64",
+    "ip_address": "2603:1061:1012:a0::/61",
     "ip_type": "IPv6",
     "service": "AzureCloud.southcentralus2",
     "region": "southcentralus2"
   },
   {
     "ip_address": "2603:1061:1312:4c00::/54",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southcentralus2",
+    "region": "southcentralus2"
+  },
+  {
+    "ip_address": "2603:1061:1600:b0e0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.southcentralus2",
     "region": "southcentralus2"

@@ -18,8 +18,10 @@ INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.
 INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.177.70.0/24', 'IPv4');
 INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.183.69.0/24', 'IPv4');
 INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.183.122.0/24', 'IPv4');
+INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.183.177.0/24', 'IPv4');
 INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.184.68.0/24', 'IPv4');
 INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.184.119.0/24', 'IPv4');
+INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('34.184.176.0/24', 'IPv4');
 INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('35.252.32.0/19', 'IPv4');
 INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('2600:1900:5400::/44', 'IPv6');
 INSERT INTO `googlecloud_me-central2_ips` (`ip_address`, `ip_type`) VALUES ('2600:1902:1b0::/44', 'IPv6');

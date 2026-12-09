@@ -6,6 +6,30 @@
     "region": "global"
   },
   {
+    "ip_address": "207.241.226.0/24",
+    "ip_type": "IPv4",
+    "service": "internetarchive-as7941",
+    "region": "global"
+  },
+  {
+    "ip_address": "207.241.229.0/24",
+    "ip_type": "IPv4",
+    "service": "internetarchive-as7941",
+    "region": "global"
+  },
+  {
+    "ip_address": "207.241.231.0/24",
+    "ip_type": "IPv4",
+    "service": "internetarchive-as7941",
+    "region": "global"
+  },
+  {
+    "ip_address": "207.241.232.0/24",
+    "ip_type": "IPv4",
+    "service": "internetarchive-as7941",
+    "region": "global"
+  },
+  {
     "ip_address": "207.241.233.0/24",
     "ip_type": "IPv4",
     "service": "internetarchive-as7941",

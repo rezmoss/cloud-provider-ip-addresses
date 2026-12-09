@@ -13,6 +13,7 @@ INSERT INTO `azure_storage.eastus3_ips` (`ip_address`, `ip_type`) VALUES ('57.16
 INSERT INTO `azure_storage.eastus3_ips` (`ip_address`, `ip_type`) VALUES ('57.163.70.0/23', 'IPv4');
 INSERT INTO `azure_storage.eastus3_ips` (`ip_address`, `ip_type`) VALUES ('57.163.110.0/23', 'IPv4');
 INSERT INTO `azure_storage.eastus3_ips` (`ip_address`, `ip_type`) VALUES ('57.163.114.0/23', 'IPv4');
+INSERT INTO `azure_storage.eastus3_ips` (`ip_address`, `ip_type`) VALUES ('57.163.120.0/23', 'IPv4');
 INSERT INTO `azure_storage.eastus3_ips` (`ip_address`, `ip_type`) VALUES ('135.130.0.0/23', 'IPv4');
 INSERT INTO `azure_storage.eastus3_ips` (`ip_address`, `ip_type`) VALUES ('135.130.2.0/24', 'IPv4');
 INSERT INTO `azure_storage.eastus3_ips` (`ip_address`, `ip_type`) VALUES ('135.130.219.0/24', 'IPv4');

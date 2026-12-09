@@ -246,6 +246,12 @@
     "region": "southeastus3"
   },
   {
+    "ip_address": "2603:1061:1600:b110::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southeastus3",
+    "region": "southeastus3"
+  },
+  {
     "ip_address": "2603:1061:174a::/63",
     "ip_type": "IPv6",
     "service": "AzureCloud.southeastus3",

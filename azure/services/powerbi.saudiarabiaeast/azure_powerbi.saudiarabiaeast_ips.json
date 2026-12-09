@@ -24,6 +24,12 @@
     "region": "saudiarabiaeast"
   },
   {
+    "ip_address": "48.197.167.64/28",
+    "ip_type": "IPv4",
+    "service": "PowerBI.SaudiArabiaEast",
+    "region": "saudiarabiaeast"
+  },
+  {
     "ip_address": "2603:1040:1a02:2::740/122",
     "ip_type": "IPv6",
     "service": "PowerBI.SaudiArabiaEast",

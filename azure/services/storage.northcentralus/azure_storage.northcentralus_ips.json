@@ -306,6 +306,12 @@
     "region": "northcentralus"
   },
   {
+    "ip_address": "57.163.116.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.NorthCentralUS",
+    "region": "northcentralus"
+  },
+  {
     "ip_address": "135.130.4.0/23",
     "ip_type": "IPv4",
     "service": "Storage.NorthCentralUS",

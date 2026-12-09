@@ -1110,6 +1110,12 @@
     "region": "usstagec"
   },
   {
+    "ip_address": "2603:1061:1600:b0f0::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.usstagec",
+    "region": "usstagec"
+  },
+  {
     "ip_address": "2603:1061:1701::/48",
     "ip_type": "IPv6",
     "service": "AzureCloud.usstagec",

@@ -492,6 +492,12 @@
     "region": "usstagee"
   },
   {
+    "ip_address": "2603:1061:1600:b090::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.usstagee",
+    "region": "usstagee"
+  },
+  {
     "ip_address": "2603:1061:1700::/48",
     "ip_type": "IPv6",
     "service": "AzureCloud.usstagee",

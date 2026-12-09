@@ -54,13 +54,7 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "4.195.0.0/22",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.4.0/23",
+    "ip_address": "4.195.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
@@ -78,45 +72,9 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "4.195.6.0/25",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
     "ip_address": "4.195.6.0/26",
     "ip_type": "IPv4",
     "service": "Sql.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.6.128/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.6.152/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.6.160/27",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.6.192/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.7.0/24",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
   },
   {
@@ -138,30 +96,6 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "4.195.8.0/21",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.16.0/20",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.32.0/19",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.64.0/18",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
     "ip_address": "4.195.110.160/28",
     "ip_type": "IPv4",
     "service": "AzureMonitor.AustraliaEast",
@@ -171,204 +105,6 @@
     "ip_address": "4.195.110.184/29",
     "ip_type": "IPv4",
     "service": "AzureAttestation.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.128.0/19",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.160.0/20",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.176.0/22",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.180.0/27",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.180.32/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.180.48/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.180.56/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.180.60/31",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.180.64/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.180.128/25",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.181.0/24",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.182.64/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.182.128/25",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.183.0/24",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.184.0/21",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.192.0/19",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.224.0/20",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.240.0/23",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.242.0/24",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.0/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.64/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.80/32",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.82/31",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.84/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.88/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.96/27",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.128/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.192/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.200/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.208/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.243.224/27",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.244.0/22",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.195.248.0/21",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
   },
   {
@@ -558,73 +294,7 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "4.237.0.0/18",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.64.0/20",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.80.0/21",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.88.0/23",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.90.0/24",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.91.0/25",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.91.144/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.91.160/27",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.91.192/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.92.0/22",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.96.0/19",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "4.237.128.0/17",
+    "ip_address": "4.237.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
@@ -2706,31 +2376,7 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "20.227.0.0/18",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.64.0/19",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.96.0/20",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.112.0/21",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.120.0/25",
+    "ip_address": "20.227.0.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
@@ -2742,33 +2388,9 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "20.227.120.128/27",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.120.176/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.120.192/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
     "ip_address": "20.227.120.240/28",
     "ip_type": "IPv4",
     "service": "MicrosoftCloudAppSecurity.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.121.0/24",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
   },
   {
@@ -2786,19 +2408,7 @@
   {
     "ip_address": "20.227.122.0/23",
     "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.122.0/23",
-    "ip_type": "IPv4",
     "service": "AzureSecurityCenter.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "20.227.124.0/22",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
   },
   {
@@ -4410,7 +4020,7 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "172.146.0.0/19",
+    "ip_address": "172.146.0.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
@@ -4449,30 +4059,6 @@
     "ip_address": "172.146.5.134/32",
     "ip_type": "IPv4",
     "service": "AzureArcInfrastructure.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "172.146.32.0/21",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "172.146.44.0/22",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "172.146.48.0/20",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "172.146.64.0/18",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
   },
   {
@@ -4524,7 +4110,7 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "2603:1010:6::/60",
+    "ip_address": "2603:1010:6::/47",
     "ip_type": "IPv6",
     "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
@@ -4854,12 +4440,6 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "2603:1010:6:10::/61",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
     "ip_address": "2603:1010:6:11::174/126",
     "ip_type": "IPv6",
     "service": "AzureIoTHub.AustraliaEast",
@@ -4902,372 +4482,6 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "2603:1010:6:18::/64",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::/119",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::200/120",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::300/121",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::380/122",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::3e0/123",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::400/118",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::800/117",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::1000/116",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::2000/115",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::4000/114",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::8000/113",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::1:0/112",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::2:0/111",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::4:0/110",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::8:0/109",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::10:0/108",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::20:0/107",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::40:0/106",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::80:0/105",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::100:0/104",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::200:0/103",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::400:0/102",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::800:0/101",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::1000:0/100",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::2000:0/99",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::4000:0/98",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19::8000:0/97",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:1::/96",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:2::/95",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:4::/94",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:8::/93",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:10::/92",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:20::/91",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:40::/90",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:80::/89",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:100::/88",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:200::/87",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:400::/86",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:800::/85",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:1000::/84",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:2000::/83",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:4000::/82",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:0:8000::/81",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:1::/80",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:2::/79",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:4::/78",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:8::/77",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:10::/76",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:20::/75",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:40::/74",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:80::/73",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:100::/72",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:200::/71",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:400::/70",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:800::/69",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:1000::/68",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:2000::/67",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:4000::/66",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:19:8000::/65",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:1a::/63",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
     "ip_address": "2603:1010:6:1a::5d5/128",
     "ip_type": "IPv6",
     "service": "AzureArcInfrastructure.AustraliaEast",
@@ -5289,48 +4503,6 @@
     "ip_address": "2603:1010:6:1b::7d0/127",
     "ip_type": "IPv6",
     "service": "AzureArcInfrastructure.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:1c::/62",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:20::/59",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:40::/58",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:80::/57",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:100::/56",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:200::/55",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:400::/54",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
   },
   {
@@ -5487,12 +4659,6 @@
     "ip_address": "2603:1010:6:402::580/121",
     "ip_type": "IPv6",
     "service": "AzureContainerRegistry.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:800::/53",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
   },
   {
@@ -5718,12 +4884,6 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "2603:1010:6:1000::/52",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
     "ip_address": "2603:1010:6:1000::a/128",
     "ip_type": "IPv6",
     "service": "AzureDevOps.AustraliaEast",
@@ -5733,30 +4893,6 @@
     "ip_address": "2603:1010:6:1000::1c/126",
     "ip_type": "IPv6",
     "service": "AzureResourceManager.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:2000::/51",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:4000::/50",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:6:8000::/49",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "2603:1010:7::/48",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
   },
   {
@@ -5857,6 +4993,12 @@
   },
   {
     "ip_address": "2603:1061:1314:800::/54",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiaeast",
+    "region": "australiaeast"
+  },
+  {
+    "ip_address": "2603:1061:1600:c020::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
