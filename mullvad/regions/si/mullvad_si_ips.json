@@ -1,7 +1,19 @@
 [
   {
+    "ip_address": "134.49.89.3/32",
+    "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "si"
+  },
+  {
     "ip_address": "134.49.89.126/32",
     "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "si"
+  },
+  {
+    "ip_address": "2a12:601::1:f001/128",
+    "ip_type": "IPv6",
     "service": "mullvad-wireguard",
     "region": "si"
   },

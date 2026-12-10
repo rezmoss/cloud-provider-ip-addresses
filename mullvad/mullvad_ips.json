@@ -1602,10 +1602,28 @@
     "region": "es"
   },
   {
+    "ip_address": "134.49.89.3/32",
+    "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "si"
+  },
+  {
     "ip_address": "134.49.89.126/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
     "region": "si"
+  },
+  {
+    "ip_address": "134.49.92.3/32",
+    "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "gb"
+  },
+  {
+    "ip_address": "134.49.92.126/32",
+    "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "gb"
   },
   {
     "ip_address": "135.136.4.130/32",
@@ -3034,18 +3052,6 @@
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
     "region": "se"
-  },
-  {
-    "ip_address": "185.201.188.3/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "gb"
-  },
-  {
-    "ip_address": "185.201.188.33/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "gb"
   },
   {
     "ip_address": "185.204.1.203/32",
@@ -6306,18 +6312,6 @@
     "region": "us"
   },
   {
-    "ip_address": "2a06:3040:d:410::f001/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "gb"
-  },
-  {
-    "ip_address": "2a06:3040:d:410::f101/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "gb"
-  },
-  {
     "ip_address": "2a06:3040:f:601::f001/128",
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
@@ -6846,9 +6840,27 @@
     "region": "au"
   },
   {
+    "ip_address": "2a12:601::1:f001/128",
+    "ip_type": "IPv6",
+    "service": "mullvad-wireguard",
+    "region": "si"
+  },
+  {
     "ip_address": "2a12:601::2:f001/128",
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
     "region": "si"
+  },
+  {
+    "ip_address": "2a12:602::1:f001/128",
+    "ip_type": "IPv6",
+    "service": "mullvad-wireguard",
+    "region": "gb"
+  },
+  {
+    "ip_address": "2a12:602::2:f001/128",
+    "ip_type": "IPv6",
+    "service": "mullvad-wireguard",
+    "region": "gb"
   }
 ]

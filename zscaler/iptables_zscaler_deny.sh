@@ -1,6 +1,6 @@
 #!/bin/bash
 # Zscaler IP Ranges
-# Updated: 2026-12-09 02:20:53
+# Updated: 2026-12-10 13:57:33
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -77,6 +77,7 @@ iptables -A INPUT -s 153.69.30.0/24 -j DROP
 iptables -A INPUT -s 155.95.82.0/24 -j DROP
 iptables -A INPUT -s 155.95.84.0/24 -j DROP
 iptables -A INPUT -s 155.95.86.0/24 -j DROP
+iptables -A INPUT -s 155.178.8.0/24 -j DROP
 iptables -A INPUT -s 156.77.184.0/23 -j DROP
 iptables -A INPUT -s 156.77.186.0/24 -j DROP
 iptables -A INPUT -s 159.198.136.0/23 -j DROP

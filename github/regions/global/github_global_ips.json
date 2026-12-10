@@ -515,6 +515,51 @@
     "service": "actions"
   },
   {
+    "ip_address": "4.232.238.80/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "4.232.238.80/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "4.232.238.80/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "4.232.238.192/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "4.232.238.192/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "4.232.238.192/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "4.232.238.208/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "4.232.238.208/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "4.232.238.208/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
     "ip_address": "4.234.31.32/28",
     "ip_type": "IPv4",
     "service": "copilot"
@@ -1368,6 +1413,81 @@
     "ip_address": "9.234.128.0/17",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "9.235.28.112/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "9.235.28.112/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "9.235.28.112/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "9.235.30.16/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "9.235.30.16/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "9.235.30.16/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "9.235.30.32/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "9.235.30.32/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "9.235.30.32/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "9.235.83.0/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "9.235.83.0/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "9.235.83.0/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "9.235.100.0/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "9.235.100.0/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "9.235.100.0/28",
+    "ip_type": "IPv4",
+    "service": "web"
   },
   {
     "ip_address": "13.64.0.0/16",
@@ -8775,6 +8895,21 @@
     "service": "web"
   },
   {
+    "ip_address": "20.208.91.0/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "20.208.91.0/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "20.208.91.0/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
     "ip_address": "20.209.0.0/23",
     "ip_type": "IPv4",
     "service": "actions"
@@ -9058,6 +9193,81 @@
     "ip_address": "20.209.244.0/23",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "20.215.35.144/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "20.215.35.144/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "20.215.35.144/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "20.215.35.160/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "20.215.35.160/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "20.215.35.160/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "20.215.35.176/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "20.215.35.176/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "20.215.35.176/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "20.215.35.192/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "20.215.35.192/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "20.215.35.192/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "20.215.35.208/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "20.215.35.208/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "20.215.35.208/28",
+    "ip_type": "IPv4",
+    "service": "web"
   },
   {
     "ip_address": "20.217.135.0/32",
@@ -25795,6 +26005,21 @@
     "service": "actions"
   },
   {
+    "ip_address": "74.161.57.176/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "74.161.57.176/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "74.161.57.176/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
     "ip_address": "74.161.79.192/28",
     "ip_type": "IPv4",
     "service": "copilot"
@@ -26943,6 +27168,66 @@
     "ip_address": "134.33.128.0/17",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "134.112.42.64/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "134.112.42.64/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "134.112.42.64/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "134.112.58.144/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "134.112.58.144/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "134.112.58.144/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "134.112.58.160/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "134.112.58.160/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "134.112.58.160/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "134.112.58.176/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "134.112.58.176/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "134.112.58.176/28",
+    "ip_type": "IPv4",
+    "service": "web"
   },
   {
     "ip_address": "134.138.0.0/17",
@@ -29403,6 +29688,21 @@
     "ip_address": "172.212.128.0/17",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "172.213.77.160/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "172.213.77.160/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "172.213.77.160/28",
+    "ip_type": "IPv4",
+    "service": "web"
   },
   {
     "ip_address": "172.214.0.0/17",

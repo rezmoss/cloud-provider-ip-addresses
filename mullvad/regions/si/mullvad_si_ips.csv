@@ -1,3 +1,5 @@
 ip_address,ip_type,service,region
+134.49.89.3/32,IPv4,mullvad-wireguard,si
 134.49.89.126/32,IPv4,mullvad-wireguard,si
+2a12:601::1:f001/128,IPv6,mullvad-wireguard,si
 2a12:601::2:f001/128,IPv6,mullvad-wireguard,si

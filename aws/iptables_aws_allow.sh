@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-09 02:15:56
+# Updated: 2026-12-10 13:51:02
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -408,9 +408,10 @@ iptables -A INPUT -s 15.248.163.1/32 -j ACCEPT
 iptables -A INPUT -s 15.248.164.0/23 -j ACCEPT
 iptables -A INPUT -s 15.248.167.0/28 -j ACCEPT
 iptables -A INPUT -s 15.248.167.16/29 -j ACCEPT
+iptables -A INPUT -s 15.248.167.24/30 -j ACCEPT
 iptables -A INPUT -s 15.248.168.0/21 -j ACCEPT
 iptables -A INPUT -s 15.248.176.0/20 -j ACCEPT
-iptables -A INPUT -s 15.248.192.0/31 -j ACCEPT
+iptables -A INPUT -s 15.248.192.0/30 -j ACCEPT
 iptables -A INPUT -s 15.248.193.0/31 -j ACCEPT
 iptables -A INPUT -s 15.248.194.0/23 -j ACCEPT
 iptables -A INPUT -s 15.248.198.0/24 -j ACCEPT
@@ -624,6 +625,7 @@ iptables -A INPUT -s 40.38.0.0/15 -j ACCEPT
 iptables -A INPUT -s 40.138.216.0/22 -j ACCEPT
 iptables -A INPUT -s 40.143.64.0/21 -j ACCEPT
 iptables -A INPUT -s 40.163.0.0/21 -j ACCEPT
+iptables -A INPUT -s 40.163.8.0/24 -j ACCEPT
 iptables -A INPUT -s 40.164.0.0/14 -j ACCEPT
 iptables -A INPUT -s 40.168.224.0/21 -j ACCEPT
 iptables -A INPUT -s 40.168.255.0/24 -j ACCEPT
@@ -3322,10 +3324,11 @@ ip6tables -A INPUT -s 2600:f0fb:c002::/56 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c003::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c004::/46 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c008::/46 -j ACCEPT
-ip6tables -A INPUT -s 2600:f0fb:c00c::/48 -j ACCEPT
+ip6tables -A INPUT -s 2600:f0fb:c00c::/47 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c0ff::/56 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c800::/45 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c808::/47 -j ACCEPT
+ip6tables -A INPUT -s 2600:f0fb:c80a::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c900::/49 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:c900:8000::/51 -j ACCEPT
 ip6tables -A INPUT -s 2600:f0fb:ca00::/50 -j ACCEPT
@@ -3493,6 +3496,7 @@ ip6tables -A INPUT -s 2606:7b40:1a2f:c310::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a2f:c320::/59 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a2f:c340::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a3c:330::/60 -j ACCEPT
+ip6tables -A INPUT -s 2606:7b40:1a3f:4000::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a3f:4200::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a3f:4240::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a3f:4320::/60 -j ACCEPT

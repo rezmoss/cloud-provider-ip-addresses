@@ -1,6 +1,6 @@
 # claudebot IP ranges - ipset restore format (hash:net)
-# Version: 7 | Generated: 2026-12-09 | Last changed: 2026-10-22
-# IPv4: 14 merged subnets, 1037 unique IPs
+# Version: 8 | Generated: 2026-12-10 | Last changed: 2026-12-10
+# IPv4: 15 merged subnets, 1069 unique IPs
 # IPv6: 0 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -21,4 +21,5 @@ add claudebot_v4 34.162.244.71/32
 add claudebot_v4 34.186.252.4/32
 add claudebot_v4 136.79.143.251/32
 add claudebot_v4 136.83.20.215/32
+add claudebot_v4 153.61.208.192/27
 add claudebot_v4 216.73.216.0/22

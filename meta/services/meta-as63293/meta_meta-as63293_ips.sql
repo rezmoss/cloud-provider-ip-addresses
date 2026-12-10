@@ -104,7 +104,6 @@ INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('157.240.1
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('157.240.190.0/24', 'IPv4');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('157.240.191.0/24', 'IPv4');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff00::/48', 'IPv6');
-INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff03::/48', 'IPv6');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff04::/48', 'IPv6');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff05::/48', 'IPv6');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff06::/48', 'IPv6');
@@ -146,7 +145,6 @@ INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff4d::/48', 'IPv6');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff4e::/48', 'IPv6');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff4f::/48', 'IPv6');
-INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff50::/48', 'IPv6');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff51::/48', 'IPv6');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff52::/48', 'IPv6');
 INSERT INTO `meta_meta-as63293_ips` (`ip_address`, `ip_type`) VALUES ('2a03:2887:ff53::/48', 'IPv6');

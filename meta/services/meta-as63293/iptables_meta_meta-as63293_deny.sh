@@ -1,6 +1,6 @@
 #!/bin/bash
 # Meta IP Ranges
-# Updated: 2026-12-08 02:22:22
+# Updated: 2026-12-10 13:56:26
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -53,7 +53,6 @@ iptables -A INPUT -s 157.240.181.0/24 -j DROP
 iptables -A INPUT -s 157.240.182.0/23 -j DROP
 iptables -A INPUT -s 157.240.184.0/21 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff00::/48 -j DROP
-ip6tables -A INPUT -s 2a03:2887:ff03::/48 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff04::/46 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff09::/48 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff0a::/48 -j DROP
@@ -75,7 +74,9 @@ ip6tables -A INPUT -s 2a03:2887:ff44::/47 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff48::/46 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff4d::/48 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff4e::/47 -j DROP
-ip6tables -A INPUT -s 2a03:2887:ff50::/45 -j DROP
+ip6tables -A INPUT -s 2a03:2887:ff51::/48 -j DROP
+ip6tables -A INPUT -s 2a03:2887:ff52::/47 -j DROP
+ip6tables -A INPUT -s 2a03:2887:ff54::/46 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff58::/47 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff5a::/48 -j DROP
 ip6tables -A INPUT -s 2a03:2887:ff5f::/48 -j DROP

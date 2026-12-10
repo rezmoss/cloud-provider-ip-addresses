@@ -168,6 +168,12 @@
     "region": "global"
   },
   {
+    "ip_address": "172.224.36.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as36183",
+    "region": "global"
+  },
+  {
     "ip_address": "172.224.37.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as36183",
@@ -2995,6 +3001,12 @@
   },
   {
     "ip_address": "2a02:26f7:12::/48",
+    "ip_type": "IPv6",
+    "service": "akamai-as36183",
+    "region": "global"
+  },
+  {
+    "ip_address": "2a02:26f7:13::/48",
     "ip_type": "IPv6",
     "service": "akamai-as36183",
     "region": "global"

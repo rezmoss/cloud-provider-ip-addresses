@@ -1,6 +1,6 @@
 #!/bin/bash
 # Claudebot IP Ranges
-# Updated: 2026-10-22 02:27:04
+# Updated: 2026-12-10 13:53:00
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -20,4 +20,5 @@ iptables -A INPUT -s 34.162.244.71/32 -j ACCEPT
 iptables -A INPUT -s 34.186.252.4/32 -j ACCEPT
 iptables -A INPUT -s 136.79.143.251/32 -j ACCEPT
 iptables -A INPUT -s 136.83.20.215/32 -j ACCEPT
+iptables -A INPUT -s 153.61.208.192/27 -j ACCEPT
 iptables -A INPUT -s 216.73.216.0/22 -j ACCEPT

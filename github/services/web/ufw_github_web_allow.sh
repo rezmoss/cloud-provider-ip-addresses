@@ -1,6 +1,6 @@
 #!/bin/bash
 # Github IP Ranges
-# Updated: 2026-11-20 02:18:21
+# Updated: 2026-12-10 13:52:56
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -27,6 +27,8 @@ ufw allow from 4.225.187.240/28
 ufw allow from 4.225.189.240/28
 ufw allow from 4.228.31.144/32
 ufw allow from 4.228.31.150/32
+ufw allow from 4.232.238.80/28
+ufw allow from 4.232.238.192/27
 ufw allow from 4.234.31.32/28
 ufw allow from 4.234.31.128/28
 ufw allow from 4.234.47.112/28
@@ -34,6 +36,11 @@ ufw allow from 4.236.95.112/28
 ufw allow from 4.237.22.36/32
 ufw allow from 4.237.22.38/32
 ufw allow from 4.249.131.164/32
+ufw allow from 9.235.28.112/28
+ufw allow from 9.235.30.16/28
+ufw allow from 9.235.30.32/28
+ufw allow from 9.235.83.0/28
+ufw allow from 9.235.100.0/28
 ufw allow from 20.6.7.16/28
 ufw allow from 20.26.58.32/28
 ufw allow from 20.26.68.64/28
@@ -57,6 +64,10 @@ ufw allow from 20.205.243.166/32
 ufw allow from 20.207.73.81/32
 ufw allow from 20.207.73.82/32
 ufw allow from 20.208.89.80/28
+ufw allow from 20.208.91.0/28
+ufw allow from 20.215.35.144/28
+ufw allow from 20.215.35.160/27
+ufw allow from 20.215.35.192/27
 ufw allow from 20.217.135.1/32
 ufw allow from 20.217.135.5/32
 ufw allow from 20.233.83.145/32
@@ -75,7 +86,11 @@ ufw allow from 48.204.201.5/32
 ufw allow from 57.155.223.240/28
 ufw allow from 57.166.80.144/28
 ufw allow from 74.158.248.0/28
+ufw allow from 74.161.57.176/28
 ufw allow from 74.161.79.192/28
+ufw allow from 134.112.42.64/28
+ufw allow from 134.112.58.144/28
+ufw allow from 134.112.58.160/27
 ufw allow from 135.235.149.144/28
 ufw allow from 140.82.112.0/20
 ufw allow from 143.55.64.0/20
@@ -89,6 +104,7 @@ ufw allow from 172.182.252.130/32
 ufw allow from 172.182.252.133/32
 ufw allow from 172.194.155.208/28
 ufw allow from 172.194.218.192/28
+ufw allow from 172.213.77.160/28
 ufw allow from 185.199.108.0/22
 ufw allow from 192.30.252.0/22
 ufw allow from 2606:50c0::/32

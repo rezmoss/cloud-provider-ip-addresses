@@ -27,6 +27,7 @@ ip_address,ip_type,service,region
 172.224.33.0/24,IPv4,akamai-as36183,global
 172.224.34.0/24,IPv4,akamai-as36183,global
 172.224.35.0/24,IPv4,akamai-as36183,global
+172.224.36.0/24,IPv4,akamai-as36183,global
 172.224.37.0/24,IPv4,akamai-as36183,global
 172.224.38.0/24,IPv4,akamai-as36183,global
 172.224.39.0/24,IPv4,akamai-as36183,global
@@ -499,6 +500,7 @@ ip_address,ip_type,service,region
 2a02:26f7:10::/48,IPv6,akamai-as36183,global
 2a02:26f7:11::/48,IPv6,akamai-as36183,global
 2a02:26f7:12::/48,IPv6,akamai-as36183,global
+2a02:26f7:13::/48,IPv6,akamai-as36183,global
 2a02:26f7:16::/48,IPv6,akamai-as36183,global
 2a02:26f7:18::/48,IPv6,akamai-as36183,global
 2a02:26f7:1a::/48,IPv6,akamai-as36183,global

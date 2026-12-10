@@ -4020,12 +4020,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2a03:2887:ff03::/48",
-    "ip_type": "IPv6",
-    "service": "meta-as63293",
-    "region": "global"
-  },
-  {
     "ip_address": "2a03:2887:ff04::/48",
     "ip_type": "IPv6",
     "service": "meta-as63293",
@@ -4267,12 +4261,6 @@
   },
   {
     "ip_address": "2a03:2887:ff4f::/48",
-    "ip_type": "IPv6",
-    "service": "meta-as63293",
-    "region": "global"
-  },
-  {
-    "ip_address": "2a03:2887:ff50::/48",
     "ip_type": "IPv6",
     "service": "meta-as63293",
     "region": "global"

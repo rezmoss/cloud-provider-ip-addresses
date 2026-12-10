@@ -1,5 +1,5 @@
 # gptbot IP ranges - ipset restore format (hash:net)
-# Version: 36 | Generated: 2026-12-09 | Last changed: 2026-12-04
+# Version: 36 | Generated: 2026-12-10 | Last changed: 2026-12-04
 # IPv4: 381 merged subnets, 75872 unique IPs
 # IPv6: 0 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

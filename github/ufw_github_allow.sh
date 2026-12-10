@@ -1,6 +1,6 @@
 #!/bin/bash
 # Github IP Ranges
-# Updated: 2026-11-20 02:18:19
+# Updated: 2026-12-10 13:52:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -40,6 +40,8 @@ ufw allow from 4.228.31.150/32
 ufw allow from 4.228.31.152/31
 ufw allow from 4.229.0.0/16
 ufw allow from 4.231.0.0/16
+ufw allow from 4.232.238.80/28
+ufw allow from 4.232.238.192/27
 ufw allow from 4.234.31.32/28
 ufw allow from 4.234.31.128/28
 ufw allow from 4.234.47.112/28
@@ -144,6 +146,11 @@ ufw allow from 9.129.248.96/28
 ufw allow from 9.163.0.0/16
 ufw allow from 9.169.0.0/16
 ufw allow from 9.234.0.0/16
+ufw allow from 9.235.28.112/28
+ufw allow from 9.235.30.16/28
+ufw allow from 9.235.30.32/28
+ufw allow from 9.235.83.0/28
+ufw allow from 9.235.100.0/28
 ufw allow from 13.64.0.0/15
 ufw allow from 13.66.0.0/16
 ufw allow from 13.67.128.0/20
@@ -1018,6 +1025,7 @@ ufw allow from 20.207.73.85/32
 ufw allow from 20.207.73.86/32
 ufw allow from 20.207.73.89/32
 ufw allow from 20.208.89.80/28
+ufw allow from 20.208.91.0/28
 ufw allow from 20.209.0.0/23
 ufw allow from 20.209.4.0/23
 ufw allow from 20.209.10.0/23
@@ -1059,6 +1067,9 @@ ufw allow from 20.209.220.0/22
 ufw allow from 20.209.224.0/22
 ufw allow from 20.209.230.0/23
 ufw allow from 20.209.244.0/23
+ufw allow from 20.215.35.144/28
+ufw allow from 20.215.35.160/27
+ufw allow from 20.215.35.192/27
 ufw allow from 20.217.135.0/31
 ufw allow from 20.217.135.4/31
 ufw allow from 20.217.135.9/32
@@ -3418,6 +3429,7 @@ ufw allow from 74.155.0.0/16
 ufw allow from 74.157.0.0/16
 ufw allow from 74.158.128.0/17
 ufw allow from 74.159.0.0/16
+ufw allow from 74.161.57.176/28
 ufw allow from 74.161.79.192/28
 ufw allow from 74.178.0.0/15
 ufw allow from 74.234.0.0/15
@@ -3588,6 +3600,9 @@ ufw allow from 132.220.88.0/21
 ufw allow from 132.220.96.0/19
 ufw allow from 132.220.128.0/17
 ufw allow from 134.33.0.0/16
+ufw allow from 134.112.42.64/28
+ufw allow from 134.112.58.144/28
+ufw allow from 134.112.58.160/27
 ufw allow from 134.138.0.0/17
 ufw allow from 134.149.0.0/21
 ufw allow from 134.149.8.0/23
@@ -3876,6 +3891,7 @@ ufw allow from 172.206.0.0/16
 ufw allow from 172.208.0.0/16
 ufw allow from 172.210.0.0/15
 ufw allow from 172.212.0.0/16
+ufw allow from 172.213.77.160/28
 ufw allow from 172.214.0.0/16
 ufw allow from 172.215.128.0/17
 ufw allow from 185.199.108.0/22

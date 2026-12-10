@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-11-25 02:23:34
+# Updated: 2026-12-10 13:57:04
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -14,9 +14,7 @@ iptables -A INPUT -s 172.224.8.0/22 -j ACCEPT
 iptables -A INPUT -s 172.224.13.0/24 -j ACCEPT
 iptables -A INPUT -s 172.224.16.0/22 -j ACCEPT
 iptables -A INPUT -s 172.224.24.0/21 -j ACCEPT
-iptables -A INPUT -s 172.224.32.0/22 -j ACCEPT
-iptables -A INPUT -s 172.224.37.0/24 -j ACCEPT
-iptables -A INPUT -s 172.224.38.0/23 -j ACCEPT
+iptables -A INPUT -s 172.224.32.0/21 -j ACCEPT
 iptables -A INPUT -s 172.224.41.0/24 -j ACCEPT
 iptables -A INPUT -s 172.224.42.0/24 -j ACCEPT
 iptables -A INPUT -s 172.224.44.0/24 -j ACCEPT
@@ -240,8 +238,7 @@ iptables -A INPUT -s 172.226.220.0/24 -j ACCEPT
 iptables -A INPUT -s 172.226.226.0/24 -j ACCEPT
 ip6tables -A INPUT -s 2a02:26f7:2::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a02:26f7:4::/46 -j ACCEPT
-ip6tables -A INPUT -s 2a02:26f7:10::/47 -j ACCEPT
-ip6tables -A INPUT -s 2a02:26f7:12::/48 -j ACCEPT
+ip6tables -A INPUT -s 2a02:26f7:10::/46 -j ACCEPT
 ip6tables -A INPUT -s 2a02:26f7:16::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a02:26f7:18::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a02:26f7:1a::/48 -j ACCEPT

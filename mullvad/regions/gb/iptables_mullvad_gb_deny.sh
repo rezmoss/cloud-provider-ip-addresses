@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-08-28 04:57:58
+# Updated: 2026-12-10 13:57:40
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -10,6 +10,8 @@
 iptables -A INPUT -s 45.66.219.3/32 -j DROP
 iptables -A INPUT -s 45.66.219.166/32 -j DROP
 iptables -A INPUT -s 45.66.219.209/32 -j DROP
+iptables -A INPUT -s 134.49.92.3/32 -j DROP
+iptables -A INPUT -s 134.49.92.126/32 -j DROP
 iptables -A INPUT -s 135.136.21.2/32 -j DROP
 iptables -A INPUT -s 135.136.22.2/32 -j DROP
 iptables -A INPUT -s 135.136.22.130/32 -j DROP
@@ -25,8 +27,6 @@ iptables -A INPUT -s 167.160.13.127/32 -j DROP
 iptables -A INPUT -s 185.195.232.66/31 -j DROP
 iptables -A INPUT -s 185.195.232.68/31 -j DROP
 iptables -A INPUT -s 185.195.232.70/32 -j DROP
-iptables -A INPUT -s 185.201.188.3/32 -j DROP
-iptables -A INPUT -s 185.201.188.33/32 -j DROP
 ip6tables -A INPUT -s 2001:ac8:8b:104::f001/128 -j DROP
 ip6tables -A INPUT -s 2001:ac8:8b:105::f001/128 -j DROP
 ip6tables -A INPUT -s 2001:ac8:8b:106::f001/128 -j DROP
@@ -44,8 +44,8 @@ ip6tables -A INPUT -s 2a03:ee40:3304::f101/128 -j DROP
 ip6tables -A INPUT -s 2a04:9dc0:18:70::f001/128 -j DROP
 ip6tables -A INPUT -s 2a04:9dc0:18:71::f001/128 -j DROP
 ip6tables -A INPUT -s 2a04:9dc0:18:73::f001/128 -j DROP
-ip6tables -A INPUT -s 2a06:3040:d:410::f001/128 -j DROP
-ip6tables -A INPUT -s 2a06:3040:d:410::f101/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:701:1::f001/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:701:2::f001/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:701:3::f001/128 -j DROP
+ip6tables -A INPUT -s 2a12:602::1:f001/128 -j DROP
+ip6tables -A INPUT -s 2a12:602::2:f001/128 -j DROP

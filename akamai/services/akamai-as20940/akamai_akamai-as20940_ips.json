@@ -27456,12 +27456,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2600:3c20::/32",
-    "ip_type": "IPv6",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
     "ip_address": "2620:11b:d021::/48",
     "ip_type": "IPv6",
     "service": "akamai-as20940",

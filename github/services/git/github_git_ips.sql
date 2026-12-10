@@ -29,6 +29,9 @@ INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.225.189.240/28
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.228.31.144/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.228.31.145/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.228.31.150/32', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.232.238.80/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.232.238.192/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.232.238.208/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.234.31.32/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.234.31.128/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.234.47.112/28', 'IPv4');
@@ -38,6 +41,11 @@ INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.237.22.38/32',
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.237.22.40/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.249.131.163/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('4.249.131.164/32', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('9.235.28.112/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('9.235.30.16/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('9.235.30.32/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('9.235.83.0/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('9.235.100.0/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.6.7.16/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.26.58.32/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.26.68.64/28', 'IPv4');
@@ -71,6 +79,12 @@ INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.207.73.81/32'
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.207.73.82/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.207.73.83/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.208.89.80/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.208.91.0/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.215.35.144/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.215.35.160/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.215.35.176/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.215.35.192/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.215.35.208/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.217.135.1/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.217.135.4/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('20.217.135.5/32', 'IPv4');
@@ -98,7 +112,12 @@ INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('48.204.201.6/32'
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('57.155.223.240/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('57.166.80.144/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('74.158.248.0/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('74.161.57.176/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('74.161.79.192/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('134.112.42.64/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('134.112.58.144/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('134.112.58.160/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('134.112.58.176/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('135.235.149.144/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('140.82.112.0/20', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('143.55.64.0/20', 'IPv4');
@@ -113,6 +132,7 @@ INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('172.182.252.133/
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('172.182.252.135/32', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('172.194.155.208/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('172.194.218.192/28', 'IPv4');
+INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('172.213.77.160/28', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('185.199.108.0/22', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('192.30.252.0/22', 'IPv4');
 INSERT INTO `github_git_ips` (`ip_address`, `ip_type`) VALUES ('2606:50c0::/32', 'IPv6');

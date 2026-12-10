@@ -19,4 +19,5 @@ INSERT INTO `claudebot_ips` (`ip_address`, `ip_type`) VALUES ('34.162.244.71/32'
 INSERT INTO `claudebot_ips` (`ip_address`, `ip_type`) VALUES ('34.186.252.4/32', 'IPv4');
 INSERT INTO `claudebot_ips` (`ip_address`, `ip_type`) VALUES ('136.79.143.251/32', 'IPv4');
 INSERT INTO `claudebot_ips` (`ip_address`, `ip_type`) VALUES ('136.83.20.215/32', 'IPv4');
+INSERT INTO `claudebot_ips` (`ip_address`, `ip_type`) VALUES ('153.61.208.192/27', 'IPv4');
 INSERT INTO `claudebot_ips` (`ip_address`, `ip_type`) VALUES ('216.73.216.0/22', 'IPv4');

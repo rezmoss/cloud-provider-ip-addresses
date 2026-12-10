@@ -1,11 +1,13 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-09 02:21:01
+# Updated: 2026-12-10 13:57:40
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # iptables deny rules for mullvad
 
+iptables -A INPUT -s 134.49.89.3/32 -j DROP
 iptables -A INPUT -s 134.49.89.126/32 -j DROP
+ip6tables -A INPUT -s 2a12:601::1:f001/128 -j DROP
 ip6tables -A INPUT -s 2a12:601::2:f001/128 -j DROP

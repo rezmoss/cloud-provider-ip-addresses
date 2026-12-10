@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-09 02:20:42
+# Updated: 2026-12-10 13:57:24
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -1231,7 +1231,6 @@ ip6tables -A INPUT -s 2a0a:7d00::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0b:b740::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0c:4880::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0c:7881:1312::/48 -j ACCEPT
-ip6tables -A INPUT -s 2a0c:7881:aa23::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0c:7885:1::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0c:7886:44::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0c:7886:66::/48 -j ACCEPT
@@ -1249,7 +1248,6 @@ ip6tables -A INPUT -s 2a0d:9400::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0d:d902::/31 -j ACCEPT
 ip6tables -A INPUT -s 2a0d:d907::/32 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:15c0:11::/48 -j ACCEPT
-ip6tables -A INPUT -s 2a0e:15c5:acab::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:15c7:b::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:15c7:22::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:15c7:33::/48 -j ACCEPT
@@ -1259,7 +1257,6 @@ ip6tables -A INPUT -s 2a0e:1a83:33::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:1a83:44::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:5800::/29 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:9b00::/29 -j ACCEPT
-ip6tables -A INPUT -s 2a0e:f200:154::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:f200:164::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:f200:174::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a0e:f200:184::/48 -j ACCEPT

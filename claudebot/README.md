@@ -1,6 +1,6 @@
 # ClaudeBot IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-09** · Total CIDRs: **14** · IPv4: **14** · IPv6: **0** · Services: **1**
+> Last updated: **2026-12-10** · Total CIDRs: **15** · IPv4: **15** · IPv6: **0** · Services: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **ClaudeBot**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.
@@ -30,9 +30,9 @@ Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and
 ```
 136.79.143.251/32
 136.83.20.215/32
+153.61.208.192/27
 216.73.216.0/22
 34.152.124.140/32
-34.153.21.190/32
 ```
 
 ## Why these ranges change

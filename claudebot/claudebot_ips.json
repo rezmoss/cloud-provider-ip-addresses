@@ -65,6 +65,11 @@
     "service": "claudebot"
   },
   {
+    "ip_address": "153.61.208.192/27",
+    "ip_type": "IPv4",
+    "service": "claudebot"
+  },
+  {
     "ip_address": "216.73.216.0/22",
     "ip_type": "IPv4",
     "service": "claudebot"

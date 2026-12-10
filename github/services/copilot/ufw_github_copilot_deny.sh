@@ -1,6 +1,6 @@
 #!/bin/bash
 # Github IP Ranges
-# Updated: 2026-11-20 02:18:21
+# Updated: 2026-12-10 13:52:56
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -25,12 +25,19 @@ ufw deny from 4.225.11.192/32
 ufw deny from 4.225.187.240/28
 ufw deny from 4.225.189.240/28
 ufw deny from 4.228.31.153/32
+ufw deny from 4.232.238.80/28
+ufw deny from 4.232.238.192/27
 ufw deny from 4.234.31.32/28
 ufw deny from 4.234.31.128/28
 ufw deny from 4.234.47.112/28
 ufw deny from 4.236.95.112/28
 ufw deny from 4.237.22.41/32
 ufw deny from 4.249.131.160/32
+ufw deny from 9.235.28.112/28
+ufw deny from 9.235.30.16/28
+ufw deny from 9.235.30.32/28
+ufw deny from 9.235.83.0/28
+ufw deny from 9.235.100.0/28
 ufw deny from 13.107.5.93/32
 ufw deny from 20.6.7.16/28
 ufw deny from 20.26.58.32/28
@@ -49,6 +56,10 @@ ufw deny from 20.200.245.249/32
 ufw deny from 20.205.243.169/32
 ufw deny from 20.207.73.89/32
 ufw deny from 20.208.89.80/28
+ufw deny from 20.208.91.0/28
+ufw deny from 20.215.35.144/28
+ufw deny from 20.215.35.160/27
+ufw deny from 20.215.35.192/27
 ufw deny from 20.217.135.9/32
 ufw deny from 20.233.83.153/32
 ufw deny from 20.247.166.64/28
@@ -67,7 +78,11 @@ ufw deny from 52.175.140.176/32
 ufw deny from 57.155.223.240/28
 ufw deny from 57.166.80.144/28
 ufw deny from 74.158.248.0/28
+ufw deny from 74.161.57.176/28
 ufw deny from 74.161.79.192/28
+ufw deny from 134.112.42.64/28
+ufw deny from 134.112.58.144/28
+ufw deny from 134.112.58.160/27
 ufw deny from 135.235.149.144/28
 ufw deny from 138.91.182.224/32
 ufw deny from 140.82.112.0/20
@@ -81,6 +96,7 @@ ufw deny from 172.139.64.112/28
 ufw deny from 172.182.252.128/32
 ufw deny from 172.194.155.208/28
 ufw deny from 172.194.218.192/28
+ufw deny from 172.213.77.160/28
 ufw deny from 185.199.108.0/22
 ufw deny from 192.30.252.0/22
 ufw deny from 2606:50c0::/32
