@@ -10032,12 +10032,6 @@
     "region": "us-east-1"
   },
   {
-    "ip_address": "107.176.0.0/15",
-    "ip_type": "IPv4",
-    "service": "EC2",
-    "region": "cn-north-1"
-  },
-  {
     "ip_address": "108.128.0.0/13",
     "ip_type": "IPv4",
     "service": "EC2",

@@ -87,7 +87,6 @@ INSERT INTO `hetzner_hetzner-as24940_ips` (`ip_address`, `ip_type`) VALUES ('188
 INSERT INTO `hetzner_hetzner-as24940_ips` (`ip_address`, `ip_type`) VALUES ('188.245.0.0/16', 'IPv4');
 INSERT INTO `hetzner_hetzner-as24940_ips` (`ip_address`, `ip_type`) VALUES ('193.105.82.0/24', 'IPv4');
 INSERT INTO `hetzner_hetzner-as24940_ips` (`ip_address`, `ip_type`) VALUES ('193.110.6.0/23', 'IPv4');
-INSERT INTO `hetzner_hetzner-as24940_ips` (`ip_address`, `ip_type`) VALUES ('193.163.198.0/24', 'IPv4');
 INSERT INTO `hetzner_hetzner-as24940_ips` (`ip_address`, `ip_type`) VALUES ('194.42.180.0/22', 'IPv4');
 INSERT INTO `hetzner_hetzner-as24940_ips` (`ip_address`, `ip_type`) VALUES ('194.42.184.0/22', 'IPv4');
 INSERT INTO `hetzner_hetzner-as24940_ips` (`ip_address`, `ip_type`) VALUES ('194.62.106.0/24', 'IPv4');

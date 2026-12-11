@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-10T13:58:52.818902",
+  "generated": "2026-12-11T02:27:22.079760",
   "provider_count": 67,
-  "total_ipv4_addresses": 474077812,
-  "total_ipv6_addresses": 635963723378979536329170484912778,
-  "ipv4_space_coverage_pct": 11.038,
+  "total_ipv4_addresses": 473816096,
+  "total_ipv6_addresses": 635963723378979536329170484912777,
+  "ipv4_space_coverage_pct": 11.0319,
   "providers": {
     "cloudflare": {
       "ipv4_cidrs": 15,
@@ -15,10 +15,10 @@
       "regions": 0
     },
     "aws": {
-      "ipv4_cidrs": 10839,
+      "ipv4_cidrs": 10855,
       "ipv6_cidrs": 7084,
-      "total_cidrs": 17923,
-      "ipv4_addresses": 188969291,
+      "total_cidrs": 17939,
+      "ipv4_addresses": 188709211,
       "ipv6_addresses": 3649942208645507928252825468941,
       "services": 27,
       "regions": 43
@@ -78,10 +78,10 @@
       "regions": 0
     },
     "github": {
-      "ipv4_cidrs": 6048,
+      "ipv4_cidrs": 6060,
       "ipv6_cidrs": 2744,
-      "total_cidrs": 8792,
-      "ipv4_addresses": 28714211,
+      "total_cidrs": 8804,
+      "ipv4_addresses": 28714403,
       "ipv6_addresses": 4278579636992952468449697724484,
       "services": 11,
       "regions": 0
@@ -114,10 +114,10 @@
       "regions": 0
     },
     "gptbot": {
-      "ipv4_cidrs": 423,
+      "ipv4_cidrs": 421,
       "ipv6_cidrs": 0,
-      "total_cidrs": 423,
-      "ipv4_addresses": 76640,
+      "total_cidrs": 421,
+      "ipv4_addresses": 76608,
       "ipv6_addresses": 0,
       "services": 3,
       "regions": 0
@@ -312,19 +312,19 @@
       "regions": 1
     },
     "hetzner": {
-      "ipv4_cidrs": 691,
+      "ipv4_cidrs": 690,
       "ipv6_cidrs": 7,
-      "total_cidrs": 698,
-      "ipv4_addresses": 3787520,
+      "total_cidrs": 697,
+      "ipv4_addresses": 3787264,
       "ipv6_addresses": 1426727104202220381450415374336,
       "services": 3,
       "regions": 1
     },
     "ovhcloud": {
-      "ipv4_cidrs": 772,
+      "ipv4_cidrs": 774,
       "ipv6_cidrs": 57,
-      "total_cidrs": 829,
-      "ipv4_addresses": 4678656,
+      "total_cidrs": 831,
+      "ipv4_addresses": 4679168,
       "ipv6_addresses": 318518103545505577918185603072,
       "services": 1,
       "regions": 1
@@ -339,19 +339,19 @@
       "regions": 1
     },
     "akamai": {
-      "ipv4_cidrs": 7742,
+      "ipv4_cidrs": 7735,
       "ipv6_cidrs": 3006,
-      "total_cidrs": 10748,
-      "ipv4_addresses": 21582800,
+      "total_cidrs": 10741,
+      "ipv4_addresses": 21581008,
       "ipv6_addresses": 23938041713587320323684052238336,
       "services": 18,
       "regions": 1
     },
     "leaseweb": {
-      "ipv4_cidrs": 1706,
+      "ipv4_cidrs": 1705,
       "ipv6_cidrs": 360,
-      "total_cidrs": 2066,
-      "ipv4_addresses": 2397440,
+      "total_cidrs": 2065,
+      "ipv4_addresses": 2397184,
       "ipv6_addresses": 94906589695932125365728303906816,
       "services": 18,
       "regions": 1
@@ -402,10 +402,10 @@
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1318,
+      "ipv4_cidrs": 1315,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1318,
-      "ipv4_addresses": 1318,
+      "total_cidrs": 1315,
+      "ipv4_addresses": 1315,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1
@@ -438,11 +438,11 @@
       "regions": 0
     },
     "gcore": {
-      "ipv4_cidrs": 974,
-      "ipv6_cidrs": 835,
-      "total_cidrs": 1809,
-      "ipv4_addresses": 974,
-      "ipv6_addresses": 835,
+      "ipv4_cidrs": 973,
+      "ipv6_cidrs": 834,
+      "total_cidrs": 1807,
+      "ipv4_addresses": 973,
+      "ipv6_addresses": 834,
       "services": 0,
       "regions": 0
     },

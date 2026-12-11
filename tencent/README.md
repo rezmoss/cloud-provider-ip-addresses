@@ -1,6 +1,6 @@
 # Tencent (Tencent Cloud / Tencent Group) IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-10** · Total CIDRs: **3,442** · IPv4: **3,370** · IPv6: **72** · Services: **2** · Regions: **1**
+> Last updated: **2026-12-11** · Total CIDRs: **3,442** · IPv4: **3,370** · IPv6: **72** · Services: **2** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Tencent (Tencent Cloud / Tencent Group)**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

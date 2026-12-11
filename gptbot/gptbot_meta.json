@@ -1,25 +1,25 @@
 {
   "provider": "gptbot",
-  "version": 36,
-  "generated_date": "2026-12-10",
-  "last_changed_date": "2026-12-04",
+  "version": 37,
+  "generated_date": "2026-12-11",
+  "last_changed_date": "2026-12-11",
   "sources": [
     "https://openai.com/gptbot.json",
     "https://openai.com/chatgpt-user.json",
     "https://openai.com/searchbot.json"
   ],
   "ipv4": {
-    "cidrs": 423,
-    "merged_cidrs": 381,
-    "addresses": 75872
+    "cidrs": 421,
+    "merged_cidrs": 380,
+    "addresses": 75840
   },
   "ipv6": {
     "cidrs": 0,
     "merged_cidrs": 0,
     "addresses": 0
   },
-  "total_entries": 423,
-  "content_sha256": "2083e49bd3aaf6a0a92e6df83b479ebb586a9c05439f3837b4a4285fc8cc3764",
+  "total_entries": 421,
+  "content_sha256": "263da7c5ba8af888c24704f28bb9cc89eefc8bb2cd9db4aae81aa9788eedab44",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

@@ -1,23 +1,23 @@
 {
   "provider": "leaseweb",
-  "version": 96,
-  "generated_date": "2026-12-10",
-  "last_changed_date": "2026-12-10",
+  "version": 97,
+  "generated_date": "2026-12-11",
+  "last_changed_date": "2026-12-11",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 1706,
-    "merged_cidrs": 1135,
-    "addresses": 2343680
+    "cidrs": 1705,
+    "merged_cidrs": 1134,
+    "addresses": 2343424
   },
   "ipv6": {
     "cidrs": 360,
     "merged_cidrs": 307,
     "addresses": 94658312600357868972118896541696
   },
-  "total_entries": 2066,
-  "content_sha256": "940efcbe4c8ad66461e9a9e4421fe4b7a8d94db1c71031d39be026576b74a378",
+  "total_entries": 2065,
+  "content_sha256": "27c4741efe8dec3b1d33367a8415dfbe21203b4bf02f57c62c80eb81aa54b896",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

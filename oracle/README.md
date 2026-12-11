@@ -1,6 +1,6 @@
 # Oracle Cloud Infrastructure IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-10** · Total CIDRs: **1,121** · IPv4: **1,121** · IPv6: **0** · Services: **3** · Regions: **57**
+> Last updated: **2026-12-11** · Total CIDRs: **1,121** · IPv4: **1,121** · IPv6: **0** · Services: **3** · Regions: **57**
 
 Machine-readable, daily-updated, validated public IP ranges for **Oracle Cloud Infrastructure**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

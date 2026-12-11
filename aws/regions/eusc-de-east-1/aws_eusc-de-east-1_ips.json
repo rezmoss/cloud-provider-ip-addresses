@@ -276,6 +276,18 @@
     "region": "eusc-de-east-1"
   },
   {
+    "ip_address": "51.72.48.0/22",
+    "ip_type": "IPv4",
+    "service": "EFS",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "51.72.52.0/22",
+    "ip_type": "IPv4",
+    "service": "EFS",
+    "region": "eusc-de-east-1"
+  },
+  {
     "ip_address": "51.72.56.0/22",
     "ip_type": "IPv4",
     "service": "EFS",

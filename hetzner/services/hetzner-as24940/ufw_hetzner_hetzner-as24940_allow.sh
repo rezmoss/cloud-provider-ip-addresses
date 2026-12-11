@@ -1,6 +1,6 @@
 #!/bin/bash
 # Hetzner IP Ranges
-# Updated: 2026-11-28 02:21:22
+# Updated: 2026-12-11 02:25:07
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -78,7 +78,6 @@ ufw allow from 188.40.0.0/16
 ufw allow from 188.245.0.0/16
 ufw allow from 193.105.82.0/24
 ufw allow from 193.110.6.0/23
-ufw allow from 193.163.198.0/24
 ufw allow from 194.42.180.0/22
 ufw allow from 194.42.184.0/22
 ufw allow from 194.62.106.0/24

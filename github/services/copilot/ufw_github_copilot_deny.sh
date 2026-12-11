@@ -1,6 +1,6 @@
 #!/bin/bash
 # Github IP Ranges
-# Updated: 2026-12-10 13:52:56
+# Updated: 2026-12-11 02:21:25
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -92,7 +92,11 @@ ufw deny from 172.130.45.112/28
 ufw deny from 172.130.99.48/28
 ufw deny from 172.130.153.16/28
 ufw deny from 172.130.201.80/28
+ufw deny from 172.131.120.80/28
+ufw deny from 172.134.53.0/28
+ufw deny from 172.134.120.128/28
 ufw deny from 172.139.64.112/28
+ufw deny from 172.170.96.144/28
 ufw deny from 172.182.252.128/32
 ufw deny from 172.194.155.208/28
 ufw deny from 172.194.218.192/28

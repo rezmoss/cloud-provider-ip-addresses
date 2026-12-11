@@ -75,11 +75,6 @@
     "service": "chatgpt-user"
   },
   {
-    "ip_address": "4.201.67.144/28",
-    "ip_type": "IPv4",
-    "service": "chatgpt-user"
-  },
-  {
     "ip_address": "4.201.102.32/28",
     "ip_type": "IPv4",
     "service": "chatgpt-user"
@@ -586,11 +581,6 @@
   },
   {
     "ip_address": "20.195.206.224/28",
-    "ip_type": "IPv4",
-    "service": "chatgpt-user"
-  },
-  {
-    "ip_address": "20.195.206.240/28",
     "ip_type": "IPv4",
     "service": "chatgpt-user"
   },

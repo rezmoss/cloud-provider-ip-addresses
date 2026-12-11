@@ -486,12 +486,6 @@
     "region": "global"
   },
   {
-    "ip_address": "193.163.198.0/24",
-    "ip_type": "IPv4",
-    "service": "hetzner-as24940",
-    "region": "global"
-  },
-  {
     "ip_address": "194.42.180.0/22",
     "ip_type": "IPv4",
     "service": "hetzner-as24940",

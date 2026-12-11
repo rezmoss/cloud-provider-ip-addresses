@@ -1,5 +1,5 @@
 # azure IP ranges - ipset restore format (hash:net)
-# Version: 26 | Generated: 2026-12-10 | Last changed: 2026-12-09
+# Version: 26 | Generated: 2026-12-11 | Last changed: 2026-12-09
 # IPv4: 1121 merged subnets, 66054668 unique IPs
 # IPv6: 2752 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

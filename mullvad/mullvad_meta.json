@@ -1,7 +1,7 @@
 {
   "provider": "mullvad",
   "version": 47,
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "last_changed_date": "2026-12-10",
   "sources": [
     "https://api.mullvad.net/www/relays/all/"

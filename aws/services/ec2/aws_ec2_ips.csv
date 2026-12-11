@@ -1671,7 +1671,6 @@ ip_address,ip_type,service,region
 103.13.189.0/24,IPv4,EC2,us-gov-east-1
 103.14.4.0/23,IPv4,EC2,us-east-2
 107.20.0.0/14,IPv4,EC2,us-east-1
-107.176.0.0/15,IPv4,EC2,cn-north-1
 108.128.0.0/13,IPv4,EC2,eu-west-1
 108.136.0.0/15,IPv4,EC2,ap-southeast-3
 108.175.56.0/22,IPv4,EC2,us-gov-west-1

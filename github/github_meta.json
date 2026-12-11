@@ -1,13 +1,13 @@
 {
   "provider": "github",
-  "version": 29,
-  "generated_date": "2026-12-10",
-  "last_changed_date": "2026-12-10",
+  "version": 30,
+  "generated_date": "2026-12-11",
+  "last_changed_date": "2026-12-11",
   "sources": [
     "https://api.github.com/meta"
   ],
   "ipv4": {
-    "cidrs": 6048,
+    "cidrs": 6060,
     "merged_cidrs": 3966,
     "addresses": 28659544
   },
@@ -16,8 +16,8 @@
     "merged_cidrs": 2547,
     "addresses": 713312323851057276740219959360
   },
-  "total_entries": 8792,
-  "content_sha256": "a0bcdcff8b3ad94949b232500345fef5ba81fb9ac784f0859e476328ee86f2ed",
+  "total_entries": 8804,
+  "content_sha256": "f5bf645ed1b0a550a09fda27e5181786d7c33c58e05b103ac609e4468810a632",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

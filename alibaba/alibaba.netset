@@ -1,5 +1,5 @@
 # alibaba IP ranges - ipset restore format (hash:net)
-# Version: 93 | Generated: 2026-12-10 | Last changed: 2026-12-10
+# Version: 93 | Generated: 2026-12-11 | Last changed: 2026-12-10
 # IPv4: 313 merged subnets, 15558912 unique IPs
 # IPv6: 30 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

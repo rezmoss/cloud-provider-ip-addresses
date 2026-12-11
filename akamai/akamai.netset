@@ -1,5 +1,5 @@
 # akamai IP ranges - ipset restore format (hash:net)
-# Version: 117 | Generated: 2026-12-10 | Last changed: 2026-12-10
+# Version: 118 | Generated: 2026-12-11 | Last changed: 2026-12-11
 # IPv4: 344 merged subnets, 14647760 unique IPs
 # IPv6: 241 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

@@ -370,7 +370,6 @@ ip_address,ip_type,service,region
 45.132.78.0/24,IPv4,leaseweb-as60781,global
 45.132.79.0/24,IPv4,leaseweb-as60781,global
 45.133.208.0/24,IPv4,leaseweb-as60781,global
-45.133.211.0/24,IPv4,leaseweb-as60781,global
 45.135.37.0/24,IPv4,leaseweb-as30633,global
 45.135.136.0/24,IPv4,leaseweb-as28753,global
 45.136.172.0/24,IPv4,leaseweb-as60781,global

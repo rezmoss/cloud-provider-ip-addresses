@@ -505,7 +505,27 @@
     "service": "web"
   },
   {
+    "ip_address": "172.131.120.80/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "172.134.53.0/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "172.134.120.128/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
     "ip_address": "172.139.64.112/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
+    "ip_address": "172.170.96.144/28",
     "ip_type": "IPv4",
     "service": "web"
   },

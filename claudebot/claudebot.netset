@@ -1,5 +1,5 @@
 # claudebot IP ranges - ipset restore format (hash:net)
-# Version: 8 | Generated: 2026-12-10 | Last changed: 2026-12-10
+# Version: 8 | Generated: 2026-12-11 | Last changed: 2026-12-10
 # IPv4: 15 merged subnets, 1069 unique IPs
 # IPv6: 0 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

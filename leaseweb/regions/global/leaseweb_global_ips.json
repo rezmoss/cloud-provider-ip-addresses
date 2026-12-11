@@ -2226,12 +2226,6 @@
     "region": "global"
   },
   {
-    "ip_address": "45.133.211.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as60781",
-    "region": "global"
-  },
-  {
     "ip_address": "45.135.37.0/24",
     "ip_type": "IPv4",
     "service": "leaseweb-as30633",
