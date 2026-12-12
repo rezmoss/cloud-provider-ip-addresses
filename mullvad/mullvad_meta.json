@@ -1,8 +1,8 @@
 {
   "provider": "mullvad",
-  "version": 47,
-  "generated_date": "2026-12-11",
-  "last_changed_date": "2026-12-10",
+  "version": 48,
+  "generated_date": "2026-12-12",
+  "last_changed_date": "2026-12-12",
   "sources": [
     "https://api.mullvad.net/www/relays/all/"
   ],
@@ -17,7 +17,7 @@
     "addresses": 567
   },
   "total_entries": 1144,
-  "content_sha256": "6d9476a0d72e7aeadc2fdfa3ec6cc8e660eaeb7b1e468a7e4ce527bd96bb0501",
+  "content_sha256": "1879d939da8580f83673d5689e475114fce9d1aba2af4167ea5439f65fbccbc1",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

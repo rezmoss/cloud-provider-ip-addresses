@@ -896,6 +896,7 @@ INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('43.125.68.0/22', 'I
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('43.126.0.0/18', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('43.126.64.0/18', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('43.126.128.0/17', 'IPv4');
+INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('43.127.128.0/18', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('45.113.40.0/22', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('45.113.40.0/23', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('45.113.42.0/23', 'IPv4');
@@ -1621,6 +1622,9 @@ INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.64.0/19', 'I
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.96.0/21', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.96.0/22', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.100.0/22', 'IPv4');
+INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.104.0/21', 'IPv4');
+INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.104.0/22', 'IPv4');
+INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.108.0/22', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.128.0/20', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.144.0/20', 'IPv4');
 INSERT INTO `alibaba_ips` (`ip_address`, `ip_type`) VALUES ('106.11.160.0/20', 'IPv4');

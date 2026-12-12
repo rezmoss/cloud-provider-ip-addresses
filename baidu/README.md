@@ -1,6 +1,6 @@
 # Baidu IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-11** · Total CIDRs: **184** · IPv4: **166** · IPv6: **18** · Services: **2** · Regions: **1**
+> Last updated: **2026-12-12** · Total CIDRs: **184** · IPv4: **166** · IPv6: **18** · Services: **2** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Baidu**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

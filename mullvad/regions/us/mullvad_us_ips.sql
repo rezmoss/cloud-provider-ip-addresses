@@ -132,8 +132,6 @@ INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('37.19.221.143/32
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('37.19.221.156/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('37.19.221.169/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('38.132.121.146/32', 'IPv4');
-INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('43.225.189.131/32', 'IPv4');
-INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('43.225.189.162/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('45.134.140.130/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('45.134.140.143/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('45.134.142.193/32', 'IPv4');
@@ -203,6 +201,8 @@ INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('146.70.185.2/32'
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('146.70.187.2/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('146.70.187.130/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('146.70.211.130/32', 'IPv4');
+INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('147.90.111.3/32', 'IPv4');
+INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('147.90.111.126/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('149.40.50.98/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('149.40.50.112/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('155.2.191.3/32', 'IPv4');
@@ -213,6 +213,8 @@ INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('155.2.191.203/32
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('169.150.203.2/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('169.150.203.15/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('169.150.203.28/32', 'IPv4');
+INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.209.5.3/32', 'IPv4');
+INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.209.5.126/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.249.252.2/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.249.252.127/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.249.253.2/32', 'IPv4');
@@ -221,8 +223,6 @@ INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.249.254.2/32
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.249.254.127/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.249.255.2/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('173.249.255.127/32', 'IPv4');
-INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('185.141.119.131/32', 'IPv4');
-INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('185.141.119.161/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('185.156.46.130/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('185.156.46.143/32', 'IPv4');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('185.156.46.156/32', 'IPv4');
@@ -418,10 +418,6 @@ INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a02:6ea0:fe00:1
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a02:6ea0:fe00:2::f001/128', 'IPv6');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:9:610::f101/128', 'IPv6');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:9:610::f201/128', 'IPv6');
-INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:11:610::f001/128', 'IPv6');
-INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:11:610::f101/128', 'IPv6');
-INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:12:610::a01f/128', 'IPv6');
-INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:12:610::a02f/128', 'IPv6');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:22:620::f001/128', 'IPv6');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:22:620::f101/128', 'IPv6');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a07:d883:705:1::f001/128', 'IPv6');
@@ -452,3 +448,7 @@ INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a0d:5600:24:138
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a0d:5600:144:30::f001/128', 'IPv6');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a0d:5600:144:31::f001/128', 'IPv6');
 INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a0d:5600:144:32::f001/128', 'IPv6');
+INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a12:605::1:f001/128', 'IPv6');
+INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a12:605::2:f001/128', 'IPv6');
+INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a12:606::1:f001/128', 'IPv6');
+INSERT INTO `mullvad_us_ips` (`ip_address`, `ip_type`) VALUES ('2a12:606::2:f001/128', 'IPv6');

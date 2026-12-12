@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-11 02:26:10
+# Updated: 2026-12-12 02:27:57
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -55,7 +55,7 @@ ufw allow from 45.80.213.6/31
 ufw allow from 45.80.213.8/32
 ufw allow from 45.82.100.4/31
 ufw allow from 45.82.101.4/32
-ufw allow from 45.82.101.6/31
+ufw allow from 45.82.101.7/32
 ufw allow from 45.82.101.8/31
 ufw allow from 45.82.101.10/32
 ufw allow from 45.82.101.16/31
@@ -826,7 +826,7 @@ ufw allow from 2a03:90c0:191:2801::4/127
 ufw allow from 2a03:90c0:191:2801::7/128
 ufw allow from 2a03:90c0:191:2801::8/128
 ufw allow from 2a03:90c0:1b1:2801::4/128
-ufw allow from 2a03:90c0:1b1:2801::6/127
+ufw allow from 2a03:90c0:1b1:2801::7/128
 ufw allow from 2a03:90c0:1b1:2801::8/127
 ufw allow from 2a03:90c0:1b1:2801::10/128
 ufw allow from 2a03:90c0:1b1:2801::16/127

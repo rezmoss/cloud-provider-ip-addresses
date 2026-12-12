@@ -7,6 +7,7 @@ ip_address,ip_type,service,region
 2.17.195.0/24,IPv4,akamai-as32787,global
 2.18.212.0/22,IPv4,akamai-as32787,global
 2.19.4.0/22,IPv4,akamai-as32787,global
+2.21.100.0/22,IPv4,akamai-as32787,global
 2.21.112.0/24,IPv4,akamai-as32787,global
 2.21.113.0/24,IPv4,akamai-as32787,global
 2.21.114.0/24,IPv4,akamai-as32787,global

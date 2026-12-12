@@ -1,14 +1,14 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-03 02:27:55
+# Updated: 2026-12-12 02:27:55
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # iptables deny rules for mullvad
 
-iptables -A INPUT -s 62.101.160.3/32 -j DROP
-iptables -A INPUT -s 109.104.134.3/32 -j DROP
+iptables -A INPUT -s 136.176.239.3/32 -j DROP
+iptables -A INPUT -s 136.176.239.126/32 -j DROP
 iptables -A INPUT -s 169.150.196.2/32 -j DROP
 iptables -A INPUT -s 169.150.196.15/32 -j DROP
 iptables -A INPUT -s 169.150.196.28/32 -j DROP
@@ -29,8 +29,8 @@ ip6tables -A INPUT -s 2a03:1b20:3:f011::f401/128 -j DROP
 ip6tables -A INPUT -s 2a03:1b20:3:f011::f501/128 -j DROP
 ip6tables -A INPUT -s 2a03:1b20:3:f011::f701/128 -j DROP
 ip6tables -A INPUT -s 2a03:1b20:3:f011::f801/128 -j DROP
-ip6tables -A INPUT -s 2a06:3040:31:601::f001/128 -j DROP
-ip6tables -A INPUT -s 2a06:3040:31:601::f101/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:700:1::f001/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:700:2::f001/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:700:3::f001/128 -j DROP
+ip6tables -A INPUT -s 2a09:9b86::1:f001/128 -j DROP
+ip6tables -A INPUT -s 2a09:9b86::2:f001/128 -j DROP

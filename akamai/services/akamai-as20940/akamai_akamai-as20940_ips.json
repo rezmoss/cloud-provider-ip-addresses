@@ -7062,6 +7062,12 @@
     "region": "global"
   },
   {
+    "ip_address": "23.46.175.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as20940",
+    "region": "global"
+  },
+  {
     "ip_address": "23.46.176.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as20940",

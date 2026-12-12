@@ -354,6 +354,10 @@ ip_address,ip_type,service,region
 45.123.146.0/24,IPv4,leaseweb-as28753,global
 45.123.147.0/24,IPv4,leaseweb-as28753,global
 45.128.27.0/24,IPv4,leaseweb-as60781,global
+45.128.244.0/24,IPv4,leaseweb-as60781,global
+45.128.245.0/24,IPv4,leaseweb-as60781,global
+45.128.246.0/24,IPv4,leaseweb-as60781,global
+45.128.247.0/24,IPv4,leaseweb-as60781,global
 45.129.127.0/24,IPv4,leaseweb-as30633,global
 45.130.60.0/22,IPv4,leaseweb-as60781,global
 45.130.124.0/24,IPv4,leaseweb-as28753,global

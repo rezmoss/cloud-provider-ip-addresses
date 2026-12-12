@@ -1,6 +1,6 @@
 # github IP ranges - ipset restore format (hash:net)
-# Version: 30 | Generated: 2026-12-11 | Last changed: 2026-12-11
-# IPv4: 3966 merged subnets, 28659544 unique IPs
+# Version: 31 | Generated: 2026-12-12 | Last changed: 2026-12-12
+# IPv4: 3982 merged subnets, 28659426 unique IPs
 # IPv6: 2547 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -10,6 +10,7 @@ create github_v4 hash:net family inet hashsize 4096 maxelem 1048576 -exist
 flush github_v4
 add github_v4 3.41.210.0/24
 add github_v4 3.42.157.0/24
+add github_v4 3.218.4.48/32
 add github_v4 3.219.87.128/32
 add github_v4 4.148.0.0/14
 add github_v4 4.152.0.0/14
@@ -254,7 +255,15 @@ add github_v4 13.105.36.32/28
 add github_v4 13.105.36.64/27
 add github_v4 13.105.36.128/25
 add github_v4 13.105.37.0/24
-add github_v4 13.105.49.0/24
+add github_v4 13.105.49.0/28
+add github_v4 13.105.49.16/29
+add github_v4 13.105.49.116/30
+add github_v4 13.105.49.120/30
+add github_v4 13.105.49.124/31
+add github_v4 13.105.49.128/28
+add github_v4 13.105.49.144/29
+add github_v4 13.105.49.184/29
+add github_v4 13.105.49.192/26
 add github_v4 13.105.53.0/25
 add github_v4 13.105.53.192/26
 add github_v4 13.105.60.0/25
@@ -1140,6 +1149,7 @@ add github_v4 23.102.192.0/21
 add github_v4 23.102.202.0/23
 add github_v4 23.102.204.0/22
 add github_v4 23.102.208.0/20
+add github_v4 32.200.197.244/32
 add github_v4 34.202.115.28/32
 add github_v4 34.202.143.207/32
 add github_v4 34.223.158.89/32
@@ -2223,6 +2233,7 @@ add github_v4 40.126.62.128/25
 add github_v4 40.126.202.0/24
 add github_v4 40.127.96.0/20
 add github_v4 40.127.128.0/17
+add github_v4 44.198.14.121/32
 add github_v4 44.228.147.113/32
 add github_v4 48.192.0.0/16
 add github_v4 48.194.0.0/15
@@ -2365,6 +2376,7 @@ add github_v4 48.221.0.0/16
 add github_v4 48.222.0.0/16
 add github_v4 48.223.128.0/17
 add github_v4 50.16.210.73/32
+add github_v4 50.19.194.180/32
 add github_v4 50.85.0.0/16
 add github_v4 51.5.0.0/22
 add github_v4 51.5.11.0/24
@@ -2401,10 +2413,12 @@ add github_v4 51.144.0.0/16
 add github_v4 51.145.128.0/17
 add github_v4 52.0.228.224/32
 add github_v4 52.7.11.124/32
+add github_v4 52.7.165.50/32
 add github_v4 52.22.155.48/32
 add github_v4 52.23.85.212/32
 add github_v4 52.35.47.185/32
 add github_v4 52.40.23.199/32
+add github_v4 52.73.3.220/32
 add github_v4 52.96.11.0/24
 add github_v4 52.101.0.0/18
 add github_v4 52.101.64.0/21
@@ -2855,6 +2869,7 @@ add github_v4 52.189.0.0/17
 add github_v4 52.189.128.0/18
 add github_v4 52.190.0.0/15
 add github_v4 52.200.10.122/32
+add github_v4 52.202.230.96/32
 add github_v4 52.224.0.0/16
 add github_v4 52.225.0.0/17
 add github_v4 52.225.128.0/21
@@ -3446,6 +3461,7 @@ add github_v4 94.245.123.176/28
 add github_v4 98.64.0.0/16
 add github_v4 98.71.0.0/16
 add github_v4 98.89.53.239/32
+add github_v4 100.48.26.188/32
 add github_v4 100.62.132.232/32
 add github_v4 100.62.139.158/32
 add github_v4 104.40.0.0/16

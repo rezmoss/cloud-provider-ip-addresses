@@ -1,6 +1,6 @@
 #!/bin/bash
 # Digitalocean IP Ranges
-# Updated: 2026-12-01 02:23:27
+# Updated: 2026-12-12 02:20:09
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -151,6 +151,7 @@ iptables -A INPUT -s 167.172.0.0/16 -j ACCEPT
 iptables -A INPUT -s 168.144.0.0/17 -j ACCEPT
 iptables -A INPUT -s 168.144.128.0/18 -j ACCEPT
 iptables -A INPUT -s 168.144.192.0/21 -j ACCEPT
+iptables -A INPUT -s 168.144.200.0/22 -j ACCEPT
 iptables -A INPUT -s 168.144.208.0/20 -j ACCEPT
 iptables -A INPUT -s 168.144.228.0/22 -j ACCEPT
 iptables -A INPUT -s 168.144.232.0/21 -j ACCEPT

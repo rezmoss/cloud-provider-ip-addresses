@@ -1,23 +1,23 @@
 {
   "provider": "digitalocean",
-  "version": 13,
-  "generated_date": "2026-12-11",
-  "last_changed_date": "2026-12-01",
+  "version": 14,
+  "generated_date": "2026-12-12",
+  "last_changed_date": "2026-12-12",
   "sources": [
     "https://digitalocean.com/geo/google.csv"
   ],
   "ipv4": {
-    "cidrs": 1096,
-    "merged_cidrs": 189,
-    "addresses": 3160832
+    "cidrs": 1097,
+    "merged_cidrs": 190,
+    "addresses": 3161856
   },
   "ipv6": {
     "cidrs": 149,
     "merged_cidrs": 54,
     "addresses": 1211655937737538188345344
   },
-  "total_entries": 1245,
-  "content_sha256": "1a962122fd06fb188ec8bfefac8315b55ba3ffefbafb90dc5ba04bf987a4b983",
+  "total_entries": 1246,
+  "content_sha256": "296a07230a0cfbefc40481f303014cb960758ac5148f5af461a4d9e01b32ea7b",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

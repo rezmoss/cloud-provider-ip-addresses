@@ -10,6 +10,11 @@
     "service": "actions"
   },
   {
+    "ip_address": "3.218.4.48/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "3.219.87.128/32",
     "ip_type": "IPv4",
     "service": "actions"
@@ -2220,14 +2225,14 @@
     "service": "actions"
   },
   {
-    "ip_address": "13.105.49.0/24",
+    "ip_address": "13.105.49.0/28",
     "ip_type": "IPv4",
-    "service": "actions_macos"
+    "service": "actions"
   },
   {
     "ip_address": "13.105.49.0/28",
     "ip_type": "IPv4",
-    "service": "actions"
+    "service": "actions_macos"
   },
   {
     "ip_address": "13.105.49.16/29",
@@ -2235,9 +2240,19 @@
     "service": "actions"
   },
   {
+    "ip_address": "13.105.49.16/29",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "13.105.49.116/30",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "13.105.49.116/30",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
   },
   {
     "ip_address": "13.105.49.120/30",
@@ -2245,9 +2260,19 @@
     "service": "actions"
   },
   {
+    "ip_address": "13.105.49.120/30",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "13.105.49.124/31",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "13.105.49.124/31",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
   },
   {
     "ip_address": "13.105.49.128/28",
@@ -2255,9 +2280,19 @@
     "service": "actions"
   },
   {
+    "ip_address": "13.105.49.128/28",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "13.105.49.144/29",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "13.105.49.144/29",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
   },
   {
     "ip_address": "13.105.49.184/29",
@@ -2265,9 +2300,19 @@
     "service": "actions"
   },
   {
+    "ip_address": "13.105.49.184/29",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "13.105.49.192/26",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "13.105.49.192/26",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
   },
   {
     "ip_address": "13.105.53.0/25",
@@ -9820,6 +9865,11 @@
     "service": "actions"
   },
   {
+    "ip_address": "32.200.197.244/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "34.202.115.28/32",
     "ip_type": "IPv4",
     "service": "actions"
@@ -16640,6 +16690,11 @@
     "service": "actions"
   },
   {
+    "ip_address": "44.198.14.121/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "44.228.147.113/32",
     "ip_type": "IPv4",
     "service": "actions"
@@ -18325,6 +18380,11 @@
     "service": "actions"
   },
   {
+    "ip_address": "50.19.194.180/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "50.85.0.0/16",
     "ip_type": "IPv4",
     "service": "actions"
@@ -18535,6 +18595,11 @@
     "service": "actions"
   },
   {
+    "ip_address": "52.7.165.50/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
     "ip_address": "52.22.155.48/32",
     "ip_type": "IPv4",
     "service": "importer"
@@ -18553,6 +18618,11 @@
     "ip_address": "52.40.23.199/32",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "52.73.3.220/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
   },
   {
     "ip_address": "52.96.11.0/24",
@@ -22243,6 +22313,11 @@
     "ip_address": "52.200.10.122/32",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "52.202.230.96/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
   },
   {
     "ip_address": "52.224.0.0/16",
@@ -26138,6 +26213,11 @@
     "ip_address": "98.89.53.239/32",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "100.48.26.188/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
   },
   {
     "ip_address": "100.62.132.232/32",

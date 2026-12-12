@@ -1,6 +1,51 @@
 [
   {
-    "ip_address": "13.105.49.0/24",
+    "ip_address": "3.218.4.48/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.0/28",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.16/29",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.116/30",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.120/30",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.124/31",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.128/28",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.144/29",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.184/29",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "13.105.49.192/26",
     "ip_type": "IPv4",
     "service": "actions_macos"
   },
@@ -36,6 +81,41 @@
   },
   {
     "ip_address": "13.105.220.188/31",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "32.200.197.244/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "44.198.14.121/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "50.19.194.180/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "52.7.165.50/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "52.73.3.220/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "52.202.230.96/32",
+    "ip_type": "IPv4",
+    "service": "actions_macos"
+  },
+  {
+    "ip_address": "100.48.26.188/32",
     "ip_type": "IPv4",
     "service": "actions_macos"
   }

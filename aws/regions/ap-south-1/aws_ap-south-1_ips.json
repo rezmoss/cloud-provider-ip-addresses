@@ -1488,6 +1488,12 @@
     "region": "ap-south-1"
   },
   {
+    "ip_address": "56.244.0.0/16",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "ap-south-1"
+  },
+  {
     "ip_address": "56.245.0.0/16",
     "ip_type": "IPv4",
     "service": "AMAZON",

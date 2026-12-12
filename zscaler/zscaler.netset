@@ -1,6 +1,6 @@
 # zscaler IP ranges - ipset restore format (hash:net)
-# Version: 62 | Generated: 2026-12-11 | Last changed: 2026-12-10
-# IPv4: 140 merged subnets, 823040 unique IPs
+# Version: 63 | Generated: 2026-12-12 | Last changed: 2026-12-12
+# IPv4: 142 merged subnets, 823552 unique IPs
 # IPv6: 37 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -78,6 +78,7 @@ add zscaler_v4 153.69.30.0/24
 add zscaler_v4 155.95.82.0/24
 add zscaler_v4 155.95.84.0/24
 add zscaler_v4 155.95.86.0/24
+add zscaler_v4 155.178.7.0/24
 add zscaler_v4 155.178.8.0/24
 add zscaler_v4 156.77.184.0/23
 add zscaler_v4 156.77.186.0/24
@@ -89,6 +90,7 @@ add zscaler_v4 161.151.200.0/22
 add zscaler_v4 161.151.234.0/23
 add zscaler_v4 161.151.236.0/24
 add zscaler_v4 161.151.240.0/23
+add zscaler_v4 162.58.6.0/24
 add zscaler_v4 162.82.254.0/24
 add zscaler_v4 164.137.0.0/16
 add zscaler_v4 164.157.252.0/23

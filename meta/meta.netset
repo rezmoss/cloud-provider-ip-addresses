@@ -1,5 +1,5 @@
 # meta IP ranges - ipset restore format (hash:net)
-# Version: 67 | Generated: 2026-12-11 | Last changed: 2026-12-10
+# Version: 68 | Generated: 2026-12-12 | Last changed: 2026-12-12
 # IPv4: 81 merged subnets, 478976 unique IPs
 # IPv6: 45 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

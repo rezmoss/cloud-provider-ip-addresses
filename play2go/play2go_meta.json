@@ -1,23 +1,23 @@
 {
   "provider": "play2go",
-  "version": 21,
-  "generated_date": "2026-12-11",
-  "last_changed_date": "2026-12-08",
+  "version": 22,
+  "generated_date": "2026-12-12",
+  "last_changed_date": "2026-12-12",
   "sources": [
     "https://cdn.play2go.cloud/static/geofeed.csv"
   ],
   "ipv4": {
-    "cidrs": 245,
+    "cidrs": 246,
     "merged_cidrs": 106,
-    "addresses": 64768
+    "addresses": 65280
   },
   "ipv6": {
     "cidrs": 0,
     "merged_cidrs": 0,
     "addresses": 0
   },
-  "total_entries": 245,
-  "content_sha256": "0e39bb3c5ea7ae4190910464bee8164a88d49d9ba2f509aeccf731029bba6ded",
+  "total_entries": 246,
+  "content_sha256": "be0c1487d9df85e7f2c5086e371e461bd25f9ddaf792b003cc17ffec9de9a565",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

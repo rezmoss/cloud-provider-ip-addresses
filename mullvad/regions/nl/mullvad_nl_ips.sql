@@ -6,8 +6,8 @@ CREATE TABLE IF NOT EXISTS `mullvad_nl_ips` (
   PRIMARY KEY (`ip_address`)
 );
 
-INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('62.101.160.3/32', 'IPv4');
-INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('109.104.134.3/32', 'IPv4');
+INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('136.176.239.3/32', 'IPv4');
+INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('136.176.239.126/32', 'IPv4');
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('169.150.196.2/32', 'IPv4');
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('169.150.196.15/32', 'IPv4');
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('169.150.196.28/32', 'IPv4');
@@ -28,8 +28,8 @@ INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a03:1b20:3:f011
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a03:1b20:3:f011::f501/128', 'IPv6');
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a03:1b20:3:f011::f701/128', 'IPv6');
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a03:1b20:3:f011::f801/128', 'IPv6');
-INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:31:601::f001/128', 'IPv6');
-INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a06:3040:31:601::f101/128', 'IPv6');
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a07:d883:700:1::f001/128', 'IPv6');
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a07:d883:700:2::f001/128', 'IPv6');
 INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a07:d883:700:3::f001/128', 'IPv6');
+INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a09:9b86::1:f001/128', 'IPv6');
+INSERT INTO `mullvad_nl_ips` (`ip_address`, `ip_type`) VALUES ('2a09:9b86::2:f001/128', 'IPv6');

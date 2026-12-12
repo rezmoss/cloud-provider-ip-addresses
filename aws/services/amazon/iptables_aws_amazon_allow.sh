@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-11 02:19:39
+# Updated: 2026-12-12 02:18:28
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -13,7 +13,6 @@ iptables -A INPUT -s 1.178.8.0/22 -j ACCEPT
 iptables -A INPUT -s 1.178.16.0/20 -j ACCEPT
 iptables -A INPUT -s 1.178.64.0/23 -j ACCEPT
 iptables -A INPUT -s 1.178.72.0/21 -j ACCEPT
-iptables -A INPUT -s 1.178.86.0/24 -j ACCEPT
 iptables -A INPUT -s 1.178.88.0/21 -j ACCEPT
 iptables -A INPUT -s 1.178.100.0/22 -j ACCEPT
 iptables -A INPUT -s 1.178.172.0/23 -j ACCEPT
@@ -3508,6 +3507,7 @@ ip6tables -A INPUT -s 2606:7b40:1a3f:c320::/59 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a3f:c340::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a45:c000::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a45:c340::/60 -j ACCEPT
+ip6tables -A INPUT -s 2606:7b40:1a46:4340::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a46:8000::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a46:c000::/60 -j ACCEPT
 ip6tables -A INPUT -s 2606:7b40:1a47:4000::/60 -j ACCEPT

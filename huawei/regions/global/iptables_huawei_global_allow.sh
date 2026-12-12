@@ -1,6 +1,6 @@
 #!/bin/bash
 # Huawei IP Ranges
-# Updated: 2026-12-08 02:23:56
+# Updated: 2026-12-12 02:27:52
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -78,7 +78,6 @@ iptables -A INPUT -s 101.46.128.0/17 -j ACCEPT
 iptables -A INPUT -s 103.40.100.0/22 -j ACCEPT
 iptables -A INPUT -s 103.215.0.0/23 -j ACCEPT
 iptables -A INPUT -s 103.215.3.0/24 -j ACCEPT
-iptables -A INPUT -s 103.239.73.0/24 -j ACCEPT
 iptables -A INPUT -s 103.240.156.0/22 -j ACCEPT
 iptables -A INPUT -s 103.255.60.0/22 -j ACCEPT
 iptables -A INPUT -s 110.41.208.0/23 -j ACCEPT
