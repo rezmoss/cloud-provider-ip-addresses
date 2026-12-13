@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ibmcloud IP Ranges
-# Updated: 2026-11-20 02:21:53
+# Updated: 2026-12-13 02:25:01
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -163,6 +163,7 @@ ufw allow from 185.228.36.0/22
 ufw allow from 185.228.68.0/22
 ufw allow from 192.107.243.0/24
 ufw allow from 192.255.0.0/18
+ufw allow from 194.120.150.0/24
 ufw allow from 198.23.96.0/21
 ufw allow from 198.23.104.0/22
 ufw allow from 198.23.112.0/20

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Stormwall IP Ranges
-# Updated: 2026-11-28 02:22:40
+# Updated: 2026-12-13 02:26:25
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -11,7 +11,7 @@ ufw allow from 5.252.32.0/22
 ufw allow from 103.134.155.0/24
 ufw allow from 143.246.36.0/22
 ufw allow from 160.25.253.0/24
-ufw allow from 160.79.120.0/24
+ufw allow from 160.79.120.0/23
 ufw allow from 160.79.123.0/24
 ufw allow from 185.121.240.0/22
 ufw allow from 193.84.85.0/24

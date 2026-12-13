@@ -5010,6 +5010,12 @@
     "region": "global"
   },
   {
+    "ip_address": "2a10:ccc0:ccc1::/48",
+    "ip_type": "IPv6",
+    "service": "ovhcloud-as16276",
+    "region": "global"
+  },
+  {
     "ip_address": "2a10:fa80:16::/48",
     "ip_type": "IPv6",
     "service": "ovhcloud-as16276",

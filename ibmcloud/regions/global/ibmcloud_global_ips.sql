@@ -316,6 +316,7 @@ INSERT INTO `ibmcloud_global_ips` (`ip_address`, `ip_type`) VALUES ('192.107.243
 INSERT INTO `ibmcloud_global_ips` (`ip_address`, `ip_type`) VALUES ('192.255.0.0/19', 'IPv4');
 INSERT INTO `ibmcloud_global_ips` (`ip_address`, `ip_type`) VALUES ('192.255.30.0/24', 'IPv4');
 INSERT INTO `ibmcloud_global_ips` (`ip_address`, `ip_type`) VALUES ('192.255.32.0/19', 'IPv4');
+INSERT INTO `ibmcloud_global_ips` (`ip_address`, `ip_type`) VALUES ('194.120.150.0/24', 'IPv4');
 INSERT INTO `ibmcloud_global_ips` (`ip_address`, `ip_type`) VALUES ('198.23.96.0/21', 'IPv4');
 INSERT INTO `ibmcloud_global_ips` (`ip_address`, `ip_type`) VALUES ('198.23.104.0/22', 'IPv4');
 INSERT INTO `ibmcloud_global_ips` (`ip_address`, `ip_type`) VALUES ('198.23.112.0/20', 'IPv4');

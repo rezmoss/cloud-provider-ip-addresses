@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-12 02:24:16
+# Updated: 2026-12-13 02:25:03
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -688,7 +688,7 @@ ufw deny from 2a03:bf80::/48
 ufw deny from 2a03:bf80:3::/48
 ufw deny from 2a03:bf80:4::/48
 ufw deny from 2a0b:4e07:b80::/48
-ufw deny from 2a10:ccc0:ccc0::/48
+ufw deny from 2a10:ccc0:ccc0::/47
 ufw deny from 2a10:fa80:16::/48
 ufw deny from 2a13:9500:203::/48
 ufw deny from 2a13:9500:205::/48

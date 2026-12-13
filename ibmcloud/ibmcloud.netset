@@ -1,6 +1,6 @@
 # ibmcloud IP ranges - ipset restore format (hash:net)
-# Version: 12 | Generated: 2026-12-12 | Last changed: 2026-11-20
-# IPv4: 180 merged subnets, 3642624 unique IPs
+# Version: 13 | Generated: 2026-12-13 | Last changed: 2026-12-13
+# IPv4: 181 merged subnets, 3642880 unique IPs
 # IPv6: 36 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -164,6 +164,7 @@ add ibmcloud_v4 185.228.36.0/22
 add ibmcloud_v4 185.228.68.0/22
 add ibmcloud_v4 192.107.243.0/24
 add ibmcloud_v4 192.255.0.0/18
+add ibmcloud_v4 194.120.150.0/24
 add ibmcloud_v4 198.23.96.0/21
 add ibmcloud_v4 198.23.104.0/22
 add ibmcloud_v4 198.23.112.0/20

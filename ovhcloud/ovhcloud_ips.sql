@@ -841,6 +841,7 @@ INSERT INTO `ovhcloud_ips` (`ip_address`, `ip_type`) VALUES ('2a03:bf80:3::/48',
 INSERT INTO `ovhcloud_ips` (`ip_address`, `ip_type`) VALUES ('2a03:bf80:4::/48', 'IPv6');
 INSERT INTO `ovhcloud_ips` (`ip_address`, `ip_type`) VALUES ('2a0b:4e07:b80::/48', 'IPv6');
 INSERT INTO `ovhcloud_ips` (`ip_address`, `ip_type`) VALUES ('2a10:ccc0:ccc0::/48', 'IPv6');
+INSERT INTO `ovhcloud_ips` (`ip_address`, `ip_type`) VALUES ('2a10:ccc0:ccc1::/48', 'IPv6');
 INSERT INTO `ovhcloud_ips` (`ip_address`, `ip_type`) VALUES ('2a10:fa80:16::/48', 'IPv6');
 INSERT INTO `ovhcloud_ips` (`ip_address`, `ip_type`) VALUES ('2a13:9500:203::/48', 'IPv6');
 INSERT INTO `ovhcloud_ips` (`ip_address`, `ip_type`) VALUES ('2a13:9500:205::/48', 'IPv6');
