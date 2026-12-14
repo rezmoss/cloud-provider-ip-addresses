@@ -1,6 +1,6 @@
 #!/bin/bash
 # Apple_private_relay IP Ranges
-# Updated: 2026-06-25 03:23:03
+# Updated: 2026-12-14 02:24:43
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -14,6 +14,7 @@ ufw deny from 104.28.130.51/32
 ufw deny from 104.28.130.52/32
 ufw deny from 104.28.131.53/32
 ufw deny from 104.28.131.54/32
+ufw deny from 104.28.141.20/32
 ufw deny from 104.28.147.1/32
 ufw deny from 104.28.150.116/32
 ufw deny from 2606:54c0:40e0::/45

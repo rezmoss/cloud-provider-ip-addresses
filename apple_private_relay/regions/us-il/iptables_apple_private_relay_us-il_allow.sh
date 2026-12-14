@@ -1,6 +1,6 @@
 #!/bin/bash
 # Apple_private_relay IP Ranges
-# Updated: 2026-09-04 02:28:33
+# Updated: 2026-12-14 02:24:07
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -83,6 +83,8 @@ iptables -A INPUT -s 104.28.140.16/30 -j ACCEPT
 iptables -A INPUT -s 104.28.140.23/32 -j ACCEPT
 iptables -A INPUT -s 104.28.140.24/29 -j ACCEPT
 iptables -A INPUT -s 104.28.140.32/30 -j ACCEPT
+iptables -A INPUT -s 104.28.140.141/32 -j ACCEPT
+iptables -A INPUT -s 104.28.140.142/32 -j ACCEPT
 iptables -A INPUT -s 104.28.143.90/32 -j ACCEPT
 iptables -A INPUT -s 104.28.143.201/32 -j ACCEPT
 iptables -A INPUT -s 104.28.143.202/31 -j ACCEPT

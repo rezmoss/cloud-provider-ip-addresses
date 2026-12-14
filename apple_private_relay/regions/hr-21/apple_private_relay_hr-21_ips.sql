@@ -16,6 +16,7 @@ INSERT INTO `apple_private_relay_hr-21_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_hr-21_ips` (`ip_address`, `ip_type`) VALUES ('104.28.130.20/32', 'IPv4');
 INSERT INTO `apple_private_relay_hr-21_ips` (`ip_address`, `ip_type`) VALUES ('104.28.135.2/32', 'IPv4');
 INSERT INTO `apple_private_relay_hr-21_ips` (`ip_address`, `ip_type`) VALUES ('104.28.135.3/32', 'IPv4');
+INSERT INTO `apple_private_relay_hr-21_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.139/32', 'IPv4');
 INSERT INTO `apple_private_relay_hr-21_ips` (`ip_address`, `ip_type`) VALUES ('104.28.142.86/32', 'IPv4');
 INSERT INTO `apple_private_relay_hr-21_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.255/32', 'IPv4');
 INSERT INTO `apple_private_relay_hr-21_ips` (`ip_address`, `ip_type`) VALUES ('104.28.150.33/32', 'IPv4');

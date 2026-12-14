@@ -50,6 +50,11 @@
     "region": "IQ-AR"
   },
   {
+    "ip_address": "104.28.141.20/32",
+    "ip_type": "IPv4",
+    "region": "IQ-AR"
+  },
+  {
     "ip_address": "104.28.147.1/32",
     "ip_type": "IPv4",
     "region": "IQ-AR"

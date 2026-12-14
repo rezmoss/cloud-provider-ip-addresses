@@ -84700,6 +84700,11 @@
     "region": "US-OR"
   },
   {
+    "ip_address": "104.28.140.83/32",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
+  },
+  {
     "ip_address": "104.28.140.84/32",
     "ip_type": "IPv4",
     "region": "ZA-GP"
@@ -84738,6 +84743,21 @@
     "ip_address": "104.28.140.91/32",
     "ip_type": "IPv4",
     "region": "US-FL"
+  },
+  {
+    "ip_address": "104.28.140.92/32",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
+  },
+  {
+    "ip_address": "104.28.140.93/32",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
+  },
+  {
+    "ip_address": "104.28.140.94/32",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
   },
   {
     "ip_address": "104.28.140.95/32",
@@ -84958,6 +84978,26 @@
     "ip_address": "104.28.140.138/32",
     "ip_type": "IPv4",
     "region": "US-UT"
+  },
+  {
+    "ip_address": "104.28.140.139/32",
+    "ip_type": "IPv4",
+    "region": "HR-21"
+  },
+  {
+    "ip_address": "104.28.140.140/32",
+    "ip_type": "IPv4",
+    "region": "TH"
+  },
+  {
+    "ip_address": "104.28.140.141/32",
+    "ip_type": "IPv4",
+    "region": "US-IL"
+  },
+  {
+    "ip_address": "104.28.140.142/32",
+    "ip_type": "IPv4",
+    "region": "US-IL"
   },
   {
     "ip_address": "104.28.140.143/32",
@@ -85575,6 +85615,11 @@
     "region": "US-WA"
   },
   {
+    "ip_address": "104.28.141.11/32",
+    "ip_type": "IPv4",
+    "region": "US-UT"
+  },
+  {
     "ip_address": "104.28.141.12/32",
     "ip_type": "IPv4",
     "region": "SE-AB"
@@ -85613,6 +85658,11 @@
     "ip_address": "104.28.141.19/32",
     "ip_type": "IPv4",
     "region": "EC-G"
+  },
+  {
+    "ip_address": "104.28.141.20/32",
+    "ip_type": "IPv4",
+    "region": "IQ-AR"
   },
   {
     "ip_address": "104.28.141.23/32",

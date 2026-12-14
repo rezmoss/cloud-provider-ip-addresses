@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-13T02:27:23.428916",
+  "generated": "2026-12-14T02:28:28.072603",
   "provider_count": 67,
-  "total_ipv4_addresses": 473910724,
-  "total_ipv6_addresses": 635963725797421471368787539976840,
-  "ipv4_space_coverage_pct": 11.0341,
+  "total_ipv4_addresses": 473923789,
+  "total_ipv6_addresses": 635963727006347290983416714683016,
+  "ipv4_space_coverage_pct": 11.0344,
   "providers": {
     "cloudflare": {
       "ipv4_cidrs": 15,
@@ -141,10 +141,10 @@
       "regions": 0
     },
     "apple_private_relay": {
-      "ipv4_cidrs": 41845,
+      "ipv4_cidrs": 41855,
       "ipv6_cidrs": 243365,
-      "total_cidrs": 285210,
-      "ipv4_addresses": 105758,
+      "total_cidrs": 285220,
+      "ipv4_addresses": 105768,
       "ipv6_addresses": 218758370033768795449675743232,
       "services": 0,
       "regions": 1284
@@ -321,10 +321,10 @@
       "regions": 1
     },
     "ovhcloud": {
-      "ipv4_cidrs": 781,
+      "ipv4_cidrs": 782,
       "ipv6_cidrs": 58,
-      "total_cidrs": 839,
-      "ipv4_addresses": 4680960,
+      "total_cidrs": 840,
+      "ipv4_addresses": 4681216,
       "ipv6_addresses": 318519312471325192547360309248,
       "services": 1,
       "regions": 1
@@ -339,11 +339,11 @@
       "regions": 1
     },
     "akamai": {
-      "ipv4_cidrs": 7738,
-      "ipv6_cidrs": 3005,
-      "total_cidrs": 10743,
-      "ipv4_addresses": 21582800,
-      "ipv6_addresses": 23938040504661500709054877532160,
+      "ipv4_cidrs": 7745,
+      "ipv6_cidrs": 3006,
+      "total_cidrs": 10751,
+      "ipv4_addresses": 21595344,
+      "ipv6_addresses": 23938041713587320323684052238336,
       "services": 18,
       "regions": 1
     },
@@ -402,10 +402,10 @@
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1342,
+      "ipv4_cidrs": 1341,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1342,
-      "ipv4_addresses": 1342,
+      "total_cidrs": 1341,
+      "ipv4_addresses": 1341,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1
@@ -474,10 +474,10 @@
       "regions": 0
     },
     "zoho": {
-      "ipv4_cidrs": 161,
+      "ipv4_cidrs": 162,
       "ipv6_cidrs": 20,
-      "total_cidrs": 181,
-      "ipv4_addresses": 76544,
+      "total_cidrs": 182,
+      "ipv4_addresses": 76800,
       "ipv6_addresses": 41103477866897391940009984,
       "services": 9,
       "regions": 1

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Apple_private_relay IP Ranges
-# Updated: 2026-12-07 02:20:27
+# Updated: 2026-12-14 02:22:59
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -1779,27 +1779,14 @@ ufw deny from 104.28.140.4/30
 ufw deny from 104.28.140.8/29
 ufw deny from 104.28.140.16/28
 ufw deny from 104.28.140.32/27
-ufw deny from 104.28.140.64/28
-ufw deny from 104.28.140.80/31
-ufw deny from 104.28.140.82/32
-ufw deny from 104.28.140.84/30
-ufw deny from 104.28.140.88/30
-ufw deny from 104.28.140.95/32
-ufw deny from 104.28.140.96/27
-ufw deny from 104.28.140.128/29
-ufw deny from 104.28.140.136/31
-ufw deny from 104.28.140.138/32
-ufw deny from 104.28.140.143/32
-ufw deny from 104.28.140.144/28
-ufw deny from 104.28.140.160/27
-ufw deny from 104.28.140.192/26
+ufw deny from 104.28.140.64/26
+ufw deny from 104.28.140.128/25
 ufw deny from 104.28.141.1/32
 ufw deny from 104.28.141.2/31
 ufw deny from 104.28.141.4/30
-ufw deny from 104.28.141.8/31
-ufw deny from 104.28.141.10/32
-ufw deny from 104.28.141.12/30
+ufw deny from 104.28.141.8/29
 ufw deny from 104.28.141.16/30
+ufw deny from 104.28.141.20/32
 ufw deny from 104.28.141.23/32
 ufw deny from 104.28.141.24/29
 ufw deny from 104.28.141.32/27

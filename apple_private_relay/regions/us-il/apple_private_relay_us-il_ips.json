@@ -1090,6 +1090,16 @@
     "region": "US-IL"
   },
   {
+    "ip_address": "104.28.140.141/32",
+    "ip_type": "IPv4",
+    "region": "US-IL"
+  },
+  {
+    "ip_address": "104.28.140.142/32",
+    "ip_type": "IPv4",
+    "region": "US-IL"
+  },
+  {
     "ip_address": "104.28.143.90/32",
     "ip_type": "IPv4",
     "region": "US-IL"

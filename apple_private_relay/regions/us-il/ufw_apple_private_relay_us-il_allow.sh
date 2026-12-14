@@ -1,6 +1,6 @@
 #!/bin/bash
 # Apple_private_relay IP Ranges
-# Updated: 2026-09-04 02:28:34
+# Updated: 2026-12-14 02:24:08
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -83,6 +83,8 @@ ufw allow from 104.28.140.16/30
 ufw allow from 104.28.140.23/32
 ufw allow from 104.28.140.24/29
 ufw allow from 104.28.140.32/30
+ufw allow from 104.28.140.141/32
+ufw allow from 104.28.140.142/32
 ufw allow from 104.28.143.90/32
 ufw allow from 104.28.143.201/32
 ufw allow from 104.28.143.202/31

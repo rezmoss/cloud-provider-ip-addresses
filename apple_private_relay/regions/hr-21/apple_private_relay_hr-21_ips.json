@@ -50,6 +50,11 @@
     "region": "HR-21"
   },
   {
+    "ip_address": "104.28.140.139/32",
+    "ip_type": "IPv4",
+    "region": "HR-21"
+  },
+  {
     "ip_address": "104.28.142.86/32",
     "ip_type": "IPv4",
     "region": "HR-21"

@@ -16,6 +16,7 @@ INSERT INTO `apple_private_relay_iq-ar_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `apple_private_relay_iq-ar_ips` (`ip_address`, `ip_type`) VALUES ('104.28.130.52/32', 'IPv4');
 INSERT INTO `apple_private_relay_iq-ar_ips` (`ip_address`, `ip_type`) VALUES ('104.28.131.53/32', 'IPv4');
 INSERT INTO `apple_private_relay_iq-ar_ips` (`ip_address`, `ip_type`) VALUES ('104.28.131.54/32', 'IPv4');
+INSERT INTO `apple_private_relay_iq-ar_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.20/32', 'IPv4');
 INSERT INTO `apple_private_relay_iq-ar_ips` (`ip_address`, `ip_type`) VALUES ('104.28.147.1/32', 'IPv4');
 INSERT INTO `apple_private_relay_iq-ar_ips` (`ip_address`, `ip_type`) VALUES ('104.28.150.116/32', 'IPv4');
 INSERT INTO `apple_private_relay_iq-ar_ips` (`ip_address`, `ip_type`) VALUES ('2606:54c0:40e0::/45', 'IPv6');

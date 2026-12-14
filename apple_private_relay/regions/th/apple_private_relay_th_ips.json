@@ -40,6 +40,11 @@
     "region": "TH"
   },
   {
+    "ip_address": "104.28.140.140/32",
+    "ip_type": "IPv4",
+    "region": "TH"
+  },
+  {
     "ip_address": "104.28.140.176/32",
     "ip_type": "IPv4",
     "region": "TH"

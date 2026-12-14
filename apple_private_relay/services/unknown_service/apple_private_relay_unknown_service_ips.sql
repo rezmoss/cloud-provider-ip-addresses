@@ -16946,6 +16946,7 @@ INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) 
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.80/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.81/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.82/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.83/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.84/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.85/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.86/32', 'IPv4');
@@ -16954,6 +16955,9 @@ INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) 
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.89/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.90/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.91/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.92/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.93/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.94/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.95/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.96/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.97/32', 'IPv4');
@@ -16998,6 +17002,10 @@ INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) 
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.136/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.137/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.138/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.139/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.140/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.141/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.142/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.143/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.144/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.140.145/32', 'IPv4');
@@ -17121,6 +17129,7 @@ INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) 
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.8/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.9/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.10/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.11/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.12/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.13/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.14/32', 'IPv4');
@@ -17129,6 +17138,7 @@ INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) 
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.17/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.18/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.19/32', 'IPv4');
+INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.20/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.23/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.24/32', 'IPv4');
 INSERT INTO `apple_private_relay_unknown_service_ips` (`ip_address`, `ip_type`) VALUES ('104.28.141.25/32', 'IPv4');

@@ -2,6 +2,28 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-14
+
+### ovhcloud
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### apple_private_relay
+- Added: 10 CIDRs
+- Removed: 0 CIDRs
+
+### akamai
+- Added: 8 CIDRs
+- Removed: 0 CIDRs
+
+### tor
+- Added: 7 CIDRs
+- Removed: 8 CIDRs
+
+### zoho
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
 ## 2026-12-13
 
 ### tor
