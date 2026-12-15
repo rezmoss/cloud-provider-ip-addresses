@@ -1,6 +1,6 @@
 #!/bin/bash
 # Nhncloud IP Ranges
-# Updated: 2026-12-05 02:23:08
+# Updated: 2026-12-15 02:24:27
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -39,9 +39,7 @@ iptables -A INPUT -s 114.110.143.0/24 -j ACCEPT
 iptables -A INPUT -s 114.110.144.0/22 -j ACCEPT
 iptables -A INPUT -s 114.110.149.0/24 -j ACCEPT
 iptables -A INPUT -s 114.110.150.0/23 -j ACCEPT
-iptables -A INPUT -s 114.110.152.0/23 -j ACCEPT
-iptables -A INPUT -s 114.110.154.0/24 -j ACCEPT
-iptables -A INPUT -s 114.110.156.0/22 -j ACCEPT
+iptables -A INPUT -s 114.110.152.0/21 -j ACCEPT
 iptables -A INPUT -s 114.110.160.0/22 -j ACCEPT
 iptables -A INPUT -s 114.110.164.0/24 -j ACCEPT
 iptables -A INPUT -s 114.110.166.0/24 -j ACCEPT

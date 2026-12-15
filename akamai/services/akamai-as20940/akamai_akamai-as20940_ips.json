@@ -21882,6 +21882,12 @@
     "region": "global"
   },
   {
+    "ip_address": "172.235.106.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as20940",
+    "region": "global"
+  },
+  {
     "ip_address": "172.235.109.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as20940",

@@ -300,10 +300,6 @@
     "ip_type": "IPv4"
   },
   {
-    "ip_address": "45.82.101.7/32",
-    "ip_type": "IPv4"
-  },
-  {
     "ip_address": "45.82.101.8/32",
     "ip_type": "IPv4"
   },
@@ -5565,10 +5561,6 @@
   },
   {
     "ip_address": "2a03:90c0:1b1:2801::4/128",
-    "ip_type": "IPv6"
-  },
-  {
-    "ip_address": "2a03:90c0:1b1:2801::7/128",
     "ip_type": "IPv6"
   },
   {

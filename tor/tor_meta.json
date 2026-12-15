@@ -1,23 +1,23 @@
 {
   "provider": "tor",
-  "version": 180,
-  "generated_date": "2026-12-14",
-  "last_changed_date": "2026-12-14",
+  "version": 181,
+  "generated_date": "2026-12-15",
+  "last_changed_date": "2026-12-15",
   "sources": [
     "https://check.torproject.org/torbulkexitlist"
   ],
   "ipv4": {
-    "cidrs": 1341,
-    "merged_cidrs": 775,
-    "addresses": 1341
+    "cidrs": 1354,
+    "merged_cidrs": 751,
+    "addresses": 1354
   },
   "ipv6": {
     "cidrs": 0,
     "merged_cidrs": 0,
     "addresses": 0
   },
-  "total_entries": 1341,
-  "content_sha256": "3c9df29e227da2388f3d5bec88afd36594e3066ba9fd135a729d450d549e42db",
+  "total_entries": 1354,
+  "content_sha256": "5823737c1433d26c204e8e43e96d45d17b7b42668f0f2af391c58838db49323f",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

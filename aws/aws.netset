@@ -1,6 +1,6 @@
 # aws IP ranges - ipset restore format (hash:net)
-# Version: 145 | Generated: 2026-12-14 | Last changed: 2026-12-13
-# IPv4: 1765 merged subnets, 101982153 unique IPs
+# Version: 146 | Generated: 2026-12-15 | Last changed: 2026-12-15
+# IPv4: 1766 merged subnets, 101984971 unique IPs
 # IPv6: 2367 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -14,7 +14,6 @@ add aws_v4 1.178.8.0/22
 add aws_v4 1.178.16.0/20
 add aws_v4 1.178.64.0/23
 add aws_v4 1.178.72.0/21
-add aws_v4 1.178.86.0/24
 add aws_v4 1.178.88.0/21
 add aws_v4 1.178.100.0/22
 add aws_v4 1.178.172.0/23
@@ -413,6 +412,7 @@ add aws_v4 15.248.167.24/30
 add aws_v4 15.248.168.0/21
 add aws_v4 15.248.176.0/20
 add aws_v4 15.248.192.0/30
+add aws_v4 15.248.192.4/31
 add aws_v4 15.248.193.0/31
 add aws_v4 15.248.194.0/23
 add aws_v4 15.248.198.0/24
@@ -454,7 +454,8 @@ add aws_v4 16.12.96.0/20
 add aws_v4 16.12.112.0/21
 add aws_v4 16.12.120.0/22
 add aws_v4 16.15.0.0/17
-add aws_v4 16.15.128.0/21
+add aws_v4 16.15.128.0/20
+add aws_v4 16.15.144.0/22
 add aws_v4 16.15.156.0/22
 add aws_v4 16.15.160.0/19
 add aws_v4 16.15.192.0/18

@@ -2,6 +2,40 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-15
+
+### zscaler
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### akamai
+- Added: 0 CIDRs
+- Removed: 7 CIDRs
+
+### nhncloud
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### gcore
+- Added: 0 CIDRs
+- Removed: 2 CIDRs
+
+### ovhcloud
+- Added: 2 CIDRs
+- Removed: 7 CIDRs
+
+### aws
+- Added: 6 CIDRs
+- Removed: 1 CIDRs
+
+### huawei
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### tor
+- Added: 49 CIDRs
+- Removed: 36 CIDRs
+
 ## 2026-12-14
 
 ### ovhcloud

@@ -1,6 +1,6 @@
 # ovhcloud IP ranges - ipset restore format (hash:net)
-# Version: 154 | Generated: 2026-12-14 | Last changed: 2026-12-14
-# IPv4: 668 merged subnets, 4645120 unique IPs
+# Version: 155 | Generated: 2026-12-15 | Last changed: 2026-12-15
+# IPv4: 663 merged subnets, 4643584 unique IPs
 # IPv6: 18 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -247,7 +247,6 @@ add ovhcloud_v4 87.76.182.0/24
 add ovhcloud_v4 87.76.189.0/24
 add ovhcloud_v4 87.83.14.0/24
 add ovhcloud_v4 87.86.181.0/24
-add ovhcloud_v4 87.86.252.0/24
 add ovhcloud_v4 87.98.128.0/17
 add ovhcloud_v4 87.229.22.0/24
 add ovhcloud_v4 87.229.40.0/24
@@ -276,7 +275,6 @@ add ovhcloud_v4 92.242.166.0/24
 add ovhcloud_v4 92.246.224.0/19
 add ovhcloud_v4 93.114.69.0/24
 add ovhcloud_v4 93.174.111.0/24
-add ovhcloud_v4 93.186.71.0/24
 add ovhcloud_v4 94.23.0.0/16
 add ovhcloud_v4 94.249.154.0/24
 add ovhcloud_v4 95.135.166.0/23
@@ -311,7 +309,6 @@ add ovhcloud_v4 108.174.65.0/24
 add ovhcloud_v4 108.186.89.0/24
 add ovhcloud_v4 109.65.19.0/24
 add ovhcloud_v4 109.66.59.0/24
-add ovhcloud_v4 109.66.76.0/24
 add ovhcloud_v4 109.105.195.0/24
 add ovhcloud_v4 109.110.184.0/24
 add ovhcloud_v4 109.122.15.0/24
@@ -378,7 +375,6 @@ add ovhcloud_v4 141.227.240.0/21
 add ovhcloud_v4 141.227.252.0/22
 add ovhcloud_v4 142.4.192.0/19
 add ovhcloud_v4 142.44.128.0/17
-add ovhcloud_v4 142.111.85.0/24
 add ovhcloud_v4 142.249.92.0/24
 add ovhcloud_v4 142.252.51.0/24
 add ovhcloud_v4 142.252.115.0/24
@@ -456,10 +452,10 @@ add ovhcloud_v4 155.117.234.0/24
 add ovhcloud_v4 155.117.248.0/24
 add ovhcloud_v4 157.254.30.0/24
 add ovhcloud_v4 157.254.153.0/24
+add ovhcloud_v4 157.254.245.0/24
 add ovhcloud_v4 158.62.199.0/24
 add ovhcloud_v4 158.69.0.0/16
 add ovhcloud_v4 158.94.170.0/24
-add ovhcloud_v4 158.173.221.0/24
 add ovhcloud_v4 159.173.64.0/18
 add ovhcloud_v4 159.173.128.0/17
 add ovhcloud_v4 160.236.145.0/24
@@ -557,7 +553,6 @@ add ovhcloud_v4 188.220.150.0/24
 add ovhcloud_v4 188.255.193.0/24
 add ovhcloud_v4 191.44.102.0/24
 add ovhcloud_v4 191.96.13.0/24
-add ovhcloud_v4 191.96.140.0/23
 add ovhcloud_v4 191.101.150.0/24
 add ovhcloud_v4 191.101.157.0/24
 add ovhcloud_v4 191.101.218.0/24
@@ -642,6 +637,7 @@ add ovhcloud_v4 207.11.160.0/19
 add ovhcloud_v4 207.166.205.0/24
 add ovhcloud_v4 207.166.206.0/24
 add ovhcloud_v4 207.180.13.0/24
+add ovhcloud_v4 207.180.36.0/24
 add ovhcloud_v4 207.230.127.0/24
 add ovhcloud_v4 207.244.209.0/24
 add ovhcloud_v4 208.64.136.0/21
@@ -675,7 +671,6 @@ add ovhcloud_v4 217.216.128.0/24
 add ovhcloud_v4 217.216.226.0/23
 add ovhcloud_v4 217.217.26.0/24
 add ovhcloud_v4 217.217.85.0/24
-add ovhcloud_v4 217.217.93.0/24
 create ovhcloud_v6 hash:net family inet6 hashsize 4096 maxelem 1048576 -exist
 flush ovhcloud_v6
 add ovhcloud_v6 2001:41d0::/32

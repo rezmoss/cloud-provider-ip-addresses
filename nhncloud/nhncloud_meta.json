@@ -1,23 +1,23 @@
 {
   "provider": "nhncloud",
-  "version": 10,
-  "generated_date": "2026-12-14",
-  "last_changed_date": "2026-12-05",
+  "version": 11,
+  "generated_date": "2026-12-15",
+  "last_changed_date": "2026-12-15",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 381,
-    "merged_cidrs": 95,
-    "addresses": 101120
+    "cidrs": 382,
+    "merged_cidrs": 93,
+    "addresses": 101376
   },
   "ipv6": {
     "cidrs": 0,
     "merged_cidrs": 0,
     "addresses": 0
   },
-  "total_entries": 381,
-  "content_sha256": "eb93aaefef023d4372e86a3c2317a6b439b919069b1625f50a79b56f6ede38f6",
+  "total_entries": 382,
+  "content_sha256": "1a4ef92000cc448462793f3b4aee02ab5a01e4ff0f4e7160495b827ddb75cf95",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }
