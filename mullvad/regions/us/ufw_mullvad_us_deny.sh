@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-12 02:27:55
+# Updated: 2026-12-16 02:18:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -138,7 +138,6 @@ ufw deny from 45.134.140.143/32
 ufw deny from 45.134.142.193/32
 ufw deny from 45.134.142.206/32
 ufw deny from 45.134.142.219/32
-ufw deny from 45.153.102.3/32
 ufw deny from 62.133.44.202/32
 ufw deny from 66.234.159.130/32
 ufw deny from 68.235.46.2/32
@@ -211,6 +210,8 @@ ufw deny from 155.2.191.53/32
 ufw deny from 155.2.191.103/32
 ufw deny from 155.2.191.153/32
 ufw deny from 155.2.191.203/32
+ufw deny from 158.173.195.3/32
+ufw deny from 158.173.195.126/32
 ufw deny from 169.150.203.2/32
 ufw deny from 169.150.203.15/32
 ufw deny from 169.150.203.28/32
@@ -229,7 +230,6 @@ ufw deny from 185.156.46.143/32
 ufw deny from 185.156.46.156/32
 ufw deny from 185.213.193.3/32
 ufw deny from 185.213.193.127/32
-ufw deny from 194.126.179.3/32
 ufw deny from 212.103.48.226/32
 ufw deny from 2001:ac8:9a:75::f001/128
 ufw deny from 2001:ac8:9a:82::f001/128
@@ -417,13 +417,13 @@ ufw deny from 2a02:6ea0:f901::a01f/128
 ufw deny from 2a02:6ea0:f901:1::a02f/128
 ufw deny from 2a02:6ea0:fe00:1::f001/128
 ufw deny from 2a02:6ea0:fe00:2::f001/128
-ufw deny from 2a06:3040:9:610::f101/128
-ufw deny from 2a06:3040:9:610::f201/128
 ufw deny from 2a06:3040:22:620::f001/128
 ufw deny from 2a06:3040:22:620::f101/128
 ufw deny from 2a07:d883:705:1::f001/128
 ufw deny from 2a07:d883:705:2::f001/128
 ufw deny from 2a07:d883:705:3::f001/128
+ufw deny from 2a09:9b81::1:f001/128
+ufw deny from 2a09:9b81::2:f001/128
 ufw deny from 2a0d:5600:6:104::f001/128
 ufw deny from 2a0d:5600:6:105::f001/128
 ufw deny from 2a0d:5600:6:106::f001/128

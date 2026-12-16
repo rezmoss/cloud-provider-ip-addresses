@@ -162,12 +162,6 @@
     "region": "se"
   },
   {
-    "ip_address": "185.209.199.17/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "se"
-  },
-  {
     "ip_address": "185.213.154.66/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
@@ -439,12 +433,6 @@
   },
   {
     "ip_address": "2a03:1b20:5:f011:7::f001/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "se"
-  },
-  {
-    "ip_address": "2a03:1b20:5:f011:8::f001/128",
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
     "region": "se"

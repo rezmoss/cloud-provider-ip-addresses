@@ -116,6 +116,7 @@ INSERT INTO `play2go_play2go_ips` (`ip_address`, `ip_type`) VALUES ('45.84.222.0
 INSERT INTO `play2go_play2go_ips` (`ip_address`, `ip_type`) VALUES ('45.133.251.0/24', 'IPv4');
 INSERT INTO `play2go_play2go_ips` (`ip_address`, `ip_type`) VALUES ('48.102.32.0/23', 'IPv4');
 INSERT INTO `play2go_play2go_ips` (`ip_address`, `ip_type`) VALUES ('48.102.34.0/23', 'IPv4');
+INSERT INTO `play2go_play2go_ips` (`ip_address`, `ip_type`) VALUES ('48.102.36.0/23', 'IPv4');
 INSERT INTO `play2go_play2go_ips` (`ip_address`, `ip_type`) VALUES ('48.102.136.0/24', 'IPv4');
 INSERT INTO `play2go_play2go_ips` (`ip_address`, `ip_type`) VALUES ('48.102.137.0/24', 'IPv4');
 INSERT INTO `play2go_play2go_ips` (`ip_address`, `ip_type`) VALUES ('48.102.138.0/24', 'IPv4');

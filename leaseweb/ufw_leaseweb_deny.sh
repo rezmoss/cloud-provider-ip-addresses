@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-12 02:27:28
+# Updated: 2026-12-16 02:18:35
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -273,8 +273,6 @@ ufw deny from 45.157.36.0/24
 ufw deny from 45.157.38.0/23
 ufw deny from 45.157.120.0/22
 ufw deny from 45.158.186.0/24
-ufw deny from 45.159.145.0/24
-ufw deny from 45.159.146.0/23
 ufw deny from 45.159.204.0/22
 ufw deny from 45.159.216.0/22
 ufw deny from 46.17.14.0/23
@@ -392,6 +390,8 @@ ufw deny from 78.159.96.0/19
 ufw deny from 79.170.241.0/24
 ufw deny from 79.170.242.0/24
 ufw deny from 79.170.244.0/22
+ufw deny from 79.183.250.0/23
+ufw deny from 79.183.252.0/23
 ufw deny from 80.76.36.0/22
 ufw deny from 80.249.132.0/24
 ufw deny from 80.253.248.0/24
@@ -423,9 +423,12 @@ ufw deny from 82.23.220.0/24
 ufw deny from 82.23.241.0/24
 ufw deny from 82.23.242.0/24
 ufw deny from 82.24.69.0/24
+ufw deny from 82.24.170.0/23
+ufw deny from 82.24.196.0/23
 ufw deny from 82.24.251.0/24
 ufw deny from 82.24.252.0/24
 ufw deny from 82.25.30.0/24
+ufw deny from 82.25.172.0/23
 ufw deny from 82.25.221.0/24
 ufw deny from 82.25.251.0/24
 ufw deny from 82.25.252.0/24
@@ -451,10 +454,19 @@ ufw deny from 82.29.250.0/23
 ufw deny from 82.29.252.0/24
 ufw deny from 82.38.138.0/24
 ufw deny from 82.38.198.0/24
+ufw deny from 82.38.224.0/23
+ufw deny from 82.38.246.0/23
+ufw deny from 82.38.252.0/23
+ufw deny from 82.39.182.0/23
+ufw deny from 82.39.226.0/23
+ufw deny from 82.41.80.0/23
+ufw deny from 82.41.90.0/23
 ufw deny from 82.41.197.0/24
 ufw deny from 82.47.167.0/24
 ufw deny from 82.47.185.0/24
 ufw deny from 82.47.249.0/24
+ufw deny from 82.110.50.0/23
+ufw deny from 82.110.54.0/23
 ufw deny from 82.113.64.0/19
 ufw deny from 82.150.152.0/24
 ufw deny from 82.192.64.0/19
@@ -762,11 +774,13 @@ ufw deny from 166.88.34.0/24
 ufw deny from 166.88.149.0/24
 ufw deny from 167.94.38.0/24
 ufw deny from 167.94.165.0/24
+ufw deny from 167.148.58.0/23
 ufw deny from 167.253.158.0/24
 ufw deny from 168.91.93.0/24
 ufw deny from 168.91.116.0/24
 ufw deny from 168.199.244.0/24
 ufw deny from 168.199.246.0/24
+ufw deny from 168.222.36.0/23
 ufw deny from 171.22.62.0/23
 ufw deny from 171.22.191.0/24
 ufw deny from 172.84.179.0/24

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Bunny IP Ranges
-# Updated: 2026-07-14 03:17:15
+# Updated: 2026-12-16 02:19:09
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -14,6 +14,7 @@ ufw deny from 107.150.176.0/24
 ufw deny from 109.104.146.0/23
 ufw deny from 109.224.228.0/22
 ufw deny from 157.53.226.0/24
+ufw deny from 185.120.23.0/24
 ufw deny from 185.190.83.0/24
 ufw deny from 193.162.131.0/24
 ufw deny from 194.156.156.0/24

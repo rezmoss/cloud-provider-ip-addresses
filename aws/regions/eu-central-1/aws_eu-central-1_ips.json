@@ -156,6 +156,12 @@
     "region": "eu-central-1"
   },
   {
+    "ip_address": "3.33.3.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-central-1"
+  },
+  {
     "ip_address": "3.40.0.0/17",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -2742,6 +2748,18 @@
     "region": "eu-central-1"
   },
   {
+    "ip_address": "69.107.13.192/29",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-central-1"
+  },
+  {
+    "ip_address": "69.107.13.200/29",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-central-1"
+  },
+  {
     "ip_address": "75.45.128.0/18",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -3583,6 +3601,12 @@
   },
   {
     "ip_address": "2600:1f01:4902:100::/56",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "eu-central-1"
+  },
+  {
+    "ip_address": "2600:1f01:4954::/47",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "eu-central-1"

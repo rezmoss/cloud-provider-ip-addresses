@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-15 02:23:23
+# Updated: 2026-12-16 02:17:43
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -301,6 +301,7 @@ ufw deny from 104.234.77.0/24
 ufw deny from 104.234.94.0/23
 ufw deny from 104.234.135.0/24
 ufw deny from 104.234.198.0/24
+ufw deny from 104.234.218.0/24
 ufw deny from 104.239.79.0/24
 ufw deny from 104.249.136.0/24
 ufw deny from 107.189.64.0/18
@@ -327,11 +328,13 @@ ufw deny from 135.84.231.0/24
 ufw deny from 135.125.0.0/16
 ufw deny from 135.126.26.0/24
 ufw deny from 135.126.76.0/24
+ufw deny from 135.126.100.0/24
 ufw deny from 135.148.0.0/16
 ufw deny from 136.0.95.0/24
 ufw deny from 136.143.200.0/24
 ufw deny from 137.74.0.0/16
 ufw deny from 137.83.50.0/24
+ufw deny from 139.28.48.0/24
 ufw deny from 139.99.0.0/16
 ufw deny from 140.150.148.0/24
 ufw deny from 140.233.177.0/24
@@ -350,6 +353,7 @@ ufw deny from 141.11.175.0/24
 ufw deny from 141.11.187.0/24
 ufw deny from 141.11.250.0/24
 ufw deny from 141.94.0.0/15
+ufw deny from 141.98.112.0/24
 ufw deny from 141.227.128.0/21
 ufw deny from 141.227.136.0/22
 ufw deny from 141.227.140.0/24
@@ -492,6 +496,7 @@ ufw deny from 172.82.188.0/24
 ufw deny from 172.83.186.0/24
 ufw deny from 172.83.201.0/24
 ufw deny from 176.31.0.0/16
+ufw deny from 176.97.209.0/24
 ufw deny from 176.105.231.0/24
 ufw deny from 177.111.0.0/19
 ufw deny from 177.111.111.0/24
@@ -517,6 +522,7 @@ ufw deny from 185.36.127.0/24
 ufw deny from 185.45.160.0/22
 ufw deny from 185.68.137.0/24
 ufw deny from 185.85.237.0/24
+ufw deny from 185.86.12.0/24
 ufw deny from 185.95.157.0/24
 ufw deny from 185.101.104.0/24
 ufw deny from 185.113.249.0/24
@@ -683,6 +689,7 @@ ufw deny from 2a00:d1a0:f::/48
 ufw deny from 2a03:bf80::/48
 ufw deny from 2a03:bf80:3::/48
 ufw deny from 2a03:bf80:4::/48
+ufw deny from 2a06:de00:de00::/48
 ufw deny from 2a0b:4e07:b80::/48
 ufw deny from 2a10:ccc0:ccc0::/47
 ufw deny from 2a10:fa80:16::/48

@@ -1,7 +1,7 @@
 {
   "provider": "meta",
   "version": 68,
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "last_changed_date": "2026-12-12",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"

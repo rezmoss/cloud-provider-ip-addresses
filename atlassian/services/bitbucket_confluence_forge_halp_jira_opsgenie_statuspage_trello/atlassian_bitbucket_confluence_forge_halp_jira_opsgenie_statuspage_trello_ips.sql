@@ -36,9 +36,6 @@ INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_
 INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:3214:3::/64', 'IPv6');
 INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:3214:4::/64', 'IPv6');
 INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:3214:5::/64', 'IPv6');
-INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:321c:3::/64', 'IPv6');
-INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:321c:4::/64', 'IPv6');
-INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:321c:5::/64', 'IPv6');
 INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:3224:3::/64', 'IPv6');
 INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:3224:4::/64', 'IPv6');
 INSERT INTO `atlassian_bitbucket_confluence_forge_halp_jira_opsgenie_statuspage_trello_ips` (`ip_address`, `ip_type`) VALUES ('2401:1d80:3224:5::/64', 'IPv6');

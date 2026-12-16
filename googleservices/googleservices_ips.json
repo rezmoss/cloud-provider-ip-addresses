@@ -906,7 +906,7 @@
     "region": "global"
   },
   {
-    "ip_address": "34.183.178.0/23",
+    "ip_address": "34.183.179.0/24",
     "ip_type": "IPv4",
     "service": "google-services",
     "region": "global"
@@ -918,13 +918,13 @@
     "region": "global"
   },
   {
-    "ip_address": "34.183.184.0/21",
+    "ip_address": "34.183.208.0/20",
     "ip_type": "IPv4",
     "service": "google-services",
     "region": "global"
   },
   {
-    "ip_address": "34.183.192.0/18",
+    "ip_address": "34.183.224.0/19",
     "ip_type": "IPv4",
     "service": "google-services",
     "region": "global"
@@ -972,12 +972,6 @@
     "region": "global"
   },
   {
-    "ip_address": "34.184.177.0/24",
-    "ip_type": "IPv4",
-    "service": "google-services",
-    "region": "global"
-  },
-  {
     "ip_address": "34.184.178.0/23",
     "ip_type": "IPv4",
     "service": "google-services",
@@ -990,13 +984,13 @@
     "region": "global"
   },
   {
-    "ip_address": "34.184.184.0/21",
+    "ip_address": "34.184.208.0/20",
     "ip_type": "IPv4",
     "service": "google-services",
     "region": "global"
   },
   {
-    "ip_address": "34.184.192.0/18",
+    "ip_address": "34.184.224.0/19",
     "ip_type": "IPv4",
     "service": "google-services",
     "region": "global"

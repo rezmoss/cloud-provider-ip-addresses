@@ -618,24 +618,6 @@
     "region": "global"
   },
   {
-    "ip_address": "45.159.145.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as60781",
-    "region": "global"
-  },
-  {
-    "ip_address": "45.159.146.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as60781",
-    "region": "global"
-  },
-  {
-    "ip_address": "45.159.147.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as60781",
-    "region": "global"
-  },
-  {
     "ip_address": "45.159.204.0/24",
     "ip_type": "IPv4",
     "service": "leaseweb-as60781",

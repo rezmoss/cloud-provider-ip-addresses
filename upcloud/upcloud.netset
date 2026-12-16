@@ -1,6 +1,6 @@
 # upcloud IP ranges - ipset restore format (hash:net)
-# Version: 12 | Generated: 2026-12-15 | Last changed: 2026-12-05
-# IPv4: 39 merged subnets, 118528 unique IPs
+# Version: 13 | Generated: 2026-12-16 | Last changed: 2026-12-16
+# IPv4: 40 merged subnets, 119552 unique IPs
 # IPv6: 10 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -29,6 +29,7 @@ add upcloud_v4 94.237.126.0/24
 add upcloud_v4 95.111.192.0/19
 add upcloud_v4 109.71.54.0/23
 add upcloud_v4 145.225.64.0/20
+add upcloud_v4 145.225.84.0/22
 add upcloud_v4 145.225.88.0/21
 add upcloud_v4 145.225.96.0/19
 add upcloud_v4 152.44.32.0/20

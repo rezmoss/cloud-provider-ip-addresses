@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-15 02:24:18
+# Updated: 2026-12-16 02:18:55
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -85,6 +85,7 @@ iptables -A INPUT -s 79.133.108.4/30 -j DROP
 iptables -A INPUT -s 79.133.108.13/32 -j DROP
 iptables -A INPUT -s 79.133.108.14/31 -j DROP
 iptables -A INPUT -s 79.133.108.16/31 -j DROP
+iptables -A INPUT -s 79.133.108.23/32 -j DROP
 iptables -A INPUT -s 79.133.108.24/29 -j DROP
 iptables -A INPUT -s 79.133.108.32/32 -j DROP
 iptables -A INPUT -s 79.133.126.166/32 -j DROP
@@ -193,7 +194,8 @@ iptables -A INPUT -s 85.234.68.10/31 -j DROP
 iptables -A INPUT -s 85.234.68.12/32 -j DROP
 iptables -A INPUT -s 85.234.74.4/30 -j DROP
 iptables -A INPUT -s 85.234.74.8/32 -j DROP
-iptables -A INPUT -s 85.234.75.4/30 -j DROP
+iptables -A INPUT -s 85.234.75.4/32 -j DROP
+iptables -A INPUT -s 85.234.75.6/31 -j DROP
 iptables -A INPUT -s 85.234.75.8/29 -j DROP
 iptables -A INPUT -s 85.234.75.16/28 -j DROP
 iptables -A INPUT -s 85.234.77.11/32 -j DROP
@@ -850,6 +852,7 @@ ip6tables -A INPUT -s 2a03:90c0:251:2801::24/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::4/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::13/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::14/126 -j DROP
+ip6tables -A INPUT -s 2a03:90c0:271:2801:1::23/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::24/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::28/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:271:2801:1::30/127 -j DROP
@@ -955,7 +958,8 @@ ip6tables -A INPUT -s 2a03:90c0:6a1:2801::4/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:6a1:2801::8/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:6a1:2801::10/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:6a1:2801::14/127 -j DROP
-ip6tables -A INPUT -s 2a03:90c0:6d1:2801::4/126 -j DROP
+ip6tables -A INPUT -s 2a03:90c0:6d1:2801::4/128 -j DROP
+ip6tables -A INPUT -s 2a03:90c0:6d1:2801::6/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:6d1:2801::8/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:6d1:2801::10/125 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:6d1:2801::18/127 -j DROP

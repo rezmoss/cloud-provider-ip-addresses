@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-15 02:19:25
+# Updated: 2026-12-16 02:14:11
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -13,6 +13,7 @@ iptables -A INPUT -s 1.178.8.0/22 -j ACCEPT
 iptables -A INPUT -s 1.178.16.0/20 -j ACCEPT
 iptables -A INPUT -s 1.178.64.0/23 -j ACCEPT
 iptables -A INPUT -s 1.178.72.0/21 -j ACCEPT
+iptables -A INPUT -s 1.178.86.0/24 -j ACCEPT
 iptables -A INPUT -s 1.178.88.0/21 -j ACCEPT
 iptables -A INPUT -s 1.178.100.0/22 -j ACCEPT
 iptables -A INPUT -s 1.178.172.0/23 -j ACCEPT
@@ -94,8 +95,7 @@ iptables -A INPUT -s 3.6.0.0/15 -j ACCEPT
 iptables -A INPUT -s 3.8.0.0/13 -j ACCEPT
 iptables -A INPUT -s 3.16.0.0/12 -j ACCEPT
 iptables -A INPUT -s 3.32.0.0/16 -j ACCEPT
-iptables -A INPUT -s 3.33.0.0/23 -j ACCEPT
-iptables -A INPUT -s 3.33.2.0/24 -j ACCEPT
+iptables -A INPUT -s 3.33.0.0/22 -j ACCEPT
 iptables -A INPUT -s 3.33.44.0/22 -j ACCEPT
 iptables -A INPUT -s 3.33.128.0/17 -j ACCEPT
 iptables -A INPUT -s 3.34.0.0/15 -j ACCEPT
@@ -1330,6 +1330,7 @@ iptables -A INPUT -s 69.107.10.0/23 -j ACCEPT
 iptables -A INPUT -s 69.107.12.0/24 -j ACCEPT
 iptables -A INPUT -s 69.107.13.0/25 -j ACCEPT
 iptables -A INPUT -s 69.107.13.128/27 -j ACCEPT
+iptables -A INPUT -s 69.107.13.192/28 -j ACCEPT
 iptables -A INPUT -s 69.230.192.0/18 -j ACCEPT
 iptables -A INPUT -s 69.231.128.0/18 -j ACCEPT
 iptables -A INPUT -s 69.234.192.0/18 -j ACCEPT
@@ -2492,6 +2493,7 @@ ip6tables -A INPUT -s 2600:1f01:492e:100::/56 -j ACCEPT
 ip6tables -A INPUT -s 2600:1f01:4930::/44 -j ACCEPT
 ip6tables -A INPUT -s 2600:1f01:4940::/44 -j ACCEPT
 ip6tables -A INPUT -s 2600:1f01:4950::/46 -j ACCEPT
+ip6tables -A INPUT -s 2600:1f01:4954::/47 -j ACCEPT
 ip6tables -A INPUT -s 2600:1f10:2000::/36 -j ACCEPT
 ip6tables -A INPUT -s 2600:1f10:4000::/36 -j ACCEPT
 ip6tables -A INPUT -s 2600:1f10:8000::/36 -j ACCEPT

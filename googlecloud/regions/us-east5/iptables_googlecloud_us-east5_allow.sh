@@ -1,6 +1,6 @@
 #!/bin/bash
 # Googlecloud IP Ranges
-# Updated: 2026-10-11 02:34:35
+# Updated: 2026-12-16 02:14:15
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -22,6 +22,8 @@ iptables -A INPUT -s 34.153.16.0/20 -j ACCEPT
 iptables -A INPUT -s 34.157.32.0/22 -j ACCEPT
 iptables -A INPUT -s 34.157.160.0/22 -j ACCEPT
 iptables -A INPUT -s 34.162.0.0/16 -j ACCEPT
+iptables -A INPUT -s 34.183.184.0/21 -j ACCEPT
+iptables -A INPUT -s 34.184.184.0/21 -j ACCEPT
 iptables -A INPUT -s 34.186.224.0/19 -j ACCEPT
 iptables -A INPUT -s 136.79.128.0/17 -j ACCEPT
 iptables -A INPUT -s 136.83.0.0/18 -j ACCEPT

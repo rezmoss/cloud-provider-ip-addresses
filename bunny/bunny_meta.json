@@ -1,23 +1,23 @@
 {
   "provider": "bunny",
-  "version": 2,
-  "generated_date": "2026-12-15",
-  "last_changed_date": "2026-07-14",
+  "version": 3,
+  "generated_date": "2026-12-16",
+  "last_changed_date": "2026-12-16",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 14,
-    "merged_cidrs": 11,
-    "addresses": 4096
+    "cidrs": 15,
+    "merged_cidrs": 12,
+    "addresses": 4352
   },
   "ipv6": {
     "cidrs": 34,
     "merged_cidrs": 16,
     "addresses": 41103477866897391940009984
   },
-  "total_entries": 48,
-  "content_sha256": "26a731bd00dbf85642123d28023cabd416c932eb13af1078747162f8e4ba2b9f",
+  "total_entries": 49,
+  "content_sha256": "971bb0cbfe1d7a8bb65732d4aa67b805ba044ede1d4a6518bafd82c2042cd445",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

@@ -90,6 +90,18 @@
     "region": "us-east5"
   },
   {
+    "ip_address": "34.183.184.0/21",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-east5"
+  },
+  {
+    "ip_address": "34.184.184.0/21",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-east5"
+  },
+  {
     "ip_address": "34.186.224.0/19",
     "ip_type": "IPv4",
     "service": "Google Cloud",

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Upcloud IP Ranges
-# Updated: 2026-12-05 02:23:04
+# Updated: 2026-12-16 02:19:01
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -28,6 +28,7 @@ ufw deny from 94.237.126.0/24
 ufw deny from 95.111.192.0/19
 ufw deny from 109.71.54.0/23
 ufw deny from 145.225.64.0/20
+ufw deny from 145.225.84.0/22
 ufw deny from 145.225.88.0/21
 ufw deny from 145.225.96.0/19
 ufw deny from 152.44.32.0/20

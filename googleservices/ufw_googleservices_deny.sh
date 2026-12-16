@@ -1,6 +1,6 @@
 #!/bin/bash
 # Googleservices IP Ranges
-# Updated: 2026-12-09 02:16:04
+# Updated: 2026-12-16 02:14:16
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -158,10 +158,10 @@ ufw deny from 34.183.62.0/23
 ufw deny from 34.183.64.0/23
 ufw deny from 34.183.126.0/23
 ufw deny from 34.183.134.0/23
-ufw deny from 34.183.178.0/23
+ufw deny from 34.183.179.0/24
 ufw deny from 34.183.180.0/22
-ufw deny from 34.183.184.0/21
-ufw deny from 34.183.192.0/18
+ufw deny from 34.183.208.0/20
+ufw deny from 34.183.224.0/19
 ufw deny from 34.184.10.0/23
 ufw deny from 34.184.20.0/23
 ufw deny from 34.184.28.0/23
@@ -169,11 +169,10 @@ ufw deny from 34.184.36.0/22
 ufw deny from 34.184.60.0/22
 ufw deny from 34.184.124.0/23
 ufw deny from 34.184.140.0/23
-ufw deny from 34.184.177.0/24
 ufw deny from 34.184.178.0/23
 ufw deny from 34.184.180.0/22
-ufw deny from 34.184.184.0/21
-ufw deny from 34.184.192.0/18
+ufw deny from 34.184.208.0/20
+ufw deny from 34.184.224.0/19
 ufw deny from 34.185.0.0/18
 ufw deny from 34.188.0.0/14
 ufw deny from 35.187.128.0/20

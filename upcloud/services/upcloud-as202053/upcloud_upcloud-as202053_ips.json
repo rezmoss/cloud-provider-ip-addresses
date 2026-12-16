@@ -330,6 +330,12 @@
     "region": "global"
   },
   {
+    "ip_address": "145.225.84.0/22",
+    "ip_type": "IPv4",
+    "service": "upcloud-as202053",
+    "region": "global"
+  },
+  {
     "ip_address": "145.225.88.0/22",
     "ip_type": "IPv4",
     "service": "upcloud-as202053",

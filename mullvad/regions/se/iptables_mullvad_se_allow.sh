@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-09-10 02:33:47
+# Updated: 2026-12-16 02:18:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -31,7 +31,6 @@ iptables -A INPUT -s 185.195.233.76/32 -j ACCEPT
 iptables -A INPUT -s 185.209.199.2/32 -j ACCEPT
 iptables -A INPUT -s 185.209.199.7/32 -j ACCEPT
 iptables -A INPUT -s 185.209.199.12/32 -j ACCEPT
-iptables -A INPUT -s 185.209.199.17/32 -j ACCEPT
 iptables -A INPUT -s 185.213.154.66/31 -j ACCEPT
 iptables -A INPUT -s 185.213.154.68/31 -j ACCEPT
 iptables -A INPUT -s 185.213.154.70/32 -j ACCEPT
@@ -75,5 +74,4 @@ ip6tables -A INPUT -s 2a03:1b20:5:f011::aaaf/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:1b20:5:f011:5::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:1b20:5:f011:6::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:1b20:5:f011:7::f001/128 -j ACCEPT
-ip6tables -A INPUT -s 2a03:1b20:5:f011:8::f001/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:1b20:5:f011:31::a03f/128 -j ACCEPT

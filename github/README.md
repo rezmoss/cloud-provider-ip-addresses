@@ -1,6 +1,6 @@
 # GitHub IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-15** · Total CIDRs: **8,820** · IPv4: **6,076** · IPv6: **2,744** · Services: **11**
+> Last updated: **2026-12-16** · Total CIDRs: **7,945** · IPv4: **6,244** · IPv6: **1,701** · Services: **11**
 
 Machine-readable, daily-updated, validated public IP ranges for **GitHub**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.
@@ -29,10 +29,10 @@ Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and
 
 ```
 100.48.26.188/32
+100.48.26.188/32
 100.62.132.232/32
 100.62.139.158/32
 104.208.0.0/19
-104.208.128.0/17
 ```
 
 ## Per-service breakdown

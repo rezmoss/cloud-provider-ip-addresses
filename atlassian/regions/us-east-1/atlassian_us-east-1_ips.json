@@ -176,19 +176,19 @@
   {
     "ip_address": "2401:1d80:321c:3::/64",
     "ip_type": "IPv6",
-    "service": "bitbucket,confluence,forge,halp,jira,opsgenie,statuspage,trello",
+    "service": "bitbucket,confluence,forge,github-for-jira,halp,jira,opsgenie,statuspage,trello",
     "region": "us-east-1"
   },
   {
     "ip_address": "2401:1d80:321c:4::/64",
     "ip_type": "IPv6",
-    "service": "bitbucket,confluence,forge,halp,jira,opsgenie,statuspage,trello",
+    "service": "bitbucket,confluence,forge,github-for-jira,halp,jira,opsgenie,statuspage,trello",
     "region": "us-east-1"
   },
   {
     "ip_address": "2401:1d80:321c:5::/64",
     "ip_type": "IPv6",
-    "service": "bitbucket,confluence,forge,halp,jira,opsgenie,statuspage,trello",
+    "service": "bitbucket,confluence,forge,github-for-jira,halp,jira,opsgenie,statuspage,trello",
     "region": "us-east-1"
   },
   {

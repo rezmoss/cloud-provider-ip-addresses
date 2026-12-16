@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tor IP Ranges
-# Updated: 2026-12-15 02:24:15
+# Updated: 2026-12-16 02:18:53
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -53,7 +53,6 @@ ufw allow from 23.129.64.144/28
 ufw allow from 23.129.64.160/27
 ufw allow from 23.129.64.192/27
 ufw allow from 23.129.64.224/31
-ufw allow from 23.134.76.232/32
 ufw allow from 23.134.88.60/31
 ufw allow from 23.137.105.248/32
 ufw allow from 23.137.253.113/32
@@ -123,7 +122,6 @@ ufw allow from 45.95.169.119/32
 ufw allow from 45.95.169.128/32
 ufw allow from 45.128.133.242/32
 ufw allow from 45.132.180.178/32
-ufw allow from 45.133.9.43/32
 ufw allow from 45.133.73.14/32
 ufw allow from 45.133.73.28/32
 ufw allow from 45.133.73.35/32
@@ -238,6 +236,7 @@ ufw allow from 91.208.75.156/32
 ufw allow from 91.208.75.178/32
 ufw allow from 91.208.75.239/32
 ufw allow from 91.219.236.101/32
+ufw allow from 91.219.237.39/32
 ufw allow from 92.118.39.123/32
 ufw allow from 92.119.164.208/32
 ufw allow from 92.246.84.133/32
@@ -287,6 +286,9 @@ ufw allow from 103.17.154.209/32
 ufw allow from 103.17.154.210/31
 ufw allow from 103.17.154.212/30
 ufw allow from 103.17.154.216/32
+ufw allow from 103.17.154.218/31
+ufw allow from 103.17.154.220/30
+ufw allow from 103.17.154.224/31
 ufw allow from 103.20.241.102/32
 ufw allow from 103.28.52.93/32
 ufw allow from 103.75.189.15/32
@@ -319,6 +321,7 @@ ufw allow from 104.244.75.74/32
 ufw allow from 104.244.75.140/32
 ufw allow from 104.244.76.237/32
 ufw allow from 104.244.77.208/32
+ufw allow from 107.172.76.168/32
 ufw allow from 107.172.111.142/32
 ufw allow from 107.172.111.164/32
 ufw allow from 107.172.114.88/32
@@ -550,7 +553,7 @@ ufw allow from 185.132.53.46/31
 ufw allow from 185.132.53.58/32
 ufw allow from 185.132.53.199/32
 ufw allow from 185.150.28.13/32
-ufw allow from 185.154.110.17/32
+ufw allow from 185.154.110.16/31
 ufw allow from 185.154.110.142/32
 ufw allow from 185.165.171.84/32
 ufw allow from 185.181.60.204/32
@@ -592,6 +595,7 @@ ufw allow from 185.231.33.38/32
 ufw allow from 185.231.101.53/32
 ufw allow from 185.233.100.23/32
 ufw allow from 185.235.146.29/32
+ufw allow from 185.241.208.31/32
 ufw allow from 185.243.218.225/32
 ufw allow from 185.243.218.226/32
 ufw allow from 185.243.218.231/32
@@ -682,7 +686,6 @@ ufw allow from 194.53.137.42/32
 ufw allow from 194.53.137.102/32
 ufw allow from 194.53.137.156/32
 ufw allow from 194.55.167.14/32
-ufw allow from 194.180.188.149/32
 ufw allow from 195.20.205.214/32
 ufw allow from 195.47.238.50/32
 ufw allow from 195.88.74.206/32
@@ -701,8 +704,8 @@ ufw allow from 198.98.61.60/32
 ufw allow from 198.98.62.158/32
 ufw allow from 198.144.178.155/32
 ufw allow from 198.167.206.164/32
+ufw allow from 198.167.206.193/32
 ufw allow from 198.167.206.236/32
-ufw allow from 198.167.206.253/32
 ufw allow from 199.19.77.18/32
 ufw allow from 200.122.181.2/32
 ufw allow from 203.55.81.1/32
@@ -748,11 +751,12 @@ ufw allow from 212.21.66.6/32
 ufw allow from 212.69.167.80/32
 ufw allow from 212.73.134.204/32
 ufw allow from 212.86.121.139/32
-ufw allow from 212.86.121.140/31
+ufw allow from 212.86.121.140/32
 ufw allow from 212.95.50.77/32
 ufw allow from 212.95.50.243/32
 ufw allow from 212.227.191.249/32
 ufw allow from 213.95.55.63/32
+ufw allow from 213.210.4.3/32
 ufw allow from 216.9.225.157/32
 ufw allow from 216.73.159.75/32
 ufw allow from 216.73.159.101/32

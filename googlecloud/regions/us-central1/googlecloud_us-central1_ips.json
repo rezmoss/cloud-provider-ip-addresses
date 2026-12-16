@@ -282,6 +282,12 @@
     "region": "us-central1"
   },
   {
+    "ip_address": "34.183.192.0/20",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-central1"
+  },
+  {
     "ip_address": "34.184.16.0/22",
     "ip_type": "IPv4",
     "service": "Google Cloud",
@@ -313,6 +319,12 @@
   },
   {
     "ip_address": "34.184.144.0/20",
+    "ip_type": "IPv4",
+    "service": "Google Cloud",
+    "region": "us-central1"
+  },
+  {
+    "ip_address": "34.184.192.0/20",
     "ip_type": "IPv4",
     "service": "Google Cloud",
     "region": "us-central1"

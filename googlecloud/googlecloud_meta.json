@@ -1,23 +1,23 @@
 {
   "provider": "googlecloud",
-  "version": 28,
-  "generated_date": "2026-12-15",
-  "last_changed_date": "2026-12-09",
+  "version": 29,
+  "generated_date": "2026-12-16",
+  "last_changed_date": "2026-12-16",
   "sources": [
     "https://www.gstatic.com/ipranges/cloud.json"
   ],
   "ipv4": {
-    "cidrs": 1068,
-    "merged_cidrs": 468,
-    "addresses": 19402880
+    "cidrs": 1074,
+    "merged_cidrs": 473,
+    "addresses": 19415680
   },
   "ipv6": {
     "cidrs": 95,
     "merged_cidrs": 28,
     "addresses": 1804926248684641357836320768
   },
-  "total_entries": 1163,
-  "content_sha256": "da9e8d6e10cd29706ca851bdd02b1eebb9fff7681f6bdc7a49179e26d398ed32",
+  "total_entries": 1169,
+  "content_sha256": "df6efa07fb453e00a038de899333ba1d028f4829926d6dbb335f1b6422a771c5",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }
