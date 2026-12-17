@@ -49,4 +49,5 @@ INSERT INTO `azure_azurecloud.southeastus3_ips` (`ip_address`, `ip_type`) VALUES
 INSERT INTO `azure_azurecloud.southeastus3_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1312:5800::/54', 'IPv6');
 INSERT INTO `azure_azurecloud.southeastus3_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:b110::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.southeastus3_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:174a::/63', 'IPv6');
+INSERT INTO `azure_azurecloud.southeastus3_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:b110::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.southeastus3_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2206:4c::/64', 'IPv6');

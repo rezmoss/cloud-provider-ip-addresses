@@ -264,6 +264,12 @@
     "region": "global"
   },
   {
+    "ip_address": "2.16.90.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as20940",
+    "region": "global"
+  },
+  {
     "ip_address": "2.16.92.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as20940",
@@ -25783,12 +25789,6 @@
   },
   {
     "ip_address": "2600:1415:d000::/48",
-    "ip_type": "IPv6",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
-    "ip_address": "2600:1415:e000::/48",
     "ip_type": "IPv6",
     "service": "akamai-as20940",
     "region": "global"

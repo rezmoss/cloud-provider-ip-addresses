@@ -1410,12 +1410,6 @@
     "region": "global"
   },
   {
-    "ip_address": "101.46.252.0/24",
-    "ip_type": "IPv4",
-    "service": "huawei-as136907",
-    "region": "global"
-  },
-  {
     "ip_address": "101.46.253.0/24",
     "ip_type": "IPv4",
     "service": "huawei-as136907",

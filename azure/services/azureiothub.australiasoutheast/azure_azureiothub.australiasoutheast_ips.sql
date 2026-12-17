@@ -11,7 +11,6 @@ INSERT INTO `azure_azureiothub.australiasoutheast_ips` (`ip_address`, `ip_type`)
 INSERT INTO `azure_azureiothub.australiasoutheast_ips` (`ip_address`, `ip_type`) VALUES ('4.199.29.128/30', 'IPv4');
 INSERT INTO `azure_azureiothub.australiasoutheast_ips` (`ip_address`, `ip_type`) VALUES ('13.70.182.204/32', 'IPv4');
 INSERT INTO `azure_azureiothub.australiasoutheast_ips` (`ip_address`, `ip_type`) VALUES ('13.70.182.210/32', 'IPv4');
-INSERT INTO `azure_azureiothub.australiasoutheast_ips` (`ip_address`, `ip_type`) VALUES ('13.73.115.51/32', 'IPv4');
 INSERT INTO `azure_azureiothub.australiasoutheast_ips` (`ip_address`, `ip_type`) VALUES ('13.77.53.128/27', 'IPv4');
 INSERT INTO `azure_azureiothub.australiasoutheast_ips` (`ip_address`, `ip_type`) VALUES ('20.42.230.160/27', 'IPv4');
 INSERT INTO `azure_azureiothub.australiasoutheast_ips` (`ip_address`, `ip_type`) VALUES ('20.42.231.0/25', 'IPv4');

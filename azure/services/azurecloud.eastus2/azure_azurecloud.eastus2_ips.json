@@ -84,6 +84,12 @@
     "region": "eastus2"
   },
   {
+    "ip_address": "9.135.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
     "ip_address": "9.169.128.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
@@ -1123,6 +1129,12 @@
   },
   {
     "ip_address": "23.102.208.0/20",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "23.103.161.64/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
     "region": "eastus2"
@@ -3972,6 +3984,12 @@
     "region": "eastus2"
   },
   {
+    "ip_address": "52.107.49.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
     "ip_address": "52.108.186.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
@@ -5275,6 +5293,12 @@
   },
   {
     "ip_address": "57.157.51.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "57.157.51.192/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
     "region": "eastus2"
@@ -8844,7 +8868,13 @@
     "region": "eastus2"
   },
   {
-    "ip_address": "2603:1030:401:bc8::/64",
+    "ip_address": "2603:1030:401:bc8::/62",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "2603:1030:401:bcc::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus2",
     "region": "eastus2"
@@ -8988,6 +9018,12 @@
     "region": "eastus2"
   },
   {
+    "ip_address": "2603:1061:13f2:1100::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
     "ip_address": "2603:1061:1600:b050::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus2",
@@ -9085,6 +9121,12 @@
   },
   {
     "ip_address": "2603:1063:1c05::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "2603:1063:2001:b050::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus2",
     "region": "eastus2"

@@ -42,12 +42,6 @@
     "region": "uksouth"
   },
   {
-    "ip_address": "51.140.84.251/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.UKSouth",
-    "region": "uksouth"
-  },
-  {
     "ip_address": "51.140.126.10/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.UKSouth",

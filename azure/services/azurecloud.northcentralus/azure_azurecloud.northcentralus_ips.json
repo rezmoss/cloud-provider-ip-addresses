@@ -576,6 +576,12 @@
     "region": "northcentralus"
   },
   {
+    "ip_address": "23.103.160.192/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northcentralus",
+    "region": "northcentralus"
+  },
+  {
     "ip_address": "40.64.146.96/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.northcentralus",
@@ -955,6 +961,12 @@
   },
   {
     "ip_address": "52.106.121.32/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northcentralus",
+    "region": "northcentralus"
+  },
+  {
+    "ip_address": "52.107.48.192/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.northcentralus",
     "region": "northcentralus"
@@ -1950,6 +1962,12 @@
     "region": "northcentralus"
   },
   {
+    "ip_address": "2603:1061:13f2:1900::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.northcentralus",
+    "region": "northcentralus"
+  },
+  {
     "ip_address": "2603:1061:1600:b0b0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.northcentralus",
@@ -2017,6 +2035,12 @@
   },
   {
     "ip_address": "2603:1063:71b::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.northcentralus",
+    "region": "northcentralus"
+  },
+  {
+    "ip_address": "2603:1063:2001:b0b0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.northcentralus",
     "region": "northcentralus"

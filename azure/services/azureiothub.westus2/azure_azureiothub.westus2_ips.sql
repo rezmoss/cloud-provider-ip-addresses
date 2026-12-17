@@ -11,7 +11,6 @@ INSERT INTO `azure_azureiothub.westus2_ips` (`ip_address`, `ip_type`) VALUES ('4
 INSERT INTO `azure_azureiothub.westus2_ips` (`ip_address`, `ip_type`) VALUES ('40.64.134.0/25', 'IPv4');
 INSERT INTO `azure_azureiothub.westus2_ips` (`ip_address`, `ip_type`) VALUES ('40.78.245.32/27', 'IPv4');
 INSERT INTO `azure_azureiothub.westus2_ips` (`ip_address`, `ip_type`) VALUES ('40.78.251.160/27', 'IPv4');
-INSERT INTO `azure_azureiothub.westus2_ips` (`ip_address`, `ip_type`) VALUES ('52.151.6.77/32', 'IPv4');
 INSERT INTO `azure_azureiothub.westus2_ips` (`ip_address`, `ip_type`) VALUES ('52.158.236.252/32', 'IPv4');
 INSERT INTO `azure_azureiothub.westus2_ips` (`ip_address`, `ip_type`) VALUES ('52.175.221.106/32', 'IPv4');
 INSERT INTO `azure_azureiothub.westus2_ips` (`ip_address`, `ip_type`) VALUES ('57.173.195.164/30', 'IPv4');

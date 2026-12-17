@@ -545,6 +545,7 @@ ip_address,ip_type,service,region
 32.202.232.0/23,IPv4,EFS,us-east-1
 32.202.234.0/23,IPv4,EFS,us-east-1
 32.202.236.0/23,IPv4,AMAZON,us-east-1
+32.203.32.0/23,IPv4,AMAZON,us-east-1
 34.192.0.0/12,IPv4,AMAZON,us-east-1
 34.192.0.0/12,IPv4,EC2,us-east-1
 34.195.252.0/24,IPv4,CLOUDFRONT,us-east-1

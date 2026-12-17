@@ -43,6 +43,7 @@ INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('20.
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('20.209.132.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('20.209.198.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('20.254.128.0/17', 'IPv4');
+INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('23.103.166.64/26', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('40.64.144.240/29', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('40.64.145.96/28', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('40.64.148.224/27', 'IPv4');
@@ -92,6 +93,7 @@ INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('52.
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('52.103.166.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('52.106.137.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('52.106.188.0/27', 'IPv4');
+INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('52.107.54.64/26', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('52.108.189.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('52.108.224.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('52.109.32.0/22', 'IPv4');
@@ -130,6 +132,7 @@ INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('260
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:102c:10:8200::/55', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:102c:10:c200::/55', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1311:5400::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f1:5500::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:a150::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:171b::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2000:588::/62', 'IPv6');
@@ -145,6 +148,7 @@ INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('260
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:41e::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:629::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:72c::/56', 'IPv6');
+INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:a140::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2206:34::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2407::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.ukwest_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2607::/48', 'IPv6');

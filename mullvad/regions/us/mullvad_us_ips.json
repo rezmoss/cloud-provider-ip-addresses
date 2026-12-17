@@ -966,18 +966,6 @@
     "region": "us"
   },
   {
-    "ip_address": "104.36.50.3/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "us"
-  },
-  {
-    "ip_address": "104.36.50.33/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-wireguard",
-    "region": "us"
-  },
-  {
     "ip_address": "135.136.36.2/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
@@ -997,6 +985,18 @@
   },
   {
     "ip_address": "135.136.101.2/32",
+    "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "us"
+  },
+  {
+    "ip_address": "136.176.184.3/32",
+    "ip_type": "IPv4",
+    "service": "mullvad-wireguard",
+    "region": "us"
+  },
+  {
+    "ip_address": "136.176.184.126/32",
     "ip_type": "IPv4",
     "service": "mullvad-wireguard",
     "region": "us"
@@ -2460,18 +2460,6 @@
     "region": "us"
   },
   {
-    "ip_address": "2a06:3040:22:620::f001/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "us"
-  },
-  {
-    "ip_address": "2a06:3040:22:620::f101/128",
-    "ip_type": "IPv6",
-    "service": "mullvad-wireguard",
-    "region": "us"
-  },
-  {
     "ip_address": "2a07:d883:705:1::f001/128",
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
@@ -2647,6 +2635,18 @@
   },
   {
     "ip_address": "2a0d:5600:144:32::f001/128",
+    "ip_type": "IPv6",
+    "service": "mullvad-wireguard",
+    "region": "us"
+  },
+  {
+    "ip_address": "2a12:603::1:f001/128",
+    "ip_type": "IPv6",
+    "service": "mullvad-wireguard",
+    "region": "us"
+  },
+  {
+    "ip_address": "2a12:603::2:f001/128",
     "ip_type": "IPv6",
     "service": "mullvad-wireguard",
     "region": "us"

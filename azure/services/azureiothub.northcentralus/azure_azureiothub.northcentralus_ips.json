@@ -48,19 +48,7 @@
     "region": "northcentralus"
   },
   {
-    "ip_address": "23.96.223.89/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.NorthCentralUS",
-    "region": "northcentralus"
-  },
-  {
     "ip_address": "52.162.111.64/27",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.NorthCentralUS",
-    "region": "northcentralus"
-  },
-  {
-    "ip_address": "157.55.253.43/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.NorthCentralUS",
     "region": "northcentralus"

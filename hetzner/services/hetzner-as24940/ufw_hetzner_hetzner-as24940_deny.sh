@@ -1,6 +1,6 @@
 #!/bin/bash
 # Hetzner IP Ranges
-# Updated: 2026-12-16 02:17:42
+# Updated: 2026-12-17 02:19:30
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -17,7 +17,6 @@ ufw deny from 23.88.0.0/17
 ufw deny from 31.58.88.0/24
 ufw deny from 37.27.0.0/16
 ufw deny from 45.15.99.0/24
-ufw deny from 45.145.227.0/24
 ufw deny from 46.4.0.0/16
 ufw deny from 46.62.128.0/17
 ufw deny from 46.224.0.0/15

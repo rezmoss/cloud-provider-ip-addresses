@@ -1,23 +1,23 @@
 {
   "provider": "azure",
-  "version": 26,
-  "generated_date": "2026-12-16",
-  "last_changed_date": "2026-12-09",
+  "version": 27,
+  "generated_date": "2026-12-17",
+  "last_changed_date": "2026-12-17",
   "sources": [
     "https://www.microsoft.com/en-us/download/confirmation.aspx?id=56519"
   ],
   "ipv4": {
-    "cidrs": 73654,
-    "merged_cidrs": 1121,
-    "addresses": 66054668
+    "cidrs": 73325,
+    "merged_cidrs": 961,
+    "addresses": 66064256
   },
   "ipv6": {
-    "cidrs": 30355,
-    "merged_cidrs": 2752,
-    "addresses": 10750944035906588278630907325
+    "cidrs": 27558,
+    "merged_cidrs": 1319,
+    "addresses": 10751864934264236006866681917
   },
-  "total_entries": 104009,
-  "content_sha256": "55399c5c2d4d8b0d59627d52120856779af833f2e773b3c1271b5ddd59a26f98",
+  "total_entries": 100883,
+  "content_sha256": "5021beeee3ab424d4f89ec020fdfc0c82ffb7139be455589a796cd16f794fcc9",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

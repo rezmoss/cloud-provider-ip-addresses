@@ -228,6 +228,12 @@
     "region": "italynorth"
   },
   {
+    "ip_address": "20.201.244.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.italynorth",
+    "region": "italynorth"
+  },
+  {
     "ip_address": "20.209.80.0/23",
     "ip_type": "IPv4",
     "service": "AzureCloud.italynorth",
@@ -247,6 +253,12 @@
   },
   {
     "ip_address": "20.231.131.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.italynorth",
+    "region": "italynorth"
+  },
+  {
+    "ip_address": "23.103.168.64/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"
@@ -427,6 +439,12 @@
   },
   {
     "ip_address": "52.106.189.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.italynorth",
+    "region": "italynorth"
+  },
+  {
+    "ip_address": "52.107.56.64/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"
@@ -702,6 +720,12 @@
     "region": "italynorth"
   },
   {
+    "ip_address": "2603:1061:13f1:1d00::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.italynorth",
+    "region": "italynorth"
+  },
+  {
     "ip_address": "2603:1061:1600:a080::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.italynorth",
@@ -781,6 +805,12 @@
   },
   {
     "ip_address": "2603:1063:712::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.italynorth",
+    "region": "italynorth"
+  },
+  {
+    "ip_address": "2603:1063:2001:a070::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"

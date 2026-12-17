@@ -1098,6 +1098,12 @@
     "region": "germanywc"
   },
   {
+    "ip_address": "23.103.165.192/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.germanywc",
+    "region": "germanywc"
+  },
+  {
     "ip_address": "40.64.145.240/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.germanywc",
@@ -2376,6 +2382,12 @@
     "region": "germanywc"
   },
   {
+    "ip_address": "52.107.53.192/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.germanywc",
+    "region": "germanywc"
+  },
+  {
     "ip_address": "52.108.178.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.germanywc",
@@ -2467,6 +2479,12 @@
   },
   {
     "ip_address": "57.157.61.192/31",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.germanywc",
+    "region": "germanywc"
+  },
+  {
+    "ip_address": "57.171.31.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.germanywc",
     "region": "germanywc"
@@ -2778,7 +2796,7 @@
     "region": "germanywc"
   },
   {
-    "ip_address": "172.154.0.0/17",
+    "ip_address": "172.154.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.germanywc",
     "region": "germanywc"
@@ -3654,6 +3672,12 @@
     "region": "germanywc"
   },
   {
+    "ip_address": "2603:1061:13f1:1a00::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.germanywc",
+    "region": "germanywc"
+  },
+  {
     "ip_address": "2603:1061:1600:a060::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.germanywc",
@@ -3751,6 +3775,12 @@
   },
   {
     "ip_address": "2603:1063:710::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.germanywc",
+    "region": "germanywc"
+  },
+  {
+    "ip_address": "2603:1063:2001:a060::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.germanywc",
     "region": "germanywc"

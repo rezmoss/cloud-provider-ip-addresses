@@ -1200,12 +1200,6 @@
     "region": "japanwest"
   },
   {
-    "ip_address": "23.100.105.192/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.JapanWest",
-    "region": "japanwest"
-  },
-  {
     "ip_address": "23.100.109.62/32",
     "ip_type": "IPv4",
     "service": "LogicApps.JapanWest",
@@ -1215,6 +1209,12 @@
     "ip_address": "23.100.110.250/32",
     "ip_type": "IPv4",
     "service": "LogicApps.JapanWest",
+    "region": "japanwest"
+  },
+  {
+    "ip_address": "23.103.170.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.japanwest",
     "region": "japanwest"
   },
   {
@@ -1251,12 +1251,6 @@
     "ip_address": "40.74.64.0/18",
     "ip_type": "IPv4",
     "service": "AzureCloud.japanwest",
-    "region": "japanwest"
-  },
-  {
-    "ip_address": "40.74.66.139/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.JapanWest",
     "region": "japanwest"
   },
   {
@@ -1467,12 +1461,6 @@
     "ip_address": "40.74.120.8/32",
     "ip_type": "IPv4",
     "service": "LogicApps.JapanWest",
-    "region": "japanwest"
-  },
-  {
-    "ip_address": "40.74.125.44/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.JapanWest",
     "region": "japanwest"
   },
   {
@@ -2226,6 +2214,12 @@
     "region": "japanwest"
   },
   {
+    "ip_address": "52.107.58.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.japanwest",
+    "region": "japanwest"
+  },
+  {
     "ip_address": "52.108.46.0/23",
     "ip_type": "IPv4",
     "service": "AzureCloud.japanwest",
@@ -2523,6 +2517,18 @@
     "ip_address": "57.150.212.0/23",
     "ip_type": "IPv4",
     "service": "Storage.JapanWest",
+    "region": "japanwest"
+  },
+  {
+    "ip_address": "57.157.116.0/28",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.japanwest",
+    "region": "japanwest"
+  },
+  {
+    "ip_address": "57.157.116.16/29",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.japanwest",
     "region": "japanwest"
   },
   {
@@ -2923,6 +2929,12 @@
   },
   {
     "ip_address": "151.206.189.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.japanwest",
+    "region": "japanwest"
+  },
+  {
+    "ip_address": "172.137.128.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.japanwest",
     "region": "japanwest"
@@ -3960,6 +3972,12 @@
     "region": "japanwest"
   },
   {
+    "ip_address": "2603:1061:13f0:1200::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.japanwest",
+    "region": "japanwest"
+  },
+  {
     "ip_address": "2603:1061:1600:9070::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.japanwest",
@@ -4069,6 +4087,12 @@
   },
   {
     "ip_address": "2603:1063:1c08::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.japanwest",
+    "region": "japanwest"
+  },
+  {
+    "ip_address": "2603:1063:2001:9070::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.japanwest",
     "region": "japanwest"

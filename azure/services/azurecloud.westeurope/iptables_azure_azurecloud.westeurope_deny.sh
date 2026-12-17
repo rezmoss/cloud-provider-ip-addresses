@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:16:50
+# Updated: 2026-12-17 02:16:17
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -132,6 +132,7 @@ iptables -A INPUT -s 20.150.83.0/24 -j DROP
 iptables -A INPUT -s 20.150.122.0/24 -j DROP
 iptables -A INPUT -s 20.152.46.0/23 -j DROP
 iptables -A INPUT -s 20.152.88.0/23 -j DROP
+iptables -A INPUT -s 20.152.140.0/23 -j DROP
 iptables -A INPUT -s 20.153.4.0/24 -j DROP
 iptables -A INPUT -s 20.153.31.0/24 -j DROP
 iptables -A INPUT -s 20.153.97.0/24 -j DROP
@@ -197,6 +198,7 @@ iptables -A INPUT -s 23.97.128.0/17 -j DROP
 iptables -A INPUT -s 23.98.46.0/24 -j DROP
 iptables -A INPUT -s 23.100.0.0/20 -j DROP
 iptables -A INPUT -s 23.101.64.0/20 -j DROP
+iptables -A INPUT -s 23.103.166.128/26 -j DROP
 iptables -A INPUT -s 40.64.144.32/27 -j DROP
 iptables -A INPUT -s 40.64.145.128/28 -j DROP
 iptables -A INPUT -s 40.64.172.128/25 -j DROP
@@ -319,6 +321,7 @@ iptables -A INPUT -s 52.103.33.0/24 -j DROP
 iptables -A INPUT -s 52.103.161.0/24 -j DROP
 iptables -A INPUT -s 52.106.139.0/24 -j DROP
 iptables -A INPUT -s 52.106.184.128/27 -j DROP
+iptables -A INPUT -s 52.107.54.128/26 -j DROP
 iptables -A INPUT -s 52.108.24.0/21 -j DROP
 iptables -A INPUT -s 52.108.56.0/21 -j DROP
 iptables -A INPUT -s 52.108.80.0/24 -j DROP
@@ -527,6 +530,7 @@ ip6tables -A INPUT -s 2603:102c:1:4200::/55 -j DROP
 ip6tables -A INPUT -s 2603:102c:1:8200::/55 -j DROP
 ip6tables -A INPUT -s 2603:102c:1:c200::/55 -j DROP
 ip6tables -A INPUT -s 2603:1061:1311:5800::/54 -j DROP
+ip6tables -A INPUT -s 2603:1061:13f1:5900::/56 -j DROP
 ip6tables -A INPUT -s 2603:1061:1600:a160::/60 -j DROP
 ip6tables -A INPUT -s 2603:1061:1601::/63 -j DROP
 ip6tables -A INPUT -s 2603:1061:1601:2::/64 -j DROP
@@ -546,6 +550,7 @@ ip6tables -A INPUT -s 2603:1063:420::/56 -j DROP
 ip6tables -A INPUT -s 2603:1063:62b::/56 -j DROP
 ip6tables -A INPUT -s 2603:1063:72e::/56 -j DROP
 ip6tables -A INPUT -s 2603:1063:1c12::/55 -j DROP
+ip6tables -A INPUT -s 2603:1063:2001:a150::/60 -j DROP
 ip6tables -A INPUT -s 2603:1063:2206:24::/64 -j DROP
 ip6tables -A INPUT -s 2603:1063:2417::/48 -j DROP
 ip6tables -A INPUT -s 2603:1063:2617::/48 -j DROP

@@ -198,6 +198,12 @@
     "region": "spaincentral"
   },
   {
+    "ip_address": "23.103.164.0/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.spaincentral",
+    "region": "spaincentral"
+  },
+  {
     "ip_address": "40.64.144.176/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.spaincentral",
@@ -264,13 +270,13 @@
     "region": "spaincentral"
   },
   {
-    "ip_address": "40.120.146.192/29",
+    "ip_address": "40.120.146.192/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
   },
   {
-    "ip_address": "40.120.146.200/30",
+    "ip_address": "40.120.146.208/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
@@ -343,6 +349,12 @@
   },
   {
     "ip_address": "52.106.186.0/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.spaincentral",
+    "region": "spaincentral"
+  },
+  {
+    "ip_address": "52.107.52.0/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
@@ -2136,31 +2148,25 @@
     "region": "spaincentral"
   },
   {
-    "ip_address": "2603:1061:1008:140::/60",
+    "ip_address": "2603:1061:1008:140::/59",
     "ip_type": "IPv6",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
   },
   {
-    "ip_address": "2603:1061:1008:150::/61",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.spaincentral",
-    "region": "spaincentral"
-  },
-  {
-    "ip_address": "2603:1061:1008:158::/62",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.spaincentral",
-    "region": "spaincentral"
-  },
-  {
-    "ip_address": "2603:1061:1008:15c::/63",
+    "ip_address": "2603:1061:1008:160::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
   },
   {
     "ip_address": "2603:1061:1311:3400::/54",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.spaincentral",
+    "region": "spaincentral"
+  },
+  {
+    "ip_address": "2603:1061:13f1:3500::/56",
     "ip_type": "IPv6",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
@@ -2263,6 +2269,12 @@
   },
   {
     "ip_address": "2603:1063:724::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.spaincentral",
+    "region": "spaincentral"
+  },
+  {
+    "ip_address": "2603:1063:2001:a0e0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"

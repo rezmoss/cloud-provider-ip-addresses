@@ -14,9 +14,6 @@ INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALU
 INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('51.56.143.100/30', 'IPv4');
 INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('51.56.158.64/26', 'IPv4');
 INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('51.56.158.128/27', 'IPv4');
-INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.147.10.141/32', 'IPv4');
-INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.147.10.149/32', 'IPv4');
-INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('104.210.105.7/32', 'IPv4');
 INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1010:6:11::174/126', 'IPv6');
 INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1010:6:11::340/122', 'IPv6');
 INSERT INTO `azure_azureiothub.australiaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1010:6:14::/123', 'IPv6');

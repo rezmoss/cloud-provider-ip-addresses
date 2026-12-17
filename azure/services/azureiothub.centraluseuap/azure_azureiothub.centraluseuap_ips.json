@@ -18,24 +18,6 @@
     "region": "centraluseuap"
   },
   {
-    "ip_address": "52.180.165.88/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUSEUAP",
-    "region": "centraluseuap"
-  },
-  {
-    "ip_address": "52.180.165.248/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUSEUAP",
-    "region": "centraluseuap"
-  },
-  {
-    "ip_address": "52.180.177.125/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUSEUAP",
-    "region": "centraluseuap"
-  },
-  {
     "ip_address": "57.173.16.0/26",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.CentralUSEUAP",

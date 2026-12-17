@@ -24,6 +24,7 @@ INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VAL
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('20.157.205.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('20.209.246.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('20.231.137.0/24', 'IPv4');
+INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('23.103.173.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('40.64.144.152/29', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('40.64.153.0/27', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('40.64.188.128/25', 'IPv4');
@@ -51,6 +52,7 @@ INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VAL
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('52.103.77.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('52.103.205.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('52.106.218.96/27', 'IPv4');
+INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('52.107.61.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('52.108.127.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('52.108.151.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('52.109.84.0/23', 'IPv4');
@@ -95,6 +97,7 @@ INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VAL
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:100e:19c::/63', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:100e:19e::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1314:1000::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f4:1100::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:c040::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1739::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2002:b000::/57', 'IPv6');
@@ -108,6 +111,7 @@ INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VAL
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:431::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:630::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:701::/56', 'IPv6');
+INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:c040::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2202:48::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2202:68::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.newzealandnorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2415::/48', 'IPv6');

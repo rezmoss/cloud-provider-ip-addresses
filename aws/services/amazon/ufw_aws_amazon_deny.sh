@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-16 02:14:12
+# Updated: 2026-12-17 02:15:34
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -13,7 +13,6 @@ ufw deny from 1.178.8.0/22
 ufw deny from 1.178.16.0/20
 ufw deny from 1.178.64.0/23
 ufw deny from 1.178.72.0/21
-ufw deny from 1.178.86.0/24
 ufw deny from 1.178.88.0/21
 ufw deny from 1.178.100.0/22
 ufw deny from 1.178.172.0/23
@@ -96,6 +95,7 @@ ufw deny from 3.8.0.0/13
 ufw deny from 3.16.0.0/12
 ufw deny from 3.32.0.0/16
 ufw deny from 3.33.0.0/22
+ufw deny from 3.33.4.0/24
 ufw deny from 3.33.44.0/22
 ufw deny from 3.33.128.0/17
 ufw deny from 3.34.0.0/15
@@ -573,8 +573,8 @@ ufw deny from 35.18.0.0/15
 ufw deny from 35.26.0.0/15
 ufw deny from 35.28.0.0/14
 ufw deny from 35.34.96.0/21
-ufw deny from 35.34.104.0/23
-ufw deny from 35.34.106.0/24
+ufw deny from 35.34.104.0/22
+ufw deny from 35.34.108.0/24
 ufw deny from 35.42.0.0/15
 ufw deny from 35.44.0.0/15
 ufw deny from 35.48.0.0/15
@@ -1330,7 +1330,7 @@ ufw deny from 69.107.10.0/23
 ufw deny from 69.107.12.0/24
 ufw deny from 69.107.13.0/25
 ufw deny from 69.107.13.128/27
-ufw deny from 69.107.13.192/28
+ufw deny from 69.107.13.192/27
 ufw deny from 69.230.192.0/18
 ufw deny from 69.231.128.0/18
 ufw deny from 69.234.192.0/18
@@ -2492,8 +2492,7 @@ ufw deny from 2600:1f01:492a:4::/63
 ufw deny from 2600:1f01:492e:100::/56
 ufw deny from 2600:1f01:4930::/44
 ufw deny from 2600:1f01:4940::/44
-ufw deny from 2600:1f01:4950::/46
-ufw deny from 2600:1f01:4954::/47
+ufw deny from 2600:1f01:4950::/45
 ufw deny from 2600:1f10:2000::/36
 ufw deny from 2600:1f10:4000::/36
 ufw deny from 2600:1f10:8000::/36
@@ -3728,7 +3727,7 @@ ufw deny from 2a05:d01f::/36
 ufw deny from 2a05:d020:8000::/36
 ufw deny from 2a05:d021::/36
 ufw deny from 2a05:d022::/36
-ufw deny from 2a05:d024::/36
+ufw deny from 2a05:d024::/35
 ufw deny from 2a05:d024:8000::/36
 ufw deny from 2a05:d025::/35
 ufw deny from 2a05:d026::/36

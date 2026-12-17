@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-16 02:18:54
+# Updated: 2026-12-17 02:22:28
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -168,12 +168,12 @@ iptables -A INPUT -s 103.251.26.3/32 -j DROP
 iptables -A INPUT -s 103.251.26.127/32 -j DROP
 iptables -A INPUT -s 103.251.27.3/32 -j DROP
 iptables -A INPUT -s 103.251.27.127/32 -j DROP
-iptables -A INPUT -s 104.36.50.3/32 -j DROP
-iptables -A INPUT -s 104.36.50.33/32 -j DROP
 iptables -A INPUT -s 135.136.36.2/32 -j DROP
 iptables -A INPUT -s 135.136.54.2/32 -j DROP
 iptables -A INPUT -s 135.136.54.130/32 -j DROP
 iptables -A INPUT -s 135.136.101.2/32 -j DROP
+iptables -A INPUT -s 136.176.184.3/32 -j DROP
+iptables -A INPUT -s 136.176.184.126/32 -j DROP
 iptables -A INPUT -s 138.199.43.65/32 -j DROP
 iptables -A INPUT -s 138.199.43.78/32 -j DROP
 iptables -A INPUT -s 138.199.43.91/32 -j DROP
@@ -417,8 +417,6 @@ ip6tables -A INPUT -s 2a02:6ea0:f901::a01f/128 -j DROP
 ip6tables -A INPUT -s 2a02:6ea0:f901:1::a02f/128 -j DROP
 ip6tables -A INPUT -s 2a02:6ea0:fe00:1::f001/128 -j DROP
 ip6tables -A INPUT -s 2a02:6ea0:fe00:2::f001/128 -j DROP
-ip6tables -A INPUT -s 2a06:3040:22:620::f001/128 -j DROP
-ip6tables -A INPUT -s 2a06:3040:22:620::f101/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:705:1::f001/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:705:2::f001/128 -j DROP
 ip6tables -A INPUT -s 2a07:d883:705:3::f001/128 -j DROP
@@ -449,6 +447,8 @@ ip6tables -A INPUT -s 2a0d:5600:24:1383::f1f/128 -j DROP
 ip6tables -A INPUT -s 2a0d:5600:144:30::f001/128 -j DROP
 ip6tables -A INPUT -s 2a0d:5600:144:31::f001/128 -j DROP
 ip6tables -A INPUT -s 2a0d:5600:144:32::f001/128 -j DROP
+ip6tables -A INPUT -s 2a12:603::1:f001/128 -j DROP
+ip6tables -A INPUT -s 2a12:603::2:f001/128 -j DROP
 ip6tables -A INPUT -s 2a12:605::1:f001/128 -j DROP
 ip6tables -A INPUT -s 2a12:605::2:f001/128 -j DROP
 ip6tables -A INPUT -s 2a12:606::1:f001/128 -j DROP

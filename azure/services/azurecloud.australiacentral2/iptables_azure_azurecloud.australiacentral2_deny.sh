@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:16:51
+# Updated: 2026-12-17 02:16:18
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -25,6 +25,7 @@ iptables -A INPUT -s 20.167.128.0/17 -j DROP
 iptables -A INPUT -s 20.190.189.128/26 -j DROP
 iptables -A INPUT -s 20.193.96.0/19 -j DROP
 iptables -A INPUT -s 20.209.156.0/23 -j DROP
+iptables -A INPUT -s 23.103.173.96/27 -j DROP
 iptables -A INPUT -s 40.64.176.128/25 -j DROP
 iptables -A INPUT -s 40.82.244.0/22 -j DROP
 iptables -A INPUT -s 40.90.31.96/27 -j DROP
@@ -37,6 +38,7 @@ iptables -A INPUT -s 48.212.26.0/24 -j DROP
 iptables -A INPUT -s 48.212.152.0/24 -j DROP
 iptables -A INPUT -s 48.213.26.0/24 -j DROP
 iptables -A INPUT -s 52.106.216.96/27 -j DROP
+iptables -A INPUT -s 52.107.61.96/27 -j DROP
 iptables -A INPUT -s 52.108.180.0/24 -j DROP
 iptables -A INPUT -s 52.108.201.0/24 -j DROP
 iptables -A INPUT -s 52.109.100.0/23 -j DROP
@@ -56,12 +58,17 @@ ip6tables -A INPUT -s 2603:101c:1:4200::/55 -j DROP
 ip6tables -A INPUT -s 2603:101c:1:8200::/55 -j DROP
 ip6tables -A INPUT -s 2603:101c:1:c200::/55 -j DROP
 ip6tables -A INPUT -s 2603:1061:1314:400::/54 -j DROP
+ip6tables -A INPUT -s 2603:1061:13f4:400::/56 -j DROP
 ip6tables -A INPUT -s 2603:1061:1600:c010::/60 -j DROP
 ip6tables -A INPUT -s 2603:1061:1723::/48 -j DROP
 ip6tables -A INPUT -s 2603:1061:2010:21::/64 -j DROP
 ip6tables -A INPUT -s 2603:1061:2011:21::/64 -j DROP
+ip6tables -A INPUT -s 2603:1063:2001:c010::/60 -j DROP
 ip6tables -A INPUT -s 2603:1063:2202:28::/64 -j DROP
 ip6tables -A INPUT -s 2603:1063:241a::/48 -j DROP
 ip6tables -A INPUT -s 2603:1063:261a::/48 -j DROP
 ip6tables -A INPUT -s 2603:1063:2818::/48 -j DROP
 ip6tables -A INPUT -s 2603:1063:2a18::/48 -j DROP
+ip6tables -A INPUT -s 2a01:111:f403:c416::/64 -j DROP
+ip6tables -A INPUT -s 2a01:111:f403:cc72::/63 -j DROP
+ip6tables -A INPUT -s 2a01:111:f403:cc74::/63 -j DROP

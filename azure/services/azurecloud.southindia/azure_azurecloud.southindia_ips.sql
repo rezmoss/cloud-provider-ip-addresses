@@ -37,6 +37,7 @@ INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES (
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('20.219.64.0/18', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('20.235.0.0/18', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('20.235.128.0/18', 'IPv4');
+INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('23.103.171.64/26', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('40.64.144.208/29', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('40.64.145.32/28', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('40.64.148.96/27', 'IPv4');
@@ -70,6 +71,7 @@ INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES (
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('52.103.67.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('52.103.195.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('52.106.217.0/27', 'IPv4');
+INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('52.107.59.64/26', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('52.108.192.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('52.108.230.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('52.109.60.0/22', 'IPv4');
@@ -120,6 +122,7 @@ INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES (
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:104c:1:8200::/55', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:104c:1:c200::/55', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1310:2c00::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f0:2e00::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:9100::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1719::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2000:600::/62', 'IPv6');
@@ -136,6 +139,7 @@ INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES (
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:61f::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:722::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:1c0e::/55', 'IPv6');
+INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:9100::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2202:10::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:240e::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.southindia_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:260e::/48', 'IPv6');

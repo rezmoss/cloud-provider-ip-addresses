@@ -1,6 +1,6 @@
 # Pingdom IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-16** · Total CIDRs: **210** · IPv4: **153** · IPv6: **57**
+> Last updated: **2026-12-17** · Total CIDRs: **222** · IPv4: **165** · IPv6: **57**
 
 Machine-readable, daily-updated, validated public IP ranges for **Pingdom**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

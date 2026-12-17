@@ -303,7 +303,6 @@ ip_address,ip_type,service,region
 157.240.227.0/24,IPv4,meta-as32934,global
 157.240.231.0/24,IPv4,meta-as32934,global
 157.240.233.0/24,IPv4,meta-as32934,global
-157.240.234.0/24,IPv4,meta-as32934,global
 157.240.238.0/24,IPv4,meta-as32934,global
 157.240.241.0/24,IPv4,meta-as32934,global
 157.240.243.0/24,IPv4,meta-as32934,global

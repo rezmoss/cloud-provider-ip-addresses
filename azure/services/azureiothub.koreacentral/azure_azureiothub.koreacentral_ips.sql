@@ -15,7 +15,6 @@ INSERT INTO `azure_azureiothub.koreacentral_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azureiothub.koreacentral_ips` (`ip_address`, `ip_type`) VALUES ('20.44.29.0/27', 'IPv4');
 INSERT INTO `azure_azureiothub.koreacentral_ips` (`ip_address`, `ip_type`) VALUES ('20.194.67.96/27', 'IPv4');
 INSERT INTO `azure_azureiothub.koreacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.231.20.32/27', 'IPv4');
-INSERT INTO `azure_azureiothub.koreacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.231.32.236/32', 'IPv4');
 INSERT INTO `azure_azureiothub.koreacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1040:f05:d::494/126', 'IPv6');
 INSERT INTO `azure_azureiothub.koreacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1040:f05:d::4a0/123', 'IPv6');
 INSERT INTO `azure_azureiothub.koreacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1040:f05:d::6c0/125', 'IPv6');

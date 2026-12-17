@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:16:50
+# Updated: 2026-12-17 02:16:18
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -99,6 +99,7 @@ ufw allow from 20.243.0.0/16
 ufw allow from 23.98.57.64/26
 ufw allow from 23.100.96.0/21
 ufw allow from 23.102.64.0/19
+ufw allow from 23.103.170.0/26
 ufw allow from 40.64.146.32/28
 ufw allow from 40.64.150.64/27
 ufw allow from 40.64.166.128/25
@@ -124,14 +125,7 @@ ufw allow from 40.100.44.128/26
 ufw allow from 40.100.45.64/26
 ufw allow from 40.100.80.0/25
 ufw allow from 40.115.128.0/17
-ufw allow from 40.120.180.0/23
-ufw allow from 40.120.182.0/24
-ufw allow from 40.120.183.0/25
-ufw allow from 40.120.183.128/26
-ufw allow from 40.120.183.192/27
-ufw allow from 40.120.183.224/28
-ufw allow from 40.120.183.240/30
-ufw allow from 40.120.183.244/31
+ufw allow from 40.120.180.0/22
 ufw allow from 40.126.13.128/25
 ufw allow from 40.126.38.0/24
 ufw allow from 48.205.207.0/24
@@ -162,6 +156,7 @@ ufw allow from 52.103.43.0/24
 ufw allow from 52.103.171.0/24
 ufw allow from 52.106.192.0/24
 ufw allow from 52.106.217.96/27
+ufw allow from 52.107.58.0/26
 ufw allow from 52.108.191.0/24
 ufw allow from 52.108.228.0/23
 ufw allow from 52.109.52.0/22
@@ -267,6 +262,7 @@ ufw allow from 2603:104c:5:4200::/55
 ufw allow from 2603:104c:5:8200::/55
 ufw allow from 2603:104c:5:c200::/55
 ufw allow from 2603:1061:1310:c00::/54
+ufw allow from 2603:1061:13f0:d00::/56
 ufw allow from 2603:1061:1600:9060::/60
 ufw allow from 2603:1061:1711::/48
 ufw allow from 2603:1061:2000:5c0::/62
@@ -283,6 +279,7 @@ ufw allow from 2603:1063:40a::/56
 ufw allow from 2603:1063:610::/56
 ufw allow from 2603:1063:713::/56
 ufw allow from 2603:1063:1c07::/55
+ufw allow from 2603:1063:2001:9060::/60
 ufw allow from 2603:1063:2202:2c::/64
 ufw allow from 2603:1063:240c::/48
 ufw allow from 2603:1063:260c::/48

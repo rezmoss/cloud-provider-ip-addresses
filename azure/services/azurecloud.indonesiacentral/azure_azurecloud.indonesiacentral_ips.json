@@ -222,6 +222,12 @@
     "region": "indonesiacentral"
   },
   {
+    "ip_address": "23.103.172.0/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.indonesiacentral",
+    "region": "indonesiacentral"
+  },
+  {
     "ip_address": "40.64.193.128/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.indonesiacentral",
@@ -307,6 +313,12 @@
   },
   {
     "ip_address": "52.106.217.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.indonesiacentral",
+    "region": "indonesiacentral"
+  },
+  {
+    "ip_address": "52.107.60.0/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.indonesiacentral",
     "region": "indonesiacentral"
@@ -486,6 +498,12 @@
     "region": "indonesiacentral"
   },
   {
+    "ip_address": "2603:1061:13f0:6100::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.indonesiacentral",
+    "region": "indonesiacentral"
+  },
+  {
     "ip_address": "2603:1061:1600:9030::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.indonesiacentral",
@@ -535,6 +553,12 @@
   },
   {
     "ip_address": "2603:1063:639::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.indonesiacentral",
+    "region": "indonesiacentral"
+  },
+  {
+    "ip_address": "2603:1063:2001:9030::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.indonesiacentral",
     "region": "indonesiacentral"

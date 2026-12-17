@@ -16,6 +16,8 @@ INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.67.0/24', 'IPv4
 INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.68.0/24', 'IPv4');
 INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.98.0/24', 'IPv4');
 INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.99.0/24', 'IPv4');
+INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.101.0/24', 'IPv4');
+INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.102.0/24', 'IPv4');
 INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.103.0/24', 'IPv4');
 INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.104.0/24', 'IPv4');
 INSERT INTO `gabia_ips` (`ip_address`, `ip_type`) VALUES ('1.201.105.0/24', 'IPv4');

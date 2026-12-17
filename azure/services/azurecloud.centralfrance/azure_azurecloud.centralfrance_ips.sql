@@ -70,6 +70,7 @@ INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('20.209.214.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('20.216.128.0/18', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('20.216.192.0/19', 'IPv4');
+INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('23.103.165.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('40.64.145.224/28', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('40.64.149.192/27', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('40.64.165.128/25', 'IPv4');
@@ -122,6 +123,7 @@ INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.103.174.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.106.130.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.106.184.192/27', 'IPv4');
+INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.107.53.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.108.52.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.108.89.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.108.168.0/23', 'IPv4');
@@ -177,11 +179,7 @@ INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.239.241.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('52.245.116.0/22', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.150.40.0/23', 'IPv4');
-INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.0/26', 'IPv4');
-INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.64/27', 'IPv4');
-INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.100/30', 'IPv4');
-INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.104/29', 'IPv4');
-INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.112/29', 'IPv4');
+INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.0/25', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.136/29', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.144/28', 'IPv4');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('57.157.36.160/27', 'IPv4');
@@ -228,6 +226,7 @@ INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:102c:2:8200::/55', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:102c:2:c200::/55', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1311:c00::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f1:e00::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:a030::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:170f::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2000:640::/62', 'IPv6');
@@ -244,6 +243,7 @@ INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:60a::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:70d::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:1c06::/55', 'IPv6');
+INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:a030::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2206:1c::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2410::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.centralfrance_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2610::/48', 'IPv6');

@@ -750,6 +750,12 @@
     "region": "centraluseuap"
   },
   {
+    "ip_address": "23.103.144.0/28",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
+  },
+  {
     "ip_address": "40.64.175.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.centraluseuap",
@@ -1146,6 +1152,12 @@
     "region": "centraluseuap"
   },
   {
+    "ip_address": "40.93.26.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
+  },
+  {
     "ip_address": "40.93.208.0/22",
     "ip_type": "IPv4",
     "service": "AzureCloud.centraluseuap",
@@ -1512,6 +1524,12 @@
     "region": "centraluseuap"
   },
   {
+    "ip_address": "52.107.32.48/28",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
+  },
+  {
     "ip_address": "52.108.113.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.centraluseuap",
@@ -1644,18 +1662,6 @@
     "region": "centraluseuap"
   },
   {
-    "ip_address": "52.180.165.88/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUSEUAP",
-    "region": "centraluseuap"
-  },
-  {
-    "ip_address": "52.180.165.248/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUSEUAP",
-    "region": "centraluseuap"
-  },
-  {
     "ip_address": "52.180.176.0/21",
     "ip_type": "IPv4",
     "service": "AzureCloud.centraluseuap",
@@ -1683,12 +1689,6 @@
     "ip_address": "52.180.177.108/32",
     "ip_type": "IPv4",
     "service": "BatchNodeManagement.CentralUSEUAP",
-    "region": "centraluseuap"
-  },
-  {
-    "ip_address": "52.180.177.125/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUSEUAP",
     "region": "centraluseuap"
   },
   {
@@ -3558,6 +3558,12 @@
     "region": "centraluseuap"
   },
   {
+    "ip_address": "2603:1061:13f2:3800::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
+  },
+  {
     "ip_address": "2603:1061:1600:b030::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.centraluseuap",
@@ -3606,6 +3612,12 @@
     "region": "centraluseuap"
   },
   {
+    "ip_address": "2603:1063:2001:b030::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
+  },
+  {
     "ip_address": "2603:1063:2200:28::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.centraluseuap",
@@ -3636,7 +3648,7 @@
     "region": "centraluseuap"
   },
   {
-    "ip_address": "2a01:111:f403:c114::/64",
+    "ip_address": "2a01:111:f403:c114::/63",
     "ip_type": "IPv6",
     "service": "AzureCloud.centraluseuap",
     "region": "centraluseuap"

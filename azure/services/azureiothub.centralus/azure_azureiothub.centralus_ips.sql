@@ -6,15 +6,11 @@ CREATE TABLE IF NOT EXISTS `azure_azureiothub.centralus_ips` (
   PRIMARY KEY (`ip_address`)
 );
 
-INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('13.67.234.22/32', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('13.89.174.160/27', 'IPv4');
-INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('13.89.231.149/32', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('20.40.206.192/27', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('20.40.207.0/25', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('20.44.8.224/27', 'IPv4');
-INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('40.77.23.107/32', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('52.176.4.4/32', 'IPv4');
-INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('52.176.92.27/32', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('52.182.139.224/27', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('57.175.42.16/28', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('57.175.42.32/27', 'IPv4');
@@ -23,7 +19,6 @@ INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES (
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('57.175.44.0/26', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('57.175.44.64/30', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('104.43.252.98/32', 'IPv4');
-INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('168.61.208.218/32', 'IPv4');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1030:10:22::538/126', 'IPv6');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1030:10:26::340/122', 'IPv6');
 INSERT INTO `azure_azureiothub.centralus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1030:10:26::380/121', 'IPv6');

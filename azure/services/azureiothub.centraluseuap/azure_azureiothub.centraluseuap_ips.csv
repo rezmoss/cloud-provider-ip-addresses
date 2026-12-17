@@ -2,9 +2,6 @@ ip_address,ip_type,service,region
 20.45.198.32/27,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap
 20.45.198.128/25,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap
 40.78.204.64/27,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap
-52.180.165.88/32,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap
-52.180.165.248/32,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap
-52.180.177.125/32,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap
 57.173.16.0/26,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap
 57.173.16.64/27,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap
 57.173.16.96/30,IPv4,AzureIoTHub.CentralUSEUAP,centraluseuap

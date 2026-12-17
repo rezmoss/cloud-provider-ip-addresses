@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:17:12
+# Updated: 2026-12-17 02:16:37
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -36,6 +36,7 @@ iptables -A INPUT -s 20.190.162.0/24 -j ACCEPT
 iptables -A INPUT -s 20.200.0.0/18 -j ACCEPT
 iptables -A INPUT -s 20.209.64.0/23 -j ACCEPT
 iptables -A INPUT -s 20.220.64.0/18 -j ACCEPT
+iptables -A INPUT -s 23.103.160.64/26 -j ACCEPT
 iptables -A INPUT -s 40.64.146.208/28 -j ACCEPT
 iptables -A INPUT -s 40.64.151.160/27 -j ACCEPT
 iptables -A INPUT -s 40.64.162.0/25 -j ACCEPT
@@ -72,6 +73,7 @@ iptables -A INPUT -s 52.103.19.0/24 -j ACCEPT
 iptables -A INPUT -s 52.103.144.0/24 -j ACCEPT
 iptables -A INPUT -s 52.106.14.0/24 -j ACCEPT
 iptables -A INPUT -s 52.106.120.96/27 -j ACCEPT
+iptables -A INPUT -s 52.107.48.64/26 -j ACCEPT
 iptables -A INPUT -s 52.108.193.0/24 -j ACCEPT
 iptables -A INPUT -s 52.108.232.0/23 -j ACCEPT
 iptables -A INPUT -s 52.109.96.0/22 -j ACCEPT
@@ -94,6 +96,7 @@ iptables -A INPUT -s 57.163.75.0/24 -j ACCEPT
 iptables -A INPUT -s 57.163.76.0/23 -j ACCEPT
 iptables -A INPUT -s 57.163.79.0/24 -j ACCEPT
 iptables -A INPUT -s 57.163.81.0/24 -j ACCEPT
+iptables -A INPUT -s 57.171.24.0/24 -j ACCEPT
 iptables -A INPUT -s 70.152.5.0/24 -j ACCEPT
 iptables -A INPUT -s 104.44.93.64/27 -j ACCEPT
 iptables -A INPUT -s 104.44.95.32/28 -j ACCEPT
@@ -121,6 +124,7 @@ ip6tables -A INPUT -s 2603:103c:1:4200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:103c:1:8200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:103c:1:c200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1312:400::/54 -j ACCEPT
+ip6tables -A INPUT -s 2603:1061:13f2:600::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1600:b010::/60 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1708::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:2000:748::/62 -j ACCEPT
@@ -136,6 +140,7 @@ ip6tables -A INPUT -s 2603:1063:20d::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:404::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:605::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:707::/56 -j ACCEPT
+ip6tables -A INPUT -s 2603:1063:2001:b010::/60 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2200:10::/64 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2419::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2619::/48 -j ACCEPT

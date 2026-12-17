@@ -1,23 +1,23 @@
 {
   "provider": "gabia",
-  "version": 11,
-  "generated_date": "2026-12-16",
-  "last_changed_date": "2026-12-03",
+  "version": 12,
+  "generated_date": "2026-12-17",
+  "last_changed_date": "2026-12-17",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 154,
-    "merged_cidrs": 59,
-    "addresses": 55168
+    "cidrs": 156,
+    "merged_cidrs": 60,
+    "addresses": 55680
   },
   "ipv6": {
     "cidrs": 0,
     "merged_cidrs": 0,
     "addresses": 0
   },
-  "total_entries": 154,
-  "content_sha256": "2375e7c1f6d6c41534cf097e09a029bc2579f5a3a1be5ff731ea10524a894bc2",
+  "total_entries": 156,
+  "content_sha256": "62f5710e36ae8a8fa4523f24c028ccc66801374dde86dd55567037b5d672d941",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

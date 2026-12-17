@@ -14,9 +14,7 @@ INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VAL
 INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('20.125.171.160/27', 'IPv4');
 INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('20.125.203.160/27', 'IPv4');
 INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('23.96.222.45/32', 'IPv4');
-INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('23.96.223.89/32', 'IPv4');
 INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('52.162.111.64/27', 'IPv4');
-INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('157.55.253.43/32', 'IPv4');
 INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1030:608:17::148/126', 'IPv6');
 INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1030:608:17::160/123', 'IPv6');
 INSERT INTO `azure_azureiothub.northcentralus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1030:608:17::180/122', 'IPv6');

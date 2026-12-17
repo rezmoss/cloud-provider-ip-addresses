@@ -13,7 +13,6 @@ INSERT INTO `azure_azureiothub.canadacentral_ips` (`ip_address`, `ip_type`) VALU
 INSERT INTO `azure_azureiothub.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('20.38.147.192/27', 'IPv4');
 INSERT INTO `azure_azureiothub.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.228.85.224/27', 'IPv4');
 INSERT INTO `azure_azureiothub.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.228.86.0/25', 'IPv4');
-INSERT INTO `azure_azureiothub.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.237.27.123/32', 'IPv4');
 INSERT INTO `azure_azureiothub.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.246.155.192/27', 'IPv4');
 INSERT INTO `azure_azureiothub.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1030:f05:f::5dc/126', 'IPv6');
 INSERT INTO `azure_azureiothub.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1030:f05:11::100/122', 'IPv6');

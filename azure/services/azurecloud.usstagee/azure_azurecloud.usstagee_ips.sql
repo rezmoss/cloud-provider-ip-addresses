@@ -92,3 +92,4 @@ INSERT INTO `azure_azurecloud.usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2
 INSERT INTO `azure_azurecloud.usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1700::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2010:27::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2011:27::/64', 'IPv6');
+INSERT INTO `azure_azurecloud.usstagee_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:b090::/60', 'IPv6');

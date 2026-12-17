@@ -12,7 +12,6 @@ INSERT INTO `azure_azureiothub.francecentral_ips` (`ip_address`, `ip_type`) VALU
 INSERT INTO `azure_azureiothub.francecentral_ips` (`ip_address`, `ip_type`) VALUES ('4.211.137.0/24', 'IPv4');
 INSERT INTO `azure_azureiothub.francecentral_ips` (`ip_address`, `ip_type`) VALUES ('20.43.44.160/27', 'IPv4');
 INSERT INTO `azure_azureiothub.francecentral_ips` (`ip_address`, `ip_type`) VALUES ('20.43.45.0/25', 'IPv4');
-INSERT INTO `azure_azureiothub.francecentral_ips` (`ip_address`, `ip_type`) VALUES ('20.188.39.126/32', 'IPv4');
 INSERT INTO `azure_azureiothub.francecentral_ips` (`ip_address`, `ip_type`) VALUES ('40.79.132.128/27', 'IPv4');
 INSERT INTO `azure_azureiothub.francecentral_ips` (`ip_address`, `ip_type`) VALUES ('40.79.139.32/27', 'IPv4');
 INSERT INTO `azure_azureiothub.francecentral_ips` (`ip_address`, `ip_type`) VALUES ('40.79.148.0/27', 'IPv4');

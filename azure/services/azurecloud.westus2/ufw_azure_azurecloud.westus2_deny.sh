@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:16:47
+# Updated: 2026-12-17 02:16:15
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -23,6 +23,7 @@ ufw deny from 9.129.244.64/26
 ufw deny from 9.129.247.208/28
 ufw deny from 9.129.251.32/28
 ufw deny from 9.131.128.0/17
+ufw deny from 9.132.128.0/17
 ufw deny from 13.66.128.0/17
 ufw deny from 13.77.128.0/18
 ufw deny from 13.104.129.64/26
@@ -142,6 +143,7 @@ ufw deny from 20.252.0.0/17
 ufw deny from 23.98.47.0/24
 ufw deny from 23.102.192.0/21
 ufw deny from 23.102.203.0/24
+ufw deny from 23.103.162.128/26
 ufw deny from 40.64.64.0/18
 ufw deny from 40.64.128.0/21
 ufw deny from 40.64.145.160/28
@@ -243,6 +245,7 @@ ufw deny from 52.103.134.0/24
 ufw deny from 52.103.136.0/24
 ufw deny from 52.106.17.0/24
 ufw deny from 52.106.122.64/27
+ufw deny from 52.107.50.128/26
 ufw deny from 52.108.72.0/24
 ufw deny from 52.108.93.0/24
 ufw deny from 52.109.24.0/22
@@ -310,7 +313,8 @@ ufw deny from 57.150.148.0/23
 ufw deny from 57.150.234.0/23
 ufw deny from 57.157.72.0/22
 ufw deny from 57.157.176.0/27
-ufw deny from 57.157.176.32/31
+ufw deny from 57.157.176.32/30
+ufw deny from 57.157.176.36/31
 ufw deny from 57.163.44.0/23
 ufw deny from 57.163.72.0/23
 ufw deny from 57.166.0.0/17
@@ -435,6 +439,7 @@ ufw deny from 2603:103c:9:4200::/55
 ufw deny from 2603:103c:9:8200::/55
 ufw deny from 2603:103c:9:c200::/55
 ufw deny from 2603:1061:1312:2800::/54
+ufw deny from 2603:1061:13f2:2900::/56
 ufw deny from 2603:1061:1600:b170::/60
 ufw deny from 2603:1061:1720::/48
 ufw deny from 2603:1061:2002:500::/57
@@ -448,6 +453,7 @@ ufw deny from 2603:1063:223::/55
 ufw deny from 2603:1063:422::/56
 ufw deny from 2603:1063:62e::/56
 ufw deny from 2603:1063:731::/56
+ufw deny from 2603:1063:2001:b170::/60
 ufw deny from 2603:1063:2200:14::/64
 ufw deny from 2603:1063:2405::/48
 ufw deny from 2603:1063:2605::/48

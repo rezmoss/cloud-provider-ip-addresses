@@ -822,6 +822,12 @@
     "region": "westus"
   },
   {
+    "ip_address": "23.103.162.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus",
+    "region": "westus"
+  },
+  {
     "ip_address": "40.64.146.176/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus",
@@ -1525,6 +1531,12 @@
   },
   {
     "ip_address": "52.106.9.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus",
+    "region": "westus"
+  },
+  {
+    "ip_address": "52.107.50.64/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus",
     "region": "westus"
@@ -2802,6 +2814,12 @@
     "region": "westus"
   },
   {
+    "ip_address": "2603:1061:13f2:2500::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.westus",
+    "region": "westus"
+  },
+  {
     "ip_address": "2603:1061:1600:b160::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.westus",
@@ -2923,6 +2941,12 @@
   },
   {
     "ip_address": "2603:1063:1c13::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.westus",
+    "region": "westus"
+  },
+  {
+    "ip_address": "2603:1063:2001:b160::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.westus",
     "region": "westus"

@@ -24,12 +24,6 @@
     "region": "eastus2"
   },
   {
-    "ip_address": "40.84.53.157/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS2",
-    "region": "eastus2"
-  },
-  {
     "ip_address": "52.167.107.192/27",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.EastUS2",
@@ -37,12 +31,6 @@
   },
   {
     "ip_address": "52.167.155.89/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS2",
-    "region": "eastus2"
-  },
-  {
-    "ip_address": "52.177.196.50/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.EastUS2",
     "region": "eastus2"
@@ -67,12 +55,6 @@
   },
   {
     "ip_address": "74.145.29.0/27",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS2",
-    "region": "eastus2"
-  },
-  {
-    "ip_address": "104.46.115.237/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.EastUS2",
     "region": "eastus2"

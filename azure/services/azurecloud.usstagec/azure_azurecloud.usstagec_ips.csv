@@ -84,3 +84,4 @@ ip_address,ip_type,service,region
 2603:1061:1701::/48,IPv6,AzureCloud.usstagec,usstagec
 2603:1061:2010:25::/64,IPv6,AzureCloud.usstagec,usstagec
 2603:1061:2011:25::/64,IPv6,AzureCloud.usstagec,usstagec
+2603:1063:2001:b0f0::/60,IPv6,AzureCloud.usstagec,usstagec

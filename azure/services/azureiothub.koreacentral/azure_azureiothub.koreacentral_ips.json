@@ -54,12 +54,6 @@
     "region": "koreacentral"
   },
   {
-    "ip_address": "52.231.32.236/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.KoreaCentral",
-    "region": "koreacentral"
-  },
-  {
     "ip_address": "2603:1040:f05:d::494/126",
     "ip_type": "IPv6",
     "service": "AzureIoTHub.KoreaCentral",

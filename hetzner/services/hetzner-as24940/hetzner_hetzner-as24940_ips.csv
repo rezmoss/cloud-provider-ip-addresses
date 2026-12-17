@@ -10,7 +10,6 @@ ip_address,ip_type,service,region
 31.58.88.0/24,IPv4,hetzner-as24940,global
 37.27.0.0/16,IPv4,hetzner-as24940,global
 45.15.99.0/24,IPv4,hetzner-as24940,global
-45.145.227.0/24,IPv4,hetzner-as24940,global
 46.4.0.0/16,IPv4,hetzner-as24940,global
 46.62.128.0/17,IPv4,hetzner-as24940,global
 46.224.0.0/15,IPv4,hetzner-as24940,global

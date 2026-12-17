@@ -1026,6 +1026,12 @@
     "region": "southcentralus2"
   },
   {
+    "ip_address": "2603:1063:2001:b0e0::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southcentralus2",
+    "region": "southcentralus2"
+  },
+  {
     "ip_address": "2603:1063:2200:3c::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.southcentralus2",

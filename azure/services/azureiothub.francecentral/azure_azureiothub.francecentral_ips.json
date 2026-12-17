@@ -36,12 +36,6 @@
     "region": "centralfrance"
   },
   {
-    "ip_address": "20.188.39.126/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.FranceCentral",
-    "region": "centralfrance"
-  },
-  {
     "ip_address": "40.79.132.128/27",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.FranceCentral",

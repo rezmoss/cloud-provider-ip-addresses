@@ -70,7 +70,6 @@ ip_address,ip_type,service,region
 13.70.182.210/32,IPv4,AzureIoTHub.AustraliaSoutheast,australiasoutheast
 13.73.96.0/19,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 13.73.109.251/32,IPv4,Sql.AustraliaSoutheast,australiasoutheast
-13.73.115.51/32,IPv4,AzureIoTHub.AustraliaSoutheast,australiasoutheast
 13.73.116.45/32,IPv4,AppService.AustraliaSoutheast,australiasoutheast
 13.73.117.100/32,IPv4,BatchNodeManagement.AustraliaSoutheast,australiasoutheast
 13.73.118.104/32,IPv4,AppService.AustraliaSoutheast,australiasoutheast
@@ -318,6 +317,7 @@ ip_address,ip_type,service,region
 23.101.234.41/32,IPv4,AppServiceManagement.AustraliaSoutheast,australiasoutheast
 23.101.239.238/32,IPv4,AzureMonitor.AustraliaSoutheast,australiasoutheast
 23.101.240.99/32,IPv4,AzureCosmosDB.AustraliaSoutheast,australiasoutheast
+23.103.173.192/26,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 40.64.146.64/28,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 40.64.146.64/28,IPv4,WindowsVirtualDesktop.AustraliaSoutheast,australiasoutheast
 40.64.150.128/27,IPv4,AzureCloud.australiasoutheast,australiasoutheast
@@ -429,6 +429,7 @@ ip_address,ip_type,service,region
 52.103.201.0/24,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 52.106.195.0/24,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 52.106.216.160/27,IPv4,AzureCloud.australiasoutheast,australiasoutheast
+52.107.61.192/26,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 52.108.194.0/24,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 52.108.234.0/23,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 52.109.116.0/22,IPv4,AzureCloud.australiasoutheast,australiasoutheast
@@ -487,10 +488,12 @@ ip_address,ip_type,service,region
 52.255.58.221/32,IPv4,AzureCosmosDB.AustraliaSoutheast,australiasoutheast
 57.157.168.0/26,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 57.157.168.64/30,IPv4,AzureCloud.australiasoutheast,australiasoutheast
+57.157.168.68/31,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 57.163.56.0/23,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 57.163.56.0/23,IPv4,Storage.AustraliaSoutheast,australiasoutheast
 57.163.96.0/23,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 57.163.96.0/23,IPv4,Storage.AustraliaSoutheast,australiasoutheast
+57.171.25.0/24,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 68.218.160.0/19,IPv4,AzureCloud.australiasoutheast,australiasoutheast
 68.218.170.0/28,IPv4,PowerQueryOnline.AustraliaSoutheast,australiasoutheast
 68.218.170.16/29,IPv4,PowerPlatformPlex.AustraliaSoutheast,australiasoutheast
@@ -708,6 +711,7 @@ ip_address,ip_type,service,region
 2603:1046:a00:30::/63,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1046:a00:32::/64,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1061:1314:c00::/54,IPv6,AzureCloud.australiasoutheast,australiasoutheast
+2603:1061:13f4:e00::/56,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1061:1600:c030::/60,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1061:1705::/48,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1061:2000:780::/62,IPv6,AzureCloud.australiasoutheast,australiasoutheast
@@ -727,6 +731,7 @@ ip_address,ip_type,service,region
 2603:1063:601::/56,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1063:702::/56,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1063:1c01::/55,IPv6,AzureCloud.australiasoutheast,australiasoutheast
+2603:1063:2001:c030::/60,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1063:2202::/64,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1063:2420::/48,IPv6,AzureCloud.australiasoutheast,australiasoutheast
 2603:1063:2620::/48,IPv6,AzureCloud.australiasoutheast,australiasoutheast

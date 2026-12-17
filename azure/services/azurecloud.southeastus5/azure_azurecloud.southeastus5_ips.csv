@@ -42,4 +42,5 @@ ip_address,ip_type,service,region
 2603:1061:1312:5c00::/54,IPv6,AzureCloud.southeastus5,southeastus5
 2603:1061:1600:b120::/60,IPv6,AzureCloud.southeastus5,southeastus5
 2603:1061:174b::/63,IPv6,AzureCloud.southeastus5,southeastus5
+2603:1063:2001:b120::/60,IPv6,AzureCloud.southeastus5,southeastus5
 2603:1063:2202:74::/64,IPv6,AzureCloud.southeastus5,southeastus5

@@ -10,7 +10,6 @@ INSERT INTO `azure_azureiothub.qatarcentral_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azureiothub.qatarcentral_ips` (`ip_address`, `ip_type`) VALUES ('4.170.6.128/26', 'IPv4');
 INSERT INTO `azure_azureiothub.qatarcentral_ips` (`ip_address`, `ip_type`) VALUES ('4.170.6.192/27', 'IPv4');
 INSERT INTO `azure_azureiothub.qatarcentral_ips` (`ip_address`, `ip_type`) VALUES ('20.21.12.43/32', 'IPv4');
-INSERT INTO `azure_azureiothub.qatarcentral_ips` (`ip_address`, `ip_type`) VALUES ('20.21.14.72/32', 'IPv4');
 INSERT INTO `azure_azureiothub.qatarcentral_ips` (`ip_address`, `ip_type`) VALUES ('20.21.44.96/27', 'IPv4');
 INSERT INTO `azure_azureiothub.qatarcentral_ips` (`ip_address`, `ip_type`) VALUES ('20.21.67.160/27', 'IPv4');
 INSERT INTO `azure_azureiothub.qatarcentral_ips` (`ip_address`, `ip_type`) VALUES ('20.21.75.160/27', 'IPv4');

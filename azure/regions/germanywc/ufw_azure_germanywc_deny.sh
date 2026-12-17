@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:17:11
+# Updated: 2026-12-17 02:16:36
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -79,6 +79,7 @@ ufw deny from 20.209.242.0/23
 ufw deny from 20.218.64.0/18
 ufw deny from 20.218.128.0/17
 ufw deny from 20.231.139.0/24
+ufw deny from 23.103.165.192/26
 ufw deny from 40.64.145.240/28
 ufw deny from 40.64.149.224/27
 ufw deny from 40.64.180.128/25
@@ -113,6 +114,7 @@ ufw deny from 52.103.48.0/24
 ufw deny from 52.103.176.0/24
 ufw deny from 52.106.128.0/24
 ufw deny from 52.106.187.0/24
+ufw deny from 52.107.53.192/26
 ufw deny from 52.108.178.0/24
 ufw deny from 52.108.199.0/24
 ufw deny from 52.109.104.0/23
@@ -128,6 +130,7 @@ ufw deny from 57.157.60.0/24
 ufw deny from 57.157.61.0/25
 ufw deny from 57.157.61.128/26
 ufw deny from 57.157.61.192/31
+ufw deny from 57.171.31.0/24
 ufw deny from 70.152.12.0/24
 ufw deny from 72.144.0.0/16
 ufw deny from 74.154.0.0/16
@@ -142,7 +145,7 @@ ufw deny from 151.206.77.0/24
 ufw deny from 151.206.78.0/24
 ufw deny from 151.206.96.0/23
 ufw deny from 151.206.138.0/24
-ufw deny from 172.154.0.0/17
+ufw deny from 172.154.0.0/16
 ufw deny from 2603:1020:c00::/47
 ufw deny from 2603:1020:c03::/48
 ufw deny from 2603:1020:c04::/47
@@ -162,6 +165,7 @@ ufw deny from 2603:102c:5:4200::/55
 ufw deny from 2603:102c:5:8200::/55
 ufw deny from 2603:102c:5:c200::/55
 ufw deny from 2603:1061:1311:1800::/54
+ufw deny from 2603:1061:13f1:1a00::/56
 ufw deny from 2603:1061:1600:a060::/60
 ufw deny from 2603:1061:1729::/48
 ufw deny from 2603:1061:2000:6c8::/62
@@ -176,6 +180,7 @@ ufw deny from 2603:1063:22c::/56
 ufw deny from 2603:1063:429::/56
 ufw deny from 2603:1063:60d::/56
 ufw deny from 2603:1063:710::/56
+ufw deny from 2603:1063:2001:a060::/60
 ufw deny from 2603:1063:2206:10::/64
 ufw deny from 2603:1063:241c::/48
 ufw deny from 2603:1063:261c::/48

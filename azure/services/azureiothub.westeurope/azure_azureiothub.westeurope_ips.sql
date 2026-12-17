@@ -12,13 +12,9 @@ INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES 
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('13.81.136.128/26', 'IPv4');
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('13.81.136.192/28', 'IPv4');
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('13.95.15.251/32', 'IPv4');
-INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('23.100.4.253/32', 'IPv4');
-INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('23.100.8.130/32', 'IPv4');
-INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.113.153.50/32', 'IPv4');
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.113.176.160/27', 'IPv4');
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.113.176.192/27', 'IPv4');
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.113.177.0/24', 'IPv4');
-INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.118.27.192/32', 'IPv4');
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('51.144.118.31/32', 'IPv4');
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('52.236.189.128/25', 'IPv4');
 INSERT INTO `azure_azureiothub.westeurope_ips` (`ip_address`, `ip_type`) VALUES ('57.168.169.44/30', 'IPv4');

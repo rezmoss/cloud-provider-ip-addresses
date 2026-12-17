@@ -250,5 +250,11 @@
     "ip_type": "IPv6",
     "service": "akamai-as200005",
     "region": "global"
+  },
+  {
+    "ip_address": "2a0b:35c4::/48",
+    "ip_type": "IPv6",
+    "service": "akamai-as200005",
+    "region": "global"
   }
 ]

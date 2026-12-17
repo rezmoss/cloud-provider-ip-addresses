@@ -240,6 +240,12 @@
     "region": "westcentralus"
   },
   {
+    "ip_address": "9.135.128.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westcentralus",
+    "region": "westcentralus"
+  },
+  {
     "ip_address": "13.71.192.0/18",
     "ip_type": "IPv4",
     "service": "AzureCloud.westcentralus",
@@ -529,12 +535,6 @@
   },
   {
     "ip_address": "13.78.129.154/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestCentralUS",
-    "region": "westcentralus"
-  },
-  {
-    "ip_address": "13.78.130.69/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.WestCentralUS",
     "region": "westcentralus"
@@ -1560,6 +1560,12 @@
     "region": "westcentralus"
   },
   {
+    "ip_address": "23.103.162.0/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westcentralus",
+    "region": "westcentralus"
+  },
+  {
     "ip_address": "40.64.146.160/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.westcentralus",
@@ -2101,6 +2107,12 @@
   },
   {
     "ip_address": "52.106.122.128/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westcentralus",
+    "region": "westcentralus"
+  },
+  {
+    "ip_address": "52.107.50.0/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.westcentralus",
     "region": "westcentralus"
@@ -2730,12 +2742,6 @@
     "region": "westcentralus"
   },
   {
-    "ip_address": "52.161.15.247/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestCentralUS",
-    "region": "westcentralus"
-  },
-  {
     "ip_address": "52.161.22.131/32",
     "ip_type": "IPv4",
     "service": "AzureCosmosDB.WestCentralUS",
@@ -3048,25 +3054,13 @@
     "region": "westcentralus"
   },
   {
-    "ip_address": "57.157.82.0/27",
+    "ip_address": "57.157.82.0/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.westcentralus",
     "region": "westcentralus"
   },
   {
-    "ip_address": "57.157.82.32/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westcentralus",
-    "region": "westcentralus"
-  },
-  {
-    "ip_address": "57.157.82.40/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westcentralus",
-    "region": "westcentralus"
-  },
-  {
-    "ip_address": "57.157.82.44/31",
+    "ip_address": "57.157.82.64/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.westcentralus",
     "region": "westcentralus"
@@ -4578,6 +4572,12 @@
     "region": "westcentralus"
   },
   {
+    "ip_address": "2603:1061:13f2:2100::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.westcentralus",
+    "region": "westcentralus"
+  },
+  {
     "ip_address": "2603:1061:1600:b140::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.westcentralus",
@@ -4657,6 +4657,12 @@
   },
   {
     "ip_address": "2603:1063:72d::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.westcentralus",
+    "region": "westcentralus"
+  },
+  {
+    "ip_address": "2603:1063:2001:b140::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.westcentralus",
     "region": "westcentralus"

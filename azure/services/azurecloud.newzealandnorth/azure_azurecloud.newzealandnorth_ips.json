@@ -108,6 +108,12 @@
     "region": "newzealandnorth"
   },
   {
+    "ip_address": "23.103.173.0/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.newzealandnorth",
+    "region": "newzealandnorth"
+  },
+  {
     "ip_address": "40.64.144.152/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.newzealandnorth",
@@ -265,6 +271,12 @@
   },
   {
     "ip_address": "52.106.218.96/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.newzealandnorth",
+    "region": "newzealandnorth"
+  },
+  {
+    "ip_address": "52.107.61.0/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.newzealandnorth",
     "region": "newzealandnorth"
@@ -534,6 +546,12 @@
     "region": "newzealandnorth"
   },
   {
+    "ip_address": "2603:1061:13f4:1100::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.newzealandnorth",
+    "region": "newzealandnorth"
+  },
+  {
     "ip_address": "2603:1061:1600:c040::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.newzealandnorth",
@@ -607,6 +625,12 @@
   },
   {
     "ip_address": "2603:1063:701::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.newzealandnorth",
+    "region": "newzealandnorth"
+  },
+  {
+    "ip_address": "2603:1063:2001:c040::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.newzealandnorth",
     "region": "newzealandnorth"

@@ -1056,6 +1056,12 @@
     "region": "southwestus"
   },
   {
+    "ip_address": "2603:1063:2001:b130::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southwestus",
+    "region": "southwestus"
+  },
+  {
     "ip_address": "2603:1063:2204:c::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.southwestus",

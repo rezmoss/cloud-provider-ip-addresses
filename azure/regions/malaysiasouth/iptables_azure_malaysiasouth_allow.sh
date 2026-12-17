@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:17:14
+# Updated: 2026-12-17 02:16:38
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -25,6 +25,7 @@ iptables -A INPUT -s 20.202.237.0/24 -j ACCEPT
 iptables -A INPUT -s 20.209.66.0/23 -j ACCEPT
 iptables -A INPUT -s 20.209.78.0/23 -j ACCEPT
 iptables -A INPUT -s 20.231.129.128/25 -j ACCEPT
+iptables -A INPUT -s 23.103.172.64/26 -j ACCEPT
 iptables -A INPUT -s 40.64.192.0/25 -j ACCEPT
 iptables -A INPUT -s 40.93.142.0/24 -j ACCEPT
 iptables -A INPUT -s 40.100.6.0/26 -j ACCEPT
@@ -74,6 +75,7 @@ iptables -A INPUT -s 52.102.206.0/24 -j ACCEPT
 iptables -A INPUT -s 52.103.78.0/24 -j ACCEPT
 iptables -A INPUT -s 52.103.206.0/24 -j ACCEPT
 iptables -A INPUT -s 52.106.218.32/27 -j ACCEPT
+iptables -A INPUT -s 52.107.60.64/26 -j ACCEPT
 iptables -A INPUT -s 52.109.171.0/24 -j ACCEPT
 iptables -A INPUT -s 52.112.48.0/23 -j ACCEPT
 iptables -A INPUT -s 52.112.50.0/24 -j ACCEPT
@@ -117,6 +119,7 @@ ip6tables -A INPUT -s 2603:1061:100a:48::/62 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:100a:4c::/63 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:100a:4e::/64 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1310:5c00::/54 -j ACCEPT
+ip6tables -A INPUT -s 2603:1061:13f2:1500::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1600:90c0::/60 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1740::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:2002:d800::/57 -j ACCEPT
@@ -132,6 +135,7 @@ ip6tables -A INPUT -s 2603:1063:415::/64 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:614::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:717::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:1c0a::/55 -j ACCEPT
+ip6tables -A INPUT -s 2603:1063:2001:90c0::/60 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2437::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2637::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2835::/48 -j ACCEPT

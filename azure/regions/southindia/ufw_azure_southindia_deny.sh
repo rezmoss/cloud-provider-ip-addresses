@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:17:13
+# Updated: 2026-12-17 02:16:37
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -38,6 +38,7 @@ ufw deny from 20.209.182.0/23
 ufw deny from 20.219.64.0/18
 ufw deny from 20.235.0.0/18
 ufw deny from 20.235.128.0/18
+ufw deny from 23.103.171.64/26
 ufw deny from 40.64.144.208/29
 ufw deny from 40.64.145.32/28
 ufw deny from 40.64.148.96/27
@@ -71,6 +72,7 @@ ufw deny from 52.102.195.0/24
 ufw deny from 52.103.67.0/24
 ufw deny from 52.103.195.0/24
 ufw deny from 52.106.217.0/27
+ufw deny from 52.107.59.64/26
 ufw deny from 52.108.192.0/24
 ufw deny from 52.108.230.0/23
 ufw deny from 52.109.60.0/22
@@ -121,6 +123,7 @@ ufw deny from 2603:104c:1:4200::/55
 ufw deny from 2603:104c:1:8200::/55
 ufw deny from 2603:104c:1:c200::/55
 ufw deny from 2603:1061:1310:2c00::/54
+ufw deny from 2603:1061:13f0:2e00::/56
 ufw deny from 2603:1061:1600:9100::/60
 ufw deny from 2603:1061:1719::/48
 ufw deny from 2603:1061:2000:600::/62
@@ -137,6 +140,7 @@ ufw deny from 2603:1063:414::/56
 ufw deny from 2603:1063:61f::/56
 ufw deny from 2603:1063:722::/56
 ufw deny from 2603:1063:1c0e::/55
+ufw deny from 2603:1063:2001:9100::/60
 ufw deny from 2603:1063:2202:10::/64
 ufw deny from 2603:1063:240e::/48
 ufw deny from 2603:1063:260e::/48

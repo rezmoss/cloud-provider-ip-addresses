@@ -510,6 +510,18 @@
     "region": "af-south-1"
   },
   {
+    "ip_address": "35.34.107.0/24",
+    "ip_type": "IPv4",
+    "service": "GLOBALACCELERATOR",
+    "region": "eu-west-1"
+  },
+  {
+    "ip_address": "35.34.108.0/24",
+    "ip_type": "IPv4",
+    "service": "GLOBALACCELERATOR",
+    "region": "eu-west-1"
+  },
+  {
     "ip_address": "35.54.16.0/20",
     "ip_type": "IPv4",
     "service": "GLOBALACCELERATOR",

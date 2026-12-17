@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:16:53
+# Updated: 2026-12-17 02:16:20
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -23,6 +23,7 @@ ufw deny from 9.129.249.192/27
 ufw deny from 9.129.250.224/28
 ufw deny from 9.129.251.240/28
 ufw deny from 9.129.252.0/27
+ufw deny from 9.135.128.0/17
 ufw deny from 13.71.192.0/18
 ufw deny from 13.77.192.0/19
 ufw deny from 13.78.128.0/17
@@ -78,6 +79,7 @@ ufw deny from 20.190.158.0/24
 ufw deny from 20.201.162.0/23
 ufw deny from 20.201.207.0/24
 ufw deny from 20.209.224.0/23
+ufw deny from 23.103.162.0/26
 ufw deny from 40.64.146.160/28
 ufw deny from 40.64.151.64/27
 ufw deny from 40.64.172.0/25
@@ -139,6 +141,7 @@ ufw deny from 52.103.15.0/24
 ufw deny from 52.103.133.0/24
 ufw deny from 52.103.141.0/24
 ufw deny from 52.106.122.128/27
+ufw deny from 52.107.50.0/26
 ufw deny from 52.108.181.0/24
 ufw deny from 52.108.202.0/24
 ufw deny from 52.109.136.0/22
@@ -165,10 +168,8 @@ ufw deny from 52.245.60.0/22
 ufw deny from 52.253.128.0/20
 ufw deny from 57.151.128.0/19
 ufw deny from 57.157.80.0/23
-ufw deny from 57.157.82.0/27
-ufw deny from 57.157.82.32/29
-ufw deny from 57.157.82.40/30
-ufw deny from 57.157.82.44/31
+ufw deny from 57.157.82.0/26
+ufw deny from 57.157.82.64/29
 ufw deny from 57.163.30.0/23
 ufw deny from 57.163.50.0/23
 ufw deny from 57.163.84.0/23
@@ -223,6 +224,7 @@ ufw deny from 2603:103c:7:4200::/55
 ufw deny from 2603:103c:7:8200::/55
 ufw deny from 2603:103c:7:c200::/55
 ufw deny from 2603:1061:1312:2000::/54
+ufw deny from 2603:1061:13f2:2100::/56
 ufw deny from 2603:1061:1600:b140::/60
 ufw deny from 2603:1061:171c::/48
 ufw deny from 2603:1061:2002:400::/57
@@ -235,6 +237,7 @@ ufw deny from 2603:1063:220::/55
 ufw deny from 2603:1063:41f::/56
 ufw deny from 2603:1063:62a::/56
 ufw deny from 2603:1063:72d::/56
+ufw deny from 2603:1063:2001:b140::/60
 ufw deny from 2603:1063:2200:2c::/64
 ufw deny from 2603:1063:2425::/48
 ufw deny from 2603:1063:2625::/48

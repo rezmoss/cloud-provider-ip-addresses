@@ -1,6 +1,6 @@
 # pingdom IP ranges - ipset restore format (hash:net)
-# Version: 4 | Generated: 2026-12-16 | Last changed: 2026-10-21
-# IPv4: 152 merged subnets, 153 unique IPs
+# Version: 5 | Generated: 2026-12-17 | Last changed: 2026-12-17
+# IPv4: 164 merged subnets, 165 unique IPs
 # IPv6: 56 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -10,6 +10,7 @@ create pingdom_v4 hash:net family inet hashsize 4096 maxelem 1048576 -exist
 flush pingdom_v4
 add pingdom_v4 3.10.222.182/32
 add pingdom_v4 3.11.131.95/32
+add pingdom_v4 3.24.30.165/32
 add pingdom_v4 3.28.176.11/32
 add pingdom_v4 3.66.99.59/32
 add pingdom_v4 3.120.200.34/32
@@ -25,12 +26,14 @@ add pingdom_v4 13.49.128.195/32
 add pingdom_v4 13.232.220.164/32
 add pingdom_v4 13.238.73.96/32
 add pingdom_v4 13.238.127.47/32
+add pingdom_v4 15.135.108.138/32
 add pingdom_v4 15.157.158.165/32
 add pingdom_v4 15.157.248.148/32
 add pingdom_v4 18.133.153.87/32
 add pingdom_v4 18.159.29.185/32
 add pingdom_v4 18.169.231.220/32
 add pingdom_v4 18.176.175.170/32
+add pingdom_v4 18.203.209.203/32
 add pingdom_v4 18.228.82.35/32
 add pingdom_v4 18.230.158.101/32
 add pingdom_v4 23.22.2.46/32
@@ -39,14 +42,19 @@ add pingdom_v4 23.92.127.2/32
 add pingdom_v4 23.106.37.99/32
 add pingdom_v4 23.111.152.74/32
 add pingdom_v4 23.111.159.174/32
+add pingdom_v4 32.190.39.124/32
+add pingdom_v4 32.237.10.201/32
+add pingdom_v4 34.212.240.212/32
 add pingdom_v4 35.75.240.83/32
 add pingdom_v4 35.76.210.156/32
 add pingdom_v4 35.79.242.196/32
 add pingdom_v4 35.85.117.184/32
+add pingdom_v4 35.168.245.79/32
 add pingdom_v4 40.172.23.87/32
 add pingdom_v4 43.225.198.122/32
 add pingdom_v4 43.229.84.12/32
 add pingdom_v4 44.194.39.17/32
+add pingdom_v4 44.196.222.84/32
 add pingdom_v4 44.226.213.159/32
 add pingdom_v4 44.240.34.6/32
 add pingdom_v4 46.20.45.18/32
@@ -59,6 +67,7 @@ add pingdom_v4 51.112.129.195/32
 add pingdom_v4 52.0.204.16/32
 add pingdom_v4 52.5.245.15/32
 add pingdom_v4 52.13.171.123/32
+add pingdom_v4 52.17.103.204/32
 add pingdom_v4 52.21.31.140/32
 add pingdom_v4 52.24.42.103/32
 add pingdom_v4 52.34.250.64/32
@@ -88,6 +97,7 @@ add pingdom_v4 52.201.3.199/32
 add pingdom_v4 52.209.34.226/32
 add pingdom_v4 52.209.186.226/32
 add pingdom_v4 52.210.232.124/32
+add pingdom_v4 52.214.90.148/32
 add pingdom_v4 54.65.106.94/32
 add pingdom_v4 54.68.48.199/32
 add pingdom_v4 54.70.202.58/32
@@ -98,6 +108,7 @@ add pingdom_v4 54.94.182.182/32
 add pingdom_v4 54.94.206.111/32
 add pingdom_v4 54.94.238.198/32
 add pingdom_v4 54.153.170.200/32
+add pingdom_v4 54.213.45.191/32
 add pingdom_v4 64.237.49.203/32
 add pingdom_v4 64.237.55.3/32
 add pingdom_v4 66.165.229.130/32
@@ -116,6 +127,7 @@ add pingdom_v4 89.163.242.206/32
 add pingdom_v4 94.75.211.73/32
 add pingdom_v4 94.75.211.74/32
 add pingdom_v4 94.247.174.83/32
+add pingdom_v4 98.90.34.157/32
 add pingdom_v4 103.47.211.210/32
 add pingdom_v4 108.181.70.3/32
 add pingdom_v4 141.125.89.147/32

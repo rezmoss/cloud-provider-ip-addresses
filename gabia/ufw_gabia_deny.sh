@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gabia IP Ranges
-# Updated: 2026-12-03 02:28:06
+# Updated: 2026-12-17 02:22:41
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -12,7 +12,8 @@ ufw deny from 1.201.65.0/24
 ufw deny from 1.201.66.0/23
 ufw deny from 1.201.68.0/24
 ufw deny from 1.201.98.0/23
-ufw deny from 1.201.103.0/24
+ufw deny from 1.201.101.0/24
+ufw deny from 1.201.102.0/23
 ufw deny from 1.201.104.0/21
 ufw deny from 1.201.112.0/20
 ufw deny from 1.201.224.0/22

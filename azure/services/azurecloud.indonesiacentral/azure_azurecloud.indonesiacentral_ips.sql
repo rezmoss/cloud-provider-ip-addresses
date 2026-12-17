@@ -43,6 +43,7 @@ INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VA
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('20.231.136.128/26', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('20.231.136.192/27', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('20.231.146.0/24', 'IPv4');
+INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('23.103.172.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.64.193.128/25', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.93.143.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.100.70.128/25', 'IPv4');
@@ -58,6 +59,7 @@ INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VA
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.103.79.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.103.207.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.106.217.64/27', 'IPv4');
+INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.107.60.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.108.153.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.109.170.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('52.113.2.0/24', 'IPv4');
@@ -87,6 +89,7 @@ INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VA
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1010:170::/63', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1010:172::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1310:5800::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f0:6100::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:9030::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1743::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2000:660::/62', 'IPv6');
@@ -96,6 +99,7 @@ INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VA
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2011:43::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:137::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:639::/56', 'IPv6');
+INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:9030::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2202:60::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2436::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.indonesiacentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2636::/48', 'IPv6');

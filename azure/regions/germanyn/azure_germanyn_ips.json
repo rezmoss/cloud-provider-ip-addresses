@@ -702,6 +702,12 @@
     "region": "germanyn"
   },
   {
+    "ip_address": "23.103.165.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.germanyn",
+    "region": "germanyn"
+  },
+  {
     "ip_address": "40.64.147.200/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.germanyn",
@@ -1548,6 +1554,12 @@
     "region": "germanyn"
   },
   {
+    "ip_address": "52.107.53.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.germanyn",
+    "region": "germanyn"
+  },
+  {
     "ip_address": "52.108.76.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.germanyn",
@@ -2334,6 +2346,12 @@
     "region": "germanyn"
   },
   {
+    "ip_address": "2603:1061:13f1:1700::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.germanyn",
+    "region": "germanyn"
+  },
+  {
     "ip_address": "2603:1061:1600:a050::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.germanyn",
@@ -2431,6 +2449,12 @@
   },
   {
     "ip_address": "2603:1063:70f::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.germanyn",
+    "region": "germanyn"
+  },
+  {
+    "ip_address": "2603:1063:2001:a050::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.germanyn",
     "region": "germanyn"

@@ -1,24 +1,24 @@
 {
   "provider": "pingdom",
-  "version": 4,
-  "generated_date": "2026-12-16",
-  "last_changed_date": "2026-10-21",
+  "version": 5,
+  "generated_date": "2026-12-17",
+  "last_changed_date": "2026-12-17",
   "sources": [
     "https://my.pingdom.com/probes/ipv4",
     "https://my.pingdom.com/probes/ipv6"
   ],
   "ipv4": {
-    "cidrs": 153,
-    "merged_cidrs": 152,
-    "addresses": 153
+    "cidrs": 165,
+    "merged_cidrs": 164,
+    "addresses": 165
   },
   "ipv6": {
     "cidrs": 57,
     "merged_cidrs": 56,
     "addresses": 57
   },
-  "total_entries": 210,
-  "content_sha256": "42cb28d58bd606d19d6934bc720aca917ad96ddd538002efb303aa07682826eb",
+  "total_entries": 222,
+  "content_sha256": "d6933ccf84177339c946500d55b06af74b66be346b87fcc4be479d4a54ef3cf9",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

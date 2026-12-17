@@ -8,13 +8,10 @@ CREATE TABLE IF NOT EXISTS `azure_azureiothub.southcentralus_ips` (
 
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('13.73.244.0/27', 'IPv4');
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('13.73.252.128/25', 'IPv4');
-INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('13.84.189.6/32', 'IPv4');
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('13.85.68.113/32', 'IPv4');
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('20.45.123.128/27', 'IPv4');
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('20.49.91.128/27', 'IPv4');
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('20.88.224.170/32', 'IPv4');
-INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('20.88.224.174/32', 'IPv4');
-INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('20.118.98.243/32', 'IPv4');
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('40.119.11.224/27', 'IPv4');
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('74.145.146.80/28', 'IPv4');
 INSERT INTO `azure_azureiothub.southcentralus_ips` (`ip_address`, `ip_type`) VALUES ('74.145.146.128/25', 'IPv4');

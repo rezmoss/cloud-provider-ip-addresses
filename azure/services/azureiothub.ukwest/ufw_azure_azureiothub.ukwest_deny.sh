@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-06-14 03:21:31
+# Updated: 2026-12-17 02:16:26
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -10,9 +10,6 @@
 ufw deny from 51.137.164.160/27
 ufw deny from 51.137.165.0/25
 ufw deny from 51.140.212.160/27
-ufw deny from 51.140.226.207/32
-ufw deny from 51.140.240.234/32
-ufw deny from 51.141.49.253/32
 ufw deny from 172.186.128.4/30
 ufw deny from 172.186.128.32/27
 ufw deny from 172.186.128.64/26

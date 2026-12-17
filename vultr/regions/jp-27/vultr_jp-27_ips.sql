@@ -7,5 +7,6 @@ CREATE TABLE IF NOT EXISTS `vultr_jp-27_ips` (
 );
 
 INSERT INTO `vultr_jp-27_ips` (`ip_address`, `ip_type`) VALUES ('64.176.32.0/19', 'IPv4');
+INSERT INTO `vultr_jp-27_ips` (`ip_address`, `ip_type`) VALUES ('64.176.152.0/21', 'IPv4');
 INSERT INTO `vultr_jp-27_ips` (`ip_address`, `ip_type`) VALUES ('66.245.216.0/21', 'IPv4');
 INSERT INTO `vultr_jp-27_ips` (`ip_address`, `ip_type`) VALUES ('2401:c080:3800::/38', 'IPv6');

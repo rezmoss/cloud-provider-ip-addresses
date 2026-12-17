@@ -12,12 +12,6 @@
     "region": "southcentralus"
   },
   {
-    "ip_address": "13.84.189.6/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.SouthCentralUS",
-    "region": "southcentralus"
-  },
-  {
     "ip_address": "13.85.68.113/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.SouthCentralUS",
@@ -37,18 +31,6 @@
   },
   {
     "ip_address": "20.88.224.170/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.SouthCentralUS",
-    "region": "southcentralus"
-  },
-  {
-    "ip_address": "20.88.224.174/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.SouthCentralUS",
-    "region": "southcentralus"
-  },
-  {
-    "ip_address": "20.118.98.243/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.SouthCentralUS",
     "region": "southcentralus"

@@ -1,6 +1,6 @@
 # G-Core Labs IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-16** · Total CIDRs: **1,803** · IPv4: **971** · IPv6: **832**
+> Last updated: **2026-12-17** · Total CIDRs: **1,810** · IPv4: **979** · IPv6: **831**
 
 Machine-readable, daily-updated, validated public IP ranges for **G-Core Labs**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.
@@ -28,11 +28,11 @@ Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and
 ### Sample (first 5 CIDRs, sorted)
 
 ```
-1.37.77.98/32
-101.53.220.210/32
-102.130.69.141/32
-102.208.99.251/32
-102.216.238.170/32
+1.37.42.242/32
+1.37.42.243/32
+1.37.42.244/32
+1.37.42.245/32
+1.37.42.246/32
 ```
 
 ## Why these ranges change

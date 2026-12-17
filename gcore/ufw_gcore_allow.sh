@@ -1,12 +1,15 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-16 02:18:55
+# Updated: 2026-12-17 02:22:30
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # UFW allow rules for gcore
 
+ufw allow from 1.37.42.242/31
+ufw allow from 1.37.42.244/30
+ufw allow from 1.37.42.248/30
 ufw allow from 1.37.77.98/32
 ufw allow from 2.78.47.38/32
 ufw allow from 5.1.107.249/32
@@ -101,6 +104,8 @@ ufw allow from 80.15.231.1/32
 ufw allow from 80.15.231.3/32
 ufw allow from 80.15.232.1/32
 ufw allow from 80.15.232.3/32
+ufw allow from 80.15.233.1/32
+ufw allow from 80.15.233.3/32
 ufw allow from 80.15.235.5/32
 ufw allow from 80.15.235.7/32
 ufw allow from 80.15.235.17/32
@@ -290,8 +295,8 @@ ufw allow from 92.223.107.152/29
 ufw allow from 92.223.107.166/31
 ufw allow from 92.223.116.200/31
 ufw allow from 92.223.116.204/30
-ufw allow from 92.223.116.208/29
-ufw allow from 92.223.116.216/32
+ufw allow from 92.223.116.208/30
+ufw allow from 92.223.116.212/31
 ufw allow from 92.223.116.220/30
 ufw allow from 92.223.116.224/30
 ufw allow from 92.223.116.228/32
@@ -517,7 +522,6 @@ ufw allow from 194.158.198.1/32
 ufw allow from 194.158.198.2/31
 ufw allow from 194.158.198.4/30
 ufw allow from 195.14.146.81/32
-ufw allow from 195.216.237.197/32
 ufw allow from 195.216.237.199/32
 ufw allow from 195.216.237.201/32
 ufw allow from 195.216.237.203/32
@@ -684,6 +688,8 @@ ufw allow from 2a01:c9c0:c020::1/128
 ufw allow from 2a01:c9c0:c020::3/128
 ufw allow from 2a01:c9c0:c022::1/128
 ufw allow from 2a01:c9c0:c022::3/128
+ufw allow from 2a01:c9c0:c026::1/128
+ufw allow from 2a01:c9c0:c026::3/128
 ufw allow from 2a01:c9c0:c040::1/128
 ufw allow from 2a01:c9c0:c040::3/128
 ufw allow from 2a01:c9c0:c062::5/128
@@ -867,7 +873,8 @@ ufw allow from 2a03:90c0:321:2803::200/127
 ufw allow from 2a03:90c0:321:2803::202/128
 ufw allow from 2a03:90c0:321:2803::204/126
 ufw allow from 2a03:90c0:321:2803::208/128
-ufw allow from 2a03:90c0:321:2803::210/125
+ufw allow from 2a03:90c0:321:2803::210/126
+ufw allow from 2a03:90c0:321:2803::217/128
 ufw allow from 2a03:90c0:321:2803::220/125
 ufw allow from 2a03:90c0:321:2803::230/125
 ufw allow from 2a03:90c0:321:2803::238/127

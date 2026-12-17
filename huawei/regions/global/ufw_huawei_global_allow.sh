@@ -1,6 +1,6 @@
 #!/bin/bash
 # Huawei IP Ranges
-# Updated: 2026-12-16 02:18:52
+# Updated: 2026-12-17 02:22:26
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -74,7 +74,13 @@ ufw allow from 94.244.128.0/18
 ufw allow from 101.44.0.0/16
 ufw allow from 101.46.0.0/18
 ufw allow from 101.46.64.0/19
-ufw allow from 101.46.128.0/17
+ufw allow from 101.46.128.0/18
+ufw allow from 101.46.192.0/19
+ufw allow from 101.46.224.0/20
+ufw allow from 101.46.240.0/21
+ufw allow from 101.46.248.0/22
+ufw allow from 101.46.253.0/24
+ufw allow from 101.46.254.0/23
 ufw allow from 103.40.100.0/22
 ufw allow from 103.215.0.0/23
 ufw allow from 103.215.3.0/24

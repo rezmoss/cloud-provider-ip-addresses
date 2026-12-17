@@ -182,4 +182,5 @@ INSERT INTO `azure_southwestus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061
 INSERT INTO `azure_southwestus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1312:6000::/54', 'IPv6');
 INSERT INTO `azure_southwestus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:b130::/60', 'IPv6');
 INSERT INTO `azure_southwestus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1748::/63', 'IPv6');
+INSERT INTO `azure_southwestus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:b130::/60', 'IPv6');
 INSERT INTO `azure_southwestus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2204:c::/64', 'IPv6');

@@ -36,12 +36,6 @@
     "region": "koreasouth"
   },
   {
-    "ip_address": "52.231.205.15/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.KoreaSouth",
-    "region": "koreasouth"
-  },
-  {
     "ip_address": "2603:1040:e05:b::33c/126",
     "ip_type": "IPv6",
     "service": "AzureIoTHub.KoreaSouth",

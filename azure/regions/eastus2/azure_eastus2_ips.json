@@ -288,6 +288,12 @@
     "region": "eastus2"
   },
   {
+    "ip_address": "9.135.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
     "ip_address": "9.169.128.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
@@ -2778,6 +2784,12 @@
     "region": "eastus2"
   },
   {
+    "ip_address": "23.103.161.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
     "ip_address": "40.64.144.192/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
@@ -3759,12 +3771,6 @@
     "ip_address": "40.84.49.170/32",
     "ip_type": "IPv4",
     "service": "BatchNodeManagement.EastUS2",
-    "region": "eastus2"
-  },
-  {
-    "ip_address": "40.84.53.157/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS2",
     "region": "eastus2"
   },
   {
@@ -6378,6 +6384,12 @@
     "region": "eastus2"
   },
   {
+    "ip_address": "52.107.49.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
     "ip_address": "52.108.186.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
@@ -6987,12 +6999,6 @@
     "ip_address": "52.177.189.138/32",
     "ip_type": "IPv4",
     "service": "AppService.EastUS2",
-    "region": "eastus2"
-  },
-  {
-    "ip_address": "52.177.196.50/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS2",
     "region": "eastus2"
   },
   {
@@ -8796,6 +8802,12 @@
     "region": "eastus2"
   },
   {
+    "ip_address": "57.157.51.192/29",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
     "ip_address": "57.162.0.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
@@ -9537,12 +9549,6 @@
     "ip_address": "104.46.108.135/32",
     "ip_type": "IPv4",
     "service": "AppServiceManagement.EastUS2",
-    "region": "eastus2"
-  },
-  {
-    "ip_address": "104.46.115.237/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS2",
     "region": "eastus2"
   },
   {
@@ -13632,7 +13638,13 @@
     "region": "eastus2"
   },
   {
-    "ip_address": "2603:1030:401:bc8::/64",
+    "ip_address": "2603:1030:401:bc8::/62",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "2603:1030:401:bcc::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus2",
     "region": "eastus2"
@@ -14952,6 +14964,12 @@
     "region": "eastus2"
   },
   {
+    "ip_address": "2603:1061:13f2:1100::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
     "ip_address": "2603:1061:1600:b050::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus2",
@@ -15067,6 +15085,12 @@
   },
   {
     "ip_address": "2603:1063:1c05::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "2603:1063:2001:b050::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus2",
     "region": "eastus2"

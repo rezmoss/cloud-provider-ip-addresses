@@ -426,12 +426,6 @@
     "region": "australiasoutheast"
   },
   {
-    "ip_address": "13.73.115.51/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.AustraliaSoutheast",
-    "region": "australiasoutheast"
-  },
-  {
     "ip_address": "13.73.116.45/32",
     "ip_type": "IPv4",
     "service": "AppService.AustraliaSoutheast",
@@ -1914,6 +1908,12 @@
     "region": "australiasoutheast"
   },
   {
+    "ip_address": "23.103.173.192/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiasoutheast",
+    "region": "australiasoutheast"
+  },
+  {
     "ip_address": "40.64.146.64/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiasoutheast",
@@ -2580,6 +2580,12 @@
     "region": "australiasoutheast"
   },
   {
+    "ip_address": "52.107.61.192/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiasoutheast",
+    "region": "australiasoutheast"
+  },
+  {
     "ip_address": "52.108.194.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiasoutheast",
@@ -2928,6 +2934,12 @@
     "region": "australiasoutheast"
   },
   {
+    "ip_address": "57.157.168.68/31",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiasoutheast",
+    "region": "australiasoutheast"
+  },
+  {
     "ip_address": "57.163.56.0/23",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiasoutheast",
@@ -2949,6 +2961,12 @@
     "ip_address": "57.163.96.0/23",
     "ip_type": "IPv4",
     "service": "Storage.AustraliaSoutheast",
+    "region": "australiasoutheast"
+  },
+  {
+    "ip_address": "57.171.25.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiasoutheast",
     "region": "australiasoutheast"
   },
   {
@@ -4254,6 +4272,12 @@
     "region": "australiasoutheast"
   },
   {
+    "ip_address": "2603:1061:13f4:e00::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiasoutheast",
+    "region": "australiasoutheast"
+  },
+  {
     "ip_address": "2603:1061:1600:c030::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.australiasoutheast",
@@ -4363,6 +4387,12 @@
   },
   {
     "ip_address": "2603:1063:1c01::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiasoutheast",
+    "region": "australiasoutheast"
+  },
+  {
+    "ip_address": "2603:1063:2001:c030::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.australiasoutheast",
     "region": "australiasoutheast"

@@ -1284,12 +1284,6 @@
     "region": "centralfrance"
   },
   {
-    "ip_address": "20.188.39.126/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.FranceCentral",
-    "region": "centralfrance"
-  },
-  {
     "ip_address": "20.190.147.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralfrance",
@@ -1429,6 +1423,12 @@
   },
   {
     "ip_address": "20.216.192.0/19",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centralfrance",
+    "region": "centralfrance"
+  },
+  {
+    "ip_address": "23.103.165.0/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralfrance",
     "region": "centralfrance"
@@ -3024,6 +3024,12 @@
     "region": "centralfrance"
   },
   {
+    "ip_address": "52.107.53.0/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centralfrance",
+    "region": "centralfrance"
+  },
+  {
     "ip_address": "52.108.52.0/23",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralfrance",
@@ -3420,31 +3426,7 @@
     "region": "centralfrance"
   },
   {
-    "ip_address": "57.157.36.0/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.centralfrance",
-    "region": "centralfrance"
-  },
-  {
-    "ip_address": "57.157.36.64/27",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.centralfrance",
-    "region": "centralfrance"
-  },
-  {
-    "ip_address": "57.157.36.100/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.centralfrance",
-    "region": "centralfrance"
-  },
-  {
-    "ip_address": "57.157.36.104/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.centralfrance",
-    "region": "centralfrance"
-  },
-  {
-    "ip_address": "57.157.36.112/29",
+    "ip_address": "57.157.36.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralfrance",
     "region": "centralfrance"
@@ -4620,6 +4602,12 @@
     "region": "centralfrance"
   },
   {
+    "ip_address": "2603:1061:13f1:e00::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centralfrance",
+    "region": "centralfrance"
+  },
+  {
     "ip_address": "2603:1061:1600:a030::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralfrance",
@@ -4729,6 +4717,12 @@
   },
   {
     "ip_address": "2603:1063:1c06::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centralfrance",
+    "region": "centralfrance"
+  },
+  {
+    "ip_address": "2603:1063:2001:a030::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralfrance",
     "region": "centralfrance"

@@ -241,7 +241,6 @@ INSERT INTO `huawei_ips` (`ip_address`, `ip_type`) VALUES ('101.46.236.0/22', 'I
 INSERT INTO `huawei_ips` (`ip_address`, `ip_type`) VALUES ('101.46.240.0/22', 'IPv4');
 INSERT INTO `huawei_ips` (`ip_address`, `ip_type`) VALUES ('101.46.244.0/22', 'IPv4');
 INSERT INTO `huawei_ips` (`ip_address`, `ip_type`) VALUES ('101.46.248.0/22', 'IPv4');
-INSERT INTO `huawei_ips` (`ip_address`, `ip_type`) VALUES ('101.46.252.0/24', 'IPv4');
 INSERT INTO `huawei_ips` (`ip_address`, `ip_type`) VALUES ('101.46.253.0/24', 'IPv4');
 INSERT INTO `huawei_ips` (`ip_address`, `ip_type`) VALUES ('101.46.254.0/24', 'IPv4');
 INSERT INTO `huawei_ips` (`ip_address`, `ip_type`) VALUES ('101.46.255.0/24', 'IPv4');

@@ -9,7 +9,6 @@ CREATE TABLE IF NOT EXISTS `azure_azureiothub.francesouth_ips` (
 INSERT INTO `azure_azureiothub.francesouth_ips` (`ip_address`, `ip_type`) VALUES ('40.79.180.96/27', 'IPv4');
 INSERT INTO `azure_azureiothub.francesouth_ips` (`ip_address`, `ip_type`) VALUES ('51.105.91.128/25', 'IPv4');
 INSERT INTO `azure_azureiothub.francesouth_ips` (`ip_address`, `ip_type`) VALUES ('51.105.92.0/27', 'IPv4');
-INSERT INTO `azure_azureiothub.francesouth_ips` (`ip_address`, `ip_type`) VALUES ('52.136.132.236/32', 'IPv4');
 INSERT INTO `azure_azureiothub.francesouth_ips` (`ip_address`, `ip_type`) VALUES ('98.66.23.168/29', 'IPv4');
 INSERT INTO `azure_azureiothub.francesouth_ips` (`ip_address`, `ip_type`) VALUES ('98.66.23.192/26', 'IPv4');
 INSERT INTO `azure_azureiothub.francesouth_ips` (`ip_address`, `ip_type`) VALUES ('98.66.25.0/25', 'IPv4');

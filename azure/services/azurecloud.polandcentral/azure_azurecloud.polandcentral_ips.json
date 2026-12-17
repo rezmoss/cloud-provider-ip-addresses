@@ -222,6 +222,12 @@
     "region": "polandcentral"
   },
   {
+    "ip_address": "23.103.168.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.polandcentral",
+    "region": "polandcentral"
+  },
+  {
     "ip_address": "40.64.147.240/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.polandcentral",
@@ -288,13 +294,25 @@
     "region": "polandcentral"
   },
   {
-    "ip_address": "40.123.139.128/28",
+    "ip_address": "40.123.139.128/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.polandcentral",
     "region": "polandcentral"
   },
   {
-    "ip_address": "40.123.139.144/30",
+    "ip_address": "40.123.139.192/28",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.polandcentral",
+    "region": "polandcentral"
+  },
+  {
+    "ip_address": "40.123.139.208/29",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.polandcentral",
+    "region": "polandcentral"
+  },
+  {
+    "ip_address": "40.123.139.216/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.polandcentral",
     "region": "polandcentral"
@@ -390,6 +408,12 @@
     "region": "polandcentral"
   },
   {
+    "ip_address": "52.107.56.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.polandcentral",
+    "region": "polandcentral"
+  },
+  {
     "ip_address": "52.108.129.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.polandcentral",
@@ -468,7 +492,7 @@
     "region": "polandcentral"
   },
   {
-    "ip_address": "74.153.0.0/17",
+    "ip_address": "74.153.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.polandcentral",
     "region": "polandcentral"
@@ -606,13 +630,31 @@
     "region": "polandcentral"
   },
   {
-    "ip_address": "2603:1061:1006:1c0::/63",
+    "ip_address": "2603:1061:1006:1c0::/59",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.polandcentral",
+    "region": "polandcentral"
+  },
+  {
+    "ip_address": "2603:1061:1006:1e0::/62",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.polandcentral",
+    "region": "polandcentral"
+  },
+  {
+    "ip_address": "2603:1061:1006:1e4::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.polandcentral",
     "region": "polandcentral"
   },
   {
     "ip_address": "2603:1061:1311:3000::/54",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.polandcentral",
+    "region": "polandcentral"
+  },
+  {
+    "ip_address": "2603:1061:13f1:3100::/56",
     "ip_type": "IPv6",
     "service": "AzureCloud.polandcentral",
     "region": "polandcentral"
@@ -703,6 +745,12 @@
   },
   {
     "ip_address": "2603:1063:719::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.polandcentral",
+    "region": "polandcentral"
+  },
+  {
+    "ip_address": "2603:1063:2001:a0d0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.polandcentral",
     "region": "polandcentral"

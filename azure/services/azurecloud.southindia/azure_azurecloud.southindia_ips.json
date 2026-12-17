@@ -186,6 +186,12 @@
     "region": "southindia"
   },
   {
+    "ip_address": "23.103.171.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southindia",
+    "region": "southindia"
+  },
+  {
     "ip_address": "40.64.144.208/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.southindia",
@@ -379,6 +385,12 @@
   },
   {
     "ip_address": "52.106.217.0/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southindia",
+    "region": "southindia"
+  },
+  {
+    "ip_address": "52.107.59.64/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.southindia",
     "region": "southindia"
@@ -684,6 +696,12 @@
     "region": "southindia"
   },
   {
+    "ip_address": "2603:1061:13f0:2e00::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southindia",
+    "region": "southindia"
+  },
+  {
     "ip_address": "2603:1061:1600:9100::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.southindia",
@@ -775,6 +793,12 @@
   },
   {
     "ip_address": "2603:1063:1c0e::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southindia",
+    "region": "southindia"
+  },
+  {
+    "ip_address": "2603:1063:2001:9100::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.southindia",
     "region": "southindia"

@@ -636,6 +636,12 @@
     "region": "koreasouth"
   },
   {
+    "ip_address": "23.103.170.192/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.koreasouth",
+    "region": "koreasouth"
+  },
+  {
     "ip_address": "40.64.147.16/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreasouth",
@@ -1033,6 +1039,12 @@
   },
   {
     "ip_address": "52.106.218.0/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.koreasouth",
+    "region": "koreasouth"
+  },
+  {
+    "ip_address": "52.107.58.192/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreasouth",
     "region": "koreasouth"
@@ -1704,12 +1716,6 @@
     "region": "koreasouth"
   },
   {
-    "ip_address": "52.231.205.15/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.KoreaSouth",
-    "region": "koreasouth"
-  },
-  {
     "ip_address": "52.231.205.214/32",
     "ip_type": "IPv4",
     "service": "HDInsight.KoreaSouth",
@@ -1843,6 +1849,12 @@
   },
   {
     "ip_address": "52.245.100.0/22",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.koreasouth",
+    "region": "koreasouth"
+  },
+  {
+    "ip_address": "57.171.27.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreasouth",
     "region": "koreasouth"
@@ -2424,6 +2436,12 @@
     "region": "koreasouth"
   },
   {
+    "ip_address": "2603:1061:13f0:2100::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.koreasouth",
+    "region": "koreasouth"
+  },
+  {
     "ip_address": "2603:1061:1600:90b0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.koreasouth",
@@ -2527,6 +2545,12 @@
   },
   {
     "ip_address": "2603:1063:716::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.koreasouth",
+    "region": "koreasouth"
+  },
+  {
+    "ip_address": "2603:1063:2001:90b0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.koreasouth",
     "region": "koreasouth"

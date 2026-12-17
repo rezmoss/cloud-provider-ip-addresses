@@ -2,6 +2,76 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-17
+
+### mullvad
+- Added: 12 CIDRs
+- Removed: 12 CIDRs
+
+### zscaler
+- Added: 4 CIDRs
+- Removed: 0 CIDRs
+
+### tor
+- Added: 19 CIDRs
+- Removed: 7 CIDRs
+
+### hetzner
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### huawei
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### alibaba
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### akamai
+- Added: 2 CIDRs
+- Removed: 1 CIDRs
+
+### gabia
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### gcore
+- Added: 14 CIDRs
+- Removed: 7 CIDRs
+
+### azure
+- Added: 531 CIDRs
+- Removed: 1974 CIDRs
+
+### vultr
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### ovhcloud
+- Added: 2 CIDRs
+- Removed: 9 CIDRs
+
+### zoho
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### meta
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### pingdom
+- Added: 12 CIDRs
+- Removed: 0 CIDRs
+
+### backblaze
+- Added: 4 CIDRs
+- Removed: 0 CIDRs
+
+### aws
+- Added: 9 CIDRs
+- Removed: 1 CIDRs
+
 ## 2026-12-16
 
 ### ovhcloud

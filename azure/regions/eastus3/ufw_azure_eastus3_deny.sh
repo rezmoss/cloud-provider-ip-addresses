@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:17:13
+# Updated: 2026-12-17 02:16:38
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -29,16 +29,28 @@ ufw deny from 20.201.169.0/24
 ufw deny from 20.201.170.0/23
 ufw deny from 20.231.150.224/27
 ufw deny from 20.231.153.64/26
+ufw deny from 23.103.161.128/26
+ufw deny from 40.93.5.0/24
 ufw deny from 40.98.0.128/25
 ufw deny from 40.98.1.0/26
 ufw deny from 40.98.7.0/24
 ufw deny from 51.57.128.0/17
+ufw deny from 52.101.213.0/24
+ufw deny from 52.101.214.0/23
+ufw deny from 52.101.216.0/23
+ufw deny from 52.102.129.0/24
+ufw deny from 52.103.3.0/24
+ufw deny from 52.103.129.0/24
 ufw deny from 52.106.121.0/27
+ufw deny from 52.107.49.128/26
 ufw deny from 57.150.249.0/24
 ufw deny from 57.157.24.0/23
 ufw deny from 57.157.26.0/24
 ufw deny from 57.157.27.0/25
-ufw deny from 57.157.27.128/29
+ufw deny from 57.157.27.128/27
+ufw deny from 57.157.27.160/28
+ufw deny from 57.157.27.176/29
+ufw deny from 57.157.27.184/31
 ufw deny from 57.163.32.0/23
 ufw deny from 57.163.70.0/23
 ufw deny from 57.163.110.0/23
@@ -70,9 +82,19 @@ ufw deny from 2603:1037:1:2e0::/59
 ufw deny from 2603:1061:101a::/56
 ufw deny from 2603:1061:101a:100::/57
 ufw deny from 2603:1061:101a:180::/58
-ufw deny from 2603:1061:101a:1c0::/64
+ufw deny from 2603:1061:101a:1c0::/60
+ufw deny from 2603:1061:101a:1d0::/61
+ufw deny from 2603:1061:101a:1d8::/63
 ufw deny from 2603:1061:1312:4000::/54
+ufw deny from 2603:1061:13f2:3100::/56
 ufw deny from 2603:1061:1600:b070::/60
 ufw deny from 2603:1061:174c::/62
 ufw deny from 2603:1061:2011:47::/64
+ufw deny from 2603:1063:2001:b070::/60
 ufw deny from 2603:1063:2202:6c::/64
+ufw deny from 2a01:111:f403:c10b::/64
+ufw deny from 2a01:111:f403:c96b::/64
+ufw deny from 2a01:111:f403:c96c::/62
+ufw deny from 2a01:111:f403:d119::/64
+ufw deny from 2a01:111:f403:d91f::/64
+ufw deny from 2a01:111:f403:e022::/64

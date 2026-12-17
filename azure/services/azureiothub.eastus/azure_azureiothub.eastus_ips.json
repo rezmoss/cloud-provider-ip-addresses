@@ -24,37 +24,13 @@
     "region": "eastus"
   },
   {
-    "ip_address": "20.72.188.101/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
     "ip_address": "20.72.188.160/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.EastUS",
     "region": "eastus"
   },
   {
-    "ip_address": "20.88.176.170/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "20.121.97.114/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
     "ip_address": "40.71.14.128/25",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "40.76.71.185/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.EastUS",
     "region": "eastus"
@@ -67,30 +43,6 @@
   },
   {
     "ip_address": "40.79.156.128/25",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "40.114.53.146/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "52.152.247.195/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "52.168.180.95/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "52.186.41.15/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.EastUS",
     "region": "eastus"
@@ -127,24 +79,6 @@
   },
   {
     "ip_address": "57.175.184.0/23",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "104.211.18.153/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "137.117.83.38/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.EastUS",
-    "region": "eastus"
-  },
-  {
-    "ip_address": "168.61.54.255/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.EastUS",
     "region": "eastus"

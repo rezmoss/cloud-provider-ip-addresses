@@ -56,6 +56,7 @@ INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('20.216.0.0/18', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('20.231.141.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('20.233.0.0/16', 'IPv4');
+INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('23.103.169.128/26', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('40.64.145.112/28', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('40.64.149.0/27', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('40.64.177.0/25', 'IPv4');
@@ -87,6 +88,7 @@ INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('5
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('52.103.71.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('52.103.199.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('52.106.186.192/27', 'IPv4');
+INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('52.107.57.128/26', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('52.108.70.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('52.108.92.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('52.109.162.0/23', 'IPv4');
@@ -132,6 +134,7 @@ INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1046:2000:100::/59', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1047:1:100::/59', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1310:4000::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f0:4200::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:9160::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1724::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2000:7e0::/62', 'IPv6');
@@ -148,6 +151,7 @@ INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:627::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:72a::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:1c11::/55', 'IPv6');
+INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:9160::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2202:20::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2430::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.uaenorth_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2630::/48', 'IPv6');

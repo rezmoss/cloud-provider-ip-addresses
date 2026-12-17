@@ -30,12 +30,6 @@
     "region": "australiasoutheast"
   },
   {
-    "ip_address": "13.73.115.51/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.AustraliaSoutheast",
-    "region": "australiasoutheast"
-  },
-  {
     "ip_address": "13.77.53.128/27",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.AustraliaSoutheast",

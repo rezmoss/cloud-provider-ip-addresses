@@ -1,13 +1,13 @@
 {
   "provider": "zoho",
-  "version": 101,
-  "generated_date": "2026-12-16",
-  "last_changed_date": "2026-12-16",
+  "version": 102,
+  "generated_date": "2026-12-17",
+  "last_changed_date": "2026-12-17",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 163,
+    "cidrs": 164,
     "merged_cidrs": 65,
     "addresses": 71424
   },
@@ -16,8 +16,8 @@
     "merged_cidrs": 13,
     "addresses": 39894552047282762765303808
   },
-  "total_entries": 183,
-  "content_sha256": "c7e51a228963cb04509a2e4656c039ce1eb6ccd6e50876a8fd91f0f1a801c67f",
+  "total_entries": 184,
+  "content_sha256": "5f5db0edd5b754201430271da54405bbf31129d289817afc2f88e5b33b52a1f3",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

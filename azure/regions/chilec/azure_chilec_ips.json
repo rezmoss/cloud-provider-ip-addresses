@@ -174,6 +174,12 @@
     "region": "chilec"
   },
   {
+    "ip_address": "23.103.163.192/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.chilec",
+    "region": "chilec"
+  },
+  {
     "ip_address": "40.64.147.232/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.chilec",
@@ -289,6 +295,12 @@
   },
   {
     "ip_address": "52.106.120.128/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.chilec",
+    "region": "chilec"
+  },
+  {
+    "ip_address": "52.107.51.192/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.chilec",
     "region": "chilec"
@@ -1782,6 +1794,12 @@
     "region": "chilec"
   },
   {
+    "ip_address": "2603:1061:13f5:d00::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.chilec",
+    "region": "chilec"
+  },
+  {
     "ip_address": "2603:1061:1600:d020::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.chilec",
@@ -1843,6 +1861,12 @@
   },
   {
     "ip_address": "2603:1063:638::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.chilec",
+    "region": "chilec"
+  },
+  {
+    "ip_address": "2603:1063:2001:d020::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.chilec",
     "region": "chilec"

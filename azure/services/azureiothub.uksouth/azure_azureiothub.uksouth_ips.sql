@@ -13,7 +13,6 @@ INSERT INTO `azure_azureiothub.uksouth_ips` (`ip_address`, `ip_type`) VALUES ('5
 INSERT INTO `azure_azureiothub.uksouth_ips` (`ip_address`, `ip_type`) VALUES ('51.104.30.128/27', 'IPv4');
 INSERT INTO `azure_azureiothub.uksouth_ips` (`ip_address`, `ip_type`) VALUES ('51.105.69.0/27', 'IPv4');
 INSERT INTO `azure_azureiothub.uksouth_ips` (`ip_address`, `ip_type`) VALUES ('51.105.75.192/27', 'IPv4');
-INSERT INTO `azure_azureiothub.uksouth_ips` (`ip_address`, `ip_type`) VALUES ('51.140.84.251/32', 'IPv4');
 INSERT INTO `azure_azureiothub.uksouth_ips` (`ip_address`, `ip_type`) VALUES ('51.140.126.10/32', 'IPv4');
 INSERT INTO `azure_azureiothub.uksouth_ips` (`ip_address`, `ip_type`) VALUES ('51.140.149.32/27', 'IPv4');
 INSERT INTO `azure_azureiothub.uksouth_ips` (`ip_address`, `ip_type`) VALUES ('52.151.78.51/32', 'IPv4');

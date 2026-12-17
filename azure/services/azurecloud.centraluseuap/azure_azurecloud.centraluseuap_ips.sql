@@ -34,6 +34,7 @@ INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('20.190.150.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('20.209.124.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('20.228.0.0/18', 'IPv4');
+INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('23.103.144.0/28', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.64.175.0/25', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.66.120.0/21', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.78.200.0/21', 'IPv4');
@@ -69,6 +70,7 @@ INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.90.142.32/27', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.90.149.0/27', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.93.17.0/24', 'IPv4');
+INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.93.26.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.93.208.0/22', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.93.212.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('40.96.52.0/24', 'IPv4');
@@ -130,6 +132,7 @@ INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('52.103.143.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('52.106.1.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('52.106.6.0/24', 'IPv4');
+INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('52.107.32.48/28', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('52.108.113.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('52.108.138.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('52.109.140.0/22', 'IPv4');
@@ -270,6 +273,7 @@ INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1036:3000:160::/59', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1037:1:160::/59', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1312:3400::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f2:3800::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:b030::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1703::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2010:1e::/64', 'IPv6');
@@ -277,12 +281,13 @@ INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:39::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:407::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:734:100::/64', 'IPv6');
+INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:b030::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2200:28::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2426::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2626::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2824::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2a24::/48', 'IPv6');
-INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2a01:111:f403:c114::/64', 'IPv6');
+INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2a01:111:f403:c114::/63', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2a01:111:f403:c93c::/62', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2a01:111:f403:c940::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.centraluseuap_ips` (`ip_address`, `ip_type`) VALUES ('2a01:111:f403:d125::/64', 'IPv6');

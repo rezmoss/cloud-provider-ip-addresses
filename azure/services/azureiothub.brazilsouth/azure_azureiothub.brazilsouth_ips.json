@@ -18,12 +18,6 @@
     "region": "brazilsouth"
   },
   {
-    "ip_address": "104.41.34.180/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.BrazilSouth",
-    "region": "brazilsouth"
-  },
-  {
     "ip_address": "191.233.205.128/27",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.BrazilSouth",

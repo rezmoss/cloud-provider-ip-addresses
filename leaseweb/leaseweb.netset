@@ -1,5 +1,5 @@
 # leaseweb IP ranges - ipset restore format (hash:net)
-# Version: 99 | Generated: 2026-12-16 | Last changed: 2026-12-16
+# Version: 99 | Generated: 2026-12-17 | Last changed: 2026-12-16
 # IPv4: 1149 merged subnets, 2351872 unique IPs
 # IPv6: 307 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

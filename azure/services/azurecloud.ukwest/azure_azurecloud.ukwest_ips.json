@@ -222,6 +222,12 @@
     "region": "ukwest"
   },
   {
+    "ip_address": "23.103.166.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.ukwest",
+    "region": "ukwest"
+  },
+  {
     "ip_address": "40.64.144.240/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.ukwest",
@@ -516,6 +522,12 @@
     "region": "ukwest"
   },
   {
+    "ip_address": "52.107.54.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.ukwest",
+    "region": "ukwest"
+  },
+  {
     "ip_address": "52.108.189.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.ukwest",
@@ -744,6 +756,12 @@
     "region": "ukwest"
   },
   {
+    "ip_address": "2603:1061:13f1:5500::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.ukwest",
+    "region": "ukwest"
+  },
+  {
     "ip_address": "2603:1061:1600:a150::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.ukwest",
@@ -829,6 +847,12 @@
   },
   {
     "ip_address": "2603:1063:72c::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.ukwest",
+    "region": "ukwest"
+  },
+  {
+    "ip_address": "2603:1063:2001:a140::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.ukwest",
     "region": "ukwest"

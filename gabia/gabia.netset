@@ -1,6 +1,6 @@
 # gabia IP ranges - ipset restore format (hash:net)
-# Version: 11 | Generated: 2026-12-16 | Last changed: 2026-12-03
-# IPv4: 59 merged subnets, 55168 unique IPs
+# Version: 12 | Generated: 2026-12-17 | Last changed: 2026-12-17
+# IPv4: 60 merged subnets, 55680 unique IPs
 # IPv6: 0 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -13,7 +13,8 @@ add gabia_v4 1.201.65.0/24
 add gabia_v4 1.201.66.0/23
 add gabia_v4 1.201.68.0/24
 add gabia_v4 1.201.98.0/23
-add gabia_v4 1.201.103.0/24
+add gabia_v4 1.201.101.0/24
+add gabia_v4 1.201.102.0/23
 add gabia_v4 1.201.104.0/21
 add gabia_v4 1.201.112.0/20
 add gabia_v4 1.201.224.0/22

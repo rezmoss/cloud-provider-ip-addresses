@@ -234,6 +234,12 @@
     "region": "eu-west-1"
   },
   {
+    "ip_address": "3.33.4.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-west-1"
+  },
+  {
     "ip_address": "3.40.128.0/17",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -1173,6 +1179,30 @@
     "ip_address": "34.250.63.248/29",
     "ip_type": "IPv4",
     "service": "CODEBUILD",
+    "region": "eu-west-1"
+  },
+  {
+    "ip_address": "35.34.107.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-west-1"
+  },
+  {
+    "ip_address": "35.34.107.0/24",
+    "ip_type": "IPv4",
+    "service": "GLOBALACCELERATOR",
+    "region": "eu-west-1"
+  },
+  {
+    "ip_address": "35.34.108.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-west-1"
+  },
+  {
+    "ip_address": "35.34.108.0/24",
+    "ip_type": "IPv4",
+    "service": "GLOBALACCELERATOR",
     "region": "eu-west-1"
   },
   {
@@ -2538,6 +2568,18 @@
     "region": "eu-west-1"
   },
   {
+    "ip_address": "69.107.13.208/29",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-west-1"
+  },
+  {
+    "ip_address": "69.107.13.216/29",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-west-1"
+  },
+  {
     "ip_address": "70.232.124.0/22",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -3277,6 +3319,12 @@
   },
   {
     "ip_address": "2600:1f01:4950::/47",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "eu-west-1"
+  },
+  {
+    "ip_address": "2600:1f01:4956::/47",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "eu-west-1"

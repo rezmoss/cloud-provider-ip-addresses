@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-16 02:17:43
+# Updated: 2026-12-17 02:19:34
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -20,14 +20,10 @@ iptables -A INPUT -s 5.172.36.0/24 -j ACCEPT
 iptables -A INPUT -s 5.175.162.0/24 -j ACCEPT
 iptables -A INPUT -s 5.175.168.0/24 -j ACCEPT
 iptables -A INPUT -s 5.175.195.0/24 -j ACCEPT
-iptables -A INPUT -s 5.175.226.0/23 -j ACCEPT
 iptables -A INPUT -s 5.178.110.0/24 -j ACCEPT
 iptables -A INPUT -s 5.182.19.0/24 -j ACCEPT
 iptables -A INPUT -s 5.196.0.0/16 -j ACCEPT
-iptables -A INPUT -s 5.230.49.0/24 -j ACCEPT
 iptables -A INPUT -s 5.230.153.0/24 -j ACCEPT
-iptables -A INPUT -s 5.230.196.0/24 -j ACCEPT
-iptables -A INPUT -s 5.231.64.0/24 -j ACCEPT
 iptables -A INPUT -s 5.231.73.0/24 -j ACCEPT
 iptables -A INPUT -s 5.231.88.0/24 -j ACCEPT
 iptables -A INPUT -s 5.231.207.0/24 -j ACCEPT
@@ -209,7 +205,6 @@ iptables -A INPUT -s 82.29.93.0/24 -j ACCEPT
 iptables -A INPUT -s 82.29.126.0/24 -j ACCEPT
 iptables -A INPUT -s 82.38.82.0/24 -j ACCEPT
 iptables -A INPUT -s 82.39.108.0/24 -j ACCEPT
-iptables -A INPUT -s 82.39.119.0/24 -j ACCEPT
 iptables -A INPUT -s 82.41.40.0/24 -j ACCEPT
 iptables -A INPUT -s 82.41.134.0/24 -j ACCEPT
 iptables -A INPUT -s 82.47.63.0/24 -j ACCEPT
@@ -235,7 +230,7 @@ iptables -A INPUT -s 83.175.167.0/24 -j ACCEPT
 iptables -A INPUT -s 83.175.173.0/24 -j ACCEPT
 iptables -A INPUT -s 84.32.10.0/24 -j ACCEPT
 iptables -A INPUT -s 84.75.33.0/24 -j ACCEPT
-iptables -A INPUT -s 85.118.166.0/23 -j ACCEPT
+iptables -A INPUT -s 85.118.167.0/24 -j ACCEPT
 iptables -A INPUT -s 85.217.144.0/23 -j ACCEPT
 iptables -A INPUT -s 86.54.26.0/24 -j ACCEPT
 iptables -A INPUT -s 86.54.42.0/24 -j ACCEPT
@@ -275,7 +270,6 @@ iptables -A INPUT -s 92.246.224.0/19 -j ACCEPT
 iptables -A INPUT -s 93.114.69.0/24 -j ACCEPT
 iptables -A INPUT -s 93.174.111.0/24 -j ACCEPT
 iptables -A INPUT -s 94.23.0.0/16 -j ACCEPT
-iptables -A INPUT -s 94.249.154.0/24 -j ACCEPT
 iptables -A INPUT -s 95.135.166.0/23 -j ACCEPT
 iptables -A INPUT -s 95.214.38.0/24 -j ACCEPT
 iptables -A INPUT -s 96.62.105.0/24 -j ACCEPT
@@ -326,6 +320,7 @@ iptables -A INPUT -s 132.243.215.0/24 -j ACCEPT
 iptables -A INPUT -s 134.195.148.0/23 -j ACCEPT
 iptables -A INPUT -s 135.84.231.0/24 -j ACCEPT
 iptables -A INPUT -s 135.125.0.0/16 -j ACCEPT
+iptables -A INPUT -s 135.126.0.0/24 -j ACCEPT
 iptables -A INPUT -s 135.126.26.0/24 -j ACCEPT
 iptables -A INPUT -s 135.126.76.0/24 -j ACCEPT
 iptables -A INPUT -s 135.126.100.0/24 -j ACCEPT
@@ -535,6 +530,7 @@ iptables -A INPUT -s 185.146.195.0/24 -j ACCEPT
 iptables -A INPUT -s 185.148.117.0/24 -j ACCEPT
 iptables -A INPUT -s 185.155.218.0/24 -j ACCEPT
 iptables -A INPUT -s 185.162.233.0/24 -j ACCEPT
+iptables -A INPUT -s 185.170.152.0/24 -j ACCEPT
 iptables -A INPUT -s 185.170.155.0/24 -j ACCEPT
 iptables -A INPUT -s 185.184.25.0/24 -j ACCEPT
 iptables -A INPUT -s 185.196.221.0/24 -j ACCEPT
@@ -622,7 +618,6 @@ iptables -A INPUT -s 199.195.140.0/23 -j ACCEPT
 iptables -A INPUT -s 199.204.24.0/24 -j ACCEPT
 iptables -A INPUT -s 199.235.0.0/23 -j ACCEPT
 iptables -A INPUT -s 199.235.161.0/24 -j ACCEPT
-iptables -A INPUT -s 201.4.67.0/24 -j ACCEPT
 iptables -A INPUT -s 201.24.196.0/24 -j ACCEPT
 iptables -A INPUT -s 201.50.22.0/24 -j ACCEPT
 iptables -A INPUT -s 201.58.144.0/24 -j ACCEPT

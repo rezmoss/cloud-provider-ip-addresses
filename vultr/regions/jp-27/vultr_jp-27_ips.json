@@ -5,6 +5,11 @@
     "region": "JP-27"
   },
   {
+    "ip_address": "64.176.152.0/21",
+    "ip_type": "IPv4",
+    "region": "JP-27"
+  },
+  {
     "ip_address": "66.245.216.0/21",
     "ip_type": "IPv4",
     "region": "JP-27"

@@ -36,24 +36,6 @@
     "region": "westeurope"
   },
   {
-    "ip_address": "23.100.4.253/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestEurope",
-    "region": "westeurope"
-  },
-  {
-    "ip_address": "23.100.8.130/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestEurope",
-    "region": "westeurope"
-  },
-  {
-    "ip_address": "40.113.153.50/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestEurope",
-    "region": "westeurope"
-  },
-  {
     "ip_address": "40.113.176.160/27",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.WestEurope",
@@ -67,12 +49,6 @@
   },
   {
     "ip_address": "40.113.177.0/24",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestEurope",
-    "region": "westeurope"
-  },
-  {
-    "ip_address": "40.118.27.192/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.WestEurope",
     "region": "westeurope"

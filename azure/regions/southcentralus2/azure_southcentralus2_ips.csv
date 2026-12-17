@@ -170,4 +170,5 @@ ip_address,ip_type,service,region
 2603:1061:1312:4c00::/54,IPv6,AzureCloud.southcentralus2,southcentralus2
 2603:1061:1600:b0e0::/60,IPv6,AzureCloud.southcentralus2,southcentralus2
 2603:1061:1747::/63,IPv6,AzureCloud.southcentralus2,southcentralus2
+2603:1063:2001:b0e0::/60,IPv6,AzureCloud.southcentralus2,southcentralus2
 2603:1063:2200:3c::/64,IPv6,AzureCloud.southcentralus2,southcentralus2

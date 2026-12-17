@@ -420,6 +420,12 @@
     "region": "canadacentral"
   },
   {
+    "ip_address": "23.103.160.0/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
+  },
+  {
     "ip_address": "40.64.145.208/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
@@ -552,6 +558,18 @@
     "region": "canadacentral"
   },
   {
+    "ip_address": "40.120.186.136/30",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
+  },
+  {
+    "ip_address": "40.120.186.140/31",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
+  },
+  {
     "ip_address": "40.126.11.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
@@ -643,6 +661,12 @@
   },
   {
     "ip_address": "52.106.120.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
+  },
+  {
+    "ip_address": "52.107.48.0/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
     "region": "canadacentral"
@@ -858,6 +882,12 @@
     "region": "canadacentral"
   },
   {
+    "ip_address": "172.152.128.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
+  },
+  {
     "ip_address": "216.220.210.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
@@ -984,6 +1014,12 @@
     "region": "canadacentral"
   },
   {
+    "ip_address": "2603:1061:13f2:200::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
+  },
+  {
     "ip_address": "2603:1061:1600:b000::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.canadacentral",
@@ -1063,6 +1099,12 @@
   },
   {
     "ip_address": "2603:1063:706::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
+  },
+  {
+    "ip_address": "2603:1063:2001:b000::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.canadacentral",
     "region": "canadacentral"

@@ -12,24 +12,6 @@
     "region": "japanwest"
   },
   {
-    "ip_address": "23.100.105.192/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.JapanWest",
-    "region": "japanwest"
-  },
-  {
-    "ip_address": "40.74.66.139/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.JapanWest",
-    "region": "japanwest"
-  },
-  {
-    "ip_address": "40.74.125.44/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.JapanWest",
-    "region": "japanwest"
-  },
-  {
     "ip_address": "40.80.62.64/27",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.JapanWest",

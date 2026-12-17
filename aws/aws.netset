@@ -1,7 +1,7 @@
 # aws IP ranges - ipset restore format (hash:net)
-# Version: 147 | Generated: 2026-12-16 | Last changed: 2026-12-16
-# IPv4: 1767 merged subnets, 101985499 unique IPs
-# IPv6: 2368 merged subnets
+# Version: 148 | Generated: 2026-12-17 | Last changed: 2026-12-17
+# IPv4: 1767 merged subnets, 101986027 unique IPs
+# IPv6: 2367 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < aws.netset
@@ -14,7 +14,6 @@ add aws_v4 1.178.8.0/22
 add aws_v4 1.178.16.0/20
 add aws_v4 1.178.64.0/23
 add aws_v4 1.178.72.0/21
-add aws_v4 1.178.86.0/24
 add aws_v4 1.178.88.0/21
 add aws_v4 1.178.100.0/22
 add aws_v4 1.178.172.0/23
@@ -97,6 +96,7 @@ add aws_v4 3.8.0.0/13
 add aws_v4 3.16.0.0/12
 add aws_v4 3.32.0.0/16
 add aws_v4 3.33.0.0/22
+add aws_v4 3.33.4.0/24
 add aws_v4 3.33.44.0/22
 add aws_v4 3.33.128.0/17
 add aws_v4 3.34.0.0/15
@@ -574,8 +574,8 @@ add aws_v4 35.18.0.0/15
 add aws_v4 35.26.0.0/15
 add aws_v4 35.28.0.0/14
 add aws_v4 35.34.96.0/21
-add aws_v4 35.34.104.0/23
-add aws_v4 35.34.106.0/24
+add aws_v4 35.34.104.0/22
+add aws_v4 35.34.108.0/24
 add aws_v4 35.42.0.0/15
 add aws_v4 35.44.0.0/15
 add aws_v4 35.48.0.0/15
@@ -1331,7 +1331,7 @@ add aws_v4 69.107.10.0/23
 add aws_v4 69.107.12.0/24
 add aws_v4 69.107.13.0/25
 add aws_v4 69.107.13.128/27
-add aws_v4 69.107.13.192/28
+add aws_v4 69.107.13.192/27
 add aws_v4 69.230.192.0/18
 add aws_v4 69.231.128.0/18
 add aws_v4 69.234.192.0/18
@@ -2495,8 +2495,7 @@ add aws_v6 2600:1f01:492a:4::/63
 add aws_v6 2600:1f01:492e:100::/56
 add aws_v6 2600:1f01:4930::/44
 add aws_v6 2600:1f01:4940::/44
-add aws_v6 2600:1f01:4950::/46
-add aws_v6 2600:1f01:4954::/47
+add aws_v6 2600:1f01:4950::/45
 add aws_v6 2600:1f10:2000::/36
 add aws_v6 2600:1f10:4000::/36
 add aws_v6 2600:1f10:8000::/36
@@ -3731,7 +3730,7 @@ add aws_v6 2a05:d01f::/36
 add aws_v6 2a05:d020:8000::/36
 add aws_v6 2a05:d021::/36
 add aws_v6 2a05:d022::/36
-add aws_v6 2a05:d024::/36
+add aws_v6 2a05:d024::/35
 add aws_v6 2a05:d024:8000::/36
 add aws_v6 2a05:d025::/35
 add aws_v6 2a05:d026::/36

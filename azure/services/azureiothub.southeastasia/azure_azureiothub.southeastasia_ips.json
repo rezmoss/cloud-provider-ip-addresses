@@ -42,12 +42,6 @@
     "region": "southeastasia"
   },
   {
-    "ip_address": "13.76.83.155/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.SoutheastAsia",
-    "region": "southeastasia"
-  },
-  {
     "ip_address": "23.98.86.0/27",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.SoutheastAsia",
@@ -66,25 +60,7 @@
     "region": "southeastasia"
   },
   {
-    "ip_address": "23.101.29.228/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.SoutheastAsia",
-    "region": "southeastasia"
-  },
-  {
     "ip_address": "40.78.238.0/27",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.SoutheastAsia",
-    "region": "southeastasia"
-  },
-  {
-    "ip_address": "52.163.212.39/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.SoutheastAsia",
-    "region": "southeastasia"
-  },
-  {
-    "ip_address": "52.163.215.122/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.SoutheastAsia",
     "region": "southeastasia"

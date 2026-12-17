@@ -196,3 +196,4 @@ INSERT INTO `azure_usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:17
 INSERT INTO `azure_usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2010:25::/64', 'IPv6');
 INSERT INTO `azure_usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2010:25::/117', 'IPv6');
 INSERT INTO `azure_usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2011:25::/64', 'IPv6');
+INSERT INTO `azure_usstagec_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:b0f0::/60', 'IPv6');

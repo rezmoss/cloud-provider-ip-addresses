@@ -2670,12 +2670,6 @@
     "region": "global"
   },
   {
-    "ip_address": "45.145.227.0/24",
-    "ip_type": "IPv4",
-    "service": "hetzner-as24940",
-    "region": "global"
-  },
-  {
     "ip_address": "46.4.0.0/16",
     "ip_type": "IPv4",
     "service": "hetzner-as24940",

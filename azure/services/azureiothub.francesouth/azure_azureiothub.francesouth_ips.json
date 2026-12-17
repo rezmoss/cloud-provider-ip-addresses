@@ -18,12 +18,6 @@
     "region": "southfrance"
   },
   {
-    "ip_address": "52.136.132.236/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.FranceSouth",
-    "region": "southfrance"
-  },
-  {
     "ip_address": "98.66.23.168/29",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.FranceSouth",

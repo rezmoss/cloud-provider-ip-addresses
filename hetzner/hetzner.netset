@@ -1,6 +1,6 @@
 # hetzner IP ranges - ipset restore format (hash:net)
-# Version: 15 | Generated: 2026-12-16 | Last changed: 2026-12-16
-# IPv4: 89 merged subnets, 3663360 unique IPs
+# Version: 16 | Generated: 2026-12-17 | Last changed: 2026-12-17
+# IPv4: 88 merged subnets, 3663104 unique IPs
 # IPv6: 5 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -20,7 +20,6 @@ add hetzner_v4 23.88.0.0/17
 add hetzner_v4 31.58.88.0/24
 add hetzner_v4 37.27.0.0/16
 add hetzner_v4 45.15.99.0/24
-add hetzner_v4 45.145.227.0/24
 add hetzner_v4 46.4.0.0/16
 add hetzner_v4 46.62.128.0/17
 add hetzner_v4 46.224.0.0/15

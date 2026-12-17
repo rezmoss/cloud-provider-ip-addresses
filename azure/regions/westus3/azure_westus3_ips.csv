@@ -414,6 +414,7 @@ ip_address,ip_type,service,region
 20.209.244.0/23,IPv4,AzureCloud.westus3,westus3
 20.209.244.0/23,IPv4,Storage.WestUS3,westus3
 20.231.151.128/27,IPv4,AzureCloud.westus3,westus3
+23.103.162.192/26,IPv4,AzureCloud.westus3,westus3
 40.64.146.192/28,IPv4,AzureCloud.westus3,westus3
 40.64.146.192/28,IPv4,WindowsVirtualDesktop.WestUS3,westus3
 40.64.151.128/27,IPv4,AzureCloud.westus3,westus3
@@ -454,6 +455,7 @@ ip_address,ip_type,service,region
 52.103.23.0/24,IPv4,AzureCloud.westus3,westus3
 52.103.148.0/24,IPv4,AzureCloud.westus3,westus3
 52.106.122.96/27,IPv4,AzureCloud.westus3,westus3
+52.107.50.192/26,IPv4,AzureCloud.westus3,westus3
 52.108.139.0/24,IPv4,AzureCloud.westus3,westus3
 52.109.176.0/24,IPv4,AzureCloud.westus3,westus3
 52.111.211.0/24,IPv4,AzureCloud.westus3,westus3
@@ -506,9 +508,12 @@ ip_address,ip_type,service,region
 57.157.8.0/22,IPv4,AzureCloud.westus3,westus3
 57.157.128.0/23,IPv4,AzureCloud.westus3,westus3
 57.157.130.0/24,IPv4,AzureCloud.westus3,westus3
-57.157.131.0/27,IPv4,AzureCloud.westus3,westus3
-57.157.131.32/30,IPv4,AzureCloud.westus3,westus3
-57.157.131.36/31,IPv4,AzureCloud.westus3,westus3
+57.157.131.0/26,IPv4,AzureCloud.westus3,westus3
+57.157.131.64/27,IPv4,AzureCloud.westus3,westus3
+57.157.131.96/28,IPv4,AzureCloud.westus3,westus3
+57.157.131.112/29,IPv4,AzureCloud.westus3,westus3
+57.157.131.120/30,IPv4,AzureCloud.westus3,westus3
+57.157.131.124/31,IPv4,AzureCloud.westus3,westus3
 57.163.18.0/23,IPv4,AzureCloud.westus3,westus3
 57.163.18.0/23,IPv4,Storage.WestUS3,westus3
 57.163.46.0/23,IPv4,AzureCloud.westus3,westus3
@@ -566,6 +571,8 @@ ip_address,ip_type,service,region
 145.190.203.0/24,IPv4,Storage.WestUS3,westus3
 145.190.205.0/24,IPv4,AzureCloud.westus3,westus3
 145.190.205.0/24,IPv4,Storage.WestUS3,westus3
+145.190.212.0/24,IPv4,AzureCloud.westus3,westus3
+145.190.212.0/24,IPv4,Storage.WestUS3,westus3
 151.206.160.0/24,IPv4,AzureCloud.westus3,westus3
 151.206.186.0/24,IPv4,AzureCloud.westus3,westus3
 172.147.0.0/17,IPv4,AzureCloud.westus3,westus3
@@ -796,6 +803,7 @@ ip_address,ip_type,service,region
 2603:103c:a:8200::/55,IPv6,AzureCloud.westus3,westus3
 2603:103c:a:c200::/55,IPv6,AzureCloud.westus3,westus3
 2603:1061:1312:2c00::/54,IPv6,AzureCloud.westus3,westus3
+2603:1061:13f2:2e00::/56,IPv6,AzureCloud.westus3,westus3
 2603:1061:1600:b180::/60,IPv6,AzureCloud.westus3,westus3
 2603:1061:1730::/48,IPv6,AzureCloud.westus3,westus3
 2603:1061:2000:140::/60,IPv6,AzureCloud.westus3,westus3
@@ -809,6 +817,7 @@ ip_address,ip_type,service,region
 2603:1063:423::/56,IPv6,AzureCloud.westus3,westus3
 2603:1063:62f::/56,IPv6,AzureCloud.westus3,westus3
 2603:1063:732::/56,IPv6,AzureCloud.westus3,westus3
+2603:1063:2001:b180::/60,IPv6,AzureCloud.westus3,westus3
 2603:1063:2200:18::/64,IPv6,AzureCloud.westus3,westus3
 2603:1063:243c::/48,IPv6,AzureCloud.westus3,westus3
 2603:1063:263c::/48,IPv6,AzureCloud.westus3,westus3

@@ -174,6 +174,12 @@
     "region": "centralus"
   },
   {
+    "ip_address": "9.133.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centralus",
+    "region": "centralus"
+  },
+  {
     "ip_address": "9.234.0.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
@@ -453,12 +459,6 @@
     "ip_address": "13.67.215.62/32",
     "ip_type": "IPv4",
     "service": "Sql.CentralUS",
-    "region": "centralus"
-  },
-  {
-    "ip_address": "13.67.234.22/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUS",
     "region": "centralus"
   },
   {
@@ -867,12 +867,6 @@
     "ip_address": "13.89.207.57/32",
     "ip_type": "IPv4",
     "service": "MicrosoftCloudAppSecurity.CentralUS",
-    "region": "centralus"
-  },
-  {
-    "ip_address": "13.89.231.149/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUS",
     "region": "centralus"
   },
   {
@@ -2640,6 +2634,12 @@
     "region": "centralus"
   },
   {
+    "ip_address": "23.103.160.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centralus",
+    "region": "centralus"
+  },
+  {
     "ip_address": "40.64.145.176/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
@@ -2733,12 +2733,6 @@
     "ip_address": "40.77.22.234/32",
     "ip_type": "IPv4",
     "service": "AzureMonitor.CentralUS",
-    "region": "centralus"
-  },
-  {
-    "ip_address": "40.77.23.107/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUS",
     "region": "centralus"
   },
   {
@@ -4812,6 +4806,12 @@
     "region": "centralus"
   },
   {
+    "ip_address": "52.107.48.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centralus",
+    "region": "centralus"
+  },
+  {
     "ip_address": "52.108.165.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
@@ -5679,12 +5679,6 @@
     "ip_address": "52.176.61.128/32",
     "ip_type": "IPv4",
     "service": "AppService.CentralUS",
-    "region": "centralus"
-  },
-  {
-    "ip_address": "52.176.92.27/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUS",
     "region": "centralus"
   },
   {
@@ -6702,19 +6696,25 @@
     "region": "centralus"
   },
   {
-    "ip_address": "57.157.45.96/29",
+    "ip_address": "57.157.45.96/27",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
     "region": "centralus"
   },
   {
-    "ip_address": "57.157.45.104/30",
+    "ip_address": "57.157.45.128/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
     "region": "centralus"
   },
   {
-    "ip_address": "57.157.45.108/31",
+    "ip_address": "57.157.46.0/29",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centralus",
+    "region": "centralus"
+  },
+  {
+    "ip_address": "57.157.46.8/30",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
     "region": "centralus"
@@ -7743,12 +7743,6 @@
     "ip_address": "168.61.208.0/20",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
-    "region": "centralus"
-  },
-  {
-    "ip_address": "168.61.208.218/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.CentralUS",
     "region": "centralus"
   },
   {
@@ -9846,19 +9840,25 @@
     "region": "centralus"
   },
   {
-    "ip_address": "2603:1030:9:8c0::/61",
+    "ip_address": "2603:1030:9:8c0::/58",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralus",
     "region": "centralus"
   },
   {
-    "ip_address": "2603:1030:9:8c8::/62",
+    "ip_address": "2603:1030:9:900::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralus",
     "region": "centralus"
   },
   {
-    "ip_address": "2603:1030:9:8cc::/64",
+    "ip_address": "2603:1030:9:910::/61",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centralus",
+    "region": "centralus"
+  },
+  {
+    "ip_address": "2603:1030:9:918::/62",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralus",
     "region": "centralus"
@@ -10830,6 +10830,12 @@
     "region": "centralus"
   },
   {
+    "ip_address": "2603:1061:13f2:900::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centralus",
+    "region": "centralus"
+  },
+  {
     "ip_address": "2603:1061:1600:b020::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralus",
@@ -10939,6 +10945,12 @@
   },
   {
     "ip_address": "2603:1063:709::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centralus",
+    "region": "centralus"
+  },
+  {
+    "ip_address": "2603:1063:2001:b020::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralus",
     "region": "centralus"

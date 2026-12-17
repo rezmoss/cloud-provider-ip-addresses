@@ -1,13 +1,16 @@
 # gcore IP ranges - ipset restore format (hash:net)
-# Version: 98 | Generated: 2026-12-16 | Last changed: 2026-12-16
-# IPv4: 553 merged subnets, 970 unique IPs
-# IPv6: 450 merged subnets
+# Version: 99 | Generated: 2026-12-17 | Last changed: 2026-12-17
+# IPv4: 557 merged subnets, 978 unique IPs
+# IPv6: 453 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < gcore.netset
 #
 create gcore_v4 hash:net family inet hashsize 4096 maxelem 1048576 -exist
 flush gcore_v4
+add gcore_v4 1.37.42.242/31
+add gcore_v4 1.37.42.244/30
+add gcore_v4 1.37.42.248/30
 add gcore_v4 1.37.77.98/32
 add gcore_v4 2.78.47.38/32
 add gcore_v4 5.1.107.249/32
@@ -102,6 +105,8 @@ add gcore_v4 80.15.231.1/32
 add gcore_v4 80.15.231.3/32
 add gcore_v4 80.15.232.1/32
 add gcore_v4 80.15.232.3/32
+add gcore_v4 80.15.233.1/32
+add gcore_v4 80.15.233.3/32
 add gcore_v4 80.15.235.5/32
 add gcore_v4 80.15.235.7/32
 add gcore_v4 80.15.235.17/32
@@ -291,8 +296,8 @@ add gcore_v4 92.223.107.152/29
 add gcore_v4 92.223.107.166/31
 add gcore_v4 92.223.116.200/31
 add gcore_v4 92.223.116.204/30
-add gcore_v4 92.223.116.208/29
-add gcore_v4 92.223.116.216/32
+add gcore_v4 92.223.116.208/30
+add gcore_v4 92.223.116.212/31
 add gcore_v4 92.223.116.220/30
 add gcore_v4 92.223.116.224/30
 add gcore_v4 92.223.116.228/32
@@ -518,7 +523,6 @@ add gcore_v4 194.158.198.1/32
 add gcore_v4 194.158.198.2/31
 add gcore_v4 194.158.198.4/30
 add gcore_v4 195.14.146.81/32
-add gcore_v4 195.216.237.197/32
 add gcore_v4 195.216.237.199/32
 add gcore_v4 195.216.237.201/32
 add gcore_v4 195.216.237.203/32
@@ -687,6 +691,8 @@ add gcore_v6 2a01:c9c0:c020::1/128
 add gcore_v6 2a01:c9c0:c020::3/128
 add gcore_v6 2a01:c9c0:c022::1/128
 add gcore_v6 2a01:c9c0:c022::3/128
+add gcore_v6 2a01:c9c0:c026::1/128
+add gcore_v6 2a01:c9c0:c026::3/128
 add gcore_v6 2a01:c9c0:c040::1/128
 add gcore_v6 2a01:c9c0:c040::3/128
 add gcore_v6 2a01:c9c0:c062::5/128
@@ -870,7 +876,8 @@ add gcore_v6 2a03:90c0:321:2803::200/127
 add gcore_v6 2a03:90c0:321:2803::202/128
 add gcore_v6 2a03:90c0:321:2803::204/126
 add gcore_v6 2a03:90c0:321:2803::208/128
-add gcore_v6 2a03:90c0:321:2803::210/125
+add gcore_v6 2a03:90c0:321:2803::210/126
+add gcore_v6 2a03:90c0:321:2803::217/128
 add gcore_v6 2a03:90c0:321:2803::220/125
 add gcore_v6 2a03:90c0:321:2803::230/125
 add gcore_v6 2a03:90c0:321:2803::238/127

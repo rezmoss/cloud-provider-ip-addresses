@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-16 02:18:54
+# Updated: 2026-12-17 02:22:28
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -238,10 +238,6 @@ ufw deny from 103.136.147.3/32
 ufw deny from 103.136.147.65/32
 ufw deny from 103.136.147.129/32
 ufw deny from 103.136.147.197/32
-ufw deny from 103.139.178.3/32
-ufw deny from 103.139.178.63/32
-ufw deny from 103.139.178.123/32
-ufw deny from 103.139.178.183/32
 ufw deny from 103.214.20.50/32
 ufw deny from 103.214.20.130/32
 ufw deny from 103.214.20.162/32
@@ -252,8 +248,6 @@ ufw deny from 103.251.26.3/32
 ufw deny from 103.251.26.127/32
 ufw deny from 103.251.27.3/32
 ufw deny from 103.251.27.127/32
-ufw deny from 104.36.50.3/32
-ufw deny from 104.36.50.33/32
 ufw deny from 104.193.135.100/32
 ufw deny from 104.193.135.196/32
 ufw deny from 129.227.46.130/32
@@ -293,6 +287,8 @@ ufw deny from 135.136.123.130/32
 ufw deny from 135.136.125.2/32
 ufw deny from 135.136.126.2/32
 ufw deny from 135.136.126.130/32
+ufw deny from 136.176.184.3/32
+ufw deny from 136.176.184.126/32
 ufw deny from 136.176.236.3/32
 ufw deny from 136.176.236.126/32
 ufw deny from 136.176.237.3/32
@@ -392,6 +388,10 @@ ufw deny from 146.70.225.2/32
 ufw deny from 146.70.225.130/32
 ufw deny from 147.78.240.3/32
 ufw deny from 147.78.240.190/32
+ufw deny from 147.90.89.3/32
+ufw deny from 147.90.89.61/32
+ufw deny from 147.90.89.119/32
+ufw deny from 147.90.89.177/32
 ufw deny from 147.90.111.3/32
 ufw deny from 147.90.111.126/32
 ufw deny from 149.22.81.194/32
@@ -1035,12 +1035,6 @@ ufw deny from 2a04:9dc0:18:71::f001/128
 ufw deny from 2a04:9dc0:18:73::f001/128
 ufw deny from 2a06:3040:f:601::f001/128
 ufw deny from 2a06:3040:f:601::f101/128
-ufw deny from 2a06:3040:10:610::f001/128
-ufw deny from 2a06:3040:10:610::f101/128
-ufw deny from 2a06:3040:10:610::f201/128
-ufw deny from 2a06:3040:10:610::f301/128
-ufw deny from 2a06:3040:22:620::f001/128
-ufw deny from 2a06:3040:22:620::f101/128
 ufw deny from 2a07:bdc6::1:f001/128
 ufw deny from 2a07:bdc6::2:f001/128
 ufw deny from 2a07:bdc7::1:f001/128
@@ -1071,6 +1065,10 @@ ufw deny from 2a07:d883:706::2:f001/128
 ufw deny from 2a07:d883:706::3:f001/128
 ufw deny from 2a09:9b81::1:f001/128
 ufw deny from 2a09:9b81::2:f001/128
+ufw deny from 2a09:9b82::1:f001/128
+ufw deny from 2a09:9b82::2:f001/128
+ufw deny from 2a09:9b82::3:f001/128
+ufw deny from 2a09:9b82::4:f001/128
 ufw deny from 2a09:9b83::1:f001/128
 ufw deny from 2a09:9b83::2:f001/128
 ufw deny from 2a09:9b84::1:f001/128
@@ -1127,6 +1125,8 @@ ufw deny from 2a12:601::1:f001/128
 ufw deny from 2a12:601::2:f001/128
 ufw deny from 2a12:602::1:f001/128
 ufw deny from 2a12:602::2:f001/128
+ufw deny from 2a12:603::1:f001/128
+ufw deny from 2a12:603::2:f001/128
 ufw deny from 2a12:605::1:f001/128
 ufw deny from 2a12:605::2:f001/128
 ufw deny from 2a12:606::1:f001/128

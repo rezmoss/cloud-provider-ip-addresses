@@ -990,6 +990,12 @@
     "region": "australiacentral2"
   },
   {
+    "ip_address": "23.103.173.96/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
     "ip_address": "40.64.176.128/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiacentral2",
@@ -1057,6 +1063,12 @@
   },
   {
     "ip_address": "52.106.216.96/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
+    "ip_address": "52.107.61.96/27",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiacentral2",
     "region": "australiacentral2"
@@ -1686,6 +1698,12 @@
     "region": "australiacentral2"
   },
   {
+    "ip_address": "2603:1061:13f4:400::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
     "ip_address": "2603:1061:1600:c010::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.australiacentral2",
@@ -1716,6 +1734,12 @@
     "region": "australiacentral2"
   },
   {
+    "ip_address": "2603:1063:2001:c010::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
     "ip_address": "2603:1063:2202:28::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.australiacentral2",
@@ -1741,6 +1765,24 @@
   },
   {
     "ip_address": "2603:1063:2a18::/48",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
+    "ip_address": "2a01:111:f403:c416::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
+    "ip_address": "2a01:111:f403:cc72::/63",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
+    "ip_address": "2a01:111:f403:cc74::/63",
     "ip_type": "IPv6",
     "service": "AzureCloud.australiacentral2",
     "region": "australiacentral2"

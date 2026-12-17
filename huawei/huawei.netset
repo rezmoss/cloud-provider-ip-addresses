@@ -1,6 +1,6 @@
 # huawei IP ranges - ipset restore format (hash:net)
-# Version: 67 | Generated: 2026-12-16 | Last changed: 2026-12-16
-# IPv4: 198 merged subnets, 1149696 unique IPs
+# Version: 68 | Generated: 2026-12-17 | Last changed: 2026-12-17
+# IPv4: 204 merged subnets, 1149440 unique IPs
 # IPv6: 34 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -75,7 +75,13 @@ add huawei_v4 94.244.128.0/18
 add huawei_v4 101.44.0.0/16
 add huawei_v4 101.46.0.0/18
 add huawei_v4 101.46.64.0/19
-add huawei_v4 101.46.128.0/17
+add huawei_v4 101.46.128.0/18
+add huawei_v4 101.46.192.0/19
+add huawei_v4 101.46.224.0/20
+add huawei_v4 101.46.240.0/21
+add huawei_v4 101.46.248.0/22
+add huawei_v4 101.46.253.0/24
+add huawei_v4 101.46.254.0/23
 add huawei_v4 103.40.100.0/22
 add huawei_v4 103.215.0.0/23
 add huawei_v4 103.215.3.0/24

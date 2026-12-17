@@ -1,6 +1,6 @@
 #!/bin/bash
 # Zscaler IP Ranges
-# Updated: 2026-12-12 02:27:42
+# Updated: 2026-12-17 02:22:20
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -37,6 +37,8 @@ ufw deny from 137.31.92.0/23
 ufw deny from 137.31.118.0/24
 ufw deny from 137.31.132.0/24
 ufw deny from 137.31.136.0/22
+ufw deny from 137.31.142.0/23
+ufw deny from 137.31.144.0/23
 ufw deny from 137.31.152.0/23
 ufw deny from 137.31.156.0/24
 ufw deny from 137.31.164.0/24

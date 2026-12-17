@@ -12,12 +12,6 @@
     "region": "westcentralus"
   },
   {
-    "ip_address": "13.78.130.69/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestCentralUS",
-    "region": "westcentralus"
-  },
-  {
     "ip_address": "48.194.207.152/29",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.WestCentralUS",
@@ -43,12 +37,6 @@
   },
   {
     "ip_address": "52.150.153.128/25",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestCentralUS",
-    "region": "westcentralus"
-  },
-  {
-    "ip_address": "52.161.15.247/32",
     "ip_type": "IPv4",
     "service": "AzureIoTHub.WestCentralUS",
     "region": "westcentralus"

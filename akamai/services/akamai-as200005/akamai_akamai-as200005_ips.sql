@@ -48,3 +48,4 @@ INSERT INTO `akamai_akamai-as200005_ips` (`ip_address`, `ip_type`) VALUES ('2a0b
 INSERT INTO `akamai_akamai-as200005_ips` (`ip_address`, `ip_type`) VALUES ('2a0b:35c1::/32', 'IPv6');
 INSERT INTO `akamai_akamai-as200005_ips` (`ip_address`, `ip_type`) VALUES ('2a0b:35c2::/32', 'IPv6');
 INSERT INTO `akamai_akamai-as200005_ips` (`ip_address`, `ip_type`) VALUES ('2a0b:35c3::/32', 'IPv6');
+INSERT INTO `akamai_akamai-as200005_ips` (`ip_address`, `ip_type`) VALUES ('2a0b:35c4::/48', 'IPv6');

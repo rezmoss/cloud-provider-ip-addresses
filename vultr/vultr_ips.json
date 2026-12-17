@@ -505,6 +505,11 @@
     "region": "IN-MH"
   },
   {
+    "ip_address": "64.176.152.0/21",
+    "ip_type": "IPv4",
+    "region": "JP-27"
+  },
+  {
     "ip_address": "64.176.160.0/20",
     "ip_type": "IPv4",
     "region": "IL-TA"
@@ -573,6 +578,11 @@
     "ip_address": "64.177.112.0/20",
     "ip_type": "IPv4",
     "region": "US-IL"
+  },
+  {
+    "ip_address": "64.177.208.0/21",
+    "ip_type": "IPv4",
+    "region": "BR-SP"
   },
   {
     "ip_address": "64.177.224.0/20",

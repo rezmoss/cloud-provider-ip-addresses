@@ -1308,6 +1308,12 @@
     "region": "uaenorth"
   },
   {
+    "ip_address": "23.103.169.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.uaenorth",
+    "region": "uaenorth"
+  },
+  {
     "ip_address": "40.64.145.112/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.uaenorth",
@@ -1945,6 +1951,12 @@
   },
   {
     "ip_address": "52.106.186.192/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.uaenorth",
+    "region": "uaenorth"
+  },
+  {
+    "ip_address": "52.107.57.128/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.uaenorth",
     "region": "uaenorth"
@@ -3414,6 +3426,12 @@
     "region": "uaenorth"
   },
   {
+    "ip_address": "2603:1061:13f0:4200::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.uaenorth",
+    "region": "uaenorth"
+  },
+  {
     "ip_address": "2603:1061:1600:9160::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.uaenorth",
@@ -3523,6 +3541,12 @@
   },
   {
     "ip_address": "2603:1063:1c11::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.uaenorth",
+    "region": "uaenorth"
+  },
+  {
+    "ip_address": "2603:1063:2001:9160::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.uaenorth",
     "region": "uaenorth"

@@ -702,6 +702,7 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('23.101.203.146
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('23.101.203.214/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('23.101.203.241/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('23.101.207.250/32', 'IPv4');
+INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('23.103.162.64/26', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.64.146.176/28', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.64.146.176/28', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.64.151.96/27', 'IPv4');
@@ -718,7 +719,6 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.75.151.0/26
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.78.0.0/17', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.78.16.122/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.78.18.232/32', 'IPv4');
-INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.78.22.17/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.78.23.86/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.78.23.204/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.78.25.157/32', 'IPv4');
@@ -765,7 +765,6 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.83.134.97/3
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.83.145.50/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.83.150.233/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.83.173.74/32', 'IPv4');
-INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.83.177.42/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.83.182.65/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.83.182.206/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.83.183.7/32', 'IPv4');
@@ -837,7 +836,6 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.112.221.63/
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.112.221.64/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.112.221.68/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.112.221.188/32', 'IPv4');
-INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.112.223.235/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.112.224.16/28', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.112.224.48/28', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.112.240.0/27', 'IPv4');
@@ -987,6 +985,7 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('52.103.9.0/24'
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('52.103.128.0/24', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('52.106.4.0/24', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('52.106.9.0/24', 'IPv4');
+INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('52.107.50.64/26', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('52.108.0.0/21', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('52.108.78.0/24', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('52.109.0.0/22', 'IPv4');
@@ -1281,7 +1280,6 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('104.40.32.148/
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('104.40.34.112/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('104.40.34.134/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('104.40.34.169/32', 'IPv4');
-INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('104.40.49.44/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('104.40.49.103/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('104.40.53.219/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('104.40.63.98/32', 'IPv4');
@@ -1587,6 +1585,7 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:103c:8:42
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:103c:8:8200::/55', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:103c:8:c200::/55', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1312:2400::/54', 'IPv6');
+INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f2:2500::/56', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:b160::/60', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:171f::/48', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2000:1::/64', 'IPv6');
@@ -1611,6 +1610,7 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:435:
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:62d::/56', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:730::/56', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:1c13::/55', 'IPv6');
+INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:b160::/60', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2200:30::/64', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:243d::/48', 'IPv6');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2608::/48', 'IPv6');

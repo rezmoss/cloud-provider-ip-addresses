@@ -107,6 +107,7 @@ INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.176.64.0/20', 'IPv
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.176.80.0/20', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.176.96.0/19', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.176.144.0/21', 'IPv4');
+INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.176.152.0/21', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.176.160.0/20', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.176.176.0/20', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.176.192.0/19', 'IPv4');
@@ -121,6 +122,7 @@ INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.177.64.0/20', 'IPv
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.177.80.0/20', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.177.96.0/20', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.177.112.0/20', 'IPv4');
+INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.177.208.0/21', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.177.224.0/20', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.177.240.0/20', 'IPv4');
 INSERT INTO `vultr_ips` (`ip_address`, `ip_type`) VALUES ('64.237.32.0/19', 'IPv4');

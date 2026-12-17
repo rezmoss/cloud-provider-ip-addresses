@@ -1,6 +1,6 @@
 #!/bin/bash
 # Backblaze IP Ranges
-# Updated: 2026-12-04 02:24:40
+# Updated: 2026-12-17 02:22:38
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -18,6 +18,8 @@ iptables -A INPUT -s 207.166.148.0/24 -j ACCEPT
 ip6tables -A INPUT -s 2605:72c0:100::/45 -j ACCEPT
 ip6tables -A INPUT -s 2605:72c0:1fc::/46 -j ACCEPT
 ip6tables -A INPUT -s 2605:72c0:200::/45 -j ACCEPT
+ip6tables -A INPUT -s 2605:72c0:208::/47 -j ACCEPT
+ip6tables -A INPUT -s 2605:72c0:20a::/48 -j ACCEPT
 ip6tables -A INPUT -s 2605:72c0:2fc::/46 -j ACCEPT
 ip6tables -A INPUT -s 2605:72c0:400::/45 -j ACCEPT
 ip6tables -A INPUT -s 2605:72c0:4fc::/46 -j ACCEPT

@@ -3120,6 +3120,12 @@
     "region": "westeurope"
   },
   {
+    "ip_address": "20.152.140.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
     "ip_address": "20.153.4.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.westeurope",
@@ -3852,18 +3858,6 @@
     "region": "westeurope"
   },
   {
-    "ip_address": "23.100.4.253/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestEurope",
-    "region": "westeurope"
-  },
-  {
-    "ip_address": "23.100.8.130/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestEurope",
-    "region": "westeurope"
-  },
-  {
     "ip_address": "23.101.64.0/20",
     "ip_type": "IPv4",
     "service": "AzureCloud.westeurope",
@@ -3885,6 +3879,12 @@
     "ip_address": "23.101.69.223/32",
     "ip_type": "IPv4",
     "service": "AzureMonitor.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "23.103.166.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
     "region": "westeurope"
   },
   {
@@ -4518,12 +4518,6 @@
     "region": "westeurope"
   },
   {
-    "ip_address": "40.113.153.50/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestEurope",
-    "region": "westeurope"
-  },
-  {
     "ip_address": "40.113.176.128/28",
     "ip_type": "IPv4",
     "service": "AzureMonitor.WestEurope",
@@ -4773,12 +4767,6 @@
     "ip_address": "40.118.12.208/32",
     "ip_type": "IPv4",
     "service": "Sql.WestEurope",
-    "region": "westeurope"
-  },
-  {
-    "ip_address": "40.118.27.192/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.WestEurope",
     "region": "westeurope"
   },
   {
@@ -6121,6 +6109,12 @@
   },
   {
     "ip_address": "52.106.184.128/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "52.107.54.128/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.westeurope",
     "region": "westeurope"
@@ -11202,6 +11196,12 @@
     "region": "westeurope"
   },
   {
+    "ip_address": "2603:1061:13f1:5900::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
     "ip_address": "2603:1061:1600:a160::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.westeurope",
@@ -11329,6 +11329,12 @@
   },
   {
     "ip_address": "2603:1063:1c12::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "2603:1063:2001:a150::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.westeurope",
     "region": "westeurope"

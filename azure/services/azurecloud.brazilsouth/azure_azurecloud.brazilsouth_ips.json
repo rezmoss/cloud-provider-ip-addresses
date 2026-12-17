@@ -138,7 +138,31 @@
     "region": "brazilsouth"
   },
   {
-    "ip_address": "20.20.99.0/27",
+    "ip_address": "20.20.99.0/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.brazilsouth",
+    "region": "brazilsouth"
+  },
+  {
+    "ip_address": "20.20.99.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.brazilsouth",
+    "region": "brazilsouth"
+  },
+  {
+    "ip_address": "20.20.99.96/28",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.brazilsouth",
+    "region": "brazilsouth"
+  },
+  {
+    "ip_address": "20.20.99.112/29",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.brazilsouth",
+    "region": "brazilsouth"
+  },
+  {
+    "ip_address": "20.20.99.120/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.brazilsouth",
     "region": "brazilsouth"
@@ -420,6 +444,12 @@
     "region": "brazilsouth"
   },
   {
+    "ip_address": "23.103.163.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.brazilsouth",
+    "region": "brazilsouth"
+  },
+  {
     "ip_address": "40.64.144.224/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.brazilsouth",
@@ -637,6 +667,12 @@
   },
   {
     "ip_address": "52.106.120.32/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.brazilsouth",
+    "region": "brazilsouth"
+  },
+  {
+    "ip_address": "52.107.51.64/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.brazilsouth",
     "region": "brazilsouth"
@@ -1134,6 +1170,12 @@
     "region": "brazilsouth"
   },
   {
+    "ip_address": "2603:1061:13f5:500::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.brazilsouth",
+    "region": "brazilsouth"
+  },
+  {
     "ip_address": "2603:1061:1600:d000::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.brazilsouth",
@@ -1225,6 +1267,12 @@
   },
   {
     "ip_address": "2603:1063:1c02::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.brazilsouth",
+    "region": "brazilsouth"
+  },
+  {
+    "ip_address": "2603:1063:2001:d000::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.brazilsouth",
     "region": "brazilsouth"

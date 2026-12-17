@@ -20,6 +20,7 @@ INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES 
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('20.231.150.96/27', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('20.231.150.128/26', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('20.231.150.192/27', 'IPv4');
+INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('23.103.168.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('40.64.190.128/25', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('40.78.213.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('40.80.28.0/22', 'IPv4');
@@ -40,6 +41,7 @@ INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES 
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.103.58.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.103.186.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.106.184.0/27', 'IPv4');
+INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.107.56.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.108.115.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.108.155.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('52.109.168.0/24', 'IPv4');
@@ -72,6 +74,7 @@ INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES 
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1046:a00:2::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1003::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1311::/54', 'IPv6');
+INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f1:100::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:a000::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:173d::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2002:c800::/57', 'IPv6');
@@ -81,6 +84,7 @@ INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES 
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:13a::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:633::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:703::/56', 'IPv6');
+INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:a000::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2206:50::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2434::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.austriaeast_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2634::/48', 'IPv6');

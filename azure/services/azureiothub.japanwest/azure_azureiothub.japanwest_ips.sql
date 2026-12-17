@@ -8,9 +8,6 @@ CREATE TABLE IF NOT EXISTS `azure_azureiothub.japanwest_ips` (
 
 INSERT INTO `azure_azureiothub.japanwest_ips` (`ip_address`, `ip_type`) VALUES ('4.190.144.224/27', 'IPv4');
 INSERT INTO `azure_azureiothub.japanwest_ips` (`ip_address`, `ip_type`) VALUES ('20.18.179.160/27', 'IPv4');
-INSERT INTO `azure_azureiothub.japanwest_ips` (`ip_address`, `ip_type`) VALUES ('23.100.105.192/32', 'IPv4');
-INSERT INTO `azure_azureiothub.japanwest_ips` (`ip_address`, `ip_type`) VALUES ('40.74.66.139/32', 'IPv4');
-INSERT INTO `azure_azureiothub.japanwest_ips` (`ip_address`, `ip_type`) VALUES ('40.74.125.44/32', 'IPv4');
 INSERT INTO `azure_azureiothub.japanwest_ips` (`ip_address`, `ip_type`) VALUES ('40.80.62.64/27', 'IPv4');
 INSERT INTO `azure_azureiothub.japanwest_ips` (`ip_address`, `ip_type`) VALUES ('40.80.62.128/25', 'IPv4');
 INSERT INTO `azure_azureiothub.japanwest_ips` (`ip_address`, `ip_type`) VALUES ('40.80.176.64/27', 'IPv4');

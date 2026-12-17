@@ -48,24 +48,6 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "52.147.10.141/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "52.147.10.149/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
-    "ip_address": "104.210.105.7/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.AustraliaEast",
-    "region": "australiaeast"
-  },
-  {
     "ip_address": "2603:1010:6:11::174/126",
     "ip_type": "IPv6",
     "service": "AzureIoTHub.AustraliaEast",

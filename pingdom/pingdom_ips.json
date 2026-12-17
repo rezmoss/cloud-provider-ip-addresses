@@ -8,6 +8,10 @@
     "ip_type": "IPv4"
   },
   {
+    "ip_address": "3.24.30.165/32",
+    "ip_type": "IPv4"
+  },
+  {
     "ip_address": "3.28.176.11/32",
     "ip_type": "IPv4"
   },
@@ -68,6 +72,10 @@
     "ip_type": "IPv4"
   },
   {
+    "ip_address": "15.135.108.138/32",
+    "ip_type": "IPv4"
+  },
+  {
     "ip_address": "15.157.158.165/32",
     "ip_type": "IPv4"
   },
@@ -89,6 +97,10 @@
   },
   {
     "ip_address": "18.176.175.170/32",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "18.203.209.203/32",
     "ip_type": "IPv4"
   },
   {
@@ -124,6 +136,18 @@
     "ip_type": "IPv4"
   },
   {
+    "ip_address": "32.190.39.124/32",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "32.237.10.201/32",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "34.212.240.212/32",
+    "ip_type": "IPv4"
+  },
+  {
     "ip_address": "35.75.240.83/32",
     "ip_type": "IPv4"
   },
@@ -140,6 +164,10 @@
     "ip_type": "IPv4"
   },
   {
+    "ip_address": "35.168.245.79/32",
+    "ip_type": "IPv4"
+  },
+  {
     "ip_address": "40.172.23.87/32",
     "ip_type": "IPv4"
   },
@@ -153,6 +181,10 @@
   },
   {
     "ip_address": "44.194.39.17/32",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "44.196.222.84/32",
     "ip_type": "IPv4"
   },
   {
@@ -201,6 +233,10 @@
   },
   {
     "ip_address": "52.13.171.123/32",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "52.17.103.204/32",
     "ip_type": "IPv4"
   },
   {
@@ -320,6 +356,10 @@
     "ip_type": "IPv4"
   },
   {
+    "ip_address": "52.214.90.148/32",
+    "ip_type": "IPv4"
+  },
+  {
     "ip_address": "54.65.106.94/32",
     "ip_type": "IPv4"
   },
@@ -357,6 +397,10 @@
   },
   {
     "ip_address": "54.153.170.200/32",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "54.213.45.191/32",
     "ip_type": "IPv4"
   },
   {
@@ -429,6 +473,10 @@
   },
   {
     "ip_address": "94.247.174.83/32",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "98.90.34.157/32",
     "ip_type": "IPv4"
   },
   {

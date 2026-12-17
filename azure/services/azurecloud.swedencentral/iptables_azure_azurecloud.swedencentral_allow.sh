@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:16:49
+# Updated: 2026-12-17 02:16:17
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -56,9 +56,12 @@ iptables -A INPUT -s 20.231.129.0/25 -j ACCEPT
 iptables -A INPUT -s 20.240.0.0/18 -j ACCEPT
 iptables -A INPUT -s 20.240.64.0/19 -j ACCEPT
 iptables -A INPUT -s 20.240.128.0/17 -j ACCEPT
+iptables -A INPUT -s 23.103.144.32/27 -j ACCEPT
+iptables -A INPUT -s 23.103.164.192/27 -j ACCEPT
 iptables -A INPUT -s 40.64.144.136/29 -j ACCEPT
 iptables -A INPUT -s 40.64.153.64/27 -j ACCEPT
 iptables -A INPUT -s 40.64.183.0/25 -j ACCEPT
+iptables -A INPUT -s 40.93.91.0/24 -j ACCEPT
 iptables -A INPUT -s 40.93.214.0/24 -j ACCEPT
 iptables -A INPUT -s 40.98.16.0/24 -j ACCEPT
 iptables -A INPUT -s 40.98.27.0/24 -j ACCEPT
@@ -101,6 +104,8 @@ iptables -A INPUT -s 52.103.35.0/24 -j ACCEPT
 iptables -A INPUT -s 52.103.163.0/24 -j ACCEPT
 iptables -A INPUT -s 52.106.129.0/24 -j ACCEPT
 iptables -A INPUT -s 52.106.186.32/27 -j ACCEPT
+iptables -A INPUT -s 52.107.32.0/27 -j ACCEPT
+iptables -A INPUT -s 52.107.52.192/27 -j ACCEPT
 iptables -A INPUT -s 52.108.134.0/24 -j ACCEPT
 iptables -A INPUT -s 52.109.166.0/24 -j ACCEPT
 iptables -A INPUT -s 52.111.209.0/24 -j ACCEPT
@@ -162,7 +167,8 @@ iptables -A INPUT -s 57.150.58.0/23 -j ACCEPT
 iptables -A INPUT -s 57.157.68.0/22 -j ACCEPT
 iptables -A INPUT -s 57.157.188.0/25 -j ACCEPT
 iptables -A INPUT -s 57.157.188.128/26 -j ACCEPT
-iptables -A INPUT -s 57.157.188.192/31 -j ACCEPT
+iptables -A INPUT -s 57.157.188.192/30 -j ACCEPT
+iptables -A INPUT -s 57.157.188.196/31 -j ACCEPT
 iptables -A INPUT -s 57.163.6.0/23 -j ACCEPT
 iptables -A INPUT -s 57.171.65.0/24 -j ACCEPT
 iptables -A INPUT -s 57.171.68.0/24 -j ACCEPT
@@ -193,7 +199,7 @@ iptables -A INPUT -s 151.206.128.0/24 -j ACCEPT
 iptables -A INPUT -s 172.130.0.0/16 -j ACCEPT
 iptables -A INPUT -s 172.135.0.0/16 -j ACCEPT
 iptables -A INPUT -s 172.141.0.0/16 -j ACCEPT
-iptables -A INPUT -s 172.155.0.0/17 -j ACCEPT
+iptables -A INPUT -s 172.155.0.0/16 -j ACCEPT
 iptables -A INPUT -s 172.160.0.0/16 -j ACCEPT
 ip6tables -A INPUT -s 2603:1020:1000::/47 -j ACCEPT
 ip6tables -A INPUT -s 2603:1020:1003::/48 -j ACCEPT
@@ -214,6 +220,7 @@ ip6tables -A INPUT -s 2603:102c:b:4200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:102c:b:8200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:102c:b:c200::/55 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1311:3800::/54 -j ACCEPT
+ip6tables -A INPUT -s 2603:1061:13f1:3900::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:1600:a100::/60 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:172e::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1061:2000:7a0::/62 -j ACCEPT
@@ -229,12 +236,14 @@ ip6tables -A INPUT -s 2603:1063:417::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:622::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:725::/56 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:1c10::/55 -j ACCEPT
+ip6tables -A INPUT -s 2603:1063:2001:a0f0::/60 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2206:4::/64 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2433::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2633::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2831::/48 -j ACCEPT
 ip6tables -A INPUT -s 2603:1063:2a31::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a01:111:f403:c202::/64 -j ACCEPT
+ip6tables -A INPUT -s 2a01:111:f403:c218::/64 -j ACCEPT
 ip6tables -A INPUT -s 2a01:111:f403:ca10::/64 -j ACCEPT
 ip6tables -A INPUT -s 2a01:111:f403:ca12::/63 -j ACCEPT
 ip6tables -A INPUT -s 2a01:111:f403:ca14::/63 -j ACCEPT

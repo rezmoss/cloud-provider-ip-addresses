@@ -48,19 +48,31 @@
     "region": "northeastus5"
   },
   {
-    "ip_address": "57.157.97.0/26",
+    "ip_address": "57.157.97.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.northeastus5",
     "region": "northeastus5"
   },
   {
-    "ip_address": "57.157.97.64/30",
+    "ip_address": "57.157.97.128/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.northeastus5",
     "region": "northeastus5"
   },
   {
-    "ip_address": "57.157.97.68/31",
+    "ip_address": "57.157.97.144/29",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northeastus5",
+    "region": "northeastus5"
+  },
+  {
+    "ip_address": "57.157.97.152/30",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northeastus5",
+    "region": "northeastus5"
+  },
+  {
+    "ip_address": "57.157.97.156/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.northeastus5",
     "region": "northeastus5"
@@ -978,25 +990,19 @@
     "region": "northeastus5"
   },
   {
-    "ip_address": "2603:1061:101c:80::/60",
+    "ip_address": "2603:1061:101c:80::/58",
     "ip_type": "IPv6",
     "service": "AzureCloud.northeastus5",
     "region": "northeastus5"
   },
   {
-    "ip_address": "2603:1061:101c:90::/61",
+    "ip_address": "2603:1061:101c:c0::/61",
     "ip_type": "IPv6",
     "service": "AzureCloud.northeastus5",
     "region": "northeastus5"
   },
   {
-    "ip_address": "2603:1061:101c:98::/62",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.northeastus5",
-    "region": "northeastus5"
-  },
-  {
-    "ip_address": "2603:1061:101c:9c::/64",
+    "ip_address": "2603:1061:101c:c8::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.northeastus5",
     "region": "northeastus5"
@@ -1009,6 +1015,12 @@
   },
   {
     "ip_address": "2603:1061:174d::/63",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.northeastus5",
+    "region": "northeastus5"
+  },
+  {
+    "ip_address": "2603:1063:2001:b0c0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.northeastus5",
     "region": "northeastus5"

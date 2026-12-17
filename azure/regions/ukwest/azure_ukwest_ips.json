@@ -870,6 +870,12 @@
     "region": "ukwest"
   },
   {
+    "ip_address": "23.103.166.64/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.ukwest",
+    "region": "ukwest"
+  },
+  {
     "ip_address": "40.64.144.240/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.ukwest",
@@ -2040,12 +2046,6 @@
     "region": "ukwest"
   },
   {
-    "ip_address": "51.140.226.207/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.UKWest",
-    "region": "ukwest"
-  },
-  {
     "ip_address": "51.140.228.167/32",
     "ip_type": "IPv4",
     "service": "MicrosoftCloudAppSecurity.UKWest",
@@ -2127,12 +2127,6 @@
     "ip_address": "51.140.232.160/27",
     "ip_type": "IPv4",
     "service": "Storage.UKWest",
-    "region": "ukwest"
-  },
-  {
-    "ip_address": "51.140.240.234/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.UKWest",
     "region": "ukwest"
   },
   {
@@ -2283,12 +2277,6 @@
     "ip_address": "51.141.47.105/32",
     "ip_type": "IPv4",
     "service": "AzureConnectors.UKWest",
-    "region": "ukwest"
-  },
-  {
-    "ip_address": "51.141.49.253/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.UKWest",
     "region": "ukwest"
   },
   {
@@ -2755,6 +2743,12 @@
   },
   {
     "ip_address": "52.106.188.0/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.ukwest",
+    "region": "ukwest"
+  },
+  {
+    "ip_address": "52.107.54.64/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.ukwest",
     "region": "ukwest"
@@ -3966,6 +3960,12 @@
     "region": "ukwest"
   },
   {
+    "ip_address": "2603:1061:13f1:5500::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.ukwest",
+    "region": "ukwest"
+  },
+  {
     "ip_address": "2603:1061:1600:a150::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.ukwest",
@@ -4069,6 +4069,12 @@
   },
   {
     "ip_address": "2603:1063:72c::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.ukwest",
+    "region": "ukwest"
+  },
+  {
+    "ip_address": "2603:1063:2001:a140::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.ukwest",
     "region": "ukwest"

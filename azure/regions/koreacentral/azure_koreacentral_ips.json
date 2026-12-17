@@ -1818,6 +1818,12 @@
     "region": "koreacentral"
   },
   {
+    "ip_address": "23.103.170.128/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.koreacentral",
+    "region": "koreacentral"
+  },
+  {
     "ip_address": "40.64.147.0/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreacentral",
@@ -2065,6 +2071,12 @@
   },
   {
     "ip_address": "52.106.217.224/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.koreacentral",
+    "region": "koreacentral"
+  },
+  {
+    "ip_address": "52.107.58.128/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreacentral",
     "region": "koreacentral"
@@ -2544,12 +2556,6 @@
     "region": "koreacentral"
   },
   {
-    "ip_address": "52.231.32.236/32",
-    "ip_type": "IPv4",
-    "service": "AzureIoTHub.KoreaCentral",
-    "region": "koreacentral"
-  },
-  {
     "ip_address": "52.231.33.16/32",
     "ip_type": "IPv4",
     "service": "AzureMonitor.KoreaCentral",
@@ -2724,31 +2730,25 @@
     "region": "koreacentral"
   },
   {
-    "ip_address": "57.157.90.0/26",
+    "ip_address": "57.157.90.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreacentral",
     "region": "koreacentral"
   },
   {
-    "ip_address": "57.157.90.64/27",
+    "ip_address": "57.157.90.128/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreacentral",
     "region": "koreacentral"
   },
   {
-    "ip_address": "57.157.90.96/28",
+    "ip_address": "57.157.90.192/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreacentral",
     "region": "koreacentral"
   },
   {
-    "ip_address": "57.157.90.112/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.koreacentral",
-    "region": "koreacentral"
-  },
-  {
-    "ip_address": "57.157.90.120/31",
+    "ip_address": "57.157.90.208/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.koreacentral",
     "region": "koreacentral"
@@ -3816,6 +3816,12 @@
     "region": "koreacentral"
   },
   {
+    "ip_address": "2603:1061:13f0:1e00::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.koreacentral",
+    "region": "koreacentral"
+  },
+  {
     "ip_address": "2603:1061:1600:90a0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.koreacentral",
@@ -3931,6 +3937,12 @@
   },
   {
     "ip_address": "2603:1063:1c09::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.koreacentral",
+    "region": "koreacentral"
+  },
+  {
+    "ip_address": "2603:1063:2001:90a0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.koreacentral",
     "region": "koreacentral"

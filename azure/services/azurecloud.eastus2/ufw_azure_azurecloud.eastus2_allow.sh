@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-09 02:16:48
+# Updated: 2026-12-17 02:16:15
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -21,6 +21,7 @@ ufw allow from 9.129.246.160/27
 ufw allow from 9.129.247.224/28
 ufw allow from 9.129.249.0/25
 ufw allow from 9.131.0.0/17
+ufw allow from 9.135.0.0/17
 ufw allow from 9.169.128.0/17
 ufw allow from 9.234.128.0/17
 ufw allow from 13.68.0.0/17
@@ -195,6 +196,7 @@ ufw allow from 23.101.144.0/20
 ufw allow from 23.102.96.0/19
 ufw allow from 23.102.204.0/22
 ufw allow from 23.102.208.0/20
+ufw allow from 23.103.161.64/26
 ufw allow from 40.64.144.192/29
 ufw allow from 40.64.145.0/28
 ufw allow from 40.64.148.32/27
@@ -669,6 +671,7 @@ ufw allow from 52.103.138.0/24
 ufw allow from 52.106.3.0/24
 ufw allow from 52.106.8.0/24
 ufw allow from 52.106.66.0/24
+ufw allow from 52.107.49.64/26
 ufw allow from 52.108.186.0/24
 ufw allow from 52.108.216.0/22
 ufw allow from 52.109.4.0/22
@@ -887,6 +890,7 @@ ufw allow from 57.157.50.250/31
 ufw allow from 57.157.50.252/30
 ufw allow from 57.157.51.0/25
 ufw allow from 57.157.51.128/26
+ufw allow from 57.157.51.192/29
 ufw allow from 57.162.0.0/17
 ufw allow from 57.163.20.0/23
 ufw allow from 57.163.52.0/23
@@ -1481,7 +1485,8 @@ ufw allow from 2603:1030:401:b68::/61
 ufw allow from 2603:1030:401:b70::/60
 ufw allow from 2603:1030:401:b80::/58
 ufw allow from 2603:1030:401:bc0::/61
-ufw allow from 2603:1030:401:bc8::/64
+ufw allow from 2603:1030:401:bc8::/62
+ufw allow from 2603:1030:401:bcc::/64
 ufw allow from 2603:1030:402::/47
 ufw allow from 2603:1030:406::/47
 ufw allow from 2603:1030:408::/48
@@ -1505,6 +1510,7 @@ ufw allow from 2603:103c:4:4200::/55
 ufw allow from 2603:103c:4:8200::/55
 ufw allow from 2603:103c:4:c200::/55
 ufw allow from 2603:1061:1312:1000::/54
+ufw allow from 2603:1061:13f2:1100::/56
 ufw allow from 2603:1061:1600:b050::/60
 ufw allow from 2603:1061:170e::/48
 ufw allow from 2603:1061:2000:130::/60
@@ -1522,6 +1528,7 @@ ufw allow from 2603:1063:425::/56
 ufw allow from 2603:1063:609::/56
 ufw allow from 2603:1063:70c::/56
 ufw allow from 2603:1063:1c05::/55
+ufw allow from 2603:1063:2001:b050::/60
 ufw allow from 2603:1063:2200::/64
 ufw allow from 2603:1063:2400::/48
 ufw allow from 2603:1063:2600::/48

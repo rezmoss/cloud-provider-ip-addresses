@@ -312,6 +312,12 @@
     "region": "southeastasia"
   },
   {
+    "ip_address": "20.152.142.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastasia",
+    "region": "southeastasia"
+  },
+  {
     "ip_address": "20.153.131.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.southeastasia",
@@ -594,6 +600,12 @@
     "region": "southeastasia"
   },
   {
+    "ip_address": "23.103.172.192/26",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastasia",
+    "region": "southeastasia"
+  },
+  {
     "ip_address": "40.64.144.216/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.southeastasia",
@@ -835,6 +847,12 @@
   },
   {
     "ip_address": "52.106.216.32/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastasia",
+    "region": "southeastasia"
+  },
+  {
+    "ip_address": "52.107.60.192/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.southeastasia",
     "region": "southeastasia"
@@ -1105,6 +1123,12 @@
   },
   {
     "ip_address": "57.171.12.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastasia",
+    "region": "southeastasia"
+  },
+  {
+    "ip_address": "57.171.26.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.southeastasia",
     "region": "southeastasia"
@@ -1458,6 +1482,12 @@
     "region": "southeastasia"
   },
   {
+    "ip_address": "2603:1061:13f0:3100::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southeastasia",
+    "region": "southeastasia"
+  },
+  {
     "ip_address": "2603:1061:1600:9110::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.southeastasia",
@@ -1567,6 +1597,12 @@
   },
   {
     "ip_address": "2603:1063:1c0f::/55",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southeastasia",
+    "region": "southeastasia"
+  },
+  {
+    "ip_address": "2603:1063:2001:9110::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.southeastasia",
     "region": "southeastasia"
