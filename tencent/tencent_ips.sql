@@ -473,6 +473,8 @@ INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.173.187.0/24', '
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.173.192.0/18', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.173.194.0/23', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.176.0.0/14', 'IPv4');
+INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.179.0.0/18', 'IPv4');
+INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.179.64.0/18', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.179.128.0/18', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.179.192.0/18', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('43.180.0.0/16', 'IPv4');
@@ -2630,6 +2632,8 @@ INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('149.41.176.0/20', '
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('149.41.192.0/20', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('149.41.192.0/21', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('149.41.200.0/21', 'IPv4');
+INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('149.41.208.0/21', 'IPv4');
+INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('149.41.216.0/21', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('149.41.224.0/20', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('149.41.240.0/20', 'IPv4');
 INSERT INTO `tencent_ips` (`ip_address`, `ip_type`) VALUES ('150.109.0.0/19', 'IPv4');

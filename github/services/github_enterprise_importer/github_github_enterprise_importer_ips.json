@@ -1,6 +1,31 @@
 [
   {
+    "ip_address": "9.234.98.160/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
+    "ip_address": "9.234.98.176/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
+    "ip_address": "9.234.105.0/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
+    "ip_address": "9.234.106.48/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
     "ip_address": "20.99.172.64/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
+    "ip_address": "40.78.161.32/28",
     "ip_type": "IPv4",
     "service": "github_enterprise_importer"
   },
@@ -16,6 +41,11 @@
   },
   {
     "ip_address": "143.55.64.0/20",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
+    "ip_address": "172.170.1.32/28",
     "ip_type": "IPv4",
     "service": "github_enterprise_importer"
   },

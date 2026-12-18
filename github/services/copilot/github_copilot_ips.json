@@ -1,5 +1,10 @@
 [
   {
+    "ip_address": "4.149.56.144/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
     "ip_address": "4.149.173.80/28",
     "ip_type": "IPv4",
     "service": "copilot"
@@ -396,6 +401,11 @@
   },
   {
     "ip_address": "74.161.79.192/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "134.33.86.160/28",
     "ip_type": "IPv4",
     "service": "copilot"
   },

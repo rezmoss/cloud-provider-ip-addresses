@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-16 02:18:35
+# Updated: 2026-12-18 02:21:12
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -22,19 +22,25 @@ iptables -A INPUT -s 65.86.32.0/24 -j ACCEPT
 iptables -A INPUT -s 67.201.48.0/23 -j ACCEPT
 iptables -A INPUT -s 69.147.240.0/23 -j ACCEPT
 iptables -A INPUT -s 79.183.250.0/23 -j ACCEPT
-iptables -A INPUT -s 79.183.252.0/23 -j ACCEPT
+iptables -A INPUT -s 79.183.252.0/22 -j ACCEPT
+iptables -A INPUT -s 82.24.160.0/23 -j ACCEPT
 iptables -A INPUT -s 82.24.170.0/23 -j ACCEPT
 iptables -A INPUT -s 82.24.196.0/23 -j ACCEPT
+iptables -A INPUT -s 82.25.166.0/23 -j ACCEPT
 iptables -A INPUT -s 82.25.172.0/23 -j ACCEPT
 iptables -A INPUT -s 82.38.224.0/23 -j ACCEPT
+iptables -A INPUT -s 82.38.240.0/23 -j ACCEPT
 iptables -A INPUT -s 82.38.246.0/23 -j ACCEPT
 iptables -A INPUT -s 82.38.252.0/23 -j ACCEPT
+iptables -A INPUT -s 82.39.158.0/23 -j ACCEPT
 iptables -A INPUT -s 82.39.182.0/23 -j ACCEPT
 iptables -A INPUT -s 82.39.226.0/23 -j ACCEPT
+iptables -A INPUT -s 82.41.44.0/23 -j ACCEPT
 iptables -A INPUT -s 82.41.80.0/23 -j ACCEPT
 iptables -A INPUT -s 82.41.90.0/23 -j ACCEPT
 iptables -A INPUT -s 82.110.50.0/23 -j ACCEPT
 iptables -A INPUT -s 82.110.54.0/23 -j ACCEPT
+iptables -A INPUT -s 87.84.60.0/23 -j ACCEPT
 iptables -A INPUT -s 148.135.146.0/24 -j ACCEPT
 iptables -A INPUT -s 148.135.149.0/24 -j ACCEPT
 iptables -A INPUT -s 148.135.157.0/24 -j ACCEPT

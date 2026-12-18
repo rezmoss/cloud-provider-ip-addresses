@@ -66,6 +66,7 @@ ip_address,ip_type,service,region
 56.69.224.0/22,IPv4,EFS,ap-southeast-5
 56.70.0.0/16,IPv4,AMAZON,ap-southeast-5
 56.70.0.0/16,IPv4,EC2,ap-southeast-5
+56.70.108.0/23,IPv4,AMAZON,ap-southeast-5
 56.71.0.0/16,IPv4,AMAZON,ap-southeast-5
 64.66.157.0/24,IPv4,AMAZON,ap-southeast-5
 64.66.157.0/24,IPv4,EC2,ap-southeast-5

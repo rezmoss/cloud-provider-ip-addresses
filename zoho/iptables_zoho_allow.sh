@@ -1,6 +1,6 @@
 #!/bin/bash
 # Zoho IP Ranges
-# Updated: 2026-11-23 02:24:26
+# Updated: 2026-12-18 02:21:44
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -41,6 +41,7 @@ iptables -A INPUT -s 160.32.176.0/21 -j ACCEPT
 iptables -A INPUT -s 160.32.184.0/22 -j ACCEPT
 iptables -A INPUT -s 160.32.188.0/23 -j ACCEPT
 iptables -A INPUT -s 165.173.128.0/23 -j ACCEPT
+iptables -A INPUT -s 165.173.152.0/21 -j ACCEPT
 iptables -A INPUT -s 165.173.160.0/23 -j ACCEPT
 iptables -A INPUT -s 165.173.164.0/23 -j ACCEPT
 iptables -A INPUT -s 165.173.174.0/23 -j ACCEPT

@@ -7758,6 +7758,12 @@
     "region": "global"
   },
   {
+    "ip_address": "95.100.184.0/22",
+    "ip_type": "IPv4",
+    "service": "akamai-as16625",
+    "region": "global"
+  },
+  {
     "ip_address": "95.100.224.0/20",
     "ip_type": "IPv4",
     "service": "akamai-as16625",

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-16 02:18:35
+# Updated: 2026-12-18 02:21:12
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -391,7 +391,7 @@ ufw deny from 79.170.241.0/24
 ufw deny from 79.170.242.0/24
 ufw deny from 79.170.244.0/22
 ufw deny from 79.183.250.0/23
-ufw deny from 79.183.252.0/23
+ufw deny from 79.183.252.0/22
 ufw deny from 80.76.36.0/22
 ufw deny from 80.249.132.0/24
 ufw deny from 80.253.248.0/24
@@ -423,11 +423,13 @@ ufw deny from 82.23.220.0/24
 ufw deny from 82.23.241.0/24
 ufw deny from 82.23.242.0/24
 ufw deny from 82.24.69.0/24
+ufw deny from 82.24.160.0/23
 ufw deny from 82.24.170.0/23
 ufw deny from 82.24.196.0/23
 ufw deny from 82.24.251.0/24
 ufw deny from 82.24.252.0/24
 ufw deny from 82.25.30.0/24
+ufw deny from 82.25.166.0/23
 ufw deny from 82.25.172.0/23
 ufw deny from 82.25.221.0/24
 ufw deny from 82.25.251.0/24
@@ -455,10 +457,13 @@ ufw deny from 82.29.252.0/24
 ufw deny from 82.38.138.0/24
 ufw deny from 82.38.198.0/24
 ufw deny from 82.38.224.0/23
+ufw deny from 82.38.240.0/23
 ufw deny from 82.38.246.0/23
 ufw deny from 82.38.252.0/23
+ufw deny from 82.39.158.0/23
 ufw deny from 82.39.182.0/23
 ufw deny from 82.39.226.0/23
+ufw deny from 82.41.44.0/23
 ufw deny from 82.41.80.0/23
 ufw deny from 82.41.90.0/23
 ufw deny from 82.41.197.0/24
@@ -490,6 +495,7 @@ ufw deny from 85.209.131.0/24
 ufw deny from 85.234.224.0/20
 ufw deny from 86.110.33.0/24
 ufw deny from 86.110.46.0/24
+ufw deny from 87.84.60.0/23
 ufw deny from 87.236.96.0/21
 ufw deny from 87.255.32.0/19
 ufw deny from 89.43.140.0/24
@@ -755,12 +761,8 @@ ufw deny from 152.163.112.0/22
 ufw deny from 152.163.120.0/21
 ufw deny from 152.163.128.0/17
 ufw deny from 153.79.64.0/22
-ufw deny from 154.17.148.0/24
 ufw deny from 154.17.163.0/24
 ufw deny from 154.27.210.0/23
-ufw deny from 154.29.6.0/24
-ufw deny from 154.36.92.0/23
-ufw deny from 154.36.110.0/24
 ufw deny from 157.254.3.0/24
 ufw deny from 159.255.192.0/22
 ufw deny from 160.202.133.0/24
@@ -890,7 +892,6 @@ ufw deny from 178.83.92.0/24
 ufw deny from 178.83.94.0/23
 ufw deny from 178.83.97.0/24
 ufw deny from 178.83.98.0/24
-ufw deny from 178.83.106.0/24
 ufw deny from 178.93.238.0/24
 ufw deny from 178.94.30.0/24
 ufw deny from 178.162.128.0/17
@@ -1103,14 +1104,11 @@ ufw deny from 203.23.128.0/24
 ufw deny from 203.24.92.0/24
 ufw deny from 203.167.7.0/24
 ufw deny from 204.19.134.0/24
-ufw deny from 204.217.159.0/24
-ufw deny from 204.217.160.0/23
 ufw deny from 205.189.160.0/24
 ufw deny from 205.236.34.0/24
 ufw deny from 206.83.129.0/24
 ufw deny from 206.83.131.0/24
 ufw deny from 206.214.208.0/20
-ufw deny from 206.232.68.0/22
 ufw deny from 207.58.128.0/18
 ufw deny from 207.244.64.0/18
 ufw deny from 208.70.8.0/22
@@ -1216,7 +1214,6 @@ ufw deny from 2a06:35c0:2123::/48
 ufw deny from 2a06:35c2::/32
 ufw deny from 2a06:3600::/29
 ufw deny from 2a06:3bc0::/29
-ufw deny from 2a06:a5c0::/29
 ufw deny from 2a06:ab00::/32
 ufw deny from 2a07:8a40::/29
 ufw deny from 2a09:17c0:33::/48
@@ -1231,7 +1228,6 @@ ufw deny from 2a09:7300::/29
 ufw deny from 2a09:7b00::/29
 ufw deny from 2a09:7f80::/29
 ufw deny from 2a09:db40::/48
-ufw deny from 2a0a:1400::/29
 ufw deny from 2a0a:2340::/29
 ufw deny from 2a0a:2d00:2::/48
 ufw deny from 2a0a:2d04:78::/48
@@ -1284,8 +1280,6 @@ ufw deny from 2a0f:1640::/29
 ufw deny from 2a0f:1740::/29
 ufw deny from 2a0f:17c0::/29
 ufw deny from 2a0f:1940::/29
-ufw deny from 2a0f:19c0::/29
-ufw deny from 2a0f:1ac0::/29
 ufw deny from 2a0f:1e00:123::/48
 ufw deny from 2a0f:1e00:456::/48
 ufw deny from 2a0f:1e00:987::/48
@@ -1324,8 +1318,6 @@ ufw deny from 2a0f:d200::/29
 ufw deny from 2a0f:d940::/29
 ufw deny from 2a0f:d9c0::/29
 ufw deny from 2a0f:db40::/29
-ufw deny from 2a0f:e040::/29
-ufw deny from 2a0f:e0c0::/29
 ufw deny from 2a0f:e1c1:11::/48
 ufw deny from 2a0f:e1c6::/32
 ufw deny from 2a0f:e1c7:2::/48
@@ -1336,7 +1328,6 @@ ufw deny from 2a0f:e200::/48
 ufw deny from 2a0f:e200:33::/48
 ufw deny from 2a0f:e204::/32
 ufw deny from 2a0f:e440::/29
-ufw deny from 2a0f:e600::/29
 ufw deny from 2a0f:e6c2:10::/48
 ufw deny from 2a0f:e6c5::/32
 ufw deny from 2a0f:e6c6:33::/48
@@ -1350,10 +1341,8 @@ ufw deny from 2a0f:e847:33::/48
 ufw deny from 2a0f:e8c0::/29
 ufw deny from 2a0f:ea44:33::/48
 ufw deny from 2a0f:ea82::/32
-ufw deny from 2a10:31c0::/29
 ufw deny from 2a10:32c0::/29
 ufw deny from 2a10:35c0::/29
-ufw deny from 2a10:3740::/29
 ufw deny from 2a10:6700::/29
 ufw deny from 2a10:67c6::/32
 ufw deny from 2a10:68c0::/32
@@ -1363,7 +1352,6 @@ ufw deny from 2a10:b5c1::/32
 ufw deny from 2a10:fdc0::/29
 ufw deny from 2a11:840:46::/48
 ufw deny from 2a11:1700::/29
-ufw deny from 2a11:1c40::/29
 ufw deny from 2a11:2240::/29
 ufw deny from 2a11:2340::/29
 ufw deny from 2a11:2ec0::/29
@@ -1421,7 +1409,6 @@ ufw deny from 2a12:ad00::/29
 ufw deny from 2a12:b600::/29
 ufw deny from 2a12:c000::/29
 ufw deny from 2a12:cd00::/29
-ufw deny from 2a12:d540::/29
 ufw deny from 2a12:d5c0::/29
 ufw deny from 2a12:ecc0:33::/48
 ufw deny from 2a12:ecc0:44::/48

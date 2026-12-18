@@ -432,12 +432,6 @@
     "region": "global"
   },
   {
-    "ip_address": "178.83.106.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as205544",
-    "region": "global"
-  },
-  {
     "ip_address": "178.239.119.0/24",
     "ip_type": "IPv4",
     "service": "leaseweb-as205544",

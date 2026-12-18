@@ -576,6 +576,18 @@
     "region": "global"
   },
   {
+    "ip_address": "139.180.10.0/24",
+    "ip_type": "IPv4",
+    "service": "zscaler-as53813",
+    "region": "global"
+  },
+  {
+    "ip_address": "139.180.11.0/24",
+    "ip_type": "IPv4",
+    "service": "zscaler-as53813",
+    "region": "global"
+  },
+  {
     "ip_address": "147.161.192.0/23",
     "ip_type": "IPv4",
     "service": "zscaler-as53813",

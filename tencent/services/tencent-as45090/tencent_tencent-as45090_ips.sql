@@ -104,6 +104,8 @@ INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.145.0.0/18', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.145.64.0/18', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.176.0.0/14', 'IPv4');
+INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.179.0.0/18', 'IPv4');
+INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.179.64.0/18', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.179.128.0/18', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.179.192.0/18', 'IPv4');
 INSERT INTO `tencent_tencent-as45090_ips` (`ip_address`, `ip_type`) VALUES ('43.180.0.0/16', 'IPv4');

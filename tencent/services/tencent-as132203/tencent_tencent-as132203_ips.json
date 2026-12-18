@@ -4806,6 +4806,18 @@
     "region": "global"
   },
   {
+    "ip_address": "149.41.208.0/21",
+    "ip_type": "IPv4",
+    "service": "tencent-as132203",
+    "region": "global"
+  },
+  {
+    "ip_address": "149.41.216.0/21",
+    "ip_type": "IPv4",
+    "service": "tencent-as132203",
+    "region": "global"
+  },
+  {
     "ip_address": "149.41.224.0/20",
     "ip_type": "IPv4",
     "service": "tencent-as132203",

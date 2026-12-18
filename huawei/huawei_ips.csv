@@ -268,7 +268,6 @@ ip_address,ip_type,service,region
 110.238.124.0/22,IPv4,huawei-as136907,global
 110.239.64.0/19,IPv4,huawei-as136907,global
 110.239.96.0/19,IPv4,huawei-as136907,global
-110.239.126.0/24,IPv4,huawei-as136907,global
 110.239.127.0/24,IPv4,huawei-as136907,global
 110.239.188.0/23,IPv4,huawei-as136907,global
 110.239.190.0/23,IPv4,huawei-as136907,global

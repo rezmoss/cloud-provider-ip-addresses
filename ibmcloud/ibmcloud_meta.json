@@ -1,23 +1,23 @@
 {
   "provider": "ibmcloud",
-  "version": 13,
-  "generated_date": "2026-12-17",
-  "last_changed_date": "2026-12-13",
+  "version": 14,
+  "generated_date": "2026-12-18",
+  "last_changed_date": "2026-12-18",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 341,
-    "merged_cidrs": 181,
-    "addresses": 3642880
+    "cidrs": 340,
+    "merged_cidrs": 180,
+    "addresses": 3642624
   },
   "ipv6": {
     "cidrs": 73,
     "merged_cidrs": 36,
     "addresses": 98431949158842722033751556096
   },
-  "total_entries": 414,
-  "content_sha256": "b13f1d8a86366f42c988bd2e04cbc4ebb442d95bb2fe2c7ab992be8067318d80",
+  "total_entries": 413,
+  "content_sha256": "e7120abbef074df220e45066c8183377bb82bb18dfa6af9d331c14374c400e5f",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

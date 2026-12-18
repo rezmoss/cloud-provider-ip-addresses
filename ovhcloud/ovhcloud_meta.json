@@ -1,23 +1,23 @@
 {
   "provider": "ovhcloud",
-  "version": 157,
-  "generated_date": "2026-12-17",
-  "last_changed_date": "2026-12-17",
+  "version": 158,
+  "generated_date": "2026-12-18",
+  "last_changed_date": "2026-12-18",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 776,
+    "cidrs": 777,
     "merged_cidrs": 664,
-    "addresses": 4643328
+    "addresses": 4643584
   },
   "ipv6": {
     "cidrs": 59,
     "merged_cidrs": 19,
     "addresses": 316931992870171184440971100160
   },
-  "total_entries": 835,
-  "content_sha256": "cb7804d1d714d9c539fd1dd95dc9b100682f8ca31474a5c5c5713292ce2710e5",
+  "total_entries": 836,
+  "content_sha256": "e014995f0b341a504e6f2d4be96371a53f4166bc126519eb879ebe9d1d061158",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

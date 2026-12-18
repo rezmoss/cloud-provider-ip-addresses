@@ -6,6 +6,9 @@ ip_address,ip_type,service
 3.219.87.128/32,IPv4,actions
 4.148.0.0/16,IPv4,actions
 4.149.0.0/18,IPv4,actions
+4.149.56.144/28,IPv4,copilot
+4.149.56.144/28,IPv4,git
+4.149.56.144/28,IPv4,web
 4.149.64.0/19,IPv4,actions
 4.149.96.0/19,IPv4,actions
 4.149.128.0/17,IPv4,actions
@@ -356,8 +359,12 @@ ip_address,ip_type,service
 9.169.0.0/17,IPv4,actions
 9.169.128.0/17,IPv4,actions
 9.234.0.0/17,IPv4,actions
+9.234.98.160/28,IPv4,github_enterprise_importer
 9.234.98.160/28,IPv4,hooks
+9.234.98.176/28,IPv4,github_enterprise_importer
 9.234.98.176/28,IPv4,hooks
+9.234.105.0/28,IPv4,github_enterprise_importer
+9.234.106.48/28,IPv4,github_enterprise_importer
 9.234.106.48/28,IPv4,hooks
 9.234.128.0/17,IPv4,actions
 9.235.28.112/28,IPv4,copilot
@@ -2305,6 +2312,7 @@ ip_address,ip_type,service
 40.77.255.192/26,IPv4,actions
 40.78.0.0/17,IPv4,actions
 40.78.128.0/18,IPv4,actions
+40.78.161.32/28,IPv4,github_enterprise_importer
 40.78.208.32/30,IPv4,actions
 40.78.208.48/28,IPv4,actions
 40.78.208.64/28,IPv4,actions
@@ -5618,6 +5626,9 @@ ip_address,ip_type,service
 132.196.128.0/17,IPv4,actions
 132.220.0.0/16,IPv4,actions
 134.33.0.0/17,IPv4,actions
+134.33.86.160/28,IPv4,copilot
+134.33.86.160/28,IPv4,git
+134.33.86.160/28,IPv4,web
 134.33.128.0/17,IPv4,actions
 134.112.42.64/28,IPv4,copilot
 134.112.42.64/28,IPv4,git
@@ -6064,6 +6075,7 @@ ip_address,ip_type,service
 172.153.128.0/17,IPv4,actions
 172.168.0.0/15,IPv4,actions
 172.170.0.0/16,IPv4,actions
+172.170.1.32/28,IPv4,github_enterprise_importer
 172.170.96.144/28,IPv4,copilot
 172.170.96.144/28,IPv4,git
 172.170.96.144/28,IPv4,web

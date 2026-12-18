@@ -402,6 +402,12 @@
     "region": "ap-southeast-5"
   },
   {
+    "ip_address": "56.70.108.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-southeast-5"
+  },
+  {
     "ip_address": "56.71.0.0/16",
     "ip_type": "IPv4",
     "service": "AMAZON",

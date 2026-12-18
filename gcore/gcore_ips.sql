@@ -871,7 +871,6 @@ INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('185.244.209.13/32', '
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('185.244.209.14/32', 'IPv4');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('185.249.133.4/32', 'IPv4');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('186.2.150.34/32', 'IPv4');
-INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('186.16.19.94/32', 'IPv4');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('188.47.194.130/32', 'IPv4');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('188.47.205.130/32', 'IPv4');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('190.95.248.34/32', 'IPv4');
@@ -1012,7 +1011,6 @@ INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('2602:f8b2:2:300::11/1
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('2800:2a0:ffff:1b::a/128', 'IPv6');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('2800:2a0:ffff:1b::23/128', 'IPv6');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('2800:320:40f::2/128', 'IPv6');
-INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('2800:3a0:1:1::5e/128', 'IPv6');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('2800:880:3:c00::2/128', 'IPv6');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('2800:cd0:6a03::66/128', 'IPv6');
 INSERT INTO `gcore_ips` (`ip_address`, `ip_type`) VALUES ('2800:cd0:6a03::67/128', 'IPv6');

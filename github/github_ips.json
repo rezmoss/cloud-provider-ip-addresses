@@ -35,6 +35,21 @@
     "service": "actions"
   },
   {
+    "ip_address": "4.149.56.144/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "4.149.56.144/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "4.149.56.144/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
     "ip_address": "4.149.64.0/19",
     "ip_type": "IPv4",
     "service": "actions"
@@ -1787,12 +1802,32 @@
   {
     "ip_address": "9.234.98.160/28",
     "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
+    "ip_address": "9.234.98.160/28",
+    "ip_type": "IPv4",
     "service": "hooks"
   },
   {
     "ip_address": "9.234.98.176/28",
     "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
+    "ip_address": "9.234.98.176/28",
+    "ip_type": "IPv4",
     "service": "hooks"
+  },
+  {
+    "ip_address": "9.234.105.0/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
+  },
+  {
+    "ip_address": "9.234.106.48/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
   },
   {
     "ip_address": "9.234.106.48/28",
@@ -11528,6 +11563,11 @@
     "ip_address": "40.78.128.0/18",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "40.78.161.32/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
   },
   {
     "ip_address": "40.78.208.32/30",
@@ -28095,6 +28135,21 @@
     "service": "actions"
   },
   {
+    "ip_address": "134.33.86.160/28",
+    "ip_type": "IPv4",
+    "service": "copilot"
+  },
+  {
+    "ip_address": "134.33.86.160/28",
+    "ip_type": "IPv4",
+    "service": "git"
+  },
+  {
+    "ip_address": "134.33.86.160/28",
+    "ip_type": "IPv4",
+    "service": "web"
+  },
+  {
     "ip_address": "134.33.128.0/17",
     "ip_type": "IPv4",
     "service": "actions"
@@ -30323,6 +30378,11 @@
     "ip_address": "172.170.0.0/16",
     "ip_type": "IPv4",
     "service": "actions"
+  },
+  {
+    "ip_address": "172.170.1.32/28",
+    "ip_type": "IPv4",
+    "service": "github_enterprise_importer"
   },
   {
     "ip_address": "172.170.96.144/28",

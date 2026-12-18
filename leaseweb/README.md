@@ -1,6 +1,6 @@
 # Leaseweb IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-17** · Total CIDRs: **2,082** · IPv4: **1,722** · IPv6: **360** · Services: **18** · Regions: **1**
+> Last updated: **2026-12-18** · Total CIDRs: **2,070** · IPv4: **1,721** · IPv6: **349** · Services: **18** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Leaseweb**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

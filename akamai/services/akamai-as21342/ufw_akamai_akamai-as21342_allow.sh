@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-12-10 13:57:04
+# Updated: 2026-12-18 02:20:59
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -27,7 +27,7 @@ ufw allow from 23.59.248.0/23
 ufw allow from 23.61.199.0/24
 ufw allow from 23.61.245.0/24
 ufw allow from 23.63.29.0/24
-ufw allow from 23.63.98.0/23
+ufw allow from 23.63.98.0/24
 ufw allow from 23.67.52.0/24
 ufw allow from 23.74.25.0/24
 ufw allow from 23.77.195.0/24

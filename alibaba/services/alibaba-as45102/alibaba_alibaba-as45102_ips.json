@@ -1452,6 +1452,12 @@
     "region": "global"
   },
   {
+    "ip_address": "43.96.13.0/24",
+    "ip_type": "IPv4",
+    "service": "alibaba-as45102",
+    "region": "global"
+  },
+  {
     "ip_address": "43.96.18.0/24",
     "ip_type": "IPv4",
     "service": "alibaba-as45102",
@@ -7369,6 +7375,12 @@
   },
   {
     "ip_address": "2400:b200:4103::/48",
+    "ip_type": "IPv6",
+    "service": "alibaba-as45102",
+    "region": "global"
+  },
+  {
+    "ip_address": "2401:8680:4102::/48",
     "ip_type": "IPv6",
     "service": "alibaba-as45102",
     "region": "global"

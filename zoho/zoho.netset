@@ -1,6 +1,6 @@
 # zoho IP ranges - ipset restore format (hash:net)
-# Version: 102 | Generated: 2026-12-17 | Last changed: 2026-12-17
-# IPv4: 65 merged subnets, 71424 unique IPs
+# Version: 103 | Generated: 2026-12-18 | Last changed: 2026-12-18
+# IPv4: 66 merged subnets, 73472 unique IPs
 # IPv6: 13 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -42,6 +42,7 @@ add zoho_v4 160.32.176.0/21
 add zoho_v4 160.32.184.0/22
 add zoho_v4 160.32.188.0/23
 add zoho_v4 165.173.128.0/23
+add zoho_v4 165.173.152.0/21
 add zoho_v4 165.173.160.0/23
 add zoho_v4 165.173.164.0/23
 add zoho_v4 165.173.174.0/23

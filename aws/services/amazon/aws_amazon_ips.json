@@ -168,6 +168,12 @@
     "region": "GLOBAL"
   },
   {
+    "ip_address": "1.178.86.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-southeast-3"
+  },
+  {
     "ip_address": "1.178.88.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -10254,6 +10260,30 @@
     "region": "us-south-1"
   },
   {
+    "ip_address": "15.248.192.6/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
+    "ip_address": "15.248.192.7/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
+    "ip_address": "15.248.192.8/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
+    "ip_address": "15.248.192.9/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
     "ip_address": "15.248.193.0/31",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -11191,6 +11221,12 @@
   },
   {
     "ip_address": "16.18.0.0/16",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eu-central-2"
+  },
+  {
+    "ip_address": "16.18.246.0/23",
     "ip_type": "IPv4",
     "service": "AMAZON",
     "region": "eu-central-2"
@@ -13561,6 +13597,12 @@
   },
   {
     "ip_address": "32.203.32.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "32.203.36.0/23",
     "ip_type": "IPv4",
     "service": "AMAZON",
     "region": "us-east-1"
@@ -26538,6 +26580,12 @@
     "region": "ap-southeast-5"
   },
   {
+    "ip_address": "56.70.108.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-southeast-5"
+  },
+  {
     "ip_address": "56.71.0.0/16",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -29376,6 +29424,12 @@
     "region": "sa-west-1"
   },
   {
+    "ip_address": "83.161.62.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "sa-west-1"
+  },
+  {
     "ip_address": "83.162.0.0/15",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -31090,12 +31144,6 @@
     "ip_type": "IPv4",
     "service": "AMAZON",
     "region": "us-gov-east-1"
-  },
-  {
-    "ip_address": "103.14.4.0/23",
-    "ip_type": "IPv4",
-    "service": "AMAZON",
-    "region": "us-east-2"
   },
   {
     "ip_address": "103.53.48.0/22",

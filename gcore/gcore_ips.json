@@ -3460,10 +3460,6 @@
     "ip_type": "IPv4"
   },
   {
-    "ip_address": "186.16.19.94/32",
-    "ip_type": "IPv4"
-  },
-  {
     "ip_address": "188.47.194.130/32",
     "ip_type": "IPv4"
   },
@@ -4021,10 +4017,6 @@
   },
   {
     "ip_address": "2800:320:40f::2/128",
-    "ip_type": "IPv6"
-  },
-  {
-    "ip_address": "2800:3a0:1:1::5e/128",
     "ip_type": "IPv6"
   },
   {

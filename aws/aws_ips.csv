@@ -80,6 +80,8 @@ ip_address,ip_type,service,region
 1.178.65.0/24,IPv4,EC2,us-west-2
 1.178.65.0/24,IPv4,S3,us-west-2
 1.178.72.0/21,IPv4,AMAZON,GLOBAL
+1.178.86.0/24,IPv4,AMAZON,ap-southeast-3
+1.178.86.0/24,IPv4,EC2,ap-southeast-3
 1.178.88.0/24,IPv4,AMAZON,ap-south-1
 1.178.88.0/24,IPv4,EC2,ap-south-1
 1.178.88.0/24,IPv4,S3,ap-south-1
@@ -3355,6 +3357,10 @@ ip_address,ip_type,service,region
 15.248.192.2/31,IPv4,AMAZON,us-south-1
 15.248.192.4/32,IPv4,AMAZON,us-south-1
 15.248.192.5/32,IPv4,AMAZON,us-south-1
+15.248.192.6/32,IPv4,AMAZON,us-south-1
+15.248.192.7/32,IPv4,AMAZON,us-south-1
+15.248.192.8/32,IPv4,AMAZON,us-south-1
+15.248.192.9/32,IPv4,AMAZON,us-south-1
 15.248.193.0/31,IPv4,AMAZON,eu-central-1
 15.248.194.0/24,IPv4,AMAZON,ca-central-1
 15.248.195.0/24,IPv4,AMAZON,us-south-1
@@ -3652,6 +3658,7 @@ ip_address,ip_type,service,region
 16.18.68.0/22,IPv4,WORKSPACES_GATEWAYS,eu-central-2
 16.18.95.128/25,IPv4,EFS,eu-central-2
 16.18.164.0/22,IPv4,EFS,eu-central-2
+16.18.246.0/23,IPv4,AMAZON,eu-central-2
 16.19.0.0/16,IPv4,AMAZON,eu-central-2
 16.19.0.0/16,IPv4,EC2,eu-central-2
 16.22.0.0/16,IPv4,AMAZON,eu-south-1
@@ -4647,6 +4654,7 @@ ip_address,ip_type,service,region
 32.202.234.0/23,IPv4,EFS,us-east-1
 32.202.236.0/23,IPv4,AMAZON,us-east-1
 32.203.32.0/23,IPv4,AMAZON,us-east-1
+32.203.36.0/23,IPv4,AMAZON,us-east-1
 32.232.0.0/16,IPv4,AMAZON,ap-northeast-1
 32.236.0.0/15,IPv4,AMAZON,ap-southeast-2
 32.236.0.0/15,IPv4,EC2,ap-southeast-2
@@ -8203,6 +8211,7 @@ ip_address,ip_type,service,region
 56.69.224.0/22,IPv4,EFS,ap-southeast-5
 56.70.0.0/16,IPv4,AMAZON,ap-southeast-5
 56.70.0.0/16,IPv4,EC2,ap-southeast-5
+56.70.108.0/23,IPv4,AMAZON,ap-southeast-5
 56.71.0.0/16,IPv4,AMAZON,ap-southeast-5
 56.96.0.0/16,IPv4,AMAZON,ap-southeast-4
 56.97.0.0/16,IPv4,AMAZON,ap-southeast-4
@@ -8939,6 +8948,7 @@ ip_address,ip_type,service,region
 83.160.104.0/23,IPv4,AMAZON,sa-west-1
 83.160.241.0/25,IPv4,EFS,sa-west-1
 83.160.244.0/22,IPv4,EFS,sa-west-1
+83.161.62.0/23,IPv4,AMAZON,sa-west-1
 83.162.0.0/15,IPv4,AMAZON,sa-west-1
 86.112.0.0/15,IPv4,AMAZON,eu-north-1
 86.112.0.0/15,IPv4,EC2,eu-north-1
@@ -9511,8 +9521,6 @@ ip_address,ip_type,service,region
 103.13.188.0/24,IPv4,EC2,us-gov-west-1
 103.13.189.0/24,IPv4,AMAZON,us-gov-east-1
 103.13.189.0/24,IPv4,EC2,us-gov-east-1
-103.14.4.0/23,IPv4,AMAZON,us-east-2
-103.14.4.0/23,IPv4,EC2,us-east-2
 103.53.48.0/22,IPv4,AMAZON,GLOBAL
 103.53.48.0/22,IPv4,IVS_REALTIME,GLOBAL
 103.246.148.0/23,IPv4,AMAZON,ap-southeast-1

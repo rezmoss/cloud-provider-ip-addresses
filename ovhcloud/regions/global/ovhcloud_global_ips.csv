@@ -554,6 +554,7 @@ ip_address,ip_type,service,region
 163.5.132.0/24,IPv4,ovhcloud-as16276,global
 163.5.149.0/24,IPv4,ovhcloud-as16276,global
 163.223.88.0/24,IPv4,ovhcloud-as16276,global
+163.223.89.0/24,IPv4,ovhcloud-as16276,global
 164.37.39.0/24,IPv4,ovhcloud-as16276,global
 164.37.209.0/24,IPv4,ovhcloud-as16276,global
 164.40.185.0/24,IPv4,ovhcloud-as16276,global

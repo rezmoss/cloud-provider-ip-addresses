@@ -3108,18 +3108,6 @@
     "region": "us-east-2"
   },
   {
-    "ip_address": "103.14.4.0/23",
-    "ip_type": "IPv4",
-    "service": "AMAZON",
-    "region": "us-east-2"
-  },
-  {
-    "ip_address": "103.14.4.0/23",
-    "ip_type": "IPv4",
-    "service": "EC2",
-    "region": "us-east-2"
-  },
-  {
     "ip_address": "104.255.57.0/32",
     "ip_type": "IPv4",
     "service": "AMAZON",

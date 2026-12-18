@@ -1626,6 +1626,18 @@
     "region": "global"
   },
   {
+    "ip_address": "139.180.10.0/24",
+    "ip_type": "IPv4",
+    "service": "zscaler-as53813",
+    "region": "global"
+  },
+  {
+    "ip_address": "139.180.11.0/24",
+    "ip_type": "IPv4",
+    "service": "zscaler-as53813",
+    "region": "global"
+  },
+  {
     "ip_address": "140.232.188.0/24",
     "ip_type": "IPv4",
     "service": "zscaler-as22616",
@@ -5937,6 +5949,12 @@
     "ip_address": "220.42.64.0/24",
     "ip_type": "IPv4",
     "service": "zscaler-as53813",
+    "region": "global"
+  },
+  {
+    "ip_address": "220.42.66.0/23",
+    "ip_type": "IPv4",
+    "service": "zscaler-as22616",
     "region": "global"
   },
   {

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-17 02:15:33
+# Updated: 2026-12-18 02:15:07
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -13,6 +13,7 @@ iptables -A INPUT -s 1.178.8.0/22 -j DROP
 iptables -A INPUT -s 1.178.16.0/20 -j DROP
 iptables -A INPUT -s 1.178.64.0/23 -j DROP
 iptables -A INPUT -s 1.178.72.0/21 -j DROP
+iptables -A INPUT -s 1.178.86.0/24 -j DROP
 iptables -A INPUT -s 1.178.88.0/21 -j DROP
 iptables -A INPUT -s 1.178.100.0/22 -j DROP
 iptables -A INPUT -s 1.178.172.0/23 -j DROP
@@ -410,8 +411,8 @@ iptables -A INPUT -s 15.248.167.16/29 -j DROP
 iptables -A INPUT -s 15.248.167.24/30 -j DROP
 iptables -A INPUT -s 15.248.168.0/21 -j DROP
 iptables -A INPUT -s 15.248.176.0/20 -j DROP
-iptables -A INPUT -s 15.248.192.0/30 -j DROP
-iptables -A INPUT -s 15.248.192.4/31 -j DROP
+iptables -A INPUT -s 15.248.192.0/29 -j DROP
+iptables -A INPUT -s 15.248.192.8/31 -j DROP
 iptables -A INPUT -s 15.248.193.0/31 -j DROP
 iptables -A INPUT -s 15.248.194.0/23 -j DROP
 iptables -A INPUT -s 15.248.198.0/24 -j DROP
@@ -1450,7 +1451,6 @@ iptables -A INPUT -s 100.48.0.0/12 -j DROP
 iptables -A INPUT -s 103.4.8.0/21 -j DROP
 iptables -A INPUT -s 103.8.172.0/22 -j DROP
 iptables -A INPUT -s 103.13.188.0/23 -j DROP
-iptables -A INPUT -s 103.14.4.0/23 -j DROP
 iptables -A INPUT -s 103.53.48.0/22 -j DROP
 iptables -A INPUT -s 103.246.148.0/22 -j DROP
 iptables -A INPUT -s 104.153.112.0/22 -j DROP

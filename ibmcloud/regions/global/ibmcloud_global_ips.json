@@ -36,12 +36,6 @@
     "region": "global"
   },
   {
-    "ip_address": "43.245.168.0/24",
-    "ip_type": "IPv4",
-    "service": "ibmcloud-as36351",
-    "region": "global"
-  },
-  {
     "ip_address": "46.16.184.0/21",
     "ip_type": "IPv4",
     "service": "ibmcloud-as36351",

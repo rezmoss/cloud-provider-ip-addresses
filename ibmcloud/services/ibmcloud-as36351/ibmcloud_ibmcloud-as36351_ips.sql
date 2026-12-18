@@ -12,7 +12,6 @@ INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('13.120.64.0/18', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('13.121.64.0/18', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('13.122.64.0/18', 'IPv4');
-INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('43.245.168.0/24', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('46.16.184.0/21', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('50.22.0.0/21', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('50.22.8.0/21', 'IPv4');

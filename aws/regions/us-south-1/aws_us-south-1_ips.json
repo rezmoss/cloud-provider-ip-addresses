@@ -252,6 +252,30 @@
     "region": "us-south-1"
   },
   {
+    "ip_address": "15.248.192.6/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
+    "ip_address": "15.248.192.7/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
+    "ip_address": "15.248.192.8/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
+    "ip_address": "15.248.192.9/32",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
     "ip_address": "15.248.195.0/24",
     "ip_type": "IPv4",
     "service": "AMAZON",

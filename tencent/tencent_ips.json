@@ -2802,6 +2802,18 @@
     "region": "global"
   },
   {
+    "ip_address": "43.179.0.0/18",
+    "ip_type": "IPv4",
+    "service": "tencent-as45090",
+    "region": "global"
+  },
+  {
+    "ip_address": "43.179.64.0/18",
+    "ip_type": "IPv4",
+    "service": "tencent-as45090",
+    "region": "global"
+  },
+  {
     "ip_address": "43.179.128.0/18",
     "ip_type": "IPv4",
     "service": "tencent-as45090",
@@ -15739,6 +15751,18 @@
   },
   {
     "ip_address": "149.41.200.0/21",
+    "ip_type": "IPv4",
+    "service": "tencent-as132203",
+    "region": "global"
+  },
+  {
+    "ip_address": "149.41.208.0/21",
+    "ip_type": "IPv4",
+    "service": "tencent-as132203",
+    "region": "global"
+  },
+  {
+    "ip_address": "149.41.216.0/21",
     "ip_type": "IPv4",
     "service": "tencent-as132203",
     "region": "global"

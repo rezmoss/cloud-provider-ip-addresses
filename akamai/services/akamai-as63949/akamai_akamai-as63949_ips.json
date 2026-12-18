@@ -1554,12 +1554,6 @@
     "region": "global"
   },
   {
-    "ip_address": "172.235.107.0/24",
-    "ip_type": "IPv4",
-    "service": "akamai-as63949",
-    "region": "global"
-  },
-  {
     "ip_address": "172.235.110.0/23",
     "ip_type": "IPv4",
     "service": "akamai-as63949",

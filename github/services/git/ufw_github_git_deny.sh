@@ -1,12 +1,13 @@
 #!/bin/bash
 # Github IP Ranges
-# Updated: 2026-12-11 02:21:25
+# Updated: 2026-12-18 02:16:47
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # UFW deny rules for github
 
+ufw deny from 4.149.56.144/28
 ufw deny from 4.149.173.80/28
 ufw deny from 4.158.254.48/28
 ufw deny from 4.159.108.160/28
@@ -99,6 +100,7 @@ ufw deny from 57.166.80.144/28
 ufw deny from 74.158.248.0/28
 ufw deny from 74.161.57.176/28
 ufw deny from 74.161.79.192/28
+ufw deny from 134.33.86.160/28
 ufw deny from 134.112.42.64/28
 ufw deny from 134.112.58.144/28
 ufw deny from 134.112.58.160/27

@@ -6,6 +6,7 @@ CREATE TABLE IF NOT EXISTS `github_web_ips` (
   PRIMARY KEY (`ip_address`)
 );
 
+INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('4.149.56.144/28', 'IPv4');
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('4.149.173.80/28', 'IPv4');
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('4.158.254.48/28', 'IPv4');
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('4.159.108.160/28', 'IPv4');
@@ -95,6 +96,7 @@ INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('57.166.80.144/28
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('74.158.248.0/28', 'IPv4');
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('74.161.57.176/28', 'IPv4');
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('74.161.79.192/28', 'IPv4');
+INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('134.33.86.160/28', 'IPv4');
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('134.112.42.64/28', 'IPv4');
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('134.112.58.144/28', 'IPv4');
 INSERT INTO `github_web_ips` (`ip_address`, `ip_type`) VALUES ('134.112.58.160/28', 'IPv4');

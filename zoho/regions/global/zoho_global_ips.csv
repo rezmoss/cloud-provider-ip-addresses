@@ -72,6 +72,7 @@ ip_address,ip_type,service,region
 160.32.186.0/23,IPv4,zoho-as214227,global
 160.32.188.0/23,IPv4,zoho-as214227,global
 165.173.128.0/23,IPv4,zoho-as2639,global
+165.173.152.0/21,IPv4,zoho-as141757,global
 165.173.160.0/23,IPv4,zoho-as139006,global
 165.173.164.0/24,IPv4,zoho-as401636,global
 165.173.165.0/24,IPv4,zoho-as401636,global

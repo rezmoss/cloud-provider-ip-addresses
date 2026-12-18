@@ -1,12 +1,13 @@
 #!/bin/bash
 # Github IP Ranges
-# Updated: 2026-12-11 02:21:25
+# Updated: 2026-12-18 02:16:47
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # iptables deny rules for github
 
+iptables -A INPUT -s 4.149.56.144/28 -j DROP
 iptables -A INPUT -s 4.149.173.80/28 -j DROP
 iptables -A INPUT -s 4.158.254.48/28 -j DROP
 iptables -A INPUT -s 4.159.108.160/28 -j DROP
@@ -99,6 +100,7 @@ iptables -A INPUT -s 57.166.80.144/28 -j DROP
 iptables -A INPUT -s 74.158.248.0/28 -j DROP
 iptables -A INPUT -s 74.161.57.176/28 -j DROP
 iptables -A INPUT -s 74.161.79.192/28 -j DROP
+iptables -A INPUT -s 134.33.86.160/28 -j DROP
 iptables -A INPUT -s 134.112.42.64/28 -j DROP
 iptables -A INPUT -s 134.112.58.144/28 -j DROP
 iptables -A INPUT -s 134.112.58.160/27 -j DROP
