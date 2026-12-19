@@ -1,0 +1,612 @@
+{
+  "generated": "2026-12-19T02:20:41.056099",
+  "provider_count": 67,
+  "total_ipv4_addresses": 475033410,
+  "total_ipv6_addresses": 629169940006793497165694641041187,
+  "ipv4_space_coverage_pct": 11.0602,
+  "providers": {
+    "cloudflare": {
+      "ipv4_cidrs": 15,
+      "ipv6_cidrs": 7,
+      "total_cidrs": 22,
+      "ipv4_addresses": 1524736,
+      "ipv6_addresses": 1109194275199700726309615304704,
+      "services": 0,
+      "regions": 0
+    },
+    "aws": {
+      "ipv4_cidrs": 10897,
+      "ipv6_cidrs": 7092,
+      "total_cidrs": 17989,
+      "ipv4_addresses": 188823939,
+      "ipv6_addresses": 3669754085567648281526615932941,
+      "services": 27,
+      "regions": 43
+    },
+    "googlecloud": {
+      "ipv4_cidrs": 1074,
+      "ipv6_cidrs": 95,
+      "total_cidrs": 1169,
+      "ipv4_addresses": 19415680,
+      "ipv6_addresses": 1804926248684641357836320768,
+      "services": 1,
+      "regions": 48
+    },
+    "googleservices": {
+      "ipv4_cidrs": 299,
+      "ipv6_cidrs": 98,
+      "total_cidrs": 397,
+      "ipv4_addresses": 4820096,
+      "ipv6_addresses": 1504458616846949713305025904640,
+      "services": 1,
+      "regions": 1
+    },
+    "azure": {
+      "ipv4_cidrs": 73325,
+      "ipv6_cidrs": 27558,
+      "total_cidrs": 100883,
+      "ipv4_addresses": 122009518,
+      "ipv6_addresses": 12645378885904512356198312205,
+      "services": 3398,
+      "regions": 79
+    },
+    "digitalocean": {
+      "ipv4_cidrs": 1097,
+      "ipv6_cidrs": 149,
+      "total_cidrs": 1246,
+      "ipv4_addresses": 3162496,
+      "ipv6_addresses": 1211655937737538188345344,
+      "services": 0,
+      "regions": 14
+    },
+    "oracle": {
+      "ipv4_cidrs": 1121,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 1121,
+      "ipv4_addresses": 4589578,
+      "ipv6_addresses": 0,
+      "services": 3,
+      "regions": 57
+    },
+    "fastly": {
+      "ipv4_cidrs": 21,
+      "ipv6_cidrs": 3,
+      "total_cidrs": 24,
+      "ipv4_addresses": 353280,
+      "ipv6_addresses": 316912650057057350374175801344,
+      "services": 0,
+      "regions": 0
+    },
+    "github": {
+      "ipv4_cidrs": 6256,
+      "ipv6_cidrs": 1701,
+      "total_cidrs": 7957,
+      "ipv4_addresses": 29239413,
+      "ipv6_addresses": 4278593019736843063255204102116,
+      "services": 11,
+      "regions": 0
+    },
+    "linode": {
+      "ipv4_cidrs": 5413,
+      "ipv6_cidrs": 100,
+      "total_cidrs": 5513,
+      "ipv4_addresses": 1393664,
+      "ipv6_addresses": 3014444441950881700838102794240,
+      "services": 0,
+      "regions": 38
+    },
+    "googlebot": {
+      "ipv4_cidrs": 170,
+      "ipv6_cidrs": 147,
+      "total_cidrs": 317,
+      "ipv4_addresses": 5088,
+      "ipv6_addresses": 2711671378835304087552,
+      "services": 1,
+      "regions": 0
+    },
+    "bingbot": {
+      "ipv4_cidrs": 29,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 29,
+      "ipv4_addresses": 4752,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 0
+    },
+    "gptbot": {
+      "ipv4_cidrs": 421,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 421,
+      "ipv4_addresses": 76608,
+      "ipv6_addresses": 0,
+      "services": 3,
+      "regions": 0
+    },
+    "claudebot": {
+      "ipv4_cidrs": 15,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 15,
+      "ipv4_addresses": 1069,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 0
+    },
+    "applebot": {
+      "ipv4_cidrs": 24,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 24,
+      "ipv4_addresses": 4752,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 0
+    },
+    "apple_private_relay": {
+      "ipv4_cidrs": 41864,
+      "ipv6_cidrs": 243365,
+      "total_cidrs": 285229,
+      "ipv4_addresses": 105777,
+      "ipv6_addresses": 218758370033768795449675743232,
+      "services": 0,
+      "regions": 1284
+    },
+    "telegram": {
+      "ipv4_cidrs": 9,
+      "ipv6_cidrs": 5,
+      "total_cidrs": 14,
+      "ipv4_addresses": 11008,
+      "ipv6_addresses": 79232998217542796110242775040,
+      "services": 0,
+      "regions": 0
+    },
+    "vultr": {
+      "ipv4_cidrs": 446,
+      "ipv6_cidrs": 52,
+      "total_cidrs": 498,
+      "ipv4_addresses": 1058816,
+      "ipv6_addresses": 61899419815908243003305623552,
+      "services": 0,
+      "regions": 35
+    },
+    "perplexitybot": {
+      "ipv4_cidrs": 31,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 31,
+      "ipv4_addresses": 31,
+      "ipv6_addresses": 0,
+      "services": 2,
+      "regions": 0
+    },
+    "duckduckbot": {
+      "ipv4_cidrs": 486,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 486,
+      "ipv4_addresses": 486,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 0
+    },
+    "amazonbot": {
+      "ipv4_cidrs": 3131,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 3131,
+      "ipv4_addresses": 3131,
+      "ipv6_addresses": 0,
+      "services": 3,
+      "regions": 0
+    },
+    "commoncrawl": {
+      "ipv4_cidrs": 4,
+      "ipv6_cidrs": 1,
+      "total_cidrs": 5,
+      "ipv4_addresses": 28,
+      "ipv6_addresses": 4722366482869645213696,
+      "services": 1,
+      "regions": 0
+    },
+    "zoom": {
+      "ipv4_cidrs": 55,
+      "ipv6_cidrs": 2,
+      "total_cidrs": 57,
+      "ipv4_addresses": 539924,
+      "ipv6_addresses": 3626777458843887524118528,
+      "services": 3,
+      "regions": 0
+    },
+    "atlassian": {
+      "ipv4_cidrs": 115,
+      "ipv6_cidrs": 60,
+      "total_cidrs": 175,
+      "ipv4_addresses": 82119,
+      "ipv6_addresses": 4955387967618033114855505920,
+      "services": 12,
+      "regions": 18
+    },
+    "circleci": {
+      "ipv4_cidrs": 84,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 84,
+      "ipv4_addresses": 4063,
+      "ipv6_addresses": 0,
+      "services": 3,
+      "regions": 1
+    },
+    "teamcity": {
+      "ipv4_cidrs": 11,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 11,
+      "ipv4_addresses": 11,
+      "ipv6_addresses": 0,
+      "services": 2,
+      "regions": 1
+    },
+    "datadog": {
+      "ipv4_cidrs": 154,
+      "ipv6_cidrs": 10,
+      "total_cidrs": 164,
+      "ipv4_addresses": 38362,
+      "ipv6_addresses": 19807083129864430225192910848,
+      "services": 11,
+      "regions": 0
+    },
+    "uptimerobot": {
+      "ipv4_cidrs": 103,
+      "ipv6_cidrs": 103,
+      "total_cidrs": 206,
+      "ipv4_addresses": 103,
+      "ipv6_addresses": 103,
+      "services": 1,
+      "regions": 4
+    },
+    "statuscake": {
+      "ipv4_cidrs": 183,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 183,
+      "ipv4_addresses": 183,
+      "ipv6_addresses": 0,
+      "services": 0,
+      "regions": 0
+    },
+    "pingdom": {
+      "ipv4_cidrs": 165,
+      "ipv6_cidrs": 57,
+      "total_cidrs": 222,
+      "ipv4_addresses": 165,
+      "ipv6_addresses": 57,
+      "services": 0,
+      "regions": 0
+    },
+    "meta": {
+      "ipv4_cidrs": 343,
+      "ipv6_cidrs": 408,
+      "total_cidrs": 751,
+      "ipv4_addresses": 584960,
+      "ipv6_addresses": 119678820438569829779212599296,
+      "services": 3,
+      "regions": 1
+    },
+    "alibaba": {
+      "ipv4_cidrs": 2203,
+      "ipv6_cidrs": 272,
+      "total_cidrs": 2475,
+      "ipv4_addresses": 32483584,
+      "ipv6_addresses": 88513666651376365597706225188864,
+      "services": 3,
+      "regions": 1
+    },
+    "tencent": {
+      "ipv4_cidrs": 3377,
+      "ipv6_cidrs": 72,
+      "total_cidrs": 3449,
+      "ipv4_addresses": 15120384,
+      "ipv6_addresses": 192332844345769813920704364544,
+      "services": 2,
+      "regions": 1
+    },
+    "ibmcloud": {
+      "ipv4_cidrs": 340,
+      "ipv6_cidrs": 73,
+      "total_cidrs": 413,
+      "ipv4_addresses": 3768064,
+      "ipv6_addresses": 105862007264640977015205265408,
+      "services": 1,
+      "regions": 1
+    },
+    "hetzner": {
+      "ipv4_cidrs": 690,
+      "ipv6_cidrs": 7,
+      "total_cidrs": 697,
+      "ipv4_addresses": 3819776,
+      "ipv6_addresses": 1426727104202220381450415374336,
+      "services": 3,
+      "regions": 1
+    },
+    "ovhcloud": {
+      "ipv4_cidrs": 780,
+      "ipv6_cidrs": 59,
+      "total_cidrs": 839,
+      "ipv4_addresses": 4680704,
+      "ipv6_addresses": 318520521397144807176535015424,
+      "services": 1,
+      "regions": 1
+    },
+    "scaleway": {
+      "ipv4_cidrs": 42,
+      "ipv6_cidrs": 21,
+      "total_cidrs": 63,
+      "ipv4_addresses": 2531584,
+      "ipv6_addresses": 611543588332797470429342072832,
+      "services": 2,
+      "regions": 1
+    },
+    "akamai": {
+      "ipv4_cidrs": 7746,
+      "ipv6_cidrs": 3006,
+      "total_cidrs": 10752,
+      "ipv4_addresses": 21585104,
+      "ipv6_addresses": 23938041713587320323684052238336,
+      "services": 19,
+      "regions": 1
+    },
+    "leaseweb": {
+      "ipv4_cidrs": 1723,
+      "ipv6_cidrs": 349,
+      "total_cidrs": 2072,
+      "ipv4_addresses": 2406656,
+      "ipv6_addresses": 87934511394676863657496436277248,
+      "services": 18,
+      "regions": 1
+    },
+    "rackspace": {
+      "ipv4_cidrs": 310,
+      "ipv6_cidrs": 14,
+      "total_cidrs": 324,
+      "ipv4_addresses": 2297600,
+      "ipv6_addresses": 876501442366096517391345254400,
+      "services": 15,
+      "regions": 1
+    },
+    "salesforce": {
+      "ipv4_cidrs": 54,
+      "ipv6_cidrs": 5,
+      "total_cidrs": 59,
+      "ipv4_addresses": 881664,
+      "ipv6_addresses": 237686905394432242038981263360,
+      "services": 5,
+      "regions": 1
+    },
+    "zscaler": {
+      "ipv4_cidrs": 996,
+      "ipv6_cidrs": 81,
+      "total_cidrs": 1077,
+      "ipv4_addresses": 1100800,
+      "ipv6_addresses": 19519316283497802654805917696,
+      "services": 3,
+      "regions": 1
+    },
+    "yandex": {
+      "ipv4_cidrs": 125,
+      "ipv6_cidrs": 34,
+      "total_cidrs": 159,
+      "ipv4_addresses": 466688,
+      "ipv6_addresses": 990401597386908419715462332416,
+      "services": 6,
+      "regions": 1
+    },
+    "huawei": {
+      "ipv4_cidrs": 592,
+      "ipv6_cidrs": 94,
+      "total_cidrs": 686,
+      "ipv4_addresses": 1169408,
+      "ipv6_addresses": 324531063622808098965855880085504,
+      "services": 6,
+      "regions": 1
+    },
+    "tor": {
+      "ipv4_cidrs": 1349,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 1349,
+      "ipv4_addresses": 1349,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 1
+    },
+    "mullvad": {
+      "ipv4_cidrs": 576,
+      "ipv6_cidrs": 566,
+      "total_cidrs": 1142,
+      "ipv4_addresses": 576,
+      "ipv6_addresses": 566,
+      "services": 2,
+      "regions": 50
+    },
+    "microsoft365": {
+      "ipv4_cidrs": 33,
+      "ipv6_cidrs": 59,
+      "total_cidrs": 92,
+      "ipv4_addresses": 2510861,
+      "ipv6_addresses": 44377248986413807745114308626,
+      "services": 0,
+      "regions": 0
+    },
+    "imperva": {
+      "ipv4_cidrs": 11,
+      "ipv6_cidrs": 1,
+      "total_cidrs": 12,
+      "ipv4_addresses": 261120,
+      "ipv6_addresses": 633825300114114700748351602688,
+      "services": 0,
+      "regions": 0
+    },
+    "gcore": {
+      "ipv4_cidrs": 977,
+      "ipv6_cidrs": 829,
+      "total_cidrs": 1806,
+      "ipv4_addresses": 977,
+      "ipv6_addresses": 829,
+      "services": 0,
+      "regions": 0
+    },
+    "cachefly": {
+      "ipv4_cidrs": 16,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 16,
+      "ipv4_addresses": 4096,
+      "ipv6_addresses": 0,
+      "services": 0,
+      "regions": 0
+    },
+    "gocache": {
+      "ipv4_cidrs": 25,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 25,
+      "ipv4_addresses": 600,
+      "ipv6_addresses": 0,
+      "services": 0,
+      "regions": 0
+    },
+    "quiccloud": {
+      "ipv4_cidrs": 151,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 151,
+      "ipv4_addresses": 151,
+      "ipv6_addresses": 0,
+      "services": 0,
+      "regions": 0
+    },
+    "zoho": {
+      "ipv4_cidrs": 167,
+      "ipv6_cidrs": 22,
+      "total_cidrs": 189,
+      "ipv4_addresses": 80128,
+      "ipv6_addresses": 79270474917950849614658666496,
+      "services": 9,
+      "regions": 1
+    },
+    "wasabi": {
+      "ipv4_cidrs": 20,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 20,
+      "ipv4_addresses": 5120,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 1
+    },
+    "upcloud": {
+      "ipv4_cidrs": 105,
+      "ipv6_cidrs": 21,
+      "total_cidrs": 126,
+      "ipv4_addresses": 119552,
+      "ipv6_addresses": 1485532882845734788395647893504,
+      "services": 2,
+      "regions": 1
+    },
+    "sucuri": {
+      "ipv4_cidrs": 16,
+      "ipv6_cidrs": 14,
+      "total_cidrs": 30,
+      "ipv4_addresses": 5632,
+      "ipv6_addresses": 25387442211907212668829696,
+      "services": 1,
+      "regions": 1
+    },
+    "stormwall": {
+      "ipv4_cidrs": 20,
+      "ipv6_cidrs": 6,
+      "total_cidrs": 26,
+      "ipv4_addresses": 5888,
+      "ipv6_addresses": 7253554917687775048237056,
+      "services": 1,
+      "regions": 1
+    },
+    "baidu": {
+      "ipv4_cidrs": 166,
+      "ipv6_cidrs": 18,
+      "total_cidrs": 184,
+      "ipv4_addresses": 671744,
+      "ipv6_addresses": 81624831355282308410557100720128,
+      "services": 2,
+      "regions": 1
+    },
+    "backblaze": {
+      "ipv4_cidrs": 26,
+      "ipv6_cidrs": 60,
+      "total_cidrs": 86,
+      "ipv4_addresses": 9472,
+      "ipv6_addresses": 5082324145659901050464763904,
+      "services": 2,
+      "regions": 1
+    },
+    "nhncloud": {
+      "ipv4_cidrs": 382,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 382,
+      "ipv4_addresses": 139008,
+      "ipv6_addresses": 0,
+      "services": 3,
+      "regions": 1
+    },
+    "hostway": {
+      "ipv4_cidrs": 174,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 174,
+      "ipv4_addresses": 74752,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 1
+    },
+    "gabia": {
+      "ipv4_cidrs": 156,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 156,
+      "ipv4_addresses": 55680,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 1
+    },
+    "bunny": {
+      "ipv4_cidrs": 16,
+      "ipv6_cidrs": 34,
+      "total_cidrs": 50,
+      "ipv4_addresses": 5376,
+      "ipv6_addresses": 41103477866897391940009984,
+      "services": 1,
+      "regions": 1
+    },
+    "internetarchive": {
+      "ipv4_cidrs": 12,
+      "ipv6_cidrs": 1,
+      "total_cidrs": 13,
+      "ipv4_addresses": 9216,
+      "ipv6_addresses": 1208925819614629174706176,
+      "services": 2,
+      "regions": 1
+    },
+    "discord": {
+      "ipv4_cidrs": 20,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 20,
+      "ipv4_addresses": 20,
+      "ipv6_addresses": 0,
+      "services": 2,
+      "regions": 0
+    },
+    "contabo": {
+      "ipv4_cidrs": 803,
+      "ipv6_cidrs": 15,
+      "total_cidrs": 818,
+      "ipv4_addresses": 840448,
+      "ipv6_addresses": 1188422437713965063903159255040,
+      "services": 3,
+      "regions": 1
+    },
+    "play2go": {
+      "ipv4_cidrs": 247,
+      "ipv6_cidrs": 0,
+      "total_cidrs": 247,
+      "ipv4_addresses": 65792,
+      "ipv6_addresses": 0,
+      "services": 1,
+      "regions": 5
+    }
+  }
+}
