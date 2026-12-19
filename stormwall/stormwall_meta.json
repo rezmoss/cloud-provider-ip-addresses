@@ -1,23 +1,23 @@
 {
   "provider": "stormwall",
-  "version": 12,
-  "generated_date": "2026-12-18",
-  "last_changed_date": "2026-12-13",
+  "version": 13,
+  "generated_date": "2026-12-19",
+  "last_changed_date": "2026-12-19",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 21,
-    "merged_cidrs": 10,
-    "addresses": 5120
+    "cidrs": 20,
+    "merged_cidrs": 9,
+    "addresses": 4864
   },
   "ipv6": {
     "cidrs": 6,
     "merged_cidrs": 6,
     "addresses": 7253554917687775048237056
   },
-  "total_entries": 27,
-  "content_sha256": "46144d07b910617e2b734386d0e1dbf833fb49ca58ec1ec0e11ae5ce0d3d09c2",
+  "total_entries": 26,
+  "content_sha256": "70e5ab7bd245ddc6b278f7b5c3b17cb4b21cfcc8a0a5bcbce68f604a017161f5",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

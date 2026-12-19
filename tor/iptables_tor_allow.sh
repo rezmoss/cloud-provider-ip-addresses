@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tor IP Ranges
-# Updated: 2026-12-18 02:21:38
+# Updated: 2026-12-19 02:19:24
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -573,7 +573,6 @@ iptables -A INPUT -s 185.220.101.168/29 -j ACCEPT
 iptables -A INPUT -s 185.220.101.176/28 -j ACCEPT
 iptables -A INPUT -s 185.225.69.187/32 -j ACCEPT
 iptables -A INPUT -s 185.225.69.203/32 -j ACCEPT
-iptables -A INPUT -s 185.225.69.214/32 -j ACCEPT
 iptables -A INPUT -s 185.225.69.222/32 -j ACCEPT
 iptables -A INPUT -s 185.225.69.225/32 -j ACCEPT
 iptables -A INPUT -s 185.225.69.232/32 -j ACCEPT
@@ -591,7 +590,6 @@ iptables -A INPUT -s 185.244.192.175/32 -j ACCEPT
 iptables -A INPUT -s 185.244.192.184/32 -j ACCEPT
 iptables -A INPUT -s 185.246.84.179/32 -j ACCEPT
 iptables -A INPUT -s 185.246.128.161/32 -j ACCEPT
-iptables -A INPUT -s 185.246.130.62/32 -j ACCEPT
 iptables -A INPUT -s 185.246.188.74/32 -j ACCEPT
 iptables -A INPUT -s 185.246.188.85/32 -j ACCEPT
 iptables -A INPUT -s 185.246.188.149/32 -j ACCEPT
@@ -640,6 +638,7 @@ iptables -A INPUT -s 192.42.116.142/31 -j ACCEPT
 iptables -A INPUT -s 192.42.116.144/31 -j ACCEPT
 iptables -A INPUT -s 192.108.48.150/32 -j ACCEPT
 iptables -A INPUT -s 192.210.214.13/32 -j ACCEPT
+iptables -A INPUT -s 192.210.214.30/32 -j ACCEPT
 iptables -A INPUT -s 192.210.214.64/32 -j ACCEPT
 iptables -A INPUT -s 192.210.214.86/32 -j ACCEPT
 iptables -A INPUT -s 192.227.196.183/32 -j ACCEPT
@@ -693,8 +692,8 @@ iptables -A INPUT -s 198.98.57.151/32 -j ACCEPT
 iptables -A INPUT -s 198.98.61.60/32 -j ACCEPT
 iptables -A INPUT -s 198.98.62.158/32 -j ACCEPT
 iptables -A INPUT -s 198.144.178.155/32 -j ACCEPT
+iptables -A INPUT -s 198.167.206.135/32 -j ACCEPT
 iptables -A INPUT -s 198.167.206.178/32 -j ACCEPT
-iptables -A INPUT -s 198.167.206.193/32 -j ACCEPT
 iptables -A INPUT -s 198.167.206.205/32 -j ACCEPT
 iptables -A INPUT -s 199.19.77.18/32 -j ACCEPT
 iptables -A INPUT -s 200.122.181.2/32 -j ACCEPT

@@ -1,6 +1,6 @@
 # bunny IP ranges - ipset restore format (hash:net)
-# Version: 3 | Generated: 2026-12-18 | Last changed: 2026-12-16
-# IPv4: 12 merged subnets, 4352 unique IPs
+# Version: 4 | Generated: 2026-12-19 | Last changed: 2026-12-19
+# IPv4: 13 merged subnets, 5376 unique IPs
 # IPv6: 16 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -17,6 +17,7 @@ add bunny_v4 109.224.228.0/22
 add bunny_v4 157.53.226.0/24
 add bunny_v4 185.120.23.0/24
 add bunny_v4 185.190.83.0/24
+add bunny_v4 192.119.172.0/22
 add bunny_v4 193.162.131.0/24
 add bunny_v4 194.156.156.0/24
 add bunny_v4 212.104.158.0/24

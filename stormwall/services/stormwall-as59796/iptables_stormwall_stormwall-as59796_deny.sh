@@ -1,6 +1,6 @@
 #!/bin/bash
 # Stormwall IP Ranges
-# Updated: 2026-12-13 02:26:25
+# Updated: 2026-12-19 02:19:33
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -12,7 +12,6 @@ iptables -A INPUT -s 103.134.155.0/24 -j DROP
 iptables -A INPUT -s 143.246.36.0/22 -j DROP
 iptables -A INPUT -s 160.25.253.0/24 -j DROP
 iptables -A INPUT -s 160.79.120.0/23 -j DROP
-iptables -A INPUT -s 160.79.123.0/24 -j DROP
 iptables -A INPUT -s 185.121.240.0/22 -j DROP
 iptables -A INPUT -s 193.84.85.0/24 -j DROP
 iptables -A INPUT -s 193.84.88.0/24 -j DROP

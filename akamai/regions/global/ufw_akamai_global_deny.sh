@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-12-18 02:21:01
+# Updated: 2026-12-19 02:19:00
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -536,6 +536,7 @@ ufw deny from 2600:3c12:300::/40
 ufw deny from 2600:3c12:400::/39
 ufw deny from 2600:3c12:600::/40
 ufw deny from 2600:3c12:800::/37
+ufw deny from 2600:3c12:8012::/48
 ufw deny from 2600:3c13::/32
 ufw deny from 2600:3c14::/30
 ufw deny from 2600:3c18::/30

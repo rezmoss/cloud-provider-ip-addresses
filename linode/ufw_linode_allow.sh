@@ -1,6 +1,6 @@
 #!/bin/bash
 # Linode IP Ranges
-# Updated: 2026-11-24 02:19:29
+# Updated: 2026-12-19 02:14:57
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -276,6 +276,7 @@ ufw allow from 2600:3c0f:44::/46
 ufw allow from 2600:3c0f:48::/47
 ufw allow from 2600:3c0f:50::/45
 ufw allow from 2600:3c0f:58::/48
+ufw allow from 2600:3c0f:61::/48
 ufw allow from 2600:3c0f:62::/48
 ufw allow from 2600:3c12:100::/40
 ufw allow from 2600:3c12:300::/40
@@ -286,6 +287,6 @@ ufw allow from 2600:3c14::/30
 ufw allow from 2600:3c18::/30
 ufw allow from 2600:3c1c::/32
 ufw allow from 2600:3c1e::/32
-ufw allow from 2600:3c20::/32
+ufw allow from 2600:3c20::/31
 ufw allow from 2a01:7e00::/30
 ufw allow from 2a01:7e04::/32

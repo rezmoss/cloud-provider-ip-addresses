@@ -1,6 +1,6 @@
 # Apple iCloud Private Relay IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-18** · Total CIDRs: **285,220** · IPv4: **41,855** · IPv6: **243,365** · Regions: **1284**
+> Last updated: **2026-12-19** · Total CIDRs: **285,229** · IPv4: **41,864** · IPv6: **243,365** · Regions: **1284**
 
 Machine-readable, daily-updated, validated public IP ranges for **Apple iCloud Private Relay**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

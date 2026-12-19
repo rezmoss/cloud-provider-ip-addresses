@@ -36,6 +36,7 @@ ip_address,ip_type,service,region
 15.248.167.23/32,IPv4,AMAZON,us-south-1
 15.248.167.24/31,IPv4,AMAZON,us-south-1
 15.248.167.26/31,IPv4,AMAZON,us-south-1
+15.248.167.28/31,IPv4,AMAZON,us-south-1
 15.248.176.0/21,IPv4,AMAZON,us-south-1
 15.248.192.0/31,IPv4,AMAZON,us-south-1
 15.248.192.2/31,IPv4,AMAZON,us-south-1

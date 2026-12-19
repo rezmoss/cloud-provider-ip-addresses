@@ -1,6 +1,6 @@
 #!/bin/bash
 # Zoho IP Ranges
-# Updated: 2026-12-18 02:21:44
+# Updated: 2026-12-19 02:19:31
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -45,10 +45,7 @@ iptables -A INPUT -s 165.173.152.0/21 -j DROP
 iptables -A INPUT -s 165.173.160.0/23 -j DROP
 iptables -A INPUT -s 165.173.164.0/23 -j DROP
 iptables -A INPUT -s 165.173.174.0/23 -j DROP
-iptables -A INPUT -s 165.173.176.0/21 -j DROP
-iptables -A INPUT -s 165.173.185.0/24 -j DROP
-iptables -A INPUT -s 165.173.186.0/23 -j DROP
-iptables -A INPUT -s 165.173.188.0/22 -j DROP
+iptables -A INPUT -s 165.173.176.0/20 -j DROP
 iptables -A INPUT -s 167.254.236.0/22 -j DROP
 iptables -A INPUT -s 169.148.128.0/20 -j DROP
 iptables -A INPUT -s 169.148.144.0/21 -j DROP
@@ -84,5 +81,6 @@ ip6tables -A INPUT -s 2602:801:c004::/46 -j DROP
 ip6tables -A INPUT -s 2602:801:c008::/46 -j DROP
 ip6tables -A INPUT -s 2602:801:c00c::/47 -j DROP
 ip6tables -A INPUT -s 2602:801:c00e::/48 -j DROP
+ip6tables -A INPUT -s 2604:b0::/32 -j DROP
 ip6tables -A INPUT -s 2607:13c0:2::/47 -j DROP
 ip6tables -A INPUT -s 2607:13c0:4::/47 -j DROP

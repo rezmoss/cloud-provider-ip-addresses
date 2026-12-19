@@ -31,6 +31,7 @@ ip_address,ip_type,service,region
 82.41.44.0/23,IPv4,leaseweb-as394380,global
 82.41.80.0/23,IPv4,leaseweb-as394380,global
 82.41.90.0/23,IPv4,leaseweb-as394380,global
+82.41.172.0/23,IPv4,leaseweb-as394380,global
 82.110.50.0/23,IPv4,leaseweb-as394380,global
 82.110.54.0/23,IPv4,leaseweb-as394380,global
 87.84.60.0/23,IPv4,leaseweb-as394380,global

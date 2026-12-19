@@ -1,5 +1,5 @@
 # mullvad IP ranges - ipset restore format (hash:net)
-# Version: 50 | Generated: 2026-12-18 | Last changed: 2026-12-17
+# Version: 50 | Generated: 2026-12-19 | Last changed: 2026-12-17
 # IPv4: 558 merged subnets, 576 unique IPs
 # IPv6: 566 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

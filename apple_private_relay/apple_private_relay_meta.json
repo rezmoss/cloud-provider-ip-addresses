@@ -1,23 +1,23 @@
 {
   "provider": "apple_private_relay",
-  "version": 28,
-  "generated_date": "2026-12-18",
-  "last_changed_date": "2026-12-14",
+  "version": 29,
+  "generated_date": "2026-12-19",
+  "last_changed_date": "2026-12-19",
   "sources": [
     "https://mask-api.icloud.com/egress-ip-ranges.csv"
   ],
   "ipv4": {
-    "cidrs": 41855,
-    "merged_cidrs": 3399,
-    "addresses": 105768
+    "cidrs": 41864,
+    "merged_cidrs": 3381,
+    "addresses": 105777
   },
   "ipv6": {
     "cidrs": 243365,
     "merged_cidrs": 10582,
     "addresses": 218758370033768795449675743232
   },
-  "total_entries": 285220,
-  "content_sha256": "66ea64bff3461039c8315b91cf1a4d51109417f0feb20426e1f30c2e28ac473c",
+  "total_entries": 285229,
+  "content_sha256": "774ed172ac473fdac61582c68c018dd522b6c1cf76faf3b20ed72be52c9e8e7a",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

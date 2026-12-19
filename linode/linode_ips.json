@@ -27405,6 +27405,11 @@
     "region": "MX-QUE"
   },
   {
+    "ip_address": "2600:3c0f:61::/48",
+    "ip_type": "IPv6",
+    "region": "US-IL"
+  },
+  {
     "ip_address": "2600:3c0f:62::/48",
     "ip_type": "IPv6",
     "region": "US-IL"
@@ -27526,6 +27531,11 @@
   },
   {
     "ip_address": "2600:3c20::/32",
+    "ip_type": "IPv6",
+    "region": "US-IL"
+  },
+  {
+    "ip_address": "2600:3c21::/32",
     "ip_type": "IPv6",
     "region": "US-IL"
   },

@@ -468,6 +468,18 @@
     "region": "eusc-de-east-1"
   },
   {
+    "ip_address": "51.151.0.0/18",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "51.151.0.0/18",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "eusc-de-east-1"
+  },
+  {
     "ip_address": "51.164.0.0/15",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -607,6 +619,18 @@
   },
   {
     "ip_address": "2001:3fc1:4000::/36",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "2001:3fc1:6000::/36",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "2001:3fc1:6000::/36",
     "ip_type": "IPv6",
     "service": "EC2",
     "region": "eusc-de-east-1"

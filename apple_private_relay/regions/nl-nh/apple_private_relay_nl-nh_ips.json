@@ -210,6 +210,11 @@
     "region": "NL-NH"
   },
   {
+    "ip_address": "104.28.141.22/32",
+    "ip_type": "IPv4",
+    "region": "NL-NH"
+  },
+  {
     "ip_address": "104.28.141.46/32",
     "ip_type": "IPv4",
     "region": "NL-NH"

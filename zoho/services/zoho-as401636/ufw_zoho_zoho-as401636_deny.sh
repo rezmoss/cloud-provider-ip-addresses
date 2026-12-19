@@ -1,6 +1,6 @@
 #!/bin/bash
 # Zoho IP Ranges
-# Updated: 2026-11-01 02:23:51
+# Updated: 2026-12-19 02:19:31
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -12,3 +12,4 @@ ufw deny from 165.173.164.0/23
 ufw deny from 199.67.69.0/24
 ufw deny from 199.67.84.0/22
 ufw deny from 199.67.92.0/23
+ufw deny from 2604:b0::/32

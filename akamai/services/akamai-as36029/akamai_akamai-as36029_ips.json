@@ -1,0 +1,8 @@
+[
+  {
+    "ip_address": "2600:3c12:8012::/48",
+    "ip_type": "IPv6",
+    "service": "akamai-as36029",
+    "region": "global"
+  }
+]

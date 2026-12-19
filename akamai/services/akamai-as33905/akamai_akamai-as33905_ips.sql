@@ -67,6 +67,7 @@ INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('2600:
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('2600:1480:a000::/40', 'IPv6');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('2600:1480:c000::/40', 'IPv6');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('2600:1480:e000::/40', 'IPv6');
+INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('2600:14c0:8::/48', 'IPv6');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('2600:14e1::/46', 'IPv6');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('2600:14e1:4::/46', 'IPv6');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('2600:14e1:8::/46', 'IPv6');

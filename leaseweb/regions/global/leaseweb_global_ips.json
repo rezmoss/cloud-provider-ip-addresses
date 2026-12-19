@@ -4230,6 +4230,12 @@
     "region": "global"
   },
   {
+    "ip_address": "82.41.172.0/23",
+    "ip_type": "IPv4",
+    "service": "leaseweb-as394380",
+    "region": "global"
+  },
+  {
     "ip_address": "82.41.197.0/24",
     "ip_type": "IPv4",
     "service": "leaseweb-as205544",
@@ -9009,6 +9015,12 @@
     "ip_address": "188.116.6.0/23",
     "ip_type": "IPv4",
     "service": "leaseweb-as134351",
+    "region": "global"
+  },
+  {
+    "ip_address": "188.220.135.0/24",
+    "ip_type": "IPv4",
+    "service": "leaseweb-as205544",
     "region": "global"
   },
   {

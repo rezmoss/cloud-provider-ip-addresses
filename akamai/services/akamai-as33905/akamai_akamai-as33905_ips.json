@@ -366,6 +366,12 @@
     "region": "global"
   },
   {
+    "ip_address": "2600:14c0:8::/48",
+    "ip_type": "IPv6",
+    "service": "akamai-as33905",
+    "region": "global"
+  },
+  {
     "ip_address": "2600:14e1::/46",
     "ip_type": "IPv6",
     "service": "akamai-as33905",

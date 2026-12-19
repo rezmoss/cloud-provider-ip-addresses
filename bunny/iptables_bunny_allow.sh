@@ -1,6 +1,6 @@
 #!/bin/bash
 # Bunny IP Ranges
-# Updated: 2026-12-16 02:19:09
+# Updated: 2026-12-19 02:19:37
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -16,6 +16,7 @@ iptables -A INPUT -s 109.224.228.0/22 -j ACCEPT
 iptables -A INPUT -s 157.53.226.0/24 -j ACCEPT
 iptables -A INPUT -s 185.120.23.0/24 -j ACCEPT
 iptables -A INPUT -s 185.190.83.0/24 -j ACCEPT
+iptables -A INPUT -s 192.119.172.0/22 -j ACCEPT
 iptables -A INPUT -s 193.162.131.0/24 -j ACCEPT
 iptables -A INPUT -s 194.156.156.0/24 -j ACCEPT
 iptables -A INPUT -s 212.104.158.0/24 -j ACCEPT

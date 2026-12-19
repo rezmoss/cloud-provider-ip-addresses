@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-18 02:15:05
+# Updated: 2026-12-19 02:13:11
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -409,6 +409,7 @@ ufw deny from 15.248.164.0/23
 ufw deny from 15.248.167.0/28
 ufw deny from 15.248.167.16/29
 ufw deny from 15.248.167.24/30
+ufw deny from 15.248.167.28/31
 ufw deny from 15.248.168.0/21
 ufw deny from 15.248.176.0/20
 ufw deny from 15.248.192.0/29
@@ -718,6 +719,7 @@ ufw deny from 51.100.0.0/15
 ufw deny from 51.102.0.0/16
 ufw deny from 51.112.0.0/16
 ufw deny from 51.118.0.0/16
+ufw deny from 51.151.0.0/18
 ufw deny from 51.164.0.0/14
 ufw deny from 51.168.0.0/15
 ufw deny from 51.172.0.0/15
@@ -1277,6 +1279,8 @@ ufw deny from 63.249.128.0/18
 ufw deny from 63.249.192.0/19
 ufw deny from 64.7.200.0/21
 ufw deny from 64.23.0.0/18
+ufw deny from 64.27.3.0/24
+ufw deny from 64.27.10.0/24
 ufw deny from 64.37.64.0/18
 ufw deny from 64.41.0.0/18
 ufw deny from 64.66.128.0/22
@@ -1776,6 +1780,7 @@ ufw deny from 216.216.0.0/15
 ufw deny from 216.244.0.0/18
 ufw deny from 2001:3fc0:800::/40
 ufw deny from 2001:3fc1:4000::/36
+ufw deny from 2001:3fc1:6000::/36
 ufw deny from 2001:3fc1:8000::/36
 ufw deny from 2001:3fc2:8000::/36
 ufw deny from 2001:3fc3:800::/40

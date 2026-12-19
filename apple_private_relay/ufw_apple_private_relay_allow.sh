@@ -1,6 +1,6 @@
 #!/bin/bash
 # Apple_private_relay IP Ranges
-# Updated: 2026-12-14 02:22:56
+# Updated: 2026-12-19 02:15:52
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -1785,33 +1785,15 @@ ufw allow from 104.28.141.1/32
 ufw allow from 104.28.141.2/31
 ufw allow from 104.28.141.4/30
 ufw allow from 104.28.141.8/29
-ufw allow from 104.28.141.16/30
-ufw allow from 104.28.141.20/32
-ufw allow from 104.28.141.23/32
-ufw allow from 104.28.141.24/29
+ufw allow from 104.28.141.16/28
 ufw allow from 104.28.141.32/27
-ufw allow from 104.28.141.64/29
-ufw allow from 104.28.141.72/31
-ufw allow from 104.28.141.74/32
-ufw allow from 104.28.141.76/30
-ufw allow from 104.28.141.80/28
-ufw allow from 104.28.141.96/27
-ufw allow from 104.28.141.129/32
-ufw allow from 104.28.141.130/31
-ufw allow from 104.28.141.132/30
-ufw allow from 104.28.141.138/31
-ufw allow from 104.28.141.140/30
-ufw allow from 104.28.141.144/28
-ufw allow from 104.28.141.160/27
-ufw allow from 104.28.141.192/26
+ufw allow from 104.28.141.64/26
+ufw allow from 104.28.141.128/25
 ufw allow from 104.28.142.1/32
 ufw allow from 104.28.142.2/31
 ufw allow from 104.28.142.4/30
 ufw allow from 104.28.142.8/29
-ufw allow from 104.28.142.16/31
-ufw allow from 104.28.142.21/32
-ufw allow from 104.28.142.22/31
-ufw allow from 104.28.142.24/29
+ufw allow from 104.28.142.16/28
 ufw allow from 104.28.142.32/27
 ufw allow from 104.28.142.64/30
 ufw allow from 104.28.142.68/31

@@ -1,8 +1,8 @@
 {
   "provider": "linode",
-  "version": 12,
-  "generated_date": "2026-12-18",
-  "last_changed_date": "2026-11-24",
+  "version": 13,
+  "generated_date": "2026-12-19",
+  "last_changed_date": "2026-12-19",
   "sources": [
     "https://geoip.linode.com/"
   ],
@@ -12,12 +12,12 @@
     "addresses": 1393664
   },
   "ipv6": {
-    "cidrs": 98,
-    "merged_cidrs": 41,
-    "addresses": 2935215070510797748615384137728
+    "cidrs": 100,
+    "merged_cidrs": 42,
+    "addresses": 3014444441950881700838102794240
   },
-  "total_entries": 5511,
-  "content_sha256": "e2c21e76e2eab3bfc4a895dd7c9d73bc9ba8f8ae5fb8479cc18c6fdb3c29d9ec",
+  "total_entries": 5513,
+  "content_sha256": "9c2e58de3d01f6e3649708cbe7c372b89873361b73ec1906c047ddb10b0ba9da",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

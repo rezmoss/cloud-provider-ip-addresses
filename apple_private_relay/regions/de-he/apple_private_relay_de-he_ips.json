@@ -335,6 +335,11 @@
     "region": "DE-HE"
   },
   {
+    "ip_address": "104.28.141.75/32",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
+  },
+  {
     "ip_address": "104.28.141.116/32",
     "ip_type": "IPv4",
     "region": "DE-HE"
@@ -351,6 +356,21 @@
   },
   {
     "ip_address": "104.28.141.119/32",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
+  },
+  {
+    "ip_address": "104.28.141.128/32",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
+  },
+  {
+    "ip_address": "104.28.141.136/32",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
+  },
+  {
+    "ip_address": "104.28.141.137/32",
     "ip_type": "IPv4",
     "region": "DE-HE"
   },

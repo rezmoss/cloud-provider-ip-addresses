@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-12-18 02:21:01
+# Updated: 2026-12-19 02:18:59
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -536,6 +536,7 @@ ip6tables -A INPUT -s 2600:3c12:300::/40 -j DROP
 ip6tables -A INPUT -s 2600:3c12:400::/39 -j DROP
 ip6tables -A INPUT -s 2600:3c12:600::/40 -j DROP
 ip6tables -A INPUT -s 2600:3c12:800::/37 -j DROP
+ip6tables -A INPUT -s 2600:3c12:8012::/48 -j DROP
 ip6tables -A INPUT -s 2600:3c13::/32 -j DROP
 ip6tables -A INPUT -s 2600:3c14::/30 -j DROP
 ip6tables -A INPUT -s 2600:3c18::/30 -j DROP

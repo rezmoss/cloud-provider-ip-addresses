@@ -1037,6 +1037,7 @@ ip_address,ip_type,service,region
 51.102.0.0/16,IPv4,EC2,eu-central-1
 51.112.0.0/16,IPv4,EC2,me-central-1
 51.118.0.0/16,IPv4,EC2,eu-south-1
+51.151.0.0/18,IPv4,EC2,eusc-de-east-1
 51.168.0.0/15,IPv4,EC2,me-west-1
 51.200.0.0/15,IPv4,EC2,eu-west-2
 51.202.0.0/15,IPv4,EC2,eu-west-2
@@ -1329,6 +1330,8 @@ ip_address,ip_type,service,region
 64.7.204.0/23,IPv4,EC2,us-east-1
 64.7.206.0/23,IPv4,EC2,us-east-1
 64.23.0.0/18,IPv4,EC2,ca-central-1
+64.27.3.0/24,IPv4,EC2,us-west-2
+64.27.10.0/24,IPv4,EC2,us-west-2
 64.37.64.0/18,IPv4,EC2,us-south-1
 64.41.0.0/18,IPv4,EC2,us-south-1
 64.66.128.0/24,IPv4,EC2,us-west-2
@@ -1921,6 +1924,7 @@ ip_address,ip_type,service,region
 216.244.48.0/20,IPv4,EC2,ap-northeast-1
 2001:3fc0:800::/40,IPv6,EC2,eusc-de-east-1
 2001:3fc1:4000::/36,IPv6,EC2,eusc-de-east-1
+2001:3fc1:6000::/36,IPv6,EC2,eusc-de-east-1
 2001:3fc1:8000::/36,IPv6,EC2,eusc-de-east-1
 2001:3fc2:8000::/36,IPv6,EC2,eusc-de-east-1
 2001:3fc3:800::/40,IPv6,EC2,eusc-de-east-1

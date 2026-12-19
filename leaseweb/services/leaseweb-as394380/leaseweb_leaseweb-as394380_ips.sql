@@ -38,6 +38,7 @@ INSERT INTO `leaseweb_leaseweb-as394380_ips` (`ip_address`, `ip_type`) VALUES ('
 INSERT INTO `leaseweb_leaseweb-as394380_ips` (`ip_address`, `ip_type`) VALUES ('82.41.44.0/23', 'IPv4');
 INSERT INTO `leaseweb_leaseweb-as394380_ips` (`ip_address`, `ip_type`) VALUES ('82.41.80.0/23', 'IPv4');
 INSERT INTO `leaseweb_leaseweb-as394380_ips` (`ip_address`, `ip_type`) VALUES ('82.41.90.0/23', 'IPv4');
+INSERT INTO `leaseweb_leaseweb-as394380_ips` (`ip_address`, `ip_type`) VALUES ('82.41.172.0/23', 'IPv4');
 INSERT INTO `leaseweb_leaseweb-as394380_ips` (`ip_address`, `ip_type`) VALUES ('82.110.50.0/23', 'IPv4');
 INSERT INTO `leaseweb_leaseweb-as394380_ips` (`ip_address`, `ip_type`) VALUES ('82.110.54.0/23', 'IPv4');
 INSERT INTO `leaseweb_leaseweb-as394380_ips` (`ip_address`, `ip_type`) VALUES ('87.84.60.0/23', 'IPv4');

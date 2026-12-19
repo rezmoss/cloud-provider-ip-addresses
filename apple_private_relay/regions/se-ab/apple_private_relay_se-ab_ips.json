@@ -155,6 +155,16 @@
     "region": "SE-AB"
   },
   {
+    "ip_address": "104.28.142.18/32",
+    "ip_type": "IPv4",
+    "region": "SE-AB"
+  },
+  {
+    "ip_address": "104.28.142.19/32",
+    "ip_type": "IPv4",
+    "region": "SE-AB"
+  },
+  {
     "ip_address": "104.28.143.97/32",
     "ip_type": "IPv4",
     "region": "SE-AB"

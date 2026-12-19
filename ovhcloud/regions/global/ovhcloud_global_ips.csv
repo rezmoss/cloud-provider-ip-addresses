@@ -117,6 +117,7 @@ ip_address,ip_type,service,region
 43.226.0.0/23,IPv4,ovhcloud-as16276,global
 45.39.79.0/24,IPv4,ovhcloud-as16276,global
 45.43.142.0/24,IPv4,ovhcloud-as16276,global
+45.61.45.0/24,IPv4,ovhcloud-as16276,global
 45.66.82.0/24,IPv4,ovhcloud-as16276,global
 45.66.83.0/24,IPv4,ovhcloud-as16276,global
 45.81.240.0/24,IPv4,ovhcloud-as16276,global
@@ -229,6 +230,7 @@ ip_address,ip_type,service,region
 79.175.105.0/24,IPv4,ovhcloud-as16276,global
 79.176.29.0/24,IPv4,ovhcloud-as16276,global
 79.176.122.0/24,IPv4,ovhcloud-as16276,global
+79.180.32.0/23,IPv4,ovhcloud-as16276,global
 79.182.33.0/24,IPv4,ovhcloud-as16276,global
 79.182.115.0/24,IPv4,ovhcloud-as16276,global
 79.182.137.0/24,IPv4,ovhcloud-as16276,global
@@ -313,6 +315,7 @@ ip_address,ip_type,service,region
 93.114.69.0/24,IPv4,ovhcloud-as16276,global
 93.174.111.0/24,IPv4,ovhcloud-as16276,global
 94.23.0.0/16,IPv4,ovhcloud-as16276,global
+94.118.89.0/24,IPv4,ovhcloud-as16276,global
 95.135.166.0/24,IPv4,ovhcloud-as16276,global
 95.135.167.0/24,IPv4,ovhcloud-as16276,global
 95.214.38.0/24,IPv4,ovhcloud-as16276,global
@@ -347,6 +350,7 @@ ip_address,ip_type,service,region
 108.174.65.0/24,IPv4,ovhcloud-as16276,global
 108.186.89.0/24,IPv4,ovhcloud-as16276,global
 109.65.19.0/24,IPv4,ovhcloud-as16276,global
+109.65.29.0/24,IPv4,ovhcloud-as16276,global
 109.66.59.0/24,IPv4,ovhcloud-as16276,global
 109.105.195.0/24,IPv4,ovhcloud-as16276,global
 109.110.184.0/24,IPv4,ovhcloud-as16276,global
@@ -723,7 +727,6 @@ ip_address,ip_type,service,region
 199.235.161.0/24,IPv4,ovhcloud-as16276,global
 201.24.196.0/24,IPv4,ovhcloud-as16276,global
 201.50.22.0/24,IPv4,ovhcloud-as16276,global
-201.58.144.0/24,IPv4,ovhcloud-as16276,global
 202.2.60.0/22,IPv4,ovhcloud-as16276,global
 202.92.214.0/23,IPv4,ovhcloud-as16276,global
 202.181.0.0/24,IPv4,ovhcloud-as16276,global

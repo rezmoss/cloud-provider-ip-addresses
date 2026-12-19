@@ -2220,12 +2220,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2600:1408:1000::/48",
-    "ip_type": "IPv6",
-    "service": "akamai-as35994",
-    "region": "global"
-  },
-  {
     "ip_address": "2600:1408:2c00::/48",
     "ip_type": "IPv6",
     "service": "akamai-as35994",

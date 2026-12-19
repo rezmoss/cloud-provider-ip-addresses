@@ -1,7 +1,7 @@
 {
   "provider": "vultr",
   "version": 22,
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "last_changed_date": "2026-12-17",
   "sources": [
     "https://geofeed.constant.com/"

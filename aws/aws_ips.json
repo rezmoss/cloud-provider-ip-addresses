@@ -20106,6 +20106,12 @@
     "region": "us-south-1"
   },
   {
+    "ip_address": "15.248.167.28/31",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-south-1"
+  },
+  {
     "ip_address": "15.248.168.0/21",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -20595,6 +20601,12 @@
     "ip_address": "16.4.0.0/16",
     "ip_type": "IPv4",
     "service": "EC2",
+    "region": "ap-south-1"
+  },
+  {
+    "ip_address": "16.4.204.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
     "region": "ap-south-1"
   },
   {
@@ -36060,6 +36072,18 @@
     "region": "eu-south-1"
   },
   {
+    "ip_address": "51.151.0.0/18",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "51.151.0.0/18",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "eusc-de-east-1"
+  },
+  {
     "ip_address": "51.164.0.0/15",
     "ip_type": "IPv4",
     "service": "AMAZON",
@@ -50032,6 +50056,30 @@
     "ip_type": "IPv4",
     "service": "EC2",
     "region": "ca-central-1"
+  },
+  {
+    "ip_address": "64.27.3.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-west-2"
+  },
+  {
+    "ip_address": "64.27.3.0/24",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-west-2"
+  },
+  {
+    "ip_address": "64.27.10.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "us-west-2"
+  },
+  {
+    "ip_address": "64.27.10.0/24",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "us-west-2"
   },
   {
     "ip_address": "64.37.64.0/18",
@@ -65353,6 +65401,18 @@
   },
   {
     "ip_address": "2001:3fc1:4000::/36",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "2001:3fc1:6000::/36",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "2001:3fc1:6000::/36",
     "ip_type": "IPv6",
     "service": "EC2",
     "region": "eusc-de-east-1"

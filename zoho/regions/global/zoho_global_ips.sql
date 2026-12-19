@@ -89,6 +89,7 @@ INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('165.173.178.0/2
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('165.173.179.0/24', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('165.173.180.0/23', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('165.173.182.0/23', 'IPv4');
+INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('165.173.184.0/23', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('165.173.185.0/24', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('165.173.186.0/23', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('165.173.186.0/24', 'IPv4');
@@ -135,6 +136,7 @@ INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('185.230.212.0/2
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('185.230.212.0/24', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('185.230.213.0/24', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('185.230.214.0/23', 'IPv4');
+INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('185.230.214.0/24', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('185.230.215.0/24', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('192.65.2.0/23', 'IPv4');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('193.118.160.0/24', 'IPv4');
@@ -189,5 +191,7 @@ INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c00b::
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c00c::/48', 'IPv6');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c00d::/48', 'IPv6');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('2602:801:c00e::/48', 'IPv6');
+INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('2604:b0::/32', 'IPv6');
+INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('2604:b0::/48', 'IPv6');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('2607:13c0:2::/47', 'IPv6');
 INSERT INTO `zoho_global_ips` (`ip_address`, `ip_type`) VALUES ('2607:13c0:4::/47', 'IPv6');

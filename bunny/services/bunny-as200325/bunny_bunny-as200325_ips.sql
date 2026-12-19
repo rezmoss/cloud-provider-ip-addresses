@@ -18,6 +18,7 @@ INSERT INTO `bunny_bunny-as200325_ips` (`ip_address`, `ip_type`) VALUES ('109.22
 INSERT INTO `bunny_bunny-as200325_ips` (`ip_address`, `ip_type`) VALUES ('157.53.226.0/24', 'IPv4');
 INSERT INTO `bunny_bunny-as200325_ips` (`ip_address`, `ip_type`) VALUES ('185.120.23.0/24', 'IPv4');
 INSERT INTO `bunny_bunny-as200325_ips` (`ip_address`, `ip_type`) VALUES ('185.190.83.0/24', 'IPv4');
+INSERT INTO `bunny_bunny-as200325_ips` (`ip_address`, `ip_type`) VALUES ('192.119.172.0/22', 'IPv4');
 INSERT INTO `bunny_bunny-as200325_ips` (`ip_address`, `ip_type`) VALUES ('193.162.131.0/24', 'IPv4');
 INSERT INTO `bunny_bunny-as200325_ips` (`ip_address`, `ip_type`) VALUES ('194.156.156.0/24', 'IPv4');
 INSERT INTO `bunny_bunny-as200325_ips` (`ip_address`, `ip_type`) VALUES ('212.104.158.0/24', 'IPv4');

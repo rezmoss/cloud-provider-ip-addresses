@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-18 02:20:32
+# Updated: 2026-12-19 02:18:35
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -100,6 +100,7 @@ ufw deny from 40.160.252.0/22
 ufw deny from 43.226.0.0/23
 ufw deny from 45.39.79.0/24
 ufw deny from 45.43.142.0/24
+ufw deny from 45.61.45.0/24
 ufw deny from 45.66.82.0/23
 ufw deny from 45.81.240.0/24
 ufw deny from 45.92.60.0/22
@@ -186,6 +187,7 @@ ufw deny from 79.172.216.0/24
 ufw deny from 79.175.105.0/24
 ufw deny from 79.176.29.0/24
 ufw deny from 79.176.122.0/24
+ufw deny from 79.180.32.0/23
 ufw deny from 79.182.33.0/24
 ufw deny from 79.182.115.0/24
 ufw deny from 79.182.137.0/24
@@ -270,6 +272,7 @@ ufw deny from 92.246.224.0/19
 ufw deny from 93.114.69.0/24
 ufw deny from 93.174.111.0/24
 ufw deny from 94.23.0.0/16
+ufw deny from 94.118.89.0/24
 ufw deny from 95.135.166.0/23
 ufw deny from 95.214.38.0/24
 ufw deny from 96.62.105.0/24
@@ -302,6 +305,7 @@ ufw deny from 107.189.64.0/18
 ufw deny from 108.174.65.0/24
 ufw deny from 108.186.89.0/24
 ufw deny from 109.65.19.0/24
+ufw deny from 109.65.29.0/24
 ufw deny from 109.66.59.0/24
 ufw deny from 109.105.195.0/24
 ufw deny from 109.110.184.0/24
@@ -620,7 +624,6 @@ ufw deny from 199.235.0.0/23
 ufw deny from 199.235.161.0/24
 ufw deny from 201.24.196.0/24
 ufw deny from 201.50.22.0/24
-ufw deny from 201.58.144.0/24
 ufw deny from 202.2.60.0/22
 ufw deny from 202.92.214.0/23
 ufw deny from 202.181.0.0/24

@@ -480,6 +480,12 @@
     "region": "global"
   },
   {
+    "ip_address": "188.220.135.0/24",
+    "ip_type": "IPv4",
+    "service": "leaseweb-as205544",
+    "region": "global"
+  },
+  {
     "ip_address": "193.160.76.0/22",
     "ip_type": "IPv4",
     "service": "leaseweb-as205544",

@@ -72,6 +72,12 @@
     "region": "global"
   },
   {
+    "ip_address": "192.119.172.0/22",
+    "ip_type": "IPv4",
+    "service": "bunny-as200325",
+    "region": "global"
+  },
+  {
     "ip_address": "193.162.131.0/24",
     "ip_type": "IPv4",
     "service": "bunny-as200325",

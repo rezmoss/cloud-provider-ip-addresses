@@ -10,6 +10,11 @@
     "region": "AZ"
   },
   {
+    "ip_address": "104.28.142.20/32",
+    "ip_type": "IPv4",
+    "region": "AZ"
+  },
+  {
     "ip_address": "104.28.147.78/32",
     "ip_type": "IPv4",
     "region": "AZ"

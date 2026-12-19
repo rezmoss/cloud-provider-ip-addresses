@@ -1,7 +1,7 @@
 # akamai IP ranges - ipset restore format (hash:net)
-# Version: 124 | Generated: 2026-12-18 | Last changed: 2026-12-18
+# Version: 125 | Generated: 2026-12-19 | Last changed: 2026-12-19
 # IPv4: 344 merged subnets, 14647760 unique IPs
-# IPv6: 242 merged subnets
+# IPv6: 243 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < akamai.netset
@@ -539,6 +539,7 @@ add akamai_v6 2600:3c12:300::/40
 add akamai_v6 2600:3c12:400::/39
 add akamai_v6 2600:3c12:600::/40
 add akamai_v6 2600:3c12:800::/37
+add akamai_v6 2600:3c12:8012::/48
 add akamai_v6 2600:3c13::/32
 add akamai_v6 2600:3c14::/30
 add akamai_v6 2600:3c18::/30

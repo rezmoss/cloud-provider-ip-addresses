@@ -1,6 +1,6 @@
 # Zscaler IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-18** · Total CIDRs: **1,075** · IPv4: **994** · IPv6: **81** · Services: **3** · Regions: **1**
+> Last updated: **2026-12-19** · Total CIDRs: **1,077** · IPv4: **996** · IPv6: **81** · Services: **3** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Zscaler**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.
