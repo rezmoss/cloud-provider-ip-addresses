@@ -1,6 +1,6 @@
 #!/bin/bash
 # Alibaba IP Ranges
-# Updated: 2026-12-19 02:18:24
+# Updated: 2026-12-20 02:20:52
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -252,7 +252,6 @@ iptables -A INPUT -s 149.134.179.0/24 -j DROP
 iptables -A INPUT -s 155.102.71.0/24 -j DROP
 iptables -A INPUT -s 155.102.102.0/24 -j DROP
 iptables -A INPUT -s 155.102.105.0/24 -j DROP
-iptables -A INPUT -s 156.227.20.0/24 -j DROP
 iptables -A INPUT -s 156.236.17.0/24 -j DROP
 iptables -A INPUT -s 161.117.0.0/16 -j DROP
 iptables -A INPUT -s 163.181.41.0/24 -j DROP
@@ -289,8 +288,6 @@ iptables -A INPUT -s 182.92.0.0/16 -j DROP
 iptables -A INPUT -s 198.11.128.0/18 -j DROP
 iptables -A INPUT -s 202.128.233.0/24 -j DROP
 iptables -A INPUT -s 202.144.199.0/24 -j DROP
-iptables -A INPUT -s 202.162.185.0/24 -j DROP
-iptables -A INPUT -s 203.78.5.0/24 -j DROP
 iptables -A INPUT -s 203.107.1.0/24 -j DROP
 iptables -A INPUT -s 203.107.2.0/23 -j DROP
 iptables -A INPUT -s 203.107.6.0/24 -j DROP

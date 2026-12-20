@@ -1,6 +1,6 @@
 # DigitalOcean IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-19** · Total CIDRs: **1,246** · IPv4: **1,097** · IPv6: **149** · Regions: **14**
+> Last updated: **2026-12-20** · Total CIDRs: **1,246** · IPv4: **1,097** · IPv6: **149** · Regions: **14**
 
 Machine-readable, daily-updated, validated public IP ranges for **DigitalOcean**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

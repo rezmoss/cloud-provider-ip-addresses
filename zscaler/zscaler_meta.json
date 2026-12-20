@@ -1,7 +1,7 @@
 {
   "provider": "zscaler",
   "version": 68,
-  "generated_date": "2026-12-19",
+  "generated_date": "2026-12-20",
   "last_changed_date": "2026-12-19",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"

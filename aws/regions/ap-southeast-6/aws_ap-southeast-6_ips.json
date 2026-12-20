@@ -378,6 +378,12 @@
     "region": "ap-southeast-6"
   },
   {
+    "ip_address": "182.24.66.0/23",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "ap-southeast-6"
+  },
+  {
     "ip_address": "2400:6500:0:7f00::/56",
     "ip_type": "IPv6",
     "service": "AMAZON",

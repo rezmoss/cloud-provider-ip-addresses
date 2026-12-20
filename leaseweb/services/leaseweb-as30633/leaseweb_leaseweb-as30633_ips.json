@@ -684,12 +684,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2a0f:e1c6::/32",
-    "ip_type": "IPv6",
-    "service": "leaseweb-as30633",
-    "region": "global"
-  },
-  {
     "ip_address": "2a0f:e1c7:2::/48",
     "ip_type": "IPv6",
     "service": "leaseweb-as30633",

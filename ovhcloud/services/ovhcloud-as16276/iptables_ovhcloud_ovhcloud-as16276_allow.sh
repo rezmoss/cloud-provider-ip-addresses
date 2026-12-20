@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-19 02:18:35
+# Updated: 2026-12-20 02:22:25
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -292,6 +292,7 @@ iptables -A INPUT -s 104.164.137.0/24 -j ACCEPT
 iptables -A INPUT -s 104.167.16.0/24 -j ACCEPT
 iptables -A INPUT -s 104.222.182.0/24 -j ACCEPT
 iptables -A INPUT -s 104.225.253.0/24 -j ACCEPT
+iptables -A INPUT -s 104.233.0.0/24 -j ACCEPT
 iptables -A INPUT -s 104.234.50.0/24 -j ACCEPT
 iptables -A INPUT -s 104.234.60.0/24 -j ACCEPT
 iptables -A INPUT -s 104.234.77.0/24 -j ACCEPT
@@ -453,7 +454,6 @@ iptables -A INPUT -s 155.117.233.0/24 -j ACCEPT
 iptables -A INPUT -s 155.117.234.0/24 -j ACCEPT
 iptables -A INPUT -s 155.117.248.0/24 -j ACCEPT
 iptables -A INPUT -s 157.254.30.0/24 -j ACCEPT
-iptables -A INPUT -s 157.254.153.0/24 -j ACCEPT
 iptables -A INPUT -s 157.254.245.0/24 -j ACCEPT
 iptables -A INPUT -s 158.62.199.0/24 -j ACCEPT
 iptables -A INPUT -s 158.69.0.0/16 -j ACCEPT
@@ -537,6 +537,7 @@ iptables -A INPUT -s 185.162.233.0/24 -j ACCEPT
 iptables -A INPUT -s 185.170.152.0/24 -j ACCEPT
 iptables -A INPUT -s 185.170.155.0/24 -j ACCEPT
 iptables -A INPUT -s 185.184.25.0/24 -j ACCEPT
+iptables -A INPUT -s 185.193.16.0/24 -j ACCEPT
 iptables -A INPUT -s 185.196.221.0/24 -j ACCEPT
 iptables -A INPUT -s 185.207.132.0/24 -j ACCEPT
 iptables -A INPUT -s 185.207.134.0/24 -j ACCEPT

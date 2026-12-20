@@ -8919,6 +8919,7 @@ ip_address,ip_type,service,region
 78.14.116.0/23,IPv4,AMAZON,mx-central-1
 78.14.149.0/25,IPv4,EFS,mx-central-1
 78.14.176.0/22,IPv4,EFS,mx-central-1
+78.15.26.0/23,IPv4,AMAZON,mx-central-1
 79.125.0.0/17,IPv4,AMAZON,eu-west-1
 79.125.0.0/17,IPv4,EC2,eu-west-1
 80.126.0.0/24,IPv4,AMAZON,eu-north-1
@@ -10616,6 +10617,7 @@ ip_address,ip_type,service,region
 180.163.57.128/26,IPv4,CLOUDFRONT,GLOBAL
 182.24.0.0/14,IPv4,AMAZON,ap-southeast-6
 182.24.0.0/14,IPv4,EC2,ap-southeast-6
+182.24.66.0/23,IPv4,AMAZON,ap-southeast-6
 182.28.0.0/16,IPv4,AMAZON,us-gov-east-1
 182.29.0.0/16,IPv4,AMAZON,us-gov-east-1
 182.30.0.0/16,IPv4,AMAZON,us-gov-east-1
