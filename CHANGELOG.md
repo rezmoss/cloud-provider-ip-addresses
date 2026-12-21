@@ -2,6 +2,48 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-21
+
+### tor
+- Added: 3 CIDRs
+- Removed: 7 CIDRs
+
+### aws
+- Added: 1 CIDRs
+- Removed: 1 CIDRs
+
+### vkcloud
+- Added: 45 CIDRs
+- Removed: 0 CIDRs
+
+### selectel
+- Added: 1284 CIDRs
+- Removed: 0 CIDRs
+
+### ovhcloud
+- Added: 3 CIDRs
+- Removed: 0 CIDRs
+
+### ngenix
+- Added: 13 CIDRs
+- Removed: 0 CIDRs
+
+### cdnvideo
+- Added: 76 CIDRs
+- Removed: 0 CIDRs
+
+### cdn77
+- Added: 515 CIDRs
+- Removed: 0 CIDRs
+
+### edgecenter
+- Added: 143 CIDRs
+- Removed: 0 CIDRs
+
+### qrator
+- Added: 33 CIDRs
+- Removed: 0 CIDRs
+
 ## 2026-12-20
 
 ### leaseweb

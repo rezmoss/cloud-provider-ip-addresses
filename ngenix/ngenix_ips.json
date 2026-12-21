@@ -1,0 +1,54 @@
+[
+  {
+    "ip_address": "37.220.160.0/21",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "46.235.184.0/21",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "78.41.104.0/21",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "93.93.88.0/21",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "185.17.168.0/22",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "195.208.30.60/30",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "195.208.64.0/20",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "195.209.64.0/21",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "195.209.74.0/24",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "195.209.75.0/25",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "195.209.80.0/20",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "195.209.192.0/20",
+    "ip_type": "IPv4"
+  },
+  {
+    "ip_address": "212.193.144.0/20",
+    "ip_type": "IPv4"
+  }
+]

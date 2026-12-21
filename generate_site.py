@@ -31,6 +31,7 @@ PROVIDER_META = {
     "vultr":               {"name": "Vultr",                "group": "cloud", "color": "#007BFC"},
     "cloudflare":          {"name": "Cloudflare",           "group": "cdn",   "color": "#F38020"},
     "fastly":              {"name": "Fastly",               "group": "cdn",   "color": "#FF282D"},
+    "ngenix":              {"name": "NGENIX",               "group": "cdn",   "color": "#6C2BD9"},
     "github":              {"name": "GitHub",               "group": "saas",  "color": "#6E7681"},
     "atlassian":           {"name": "Atlassian",            "group": "saas",  "color": "#0052CC"},
     "zoom":                {"name": "Zoom",                 "group": "saas",  "color": "#2D8CFF"},
@@ -55,6 +56,12 @@ PROVIDER_META = {
     "ovhcloud":            {"name": "OVHcloud",             "group": "asn",   "color": "#123F6D"},
     "scaleway":            {"name": "Scaleway",             "group": "asn",   "color": "#4F0599"},
     "contabo":             {"name": "Contabo",              "group": "asn",   "color": "#1F6FB2"},
+    "selectel":            {"name": "Selectel",             "group": "asn",   "color": "#E4002B"},
+    "vkcloud":             {"name": "VK Cloud",             "group": "cloud", "color": "#0077FF"},
+    "edgecenter":          {"name": "EdgeCenter",           "group": "asn",   "color": "#00A3E0"},
+    "cdn77":               {"name": "CDN77",                "group": "asn",   "color": "#F7931E"},
+    "cdnvideo":            {"name": "CDNvideo",             "group": "asn",   "color": "#D6336C"},
+    "qrator":              {"name": "Qrator Labs",          "group": "asn",   "color": "#1B998B"},
     "tor":                 {"name": "Tor Exit Nodes",       "group": "vpn",   "color": "#7D4698"},
     "mullvad":             {"name": "Mullvad VPN",          "group": "vpn",   "color": "#294D73"},
 }
@@ -102,6 +109,40 @@ BGP_DERIVED_NOTES = {
         "Contabo does not publish an official IP range feed. These ranges are derived from "
         "live BGP announcements of Contabo's officially registered ASNs, observed via "
         "public BGP data sources."
+    ),
+    "cdn77": (
+        "CDN77 does not publish an official IP range feed. These ranges are derived from "
+        "live BGP announcements of CDN77's officially registered ASNs, observed via "
+        "public BGP data sources. The dedicated-server network run by the same parent company "
+        "(Datacamp) is deliberately excluded."
+    ),
+    "cdnvideo": (
+        "CDNvideo does not publish an official IP range feed. These ranges are derived from "
+        "live BGP announcements of CDNvideo's officially registered ASNs, observed via "
+        "public BGP data sources."
+    ),
+    "edgecenter": (
+        "EdgeCenter offers its IP list only to logged-in customers. These ranges are derived from "
+        "live BGP announcements of EdgeCenter's officially registered ASNs, observed via "
+        "public BGP data sources. The set covers EdgeCenter's cloud and hosting customers as "
+        "well as its CDN edge."
+    ),
+    "qrator": (
+        "Qrator Labs does not publish an official IP range feed. These ranges are derived from "
+        "live BGP announcements of Qrator Labs' officially registered ASNs, observed via "
+        "public BGP data sources. Only the international Qrator Labs entities are included; the "
+        "Russian network formerly operated under the Qrator name (now Curator) is a separate company."
+    ),
+    "selectel": (
+        "Selectel does not publish an official IP range feed. These ranges are derived from "
+        "live BGP announcements of Selectel's officially registered ASNs, observed via "
+        "public BGP data sources."
+    ),
+    "vkcloud": (
+        "The main ranges come from VK Cloud's published public IP pool list. The Kazakhstan "
+        "region (Astana) is not on that list, so its ranges are derived from live BGP "
+        "announcements of VK Tech Kazakhstan's officially registered ASN, observed via public "
+        "BGP data sources."
     ),
 }
 

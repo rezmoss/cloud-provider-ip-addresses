@@ -1,0 +1,23 @@
+{
+  "provider": "edgecenter",
+  "version": 1,
+  "generated_date": "2026-12-21",
+  "last_changed_date": "2026-12-21",
+  "sources": [
+    "BGP announced prefixes via RIPE NCC RIPEstat"
+  ],
+  "ipv4": {
+    "cidrs": 120,
+    "merged_cidrs": 76,
+    "addresses": 30976
+  },
+  "ipv6": {
+    "cidrs": 23,
+    "merged_cidrs": 11,
+    "addresses": 425541888504349469496573952
+  },
+  "total_entries": 143,
+  "content_sha256": "407ebcb1de52595be0820f97e0b80ef469785a6092129b15e26e5a64e3af0729",
+  "license": "CC0-1.0",
+  "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
+}

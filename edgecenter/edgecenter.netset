@@ -1,0 +1,99 @@
+# edgecenter IP ranges - ipset restore format (hash:net)
+# Version: 1 | Generated: 2026-12-21 | Last changed: 2026-12-21
+# IPv4: 76 merged subnets, 30976 unique IPs
+# IPv6: 11 merged subnets
+# Source: https://github.com/rezmoss/cloud-provider-ip-addresses
+# License: CC0-1.0 | Updated daily at 02:00 UTC
+# Load with: sudo ipset restore -! < edgecenter.netset
+#
+create edgecenter_v4 hash:net family inet hashsize 4096 maxelem 1048576 -exist
+flush edgecenter_v4
+add edgecenter_v4 5.8.42.0/23
+add edgecenter_v4 5.8.69.0/24
+add edgecenter_v4 5.101.68.0/23
+add edgecenter_v4 5.101.70.0/24
+add edgecenter_v4 5.101.218.0/24
+add edgecenter_v4 5.188.2.0/23
+add edgecenter_v4 5.188.7.0/24
+add edgecenter_v4 5.188.35.0/24
+add edgecenter_v4 5.188.37.0/24
+add edgecenter_v4 5.188.38.0/23
+add edgecenter_v4 5.188.121.0/24
+add edgecenter_v4 5.188.149.0/24
+add edgecenter_v4 5.188.150.0/24
+add edgecenter_v4 5.188.170.0/23
+add edgecenter_v4 5.188.176.0/22
+add edgecenter_v4 5.188.212.0/24
+add edgecenter_v4 5.188.224.0/24
+add edgecenter_v4 5.188.229.0/24
+add edgecenter_v4 5.189.201.0/24
+add edgecenter_v4 5.189.205.0/24
+add edgecenter_v4 5.189.223.0/24
+add edgecenter_v4 31.184.204.0/24
+add edgecenter_v4 37.9.37.0/24
+add edgecenter_v4 37.9.38.0/23
+add edgecenter_v4 37.9.52.0/22
+add edgecenter_v4 37.128.164.0/22
+add edgecenter_v4 44.32.144.0/23
+add edgecenter_v4 45.147.162.0/23
+add edgecenter_v4 79.133.127.0/24
+add edgecenter_v4 82.97.207.0/24
+add edgecenter_v4 83.229.14.0/24
+add edgecenter_v4 83.229.25.0/24
+add edgecenter_v4 91.243.80.0/24
+add edgecenter_v4 91.243.82.0/23
+add edgecenter_v4 91.243.84.0/24
+add edgecenter_v4 91.243.86.0/24
+add edgecenter_v4 92.38.128.0/22
+add edgecenter_v4 92.38.136.0/22
+add edgecenter_v4 92.38.152.0/23
+add edgecenter_v4 92.38.156.0/24
+add edgecenter_v4 92.38.188.0/22
+add edgecenter_v4 92.223.4.0/23
+add edgecenter_v4 92.223.6.0/24
+add edgecenter_v4 92.223.8.0/23
+add edgecenter_v4 92.223.14.0/24
+add edgecenter_v4 92.223.32.0/22
+add edgecenter_v4 92.223.36.0/24
+add edgecenter_v4 92.223.38.0/24
+add edgecenter_v4 92.223.41.0/24
+add edgecenter_v4 92.223.43.0/24
+add edgecenter_v4 92.223.49.0/24
+add edgecenter_v4 92.223.60.0/24
+add edgecenter_v4 92.223.64.0/23
+add edgecenter_v4 92.223.67.0/24
+add edgecenter_v4 92.223.72.0/24
+add edgecenter_v4 92.223.80.0/24
+add edgecenter_v4 92.223.87.0/24
+add edgecenter_v4 92.223.91.0/24
+add edgecenter_v4 92.223.103.0/24
+add edgecenter_v4 92.223.106.0/24
+add edgecenter_v4 92.223.108.0/22
+add edgecenter_v4 92.223.114.0/23
+add edgecenter_v4 92.223.122.0/23
+add edgecenter_v4 95.85.88.0/24
+add edgecenter_v4 95.181.177.0/24
+add edgecenter_v4 95.181.178.0/23
+add edgecenter_v4 95.181.180.0/22
+add edgecenter_v4 146.185.196.0/23
+add edgecenter_v4 146.185.199.0/24
+add edgecenter_v4 146.185.215.0/24
+add edgecenter_v4 146.185.218.0/24
+add edgecenter_v4 185.14.46.0/24
+add edgecenter_v4 185.101.137.0/24
+add edgecenter_v4 185.109.28.0/23
+add edgecenter_v4 185.109.30.0/24
+add edgecenter_v4 193.17.93.0/24
+create edgecenter_v6 hash:net family inet6 hashsize 4096 maxelem 1048576 -exist
+flush edgecenter_v6
+add edgecenter_v6 2a11:27c0::/43
+add edgecenter_v6 2a11:27c0:20::/44
+add edgecenter_v6 2a11:27c0:100::/43
+add edgecenter_v6 2a11:27c0:120::/44
+add edgecenter_v6 2a11:27c0:140::/42
+add edgecenter_v6 2a11:27c0:180::/42
+add edgecenter_v6 2a11:27c0:1d0::/44
+add edgecenter_v6 2a11:27c0:1e0::/43
+add edgecenter_v6 2a11:27c0:200::/43
+add edgecenter_v6 2a11:27c0:1000::/43
+add edgecenter_v6 2a11:27c0:1020::/44

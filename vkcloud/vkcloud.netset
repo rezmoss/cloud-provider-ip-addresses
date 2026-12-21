@@ -1,0 +1,53 @@
+# vkcloud IP ranges - ipset restore format (hash:net)
+# Version: 1 | Generated: 2026-12-21 | Last changed: 2026-12-21
+# IPv4: 43 merged subnets, 48128 unique IPs
+# IPv6: 0 merged subnets
+# Source: https://github.com/rezmoss/cloud-provider-ip-addresses
+# License: CC0-1.0 | Updated daily at 02:00 UTC
+# Load with: sudo ipset restore -! < vkcloud.netset
+#
+create vkcloud_v4 hash:net family inet hashsize 4096 maxelem 1048576 -exist
+flush vkcloud_v4
+add vkcloud_v4 5.188.140.0/22
+add vkcloud_v4 37.139.32.0/22
+add vkcloud_v4 37.139.40.0/22
+add vkcloud_v4 79.137.174.0/23
+add vkcloud_v4 83.166.232.0/21
+add vkcloud_v4 83.166.248.0/21
+add vkcloud_v4 84.23.52.0/22
+add vkcloud_v4 85.192.32.0/22
+add vkcloud_v4 87.239.104.0/21
+add vkcloud_v4 89.208.84.0/22
+add vkcloud_v4 89.208.196.0/22
+add vkcloud_v4 89.208.208.0/22
+add vkcloud_v4 89.208.216.0/24
+add vkcloud_v4 89.208.220.0/22
+add vkcloud_v4 89.208.228.0/22
+add vkcloud_v4 90.156.150.0/23
+add vkcloud_v4 90.156.212.0/22
+add vkcloud_v4 90.156.216.0/22
+add vkcloud_v4 90.156.248.0/22
+add vkcloud_v4 91.219.226.0/23
+add vkcloud_v4 93.183.84.0/22
+add vkcloud_v4 94.139.244.0/22
+add vkcloud_v4 95.163.180.0/22
+add vkcloud_v4 95.163.208.0/21
+add vkcloud_v4 95.163.248.0/22
+add vkcloud_v4 109.120.180.0/22
+add vkcloud_v4 109.120.188.0/22
+add vkcloud_v4 146.185.208.0/22
+add vkcloud_v4 146.185.240.0/22
+add vkcloud_v4 176.123.176.0/22
+add vkcloud_v4 185.47.167.0/24
+add vkcloud_v4 185.86.144.0/22
+add vkcloud_v4 185.130.112.0/22
+add vkcloud_v4 185.241.192.0/22
+add vkcloud_v4 194.31.156.0/22
+add vkcloud_v4 212.111.84.0/22
+add vkcloud_v4 212.233.72.0/21
+add vkcloud_v4 212.233.88.0/21
+add vkcloud_v4 212.233.96.0/22
+add vkcloud_v4 212.233.120.0/22
+add vkcloud_v4 213.219.212.0/22
+add vkcloud_v4 217.16.16.0/21
+add vkcloud_v4 217.16.24.0/22

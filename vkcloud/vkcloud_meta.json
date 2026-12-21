@@ -1,0 +1,23 @@
+{
+  "provider": "vkcloud",
+  "version": 1,
+  "generated_date": "2026-12-21",
+  "last_changed_date": "2026-12-21",
+  "sources": [
+    "BGP announced prefixes via RIPE NCC RIPEstat"
+  ],
+  "ipv4": {
+    "cidrs": 45,
+    "merged_cidrs": 43,
+    "addresses": 48128
+  },
+  "ipv6": {
+    "cidrs": 0,
+    "merged_cidrs": 0,
+    "addresses": 0
+  },
+  "total_entries": 45,
+  "content_sha256": "34eeeae961202f0078820f6e311f5f9d1bdd41310b3b6ea1f43f6f028ea21dcf",
+  "license": "CC0-1.0",
+  "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
+}

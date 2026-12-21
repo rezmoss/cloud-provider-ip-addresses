@@ -1,0 +1,32 @@
+[
+  {
+    "ip_address": "83.147.21.0/24",
+    "ip_type": "IPv4",
+    "service": "qrator-as209671",
+    "region": "global"
+  },
+  {
+    "ip_address": "151.244.91.0/24",
+    "ip_type": "IPv4",
+    "service": "qrator-as209671",
+    "region": "global"
+  },
+  {
+    "ip_address": "163.5.133.0/24",
+    "ip_type": "IPv4",
+    "service": "qrator-as209671",
+    "region": "global"
+  },
+  {
+    "ip_address": "185.104.208.0/22",
+    "ip_type": "IPv4",
+    "service": "qrator-as209671",
+    "region": "global"
+  },
+  {
+    "ip_address": "2a06:3340::/32",
+    "ip_type": "IPv6",
+    "service": "qrator-as209671",
+    "region": "global"
+  }
+]

@@ -1,0 +1,13 @@
+#!/bin/bash
+# Qrator IP Ranges
+# Updated: 2026-12-21 02:24:51
+# Source: https://github.com/rezmoss/cloud-provider-ip-addresses
+# License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
+# This file is generated automatically. Do not edit it directly.
+# Updates daily at 02:00 UTC
+# UFW deny rules for qrator
+
+ufw deny from 46.174.142.0/23
+ufw deny from 109.248.238.0/24
+ufw deny from 199.104.34.0/23
+ufw deny from 2a14:d580::/32

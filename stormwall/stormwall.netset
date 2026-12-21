@@ -1,5 +1,5 @@
 # stormwall IP ranges - ipset restore format (hash:net)
-# Version: 13 | Generated: 2026-12-20 | Last changed: 2026-12-19
+# Version: 13 | Generated: 2026-12-21 | Last changed: 2026-12-19
 # IPv4: 9 merged subnets, 4864 unique IPs
 # IPv6: 6 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

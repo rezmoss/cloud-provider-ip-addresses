@@ -1,7 +1,7 @@
 {
   "provider": "gptbot",
   "version": 37,
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "last_changed_date": "2026-12-11",
   "sources": [
     "https://openai.com/gptbot.json",

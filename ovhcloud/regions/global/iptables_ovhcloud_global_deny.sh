@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-20 02:22:26
+# Updated: 2026-12-21 02:21:58
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -43,6 +43,7 @@ iptables -A INPUT -s 9.247.103.0/24 -j DROP
 iptables -A INPUT -s 9.247.164.0/24 -j DROP
 iptables -A INPUT -s 9.247.181.0/24 -j DROP
 iptables -A INPUT -s 9.247.185.0/24 -j DROP
+iptables -A INPUT -s 13.141.69.0/24 -j DROP
 iptables -A INPUT -s 15.204.0.0/16 -j DROP
 iptables -A INPUT -s 15.235.0.0/16 -j DROP
 iptables -A INPUT -s 16.5.69.0/24 -j DROP
@@ -273,6 +274,7 @@ iptables -A INPUT -s 93.114.69.0/24 -j DROP
 iptables -A INPUT -s 93.174.111.0/24 -j DROP
 iptables -A INPUT -s 94.23.0.0/16 -j DROP
 iptables -A INPUT -s 94.118.89.0/24 -j DROP
+iptables -A INPUT -s 94.194.170.0/23 -j DROP
 iptables -A INPUT -s 95.135.166.0/23 -j DROP
 iptables -A INPUT -s 95.214.38.0/24 -j DROP
 iptables -A INPUT -s 96.62.105.0/24 -j DROP
@@ -483,6 +485,7 @@ iptables -A INPUT -s 167.17.44.0/24 -j DROP
 iptables -A INPUT -s 167.114.0.0/16 -j DROP
 iptables -A INPUT -s 167.148.125.0/24 -j DROP
 iptables -A INPUT -s 167.148.193.0/24 -j DROP
+iptables -A INPUT -s 167.148.255.0/24 -j DROP
 iptables -A INPUT -s 167.234.38.0/24 -j DROP
 iptables -A INPUT -s 167.253.62.0/24 -j DROP
 iptables -A INPUT -s 168.222.43.0/24 -j DROP

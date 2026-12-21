@@ -1,0 +1,23 @@
+{
+  "provider": "cdnvideo",
+  "version": 1,
+  "generated_date": "2026-12-21",
+  "last_changed_date": "2026-12-21",
+  "sources": [
+    "BGP announced prefixes via RIPE NCC RIPEstat"
+  ],
+  "ipv4": {
+    "cidrs": 66,
+    "merged_cidrs": 40,
+    "addresses": 16896
+  },
+  "ipv6": {
+    "cidrs": 10,
+    "merged_cidrs": 7,
+    "addresses": 12089258196146291747061760
+  },
+  "total_entries": 76,
+  "content_sha256": "3f1519e71b70c7d910924588860e898cbc27781836ecdb338587287349776214",
+  "license": "CC0-1.0",
+  "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
+}

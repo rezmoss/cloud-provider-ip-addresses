@@ -1,0 +1,12 @@
+ip_address,ip_type,service,region
+79.141.64.0/20,IPv4,selectel-as61976,global
+92.242.62.0/23,IPv4,selectel-as61976,global
+92.255.62.0/23,IPv4,selectel-as61976,global
+109.172.96.0/22,IPv4,selectel-as61976,global
+111.88.172.0/22,IPv4,selectel-as61976,global
+130.49.208.0/22,IPv4,selectel-as61976,global
+136.234.124.0/23,IPv4,selectel-as61976,global
+185.42.164.0/22,IPv4,selectel-as61976,global
+185.193.90.0/23,IPv4,selectel-as61976,global
+185.193.90.0/24,IPv4,selectel-as61976,global
+2a00:ab00:6000::/36,IPv6,selectel-as61976,global

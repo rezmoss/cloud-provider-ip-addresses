@@ -1,6 +1,6 @@
 # tor IP ranges - ipset restore format (hash:net)
-# Version: 186 | Generated: 2026-12-20 | Last changed: 2026-12-20
-# IPv4: 743 merged subnets, 1350 unique IPs
+# Version: 187 | Generated: 2026-12-21 | Last changed: 2026-12-21
+# IPv4: 739 merged subnets, 1346 unique IPs
 # IPv6: 0 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -30,7 +30,6 @@ add tor_v4 5.255.104.202/32
 add tor_v4 5.255.105.87/32
 add tor_v4 5.255.108.145/32
 add tor_v4 5.255.110.120/32
-add tor_v4 5.255.111.52/32
 add tor_v4 5.255.115.58/32
 add tor_v4 5.255.115.66/32
 add tor_v4 5.255.117.56/32
@@ -130,6 +129,7 @@ add tor_v4 45.133.73.35/32
 add tor_v4 45.133.73.184/32
 add tor_v4 45.137.69.13/32
 add tor_v4 45.137.69.48/32
+add tor_v4 45.137.69.146/32
 add tor_v4 45.137.201.54/32
 add tor_v4 45.137.201.100/32
 add tor_v4 45.138.12.70/32
@@ -175,7 +175,6 @@ add tor_v4 69.12.83.15/32
 add tor_v4 69.12.83.131/32
 add tor_v4 69.12.83.253/32
 add tor_v4 69.163.77.166/32
-add tor_v4 76.191.162.104/32
 add tor_v4 77.48.28.193/32
 add tor_v4 77.48.28.204/32
 add tor_v4 77.48.28.237/32
@@ -377,7 +376,6 @@ add tor_v4 141.98.11.62/32
 add tor_v4 141.239.158.222/32
 add tor_v4 141.255.167.132/32
 add tor_v4 142.249.174.14/32
-add tor_v4 142.254.112.221/32
 add tor_v4 143.20.166.14/32
 add tor_v4 143.20.185.77/32
 add tor_v4 146.19.198.230/32
@@ -428,7 +426,6 @@ add tor_v4 152.53.150.12/32
 add tor_v4 152.53.157.69/32
 add tor_v4 152.53.210.165/32
 add tor_v4 154.26.159.157/32
-add tor_v4 154.38.167.28/32
 add tor_v4 155.94.150.208/32
 add tor_v4 155.94.163.175/32
 add tor_v4 158.173.216.73/32
@@ -673,7 +670,6 @@ add tor_v4 194.15.115.238/32
 add tor_v4 194.32.107.172/32
 add tor_v4 194.48.248.57/32
 add tor_v4 194.53.137.42/32
-add tor_v4 194.53.137.102/32
 add tor_v4 194.53.137.156/32
 add tor_v4 194.55.167.14/32
 add tor_v4 195.20.205.214/32
@@ -693,7 +689,7 @@ add tor_v4 198.98.61.60/32
 add tor_v4 198.98.62.158/32
 add tor_v4 198.144.178.155/32
 add tor_v4 198.167.206.135/32
-add tor_v4 198.167.206.205/32
+add tor_v4 198.167.206.157/32
 add tor_v4 198.167.206.208/32
 add tor_v4 199.19.77.18/32
 add tor_v4 200.122.181.2/32
@@ -722,7 +718,6 @@ add tor_v4 204.137.14.53/32
 add tor_v4 204.137.14.92/32
 add tor_v4 204.137.14.104/31
 add tor_v4 204.137.14.106/32
-add tor_v4 204.194.29.4/32
 add tor_v4 205.185.113.8/32
 add tor_v4 205.185.113.180/32
 add tor_v4 205.185.113.210/32
@@ -749,5 +744,6 @@ add tor_v4 213.95.55.63/32
 add tor_v4 213.210.4.3/32
 add tor_v4 216.73.159.75/32
 add tor_v4 216.73.159.101/32
+add tor_v4 216.203.20.50/32
 add tor_v4 216.239.90.19/32
 add tor_v4 217.154.92.188/32

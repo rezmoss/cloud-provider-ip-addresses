@@ -1,0 +1,23 @@
+{
+  "provider": "qrator",
+  "version": 1,
+  "generated_date": "2026-12-21",
+  "last_changed_date": "2026-12-21",
+  "sources": [
+    "BGP announced prefixes via RIPE NCC RIPEstat"
+  ],
+  "ipv4": {
+    "cidrs": 17,
+    "merged_cidrs": 8,
+    "addresses": 5632
+  },
+  "ipv6": {
+    "cidrs": 16,
+    "merged_cidrs": 16,
+    "addresses": 158473249990003279995533787136
+  },
+  "total_entries": 33,
+  "content_sha256": "58dfc47fa8760661e0a5e21a5ceaec9adf37519e71284fedb590749a78e7b6e7",
+  "license": "CC0-1.0",
+  "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
+}
