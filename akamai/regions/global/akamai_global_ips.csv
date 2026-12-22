@@ -6071,7 +6071,6 @@ ip_address,ip_type,service,region
 104.119.46.0/24,IPv4,akamai-as20940,global
 104.119.47.0/24,IPv4,akamai-as20940,global
 104.119.96.0/22,IPv4,akamai-as16625,global
-104.119.100.0/22,IPv4,akamai-as16625,global
 104.119.104.0/22,IPv4,akamai-as16625,global
 104.119.184.0/22,IPv4,akamai-as16625,global
 104.119.188.0/22,IPv4,akamai-as20940,global

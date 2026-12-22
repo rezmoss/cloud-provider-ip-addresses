@@ -546,6 +546,12 @@
     "region": "global"
   },
   {
+    "ip_address": "216.30.170.0/24",
+    "ip_type": "IPv4",
+    "service": "leaseweb-as59253",
+    "region": "global"
+  },
+  {
     "ip_address": "2001:df1:800::/48",
     "ip_type": "IPv6",
     "service": "leaseweb-as59253",

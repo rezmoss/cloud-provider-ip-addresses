@@ -1,6 +1,6 @@
 # VK Cloud IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-21** · Total CIDRs: **45** · IPv4: **45** · IPv6: **0** · Services: **2** · Regions: **1**
+> Last updated: **2026-12-22** · Total CIDRs: **45** · IPv4: **45** · IPv6: **0** · Services: **2** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **VK Cloud**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

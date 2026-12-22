@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-20 02:24:14
+# Updated: 2026-12-22 02:21:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -404,12 +404,10 @@ iptables -A INPUT -s 81.17.56.0/21 -j ACCEPT
 iptables -A INPUT -s 81.31.208.0/24 -j ACCEPT
 iptables -A INPUT -s 81.171.0.0/19 -j ACCEPT
 iptables -A INPUT -s 82.21.230.0/24 -j ACCEPT
-iptables -A INPUT -s 82.21.232.0/24 -j ACCEPT
 iptables -A INPUT -s 82.21.250.0/23 -j ACCEPT
 iptables -A INPUT -s 82.21.252.0/24 -j ACCEPT
 iptables -A INPUT -s 82.22.55.0/24 -j ACCEPT
 iptables -A INPUT -s 82.22.221.0/24 -j ACCEPT
-iptables -A INPUT -s 82.22.228.0/24 -j ACCEPT
 iptables -A INPUT -s 82.22.234.0/24 -j ACCEPT
 iptables -A INPUT -s 82.22.251.0/24 -j ACCEPT
 iptables -A INPUT -s 82.22.252.0/24 -j ACCEPT
@@ -418,8 +416,6 @@ iptables -A INPUT -s 82.23.179.0/24 -j ACCEPT
 iptables -A INPUT -s 82.23.180.0/24 -j ACCEPT
 iptables -A INPUT -s 82.23.182.0/24 -j ACCEPT
 iptables -A INPUT -s 82.23.200.0/24 -j ACCEPT
-iptables -A INPUT -s 82.23.213.0/24 -j ACCEPT
-iptables -A INPUT -s 82.23.220.0/24 -j ACCEPT
 iptables -A INPUT -s 82.23.241.0/24 -j ACCEPT
 iptables -A INPUT -s 82.23.242.0/24 -j ACCEPT
 iptables -A INPUT -s 82.24.69.0/24 -j ACCEPT
@@ -431,27 +427,20 @@ iptables -A INPUT -s 82.24.252.0/24 -j ACCEPT
 iptables -A INPUT -s 82.25.30.0/24 -j ACCEPT
 iptables -A INPUT -s 82.25.166.0/23 -j ACCEPT
 iptables -A INPUT -s 82.25.172.0/23 -j ACCEPT
-iptables -A INPUT -s 82.25.221.0/24 -j ACCEPT
 iptables -A INPUT -s 82.25.251.0/24 -j ACCEPT
 iptables -A INPUT -s 82.25.252.0/24 -j ACCEPT
 iptables -A INPUT -s 82.26.127.0/24 -j ACCEPT
-iptables -A INPUT -s 82.26.209.0/24 -j ACCEPT
-iptables -A INPUT -s 82.26.215.0/24 -j ACCEPT
 iptables -A INPUT -s 82.26.224.0/24 -j ACCEPT
-iptables -A INPUT -s 82.26.227.0/24 -j ACCEPT
 iptables -A INPUT -s 82.26.251.0/24 -j ACCEPT
 iptables -A INPUT -s 82.26.252.0/24 -j ACCEPT
-iptables -A INPUT -s 82.27.208.0/23 -j ACCEPT
-iptables -A INPUT -s 82.27.211.0/24 -j ACCEPT
+iptables -A INPUT -s 82.27.208.0/24 -j ACCEPT
 iptables -A INPUT -s 82.27.215.0/24 -j ACCEPT
 iptables -A INPUT -s 82.27.221.0/24 -j ACCEPT
-iptables -A INPUT -s 82.27.224.0/24 -j ACCEPT
 iptables -A INPUT -s 82.27.230.0/24 -j ACCEPT
 iptables -A INPUT -s 82.27.251.0/24 -j ACCEPT
 iptables -A INPUT -s 82.27.252.0/24 -j ACCEPT
 iptables -A INPUT -s 82.29.208.0/24 -j ACCEPT
 iptables -A INPUT -s 82.29.231.0/24 -j ACCEPT
-iptables -A INPUT -s 82.29.232.0/24 -j ACCEPT
 iptables -A INPUT -s 82.29.250.0/23 -j ACCEPT
 iptables -A INPUT -s 82.29.252.0/24 -j ACCEPT
 iptables -A INPUT -s 82.38.138.0/24 -j ACCEPT
@@ -1147,6 +1136,7 @@ iptables -A INPUT -s 216.6.234.0/23 -j ACCEPT
 iptables -A INPUT -s 216.6.236.0/24 -j ACCEPT
 iptables -A INPUT -s 216.6.239.0/24 -j ACCEPT
 iptables -A INPUT -s 216.22.0.0/18 -j ACCEPT
+iptables -A INPUT -s 216.30.170.0/24 -j ACCEPT
 iptables -A INPUT -s 216.38.48.0/20 -j ACCEPT
 iptables -A INPUT -s 216.183.246.0/24 -j ACCEPT
 iptables -A INPUT -s 216.245.88.0/24 -j ACCEPT

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-11-14 02:21:56
+# Updated: 2026-12-22 02:21:55
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -21,22 +21,10 @@ ufw deny from 67.205.64.0/18
 ufw deny from 67.208.44.0/23
 ufw deny from 70.38.0.0/17
 ufw deny from 72.55.128.0/18
-ufw deny from 82.21.232.0/24
-ufw deny from 82.22.228.0/24
 ufw deny from 82.23.176.0/24
 ufw deny from 82.23.179.0/24
 ufw deny from 82.23.180.0/24
 ufw deny from 82.23.182.0/24
-ufw deny from 82.23.213.0/24
-ufw deny from 82.23.220.0/24
-ufw deny from 82.25.221.0/24
-ufw deny from 82.26.209.0/24
-ufw deny from 82.26.215.0/24
-ufw deny from 82.26.227.0/24
-ufw deny from 82.27.209.0/24
-ufw deny from 82.27.211.0/24
-ufw deny from 82.27.224.0/24
-ufw deny from 82.29.232.0/24
 ufw deny from 107.161.64.0/20
 ufw deny from 108.163.128.0/18
 ufw deny from 108.165.37.0/24

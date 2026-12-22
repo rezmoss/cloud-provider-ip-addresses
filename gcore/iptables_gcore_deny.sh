@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-19 02:19:27
+# Updated: 2026-12-22 02:24:30
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -299,10 +299,7 @@ iptables -A INPUT -s 92.223.116.204/30 -j DROP
 iptables -A INPUT -s 92.223.116.208/30 -j DROP
 iptables -A INPUT -s 92.223.116.212/31 -j DROP
 iptables -A INPUT -s 92.223.116.220/30 -j DROP
-iptables -A INPUT -s 92.223.116.224/30 -j DROP
-iptables -A INPUT -s 92.223.116.228/32 -j DROP
-iptables -A INPUT -s 92.223.116.230/31 -j DROP
-iptables -A INPUT -s 92.223.116.232/29 -j DROP
+iptables -A INPUT -s 92.223.116.224/28 -j DROP
 iptables -A INPUT -s 92.223.116.240/30 -j DROP
 iptables -A INPUT -s 92.223.116.244/32 -j DROP
 iptables -A INPUT -s 92.223.117.68/30 -j DROP
@@ -875,6 +872,7 @@ ip6tables -A INPUT -s 2a03:90c0:321:2803::208/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:321:2803::210/126 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:321:2803::217/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:321:2803::220/125 -j DROP
+ip6tables -A INPUT -s 2a03:90c0:321:2803::229/128 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:321:2803::230/125 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:321:2803::238/127 -j DROP
 ip6tables -A INPUT -s 2a03:90c0:321:2803::240/126 -j DROP
