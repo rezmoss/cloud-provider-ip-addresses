@@ -42,6 +42,7 @@ INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) V
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('52.108.201.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('52.109.100.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('52.111.249.0/24', 'IPv4');
+INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('52.123.233.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('52.143.218.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('52.239.218.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('2603:1010:400::/47', 'IPv6');
@@ -62,6 +63,7 @@ INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) V
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1723::/48', 'IPv6');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2010:21::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:2011:21::/64', 'IPv6');
+INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:52::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2001:c010::/60', 'IPv6');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:2202:28::/64', 'IPv6');
 INSERT INTO `azure_azurecloud.australiacentral2_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:241a::/48', 'IPv6');

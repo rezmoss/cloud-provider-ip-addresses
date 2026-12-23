@@ -1,6 +1,6 @@
 #!/bin/bash
 # Cdn77 IP Ranges
-# Updated: 2026-12-21 02:24:48
+# Updated: 2026-12-23 02:21:52
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -57,6 +57,7 @@ iptables -A INPUT -s 83.94.74.0/24 -j DROP
 iptables -A INPUT -s 83.94.76.0/24 -j DROP
 iptables -A INPUT -s 83.94.78.0/24 -j DROP
 iptables -A INPUT -s 83.94.84.0/24 -j DROP
+iptables -A INPUT -s 83.94.86.0/24 -j DROP
 iptables -A INPUT -s 84.17.34.0/23 -j DROP
 iptables -A INPUT -s 84.17.37.0/24 -j DROP
 iptables -A INPUT -s 84.17.38.0/23 -j DROP

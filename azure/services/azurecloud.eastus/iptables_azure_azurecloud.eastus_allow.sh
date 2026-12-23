@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-17 02:16:16
+# Updated: 2026-12-23 02:15:56
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -20,6 +20,7 @@ iptables -A INPUT -s 9.129.208.0/23 -j ACCEPT
 iptables -A INPUT -s 9.129.228.0/24 -j ACCEPT
 iptables -A INPUT -s 9.129.243.64/26 -j ACCEPT
 iptables -A INPUT -s 9.133.128.0/17 -j ACCEPT
+iptables -A INPUT -s 9.164.0.0/17 -j ACCEPT
 iptables -A INPUT -s 9.169.0.0/17 -j ACCEPT
 iptables -A INPUT -s 13.68.128.0/17 -j ACCEPT
 iptables -A INPUT -s 13.72.64.0/18 -j ACCEPT
@@ -471,10 +472,11 @@ iptables -A INPUT -s 57.151.0.0/17 -j ACCEPT
 iptables -A INPUT -s 57.152.0.0/17 -j ACCEPT
 iptables -A INPUT -s 57.154.192.0/18 -j ACCEPT
 iptables -A INPUT -s 57.157.32.0/22 -j ACCEPT
-iptables -A INPUT -s 57.157.104.0/27 -j ACCEPT
-iptables -A INPUT -s 57.157.104.32/28 -j ACCEPT
-iptables -A INPUT -s 57.157.104.48/29 -j ACCEPT
-iptables -A INPUT -s 57.157.104.56/30 -j ACCEPT
+iptables -A INPUT -s 57.157.104.0/25 -j ACCEPT
+iptables -A INPUT -s 57.157.104.128/28 -j ACCEPT
+iptables -A INPUT -s 57.157.104.144/29 -j ACCEPT
+iptables -A INPUT -s 57.157.104.152/30 -j ACCEPT
+iptables -A INPUT -s 57.157.104.156/31 -j ACCEPT
 iptables -A INPUT -s 57.162.128.0/17 -j ACCEPT
 iptables -A INPUT -s 57.163.16.0/23 -j ACCEPT
 iptables -A INPUT -s 57.163.26.0/23 -j ACCEPT

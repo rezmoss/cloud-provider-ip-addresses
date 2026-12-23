@@ -4260,6 +4260,18 @@
     "region": "westeurope"
   },
   {
+    "ip_address": "40.81.97.157/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "40.81.97.160/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
     "ip_address": "40.82.92.0/22",
     "ip_type": "IPv4",
     "service": "AzureCloud.westeurope",
@@ -8265,6 +8277,30 @@
     "ip_address": "72.145.133.160/29",
     "ip_type": "IPv4",
     "service": "AzureAttestation.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "72.145.145.176/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "72.145.146.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "72.145.146.152/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "72.145.146.192/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.WestEurope",
     "region": "westeurope"
   },
   {

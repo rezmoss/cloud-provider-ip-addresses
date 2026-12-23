@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-18 02:21:12
+# Updated: 2026-12-23 02:20:24
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -25,7 +25,7 @@ iptables -A INPUT -s 45.13.184.0/24 -j DROP
 iptables -A INPUT -s 45.13.187.0/24 -j DROP
 iptables -A INPUT -s 45.67.222.0/24 -j DROP
 iptables -A INPUT -s 45.85.160.0/24 -j DROP
-iptables -A INPUT -s 45.86.12.0/23 -j DROP
+iptables -A INPUT -s 45.86.13.0/24 -j DROP
 iptables -A INPUT -s 45.86.15.0/24 -j DROP
 iptables -A INPUT -s 45.86.246.0/23 -j DROP
 iptables -A INPUT -s 45.87.242.0/24 -j DROP
@@ -255,7 +255,6 @@ iptables -A INPUT -s 191.96.128.0/24 -j DROP
 iptables -A INPUT -s 193.5.145.0/24 -j DROP
 iptables -A INPUT -s 193.5.255.0/24 -j DROP
 iptables -A INPUT -s 193.8.56.0/24 -j DROP
-iptables -A INPUT -s 193.8.127.0/24 -j DROP
 iptables -A INPUT -s 193.9.249.0/24 -j DROP
 iptables -A INPUT -s 193.23.249.0/24 -j DROP
 iptables -A INPUT -s 193.23.250.0/24 -j DROP
@@ -293,7 +292,7 @@ iptables -A INPUT -s 194.60.71.0/24 -j DROP
 iptables -A INPUT -s 194.62.31.0/24 -j DROP
 iptables -A INPUT -s 194.150.208.0/23 -j DROP
 iptables -A INPUT -s 194.169.245.0/24 -j DROP
-iptables -A INPUT -s 195.66.26.0/23 -j DROP
+iptables -A INPUT -s 195.66.27.0/24 -j DROP
 iptables -A INPUT -s 195.93.238.0/23 -j DROP
 iptables -A INPUT -s 195.144.10.0/24 -j DROP
 iptables -A INPUT -s 195.158.193.0/24 -j DROP
@@ -347,7 +346,6 @@ ip6tables -A INPUT -s 2a09:17c0:acab::/48 -j DROP
 ip6tables -A INPUT -s 2a09:17c1:11::/48 -j DROP
 ip6tables -A INPUT -s 2a09:17c1:22::/48 -j DROP
 ip6tables -A INPUT -s 2a09:17c1:33::/48 -j DROP
-ip6tables -A INPUT -s 2a09:17c2::/32 -j DROP
 ip6tables -A INPUT -s 2a09:7300::/29 -j DROP
 ip6tables -A INPUT -s 2a09:db40::/48 -j DROP
 ip6tables -A INPUT -s 2a0a:2340::/29 -j DROP

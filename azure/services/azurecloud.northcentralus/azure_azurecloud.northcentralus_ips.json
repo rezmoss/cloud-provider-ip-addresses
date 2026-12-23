@@ -78,6 +78,12 @@
     "region": "northcentralus"
   },
   {
+    "ip_address": "9.164.128.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northcentralus",
+    "region": "northcentralus"
+  },
+  {
     "ip_address": "13.105.26.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.northcentralus",
@@ -1585,6 +1591,12 @@
   },
   {
     "ip_address": "145.190.161.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northcentralus",
+    "region": "northcentralus"
+  },
+  {
+    "ip_address": "145.190.214.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.northcentralus",
     "region": "northcentralus"

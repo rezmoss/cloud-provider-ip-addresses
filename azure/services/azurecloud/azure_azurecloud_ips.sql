@@ -450,6 +450,8 @@ INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.123.198
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.123.200.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.123.204.0/22', 'IPv4');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.123.208.0/20', 'IPv4');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.123.230.0/23', 'IPv4');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.123.232.0/21', 'IPv4');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.125.128.0/20', 'IPv4');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.136.0.0/13', 'IPv4');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('52.146.0.0/15', 'IPv4');
@@ -1739,6 +1741,15 @@ INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4c::/55', 'IPv6');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4d::/56', 'IPv6');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4e::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4f::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:50::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:51::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:52::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:53::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:54::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:55::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:56::/56', 'IPv6');
+INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:57::/56', 'IPv6');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:ff::/48', 'IPv6');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:100::/55', 'IPv6');
 INSERT INTO `azure_azurecloud_ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:100:200::/56', 'IPv6');

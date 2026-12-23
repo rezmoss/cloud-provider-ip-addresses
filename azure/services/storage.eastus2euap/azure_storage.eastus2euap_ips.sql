@@ -61,6 +61,7 @@ INSERT INTO `azure_storage.eastus2euap_ips` (`ip_address`, `ip_type`) VALUES ('5
 INSERT INTO `azure_storage.eastus2euap_ips` (`ip_address`, `ip_type`) VALUES ('57.150.50.0/23', 'IPv4');
 INSERT INTO `azure_storage.eastus2euap_ips` (`ip_address`, `ip_type`) VALUES ('57.150.64.0/23', 'IPv4');
 INSERT INTO `azure_storage.eastus2euap_ips` (`ip_address`, `ip_type`) VALUES ('57.150.206.0/23', 'IPv4');
+INSERT INTO `azure_storage.eastus2euap_ips` (`ip_address`, `ip_type`) VALUES ('57.163.124.0/23', 'IPv4');
 INSERT INTO `azure_storage.eastus2euap_ips` (`ip_address`, `ip_type`) VALUES ('135.130.25.0/27', 'IPv4');
 INSERT INTO `azure_storage.eastus2euap_ips` (`ip_address`, `ip_type`) VALUES ('135.130.25.32/27', 'IPv4');
 INSERT INTO `azure_storage.eastus2euap_ips` (`ip_address`, `ip_type`) VALUES ('135.130.25.64/27', 'IPv4');

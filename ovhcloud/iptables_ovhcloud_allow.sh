@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-22 02:20:15
+# Updated: 2026-12-23 02:18:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -25,6 +25,7 @@ iptables -A INPUT -s 5.182.19.0/24 -j ACCEPT
 iptables -A INPUT -s 5.196.0.0/16 -j ACCEPT
 iptables -A INPUT -s 5.230.153.0/24 -j ACCEPT
 iptables -A INPUT -s 5.231.73.0/24 -j ACCEPT
+iptables -A INPUT -s 5.231.79.0/24 -j ACCEPT
 iptables -A INPUT -s 5.231.88.0/24 -j ACCEPT
 iptables -A INPUT -s 5.231.207.0/24 -j ACCEPT
 iptables -A INPUT -s 8.7.244.0/24 -j ACCEPT
@@ -141,7 +142,6 @@ iptables -A INPUT -s 51.241.47.0/24 -j ACCEPT
 iptables -A INPUT -s 51.254.0.0/15 -j ACCEPT
 iptables -A INPUT -s 54.36.0.0/14 -j ACCEPT
 iptables -A INPUT -s 57.128.0.0/14 -j ACCEPT
-iptables -A INPUT -s 62.76.224.0/24 -j ACCEPT
 iptables -A INPUT -s 62.84.161.0/24 -j ACCEPT
 iptables -A INPUT -s 62.122.126.0/24 -j ACCEPT
 iptables -A INPUT -s 62.144.36.0/24 -j ACCEPT
@@ -187,7 +187,7 @@ iptables -A INPUT -s 79.137.0.0/17 -j ACCEPT
 iptables -A INPUT -s 79.172.216.0/24 -j ACCEPT
 iptables -A INPUT -s 79.175.105.0/24 -j ACCEPT
 iptables -A INPUT -s 79.176.29.0/24 -j ACCEPT
-iptables -A INPUT -s 79.176.122.0/24 -j ACCEPT
+iptables -A INPUT -s 79.176.122.0/23 -j ACCEPT
 iptables -A INPUT -s 79.180.32.0/23 -j ACCEPT
 iptables -A INPUT -s 79.182.33.0/24 -j ACCEPT
 iptables -A INPUT -s 79.182.115.0/24 -j ACCEPT
@@ -310,6 +310,7 @@ iptables -A INPUT -s 108.186.89.0/24 -j ACCEPT
 iptables -A INPUT -s 109.65.19.0/24 -j ACCEPT
 iptables -A INPUT -s 109.65.29.0/24 -j ACCEPT
 iptables -A INPUT -s 109.66.59.0/24 -j ACCEPT
+iptables -A INPUT -s 109.66.133.0/24 -j ACCEPT
 iptables -A INPUT -s 109.105.195.0/24 -j ACCEPT
 iptables -A INPUT -s 109.110.184.0/24 -j ACCEPT
 iptables -A INPUT -s 109.122.15.0/24 -j ACCEPT
@@ -331,6 +332,7 @@ iptables -A INPUT -s 135.126.0.0/24 -j ACCEPT
 iptables -A INPUT -s 135.126.26.0/24 -j ACCEPT
 iptables -A INPUT -s 135.126.76.0/24 -j ACCEPT
 iptables -A INPUT -s 135.126.100.0/24 -j ACCEPT
+iptables -A INPUT -s 135.126.118.0/24 -j ACCEPT
 iptables -A INPUT -s 135.148.0.0/16 -j ACCEPT
 iptables -A INPUT -s 136.0.95.0/24 -j ACCEPT
 iptables -A INPUT -s 136.143.200.0/24 -j ACCEPT
@@ -501,6 +503,7 @@ iptables -A INPUT -s 176.97.209.0/24 -j ACCEPT
 iptables -A INPUT -s 176.105.231.0/24 -j ACCEPT
 iptables -A INPUT -s 177.111.0.0/19 -j ACCEPT
 iptables -A INPUT -s 177.111.111.0/24 -j ACCEPT
+iptables -A INPUT -s 177.122.168.0/22 -j ACCEPT
 iptables -A INPUT -s 177.177.242.0/24 -j ACCEPT
 iptables -A INPUT -s 178.32.0.0/15 -j ACCEPT
 iptables -A INPUT -s 178.83.45.0/24 -j ACCEPT
@@ -580,6 +583,7 @@ iptables -A INPUT -s 192.152.126.0/24 -j ACCEPT
 iptables -A INPUT -s 192.177.90.0/24 -j ACCEPT
 iptables -A INPUT -s 192.207.105.0/24 -j ACCEPT
 iptables -A INPUT -s 192.240.152.0/21 -j ACCEPT
+iptables -A INPUT -s 193.0.158.0/24 -j ACCEPT
 iptables -A INPUT -s 193.17.223.0/24 -j ACCEPT
 iptables -A INPUT -s 193.19.76.0/23 -j ACCEPT
 iptables -A INPUT -s 193.22.106.0/24 -j ACCEPT
@@ -625,6 +629,7 @@ iptables -A INPUT -s 199.195.140.0/23 -j ACCEPT
 iptables -A INPUT -s 199.204.24.0/24 -j ACCEPT
 iptables -A INPUT -s 199.235.0.0/23 -j ACCEPT
 iptables -A INPUT -s 199.235.161.0/24 -j ACCEPT
+iptables -A INPUT -s 201.4.30.0/24 -j ACCEPT
 iptables -A INPUT -s 201.24.196.0/24 -j ACCEPT
 iptables -A INPUT -s 201.50.22.0/24 -j ACCEPT
 iptables -A INPUT -s 202.2.60.0/22 -j ACCEPT
@@ -648,6 +653,7 @@ iptables -A INPUT -s 207.244.209.0/24 -j ACCEPT
 iptables -A INPUT -s 208.64.136.0/21 -j ACCEPT
 iptables -A INPUT -s 208.79.138.0/24 -j ACCEPT
 iptables -A INPUT -s 208.122.8.0/24 -j ACCEPT
+iptables -A INPUT -s 209.102.230.0/24 -j ACCEPT
 iptables -A INPUT -s 209.112.80.0/22 -j ACCEPT
 iptables -A INPUT -s 209.126.71.0/24 -j ACCEPT
 iptables -A INPUT -s 209.151.124.0/24 -j ACCEPT
@@ -690,6 +696,7 @@ ip6tables -A INPUT -s 2a03:bf80::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a03:bf80:3::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a03:bf80:4::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a06:de00:de00::/48 -j ACCEPT
+ip6tables -A INPUT -s 2a09:54c5:f20::/43 -j ACCEPT
 ip6tables -A INPUT -s 2a0b:4e07:b80::/48 -j ACCEPT
 ip6tables -A INPUT -s 2a10:ccc0:ccc0::/47 -j ACCEPT
 ip6tables -A INPUT -s 2a10:fa80:16::/48 -j ACCEPT

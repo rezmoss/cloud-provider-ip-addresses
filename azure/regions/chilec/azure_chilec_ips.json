@@ -1,5 +1,11 @@
 [
   {
+    "ip_address": "9.140.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.chilec",
+    "region": "chilec"
+  },
+  {
     "ip_address": "20.20.32.128/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.chilec",

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-17 02:16:38
+# Updated: 2026-12-23 02:16:17
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -270,6 +270,7 @@ ufw allow from 52.108.116.0/24
 ufw allow from 52.109.165.0/24
 ufw allow from 52.111.208.0/24
 ufw allow from 52.123.193.0/24
+ufw allow from 52.123.238.0/24
 ufw allow from 52.138.64.0/20
 ufw allow from 52.138.88.0/21
 ufw allow from 52.143.212.0/23
@@ -342,6 +343,7 @@ ufw allow from 57.157.50.104/30
 ufw allow from 57.157.50.234/31
 ufw allow from 57.157.50.236/30
 ufw allow from 57.157.50.248/31
+ufw allow from 57.163.124.0/23
 ufw allow from 68.220.64.0/20
 ufw allow from 68.220.80.0/21
 ufw allow from 68.220.96.0/19
@@ -596,6 +598,7 @@ ufw allow from 2603:1061:1702::/48
 ufw allow from 2603:1061:2010:1d::/64
 ufw allow from 2603:1061:2011:1d::/64
 ufw allow from 2603:1063:26::/56
+ufw allow from 2603:1063:56::/56
 ufw allow from 2603:1063:126::/55
 ufw allow from 2603:1063:126:200::/64
 ufw allow from 2603:1063:226::/55

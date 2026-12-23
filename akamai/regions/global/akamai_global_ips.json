@@ -900,12 +900,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2.16.228.0/22",
-    "ip_type": "IPv4",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
     "ip_address": "2.16.232.0/22",
     "ip_type": "IPv4",
     "service": "akamai-as16625",

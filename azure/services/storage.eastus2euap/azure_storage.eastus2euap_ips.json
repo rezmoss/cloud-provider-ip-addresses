@@ -330,6 +330,12 @@
     "region": "eastus2euap"
   },
   {
+    "ip_address": "57.163.124.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.EastUS2EUAP",
+    "region": "eastus2euap"
+  },
+  {
     "ip_address": "135.130.25.0/27",
     "ip_type": "IPv4",
     "service": "Storage.EastUS2EUAP",

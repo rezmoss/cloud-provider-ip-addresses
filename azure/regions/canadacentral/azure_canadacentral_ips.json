@@ -576,6 +576,12 @@
     "region": "canadacentral"
   },
   {
+    "ip_address": "9.173.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
+  },
+  {
     "ip_address": "13.71.160.0/19",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
@@ -2664,19 +2670,13 @@
     "region": "canadacentral"
   },
   {
-    "ip_address": "40.120.186.128/29",
+    "ip_address": "40.120.186.128/27",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
     "region": "canadacentral"
   },
   {
-    "ip_address": "40.120.186.136/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.canadacentral",
-    "region": "canadacentral"
-  },
-  {
-    "ip_address": "40.120.186.140/31",
+    "ip_address": "40.120.186.160/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
     "region": "canadacentral"

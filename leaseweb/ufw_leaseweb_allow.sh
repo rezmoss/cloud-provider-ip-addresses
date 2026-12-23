@@ -1,6 +1,6 @@
 #!/bin/bash
 # Leaseweb IP Ranges
-# Updated: 2026-12-22 02:21:55
+# Updated: 2026-12-23 02:20:24
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -187,7 +187,7 @@ ufw allow from 45.81.24.0/24
 ufw allow from 45.81.149.0/24
 ufw allow from 45.83.185.0/24
 ufw allow from 45.85.160.0/22
-ufw allow from 45.86.12.0/23
+ufw allow from 45.86.13.0/24
 ufw allow from 45.86.15.0/24
 ufw allow from 45.86.246.0/23
 ufw allow from 45.87.241.0/24
@@ -988,7 +988,6 @@ ufw allow from 193.5.145.0/24
 ufw allow from 193.5.255.0/24
 ufw allow from 193.8.8.0/24
 ufw allow from 193.8.56.0/24
-ufw allow from 193.8.127.0/24
 ufw allow from 193.8.234.0/24
 ufw allow from 193.9.249.0/24
 ufw allow from 193.23.249.0/24
@@ -1046,7 +1045,7 @@ ufw allow from 195.40.70.0/23
 ufw allow from 195.40.120.0/22
 ufw allow from 195.40.160.0/23
 ufw allow from 195.54.32.0/23
-ufw allow from 195.66.26.0/23
+ufw allow from 195.66.27.0/24
 ufw allow from 195.85.19.0/24
 ufw allow from 195.93.238.0/23
 ufw allow from 195.144.10.0/24
@@ -1095,6 +1094,8 @@ ufw allow from 203.23.128.0/24
 ufw allow from 203.24.92.0/24
 ufw allow from 203.167.7.0/24
 ufw allow from 204.19.134.0/24
+ufw allow from 204.138.156.0/23
+ufw allow from 205.189.135.0/24
 ufw allow from 205.189.160.0/24
 ufw allow from 205.236.34.0/24
 ufw allow from 206.83.129.0/24
@@ -1213,7 +1214,6 @@ ufw allow from 2a09:17c0:acab::/48
 ufw allow from 2a09:17c1:11::/48
 ufw allow from 2a09:17c1:22::/48
 ufw allow from 2a09:17c1:33::/48
-ufw allow from 2a09:17c2::/32
 ufw allow from 2a09:30c0::/29
 ufw allow from 2a09:43c0::/29
 ufw allow from 2a09:7300::/29
@@ -1413,7 +1413,6 @@ ufw allow from 2a13:1380::/29
 ufw allow from 2a13:1480::/29
 ufw allow from 2a13:18c0:1::/48
 ufw allow from 2a13:18c6:a::/48
-ufw allow from 2a13:18c6:66::/48
 ufw allow from 2a13:2cc0::/29
 ufw allow from 2a13:2d40::/29
 ufw allow from 2a13:2dc0::/29

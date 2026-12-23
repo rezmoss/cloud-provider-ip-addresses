@@ -450,12 +450,6 @@
     "region": "global"
   },
   {
-    "ip_address": "120.49.248.0/21",
-    "ip_type": "IPv4",
-    "service": "baidu-as38365",
-    "region": "global"
-  },
-  {
     "ip_address": "120.49.248.0/22",
     "ip_type": "IPv4",
     "service": "baidu-as38365",
@@ -1075,18 +1069,6 @@
   },
   {
     "ip_address": "240c:409f:4::/46",
-    "ip_type": "IPv6",
-    "service": "baidu-as38365",
-    "region": "global"
-  },
-  {
-    "ip_address": "240c:409f:4::/47",
-    "ip_type": "IPv6",
-    "service": "baidu-as38365",
-    "region": "global"
-  },
-  {
-    "ip_address": "240c:409f:6::/47",
     "ip_type": "IPv6",
     "service": "baidu-as38365",
     "region": "global"

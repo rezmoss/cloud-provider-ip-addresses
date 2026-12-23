@@ -342,6 +342,12 @@
     "region": "westus3"
   },
   {
+    "ip_address": "9.157.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus3",
+    "region": "westus3"
+  },
+  {
     "ip_address": "13.104.253.48/28",
     "ip_type": "IPv4",
     "service": "DataFactory.WestUS3",
@@ -3054,37 +3060,19 @@
     "region": "westus3"
   },
   {
-    "ip_address": "57.157.131.0/26",
+    "ip_address": "57.157.131.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus3",
     "region": "westus3"
   },
   {
-    "ip_address": "57.157.131.64/27",
+    "ip_address": "57.157.131.128/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus3",
     "region": "westus3"
   },
   {
-    "ip_address": "57.157.131.96/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westus3",
-    "region": "westus3"
-  },
-  {
-    "ip_address": "57.157.131.112/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westus3",
-    "region": "westus3"
-  },
-  {
-    "ip_address": "57.157.131.120/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westus3",
-    "region": "westus3"
-  },
-  {
-    "ip_address": "57.157.131.124/31",
+    "ip_address": "57.157.131.192/30",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus3",
     "region": "westus3"
@@ -3157,6 +3145,18 @@
   },
   {
     "ip_address": "57.163.122.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.WestUS3",
+    "region": "westus3"
+  },
+  {
+    "ip_address": "57.163.128.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus3",
+    "region": "westus3"
+  },
+  {
+    "ip_address": "57.163.128.0/23",
     "ip_type": "IPv4",
     "service": "Storage.WestUS3",
     "region": "westus3"
@@ -3367,6 +3367,12 @@
   },
   {
     "ip_address": "145.190.62.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus3",
+    "region": "westus3"
+  },
+  {
+    "ip_address": "145.190.90.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus3",
     "region": "westus3"

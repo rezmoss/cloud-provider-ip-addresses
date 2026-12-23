@@ -1,13 +1,13 @@
 {
   "provider": "zscaler",
-  "version": 68,
-  "generated_date": "2026-12-22",
-  "last_changed_date": "2026-12-19",
+  "version": 69,
+  "generated_date": "2026-12-23",
+  "last_changed_date": "2026-12-23",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 996,
+    "cidrs": 997,
     "merged_cidrs": 144,
     "addresses": 824320
   },
@@ -16,8 +16,8 @@
     "merged_cidrs": 37,
     "addresses": 19519316283497802654805917696
   },
-  "total_entries": 1077,
-  "content_sha256": "9fe8b869b5b5e3eac6d1bfe8e6d53dbdb06b5177b6981af936a20f3744010144",
+  "total_entries": 1078,
+  "content_sha256": "4b2aeb146ed795610ac7f5f74ff50dac4550a7c26e0f23a5a77bac6c4b39eb7d",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

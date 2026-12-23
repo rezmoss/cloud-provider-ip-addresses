@@ -6,6 +6,10 @@ CREATE TABLE IF NOT EXISTS `azure_azuresecuritycenter.centralus_ips` (
   PRIMARY KEY (`ip_address`)
 );
 
+INSERT INTO `azure_azuresecuritycenter.centralus_ips` (`ip_address`, `ip_type`) VALUES ('9.132.115.72/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter.centralus_ips` (`ip_address`, `ip_type`) VALUES ('9.132.115.96/27', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter.centralus_ips` (`ip_address`, `ip_type`) VALUES ('9.132.118.8/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter.centralus_ips` (`ip_address`, `ip_type`) VALUES ('9.132.118.64/27', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter.centralus_ips` (`ip_address`, `ip_type`) VALUES ('20.15.210.128/26', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter.centralus_ips` (`ip_address`, `ip_type`) VALUES ('20.44.10.224/27', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter.centralus_ips` (`ip_address`, `ip_type`) VALUES ('130.131.135.64/27', 'IPv4');

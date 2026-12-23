@@ -40,6 +40,7 @@ ip_address,ip_type,service,region
 52.108.115.0/24,IPv4,AzureCloud.austriaeast,austriaeast
 52.108.155.0/24,IPv4,AzureCloud.austriaeast,austriaeast
 52.109.168.0/24,IPv4,AzureCloud.austriaeast,austriaeast
+52.123.235.0/24,IPv4,AzureCloud.austriaeast,austriaeast
 52.253.203.0/24,IPv4,AzureCloud.austriaeast,austriaeast
 57.150.117.0/24,IPv4,AzureCloud.austriaeast,austriaeast
 57.150.117.0/24,IPv4,Storage.AustriaEast,austriaeast
@@ -165,7 +166,7 @@ ip_address,ip_type,service,region
 68.210.248.0/25,IPv4,PowerPlatformInfra.AustriaEast,austriaeast
 68.210.252.0/22,IPv4,AzureEventGrid.AustriaEast,austriaeast
 70.152.248.0/24,IPv4,AzureCloud.austriaeast,austriaeast
-74.148.0.0/17,IPv4,AzureCloud.austriaeast,austriaeast
+74.148.0.0/16,IPv4,AzureCloud.austriaeast,austriaeast
 74.148.7.0/24,IPv4,AzureMonitor.AustriaEast,austriaeast
 74.148.13.36/30,IPv4,AzureAttestation.AustriaEast,austriaeast
 74.148.13.40/29,IPv4,AzureAttestation.AustriaEast,austriaeast
@@ -281,6 +282,7 @@ ip_address,ip_type,service,region
 2603:1061:2010:3d::/64,IPv6,AzureCloud.austriaeast,austriaeast
 2603:1061:2010:3d::/117,IPv6,WindowsVirtualDesktop.AustriaEast,austriaeast
 2603:1061:2011:3d::/64,IPv6,AzureCloud.austriaeast,austriaeast
+2603:1063:54::/56,IPv6,AzureCloud.austriaeast,austriaeast
 2603:1063:13a::/56,IPv6,AzureCloud.austriaeast,austriaeast
 2603:1063:633::/56,IPv6,AzureCloud.austriaeast,austriaeast
 2603:1063:703::/56,IPv6,AzureCloud.austriaeast,austriaeast

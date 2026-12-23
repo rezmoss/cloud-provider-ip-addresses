@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-10-30 02:19:37
+# Updated: 2026-12-23 02:15:57
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -23,6 +23,7 @@ iptables -A INPUT -s 4.199.164.64/27 -j ACCEPT
 iptables -A INPUT -s 4.204.16.0/23 -j ACCEPT
 iptables -A INPUT -s 4.207.250.0/24 -j ACCEPT
 iptables -A INPUT -s 4.207.251.0/26 -j ACCEPT
+iptables -A INPUT -s 4.208.161.200/29 -j ACCEPT
 iptables -A INPUT -s 4.220.175.224/27 -j ACCEPT
 iptables -A INPUT -s 4.220.176.128/26 -j ACCEPT
 iptables -A INPUT -s 4.220.177.0/24 -j ACCEPT
@@ -55,6 +56,10 @@ iptables -A INPUT -s 4.243.94.0/23 -j ACCEPT
 iptables -A INPUT -s 4.243.96.0/22 -j ACCEPT
 iptables -A INPUT -s 4.243.100.0/24 -j ACCEPT
 iptables -A INPUT -s 4.253.63.64/26 -j ACCEPT
+iptables -A INPUT -s 9.132.115.72/29 -j ACCEPT
+iptables -A INPUT -s 9.132.115.96/27 -j ACCEPT
+iptables -A INPUT -s 9.132.118.8/29 -j ACCEPT
+iptables -A INPUT -s 9.132.118.64/27 -j ACCEPT
 iptables -A INPUT -s 9.160.66.136/30 -j ACCEPT
 iptables -A INPUT -s 9.160.66.208/28 -j ACCEPT
 iptables -A INPUT -s 9.160.67.128/25 -j ACCEPT
@@ -220,6 +225,12 @@ iptables -A INPUT -s 70.156.174.32/27 -j ACCEPT
 iptables -A INPUT -s 70.156.174.64/26 -j ACCEPT
 iptables -A INPUT -s 70.156.175.0/24 -j ACCEPT
 iptables -A INPUT -s 70.157.170.64/28 -j ACCEPT
+iptables -A INPUT -s 72.145.20.40/29 -j ACCEPT
+iptables -A INPUT -s 72.145.66.32/27 -j ACCEPT
+iptables -A INPUT -s 72.145.145.176/29 -j ACCEPT
+iptables -A INPUT -s 72.145.146.64/27 -j ACCEPT
+iptables -A INPUT -s 72.145.146.152/29 -j ACCEPT
+iptables -A INPUT -s 72.145.146.192/27 -j ACCEPT
 iptables -A INPUT -s 72.155.32.32/27 -j ACCEPT
 iptables -A INPUT -s 72.155.32.64/26 -j ACCEPT
 iptables -A INPUT -s 72.155.33.0/24 -j ACCEPT
@@ -356,7 +367,12 @@ iptables -A INPUT -s 135.235.28.0/27 -j ACCEPT
 iptables -A INPUT -s 135.237.168.0/24 -j ACCEPT
 iptables -A INPUT -s 158.158.128.0/25 -j ACCEPT
 iptables -A INPUT -s 168.61.140.64/27 -j ACCEPT
+iptables -A INPUT -s 172.129.202.160/27 -j ACCEPT
+iptables -A INPUT -s 172.151.132.128/27 -j ACCEPT
+iptables -A INPUT -s 172.151.132.160/29 -j ACCEPT
 iptables -A INPUT -s 172.169.156.128/28 -j ACCEPT
+iptables -A INPUT -s 172.176.17.40/29 -j ACCEPT
+iptables -A INPUT -s 172.176.17.64/27 -j ACCEPT
 iptables -A INPUT -s 172.179.36.0/24 -j ACCEPT
 iptables -A INPUT -s 172.179.37.0/26 -j ACCEPT
 iptables -A INPUT -s 172.184.92.0/22 -j ACCEPT

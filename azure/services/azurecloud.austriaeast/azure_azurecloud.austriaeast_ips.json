@@ -234,6 +234,12 @@
     "region": "austriaeast"
   },
   {
+    "ip_address": "52.123.235.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.austriaeast",
+    "region": "austriaeast"
+  },
+  {
     "ip_address": "52.253.203.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.austriaeast",
@@ -264,7 +270,7 @@
     "region": "austriaeast"
   },
   {
-    "ip_address": "74.148.0.0/17",
+    "ip_address": "74.148.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.austriaeast",
     "region": "austriaeast"
@@ -445,6 +451,12 @@
   },
   {
     "ip_address": "2603:1061:2011:3d::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.austriaeast",
+    "region": "austriaeast"
+  },
+  {
+    "ip_address": "2603:1063:54::/56",
     "ip_type": "IPv6",
     "service": "AzureCloud.austriaeast",
     "region": "austriaeast"

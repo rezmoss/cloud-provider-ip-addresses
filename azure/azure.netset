@@ -1,7 +1,7 @@
 # azure IP ranges - ipset restore format (hash:net)
-# Version: 27 | Generated: 2026-12-22 | Last changed: 2026-12-17
-# IPv4: 961 merged subnets, 66064256 unique IPs
-# IPv6: 1319 merged subnets
+# Version: 28 | Generated: 2026-12-23 | Last changed: 2026-12-23
+# IPv4: 963 merged subnets, 66066816 unique IPs
+# IPv6: 1328 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < azure.netset
@@ -476,6 +476,8 @@ add azure_v4 52.123.198.0/23
 add azure_v4 52.123.200.0/23
 add azure_v4 52.123.204.0/22
 add azure_v4 52.123.208.0/20
+add azure_v4 52.123.230.0/23
+add azure_v4 52.123.232.0/21
 add azure_v4 52.125.128.0/19
 add azure_v4 52.136.0.0/13
 add azure_v4 52.146.0.0/15
@@ -1752,6 +1754,15 @@ add azure_v6 2603:1063:4b::/55
 add azure_v6 2603:1063:4c::/55
 add azure_v6 2603:1063:4d::/56
 add azure_v6 2603:1063:4e::/56
+add azure_v6 2603:1063:4f::/56
+add azure_v6 2603:1063:50::/56
+add azure_v6 2603:1063:51::/56
+add azure_v6 2603:1063:52::/56
+add azure_v6 2603:1063:53::/56
+add azure_v6 2603:1063:54::/56
+add azure_v6 2603:1063:55::/56
+add azure_v6 2603:1063:56::/56
+add azure_v6 2603:1063:57::/56
 add azure_v6 2603:1063:ff::/48
 add azure_v6 2603:1063:100::/55
 add azure_v6 2603:1063:100:200::/56

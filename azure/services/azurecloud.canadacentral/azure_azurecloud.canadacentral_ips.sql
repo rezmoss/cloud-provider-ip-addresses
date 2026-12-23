@@ -19,6 +19,7 @@ INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('9.129.241.192/26', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('9.129.247.64/27', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('9.129.248.16/28', 'IPv4');
+INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('9.173.0.0/17', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('13.71.160.0/19', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('13.88.224.0/19', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('13.104.151.192/26', 'IPv4');
@@ -98,9 +99,8 @@ INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.107.194.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.184.0/23', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.186.0/25', 'IPv4');
-INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.186.128/29', 'IPv4');
-INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.186.136/30', 'IPv4');
-INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.186.140/31', 'IPv4');
+INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.186.128/27', 'IPv4');
+INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.186.160/31', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.126.11.0/25', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('40.126.33.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.canadacentral_ips` (`ip_address`, `ip_type`) VALUES ('48.208.49.0/24', 'IPv4');

@@ -1,6 +1,6 @@
 # OVHcloud IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-22** · Total CIDRs: **841** · IPv4: **782** · IPv6: **59** · Services: **1** · Regions: **1**
+> Last updated: **2026-12-23** · Total CIDRs: **850** · IPv4: **789** · IPv6: **61** · Services: **1** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **OVHcloud**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-17 02:16:14
+# Updated: 2026-12-23 02:15:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -33,6 +33,7 @@ iptables -A INPUT -s 9.129.251.0/27 -j DROP
 iptables -A INPUT -s 9.129.251.48/28 -j DROP
 iptables -A INPUT -s 9.129.251.64/26 -j DROP
 iptables -A INPUT -s 9.129.251.128/26 -j DROP
+iptables -A INPUT -s 9.157.0.0/17 -j DROP
 iptables -A INPUT -s 13.105.66.32/27 -j DROP
 iptables -A INPUT -s 13.105.66.128/28 -j DROP
 iptables -A INPUT -s 13.105.66.160/27 -j DROP
@@ -173,18 +174,16 @@ iptables -A INPUT -s 57.154.0.0/17 -j DROP
 iptables -A INPUT -s 57.157.8.0/22 -j DROP
 iptables -A INPUT -s 57.157.128.0/23 -j DROP
 iptables -A INPUT -s 57.157.130.0/24 -j DROP
-iptables -A INPUT -s 57.157.131.0/26 -j DROP
-iptables -A INPUT -s 57.157.131.64/27 -j DROP
-iptables -A INPUT -s 57.157.131.96/28 -j DROP
-iptables -A INPUT -s 57.157.131.112/29 -j DROP
-iptables -A INPUT -s 57.157.131.120/30 -j DROP
-iptables -A INPUT -s 57.157.131.124/31 -j DROP
+iptables -A INPUT -s 57.157.131.0/25 -j DROP
+iptables -A INPUT -s 57.157.131.128/26 -j DROP
+iptables -A INPUT -s 57.157.131.192/30 -j DROP
 iptables -A INPUT -s 57.163.18.0/23 -j DROP
 iptables -A INPUT -s 57.163.46.0/23 -j DROP
 iptables -A INPUT -s 57.163.82.0/23 -j DROP
 iptables -A INPUT -s 57.163.92.0/23 -j DROP
 iptables -A INPUT -s 57.163.98.0/23 -j DROP
 iptables -A INPUT -s 57.163.122.0/23 -j DROP
+iptables -A INPUT -s 57.163.128.0/23 -j DROP
 iptables -A INPUT -s 57.171.114.0/24 -j DROP
 iptables -A INPUT -s 70.152.40.0/24 -j DROP
 iptables -A INPUT -s 70.152.67.0/24 -j DROP
@@ -202,6 +201,7 @@ iptables -A INPUT -s 135.130.244.0/24 -j DROP
 iptables -A INPUT -s 135.130.245.0/25 -j DROP
 iptables -A INPUT -s 135.234.0.0/17 -j DROP
 iptables -A INPUT -s 145.190.62.0/24 -j DROP
+iptables -A INPUT -s 145.190.90.0/24 -j DROP
 iptables -A INPUT -s 145.190.172.0/24 -j DROP
 iptables -A INPUT -s 145.190.186.0/24 -j DROP
 iptables -A INPUT -s 145.190.200.0/24 -j DROP

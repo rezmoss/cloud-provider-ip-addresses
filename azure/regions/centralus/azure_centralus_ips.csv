@@ -28,7 +28,12 @@ ip_address,ip_type,service,region
 9.129.254.176/28,IPv4,AzureCloud.centralus,centralus
 9.129.254.192/28,IPv4,AzureCloud.centralus,centralus
 9.132.0.0/17,IPv4,AzureCloud.centralus,centralus
+9.132.115.72/29,IPv4,AzureSecurityCenter.CentralUS,centralus
+9.132.115.96/27,IPv4,AzureSecurityCenter.CentralUS,centralus
+9.132.118.8/29,IPv4,AzureSecurityCenter.CentralUS,centralus
+9.132.118.64/27,IPv4,AzureSecurityCenter.CentralUS,centralus
 9.133.0.0/17,IPv4,AzureCloud.centralus,centralus
+9.149.0.0/17,IPv4,AzureCloud.centralus,centralus
 9.234.0.0/17,IPv4,AzureCloud.centralus,centralus
 9.234.25.78/31,IPv4,ApiManagement.CentralUS,centralus
 9.234.62.208/28,IPv4,PowerBI.CentralUS,centralus
@@ -1117,8 +1122,8 @@ ip_address,ip_type,service,region
 57.157.45.88/29,IPv4,AzureCloud.centralus,centralus
 57.157.45.96/27,IPv4,AzureCloud.centralus,centralus
 57.157.45.128/25,IPv4,AzureCloud.centralus,centralus
-57.157.46.0/29,IPv4,AzureCloud.centralus,centralus
-57.157.46.8/30,IPv4,AzureCloud.centralus,centralus
+57.157.46.0/28,IPv4,AzureCloud.centralus,centralus
+57.157.46.16/29,IPv4,AzureCloud.centralus,centralus
 57.163.22.0/23,IPv4,AzureCloud.centralus,centralus
 57.163.22.0/23,IPv4,Storage.CentralUS,centralus
 57.163.28.0/23,IPv4,AzureCloud.centralus,centralus
@@ -1640,9 +1645,8 @@ ip_address,ip_type,service,region
 2603:1030:9:8b8::/63,IPv6,AzureCloud.centralus,centralus
 2603:1030:9:8bf::/64,IPv6,AzureCloud.centralus,centralus
 2603:1030:9:8c0::/58,IPv6,AzureCloud.centralus,centralus
-2603:1030:9:900::/60,IPv6,AzureCloud.centralus,centralus
-2603:1030:9:910::/61,IPv6,AzureCloud.centralus,centralus
-2603:1030:9:918::/62,IPv6,AzureCloud.centralus,centralus
+2603:1030:9:900::/59,IPv6,AzureCloud.centralus,centralus
+2603:1030:9:920::/63,IPv6,AzureCloud.centralus,centralus
 2603:1030:a::/47,IPv6,AzureCloud.centralus,centralus
 2603:1030:d::/48,IPv6,AzureCloud.centralus,centralus
 2603:1030:10::/47,IPv6,AzureCloud.centralus,centralus

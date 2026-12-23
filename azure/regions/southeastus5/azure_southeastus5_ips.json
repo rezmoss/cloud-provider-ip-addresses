@@ -174,6 +174,36 @@
     "region": "southeastus5"
   },
   {
+    "ip_address": "57.157.22.120/30",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastus5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "57.163.130.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastus5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "57.163.130.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.SoutheastUS5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "57.163.132.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastus5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "57.163.132.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.SoutheastUS5",
+    "region": "southeastus5"
+  },
+  {
     "ip_address": "74.7.128.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.southeastus5",
@@ -624,6 +654,18 @@
     "region": "southeastus5"
   },
   {
+    "ip_address": "145.190.215.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastus5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "145.190.215.0/24",
+    "ip_type": "IPv4",
+    "service": "Storage.SoutheastUS5",
+    "region": "southeastus5"
+  },
+  {
     "ip_address": "209.199.33.208/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.southeastus5",
@@ -1032,13 +1074,13 @@
     "region": "southeastus5"
   },
   {
-    "ip_address": "2603:1061:1019:130::/63",
+    "ip_address": "2603:1061:1019:130::/62",
     "ip_type": "IPv6",
     "service": "AzureCloud.southeastus5",
     "region": "southeastus5"
   },
   {
-    "ip_address": "2603:1061:1019:132::/64",
+    "ip_address": "2603:1061:1019:134::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.southeastus5",
     "region": "southeastus5"

@@ -111,6 +111,7 @@ ip_address,ip_type,service,region
 83.94.76.0/24,IPv4,cdn77-as60068,global
 83.94.78.0/24,IPv4,cdn77-as60068,global
 83.94.84.0/24,IPv4,cdn77-as60068,global
+83.94.86.0/24,IPv4,cdn77-as60068,global
 84.17.34.0/24,IPv4,cdn77-as60068,global
 84.17.35.0/24,IPv4,cdn77-as60068,global
 84.17.37.0/24,IPv4,cdn77-as60068,global

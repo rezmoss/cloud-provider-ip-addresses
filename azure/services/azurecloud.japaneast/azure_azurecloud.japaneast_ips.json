@@ -90,6 +90,12 @@
     "region": "japaneast"
   },
   {
+    "ip_address": "9.143.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.japaneast",
+    "region": "japaneast"
+  },
+  {
     "ip_address": "13.71.128.0/19",
     "ip_type": "IPv4",
     "service": "AzureCloud.japaneast",

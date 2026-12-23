@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-17 02:16:11
+# Updated: 2026-12-23 02:15:51
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -437,6 +437,8 @@ iptables -A INPUT -s 52.123.198.0/23 -j DROP
 iptables -A INPUT -s 52.123.200.0/23 -j DROP
 iptables -A INPUT -s 52.123.204.0/22 -j DROP
 iptables -A INPUT -s 52.123.208.0/20 -j DROP
+iptables -A INPUT -s 52.123.230.0/23 -j DROP
+iptables -A INPUT -s 52.123.232.0/21 -j DROP
 iptables -A INPUT -s 52.125.128.0/20 -j DROP
 iptables -A INPUT -s 52.136.0.0/13 -j DROP
 iptables -A INPUT -s 52.146.0.0/15 -j DROP
@@ -1661,6 +1663,15 @@ ip6tables -A INPUT -s 2603:1063:4b::/55 -j DROP
 ip6tables -A INPUT -s 2603:1063:4c::/55 -j DROP
 ip6tables -A INPUT -s 2603:1063:4d::/56 -j DROP
 ip6tables -A INPUT -s 2603:1063:4e::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:4f::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:50::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:51::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:52::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:53::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:54::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:55::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:56::/56 -j DROP
+ip6tables -A INPUT -s 2603:1063:57::/56 -j DROP
 ip6tables -A INPUT -s 2603:1063:ff::/48 -j DROP
 ip6tables -A INPUT -s 2603:1063:100::/55 -j DROP
 ip6tables -A INPUT -s 2603:1063:100:200::/56 -j DROP

@@ -118,6 +118,7 @@ INSERT INTO `cdn77_global_ips` (`ip_address`, `ip_type`) VALUES ('83.94.74.0/24'
 INSERT INTO `cdn77_global_ips` (`ip_address`, `ip_type`) VALUES ('83.94.76.0/24', 'IPv4');
 INSERT INTO `cdn77_global_ips` (`ip_address`, `ip_type`) VALUES ('83.94.78.0/24', 'IPv4');
 INSERT INTO `cdn77_global_ips` (`ip_address`, `ip_type`) VALUES ('83.94.84.0/24', 'IPv4');
+INSERT INTO `cdn77_global_ips` (`ip_address`, `ip_type`) VALUES ('83.94.86.0/24', 'IPv4');
 INSERT INTO `cdn77_global_ips` (`ip_address`, `ip_type`) VALUES ('84.17.34.0/24', 'IPv4');
 INSERT INTO `cdn77_global_ips` (`ip_address`, `ip_type`) VALUES ('84.17.35.0/24', 'IPv4');
 INSERT INTO `cdn77_global_ips` (`ip_address`, `ip_type`) VALUES ('84.17.37.0/24', 'IPv4');

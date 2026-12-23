@@ -10446,6 +10446,12 @@
     "region": ""
   },
   {
+    "ip_address": "4.208.161.200/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
     "ip_address": "4.208.164.80/30",
     "ip_type": "IPv4",
     "service": "MicrosoftPurviewPolicyDistribution",
@@ -19203,6 +19209,30 @@
     "ip_address": "9.132.0.0/15",
     "ip_type": "IPv4",
     "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "9.132.115.72/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "9.132.115.96/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "9.132.118.8/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "9.132.118.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
     "region": ""
   },
   {
@@ -155934,6 +155964,18 @@
     "region": ""
   },
   {
+    "ip_address": "52.123.230.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "52.123.232.0/21",
+    "ip_type": "IPv4",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
     "ip_address": "52.125.128.0/20",
     "ip_type": "IPv4",
     "service": "AzureCloud",
@@ -186666,6 +186708,12 @@
     "region": ""
   },
   {
+    "ip_address": "72.145.20.40/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
     "ip_address": "72.145.28.16/30",
     "ip_type": "IPv4",
     "service": "AzureManagedGrafana",
@@ -186684,6 +186732,12 @@
     "region": ""
   },
   {
+    "ip_address": "72.145.66.32/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
     "ip_address": "72.145.131.180/30",
     "ip_type": "IPv4",
     "service": "AzureMachineLearningInference",
@@ -186699,6 +186753,30 @@
     "ip_address": "72.145.133.160/29",
     "ip_type": "IPv4",
     "service": "AzureAttestation",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.145.176/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.146.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.146.152/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.146.192/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
     "region": ""
   },
   {
@@ -189537,6 +189615,12 @@
     "ip_address": "74.151.95.148/30",
     "ip_type": "IPv4",
     "service": "AzureArcInfrastructure",
+    "region": ""
+  },
+  {
+    "ip_address": "74.151.101.0/26",
+    "ip_type": "IPv4",
+    "service": "PowerBI",
     "region": ""
   },
   {
@@ -214230,6 +214314,12 @@
     "region": ""
   },
   {
+    "ip_address": "172.129.202.160/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
     "ip_address": "172.130.108.120/30",
     "ip_type": "IPv4",
     "service": "AzureMachineLearningInference",
@@ -214635,6 +214725,18 @@
     "ip_address": "172.149.7.92/30",
     "ip_type": "IPv4",
     "service": "AzureArcInfrastructure",
+    "region": ""
+  },
+  {
+    "ip_address": "172.151.132.128/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "172.151.132.160/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
     "region": ""
   },
   {
@@ -216753,6 +216855,18 @@
     "ip_address": "172.176.2.192/26",
     "ip_type": "IPv4",
     "service": "PowerBI",
+    "region": ""
+  },
+  {
+    "ip_address": "172.176.17.40/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "172.176.17.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
     "region": ""
   },
   {
@@ -315925,6 +316039,60 @@
   },
   {
     "ip_address": "2603:1063:4e::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:4f::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:50::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:51::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:52::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:53::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:54::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:55::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:56::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:57::/56",
     "ip_type": "IPv6",
     "service": "AzureCloud",
     "region": ""

@@ -739,6 +739,8 @@ INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.80.152.0/21
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.80.155.102/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.80.156.205/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.81.0.0/20', 'IPv4');
+INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.81.97.158/32', 'IPv4');
+INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.81.97.161/32', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.82.248.0/21', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.82.248.64/30', 'IPv4');
 INSERT INTO `azure_westus_ips` (`ip_address`, `ip_type`) VALUES ('40.82.248.68/31', 'IPv4');

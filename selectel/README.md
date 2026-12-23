@@ -1,6 +1,6 @@
 # Selectel IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-22** · Total CIDRs: **1,284** · IPv4: **1,260** · IPv6: **24** · Services: **5** · Regions: **1**
+> Last updated: **2026-12-23** · Total CIDRs: **1,284** · IPv4: **1,260** · IPv6: **24** · Services: **5** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Selectel**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

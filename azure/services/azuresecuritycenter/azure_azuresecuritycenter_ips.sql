@@ -22,6 +22,7 @@ INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.204.16.0/23', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.207.250.0/24', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.207.251.0/26', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.208.161.200/29', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.220.175.224/27', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.220.176.128/26', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.220.177.0/24', 'IPv4');
@@ -54,6 +55,10 @@ INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.243.96.0/22', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.243.100.0/24', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('4.253.63.64/26', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('9.132.115.72/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('9.132.115.96/27', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('9.132.118.8/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('9.132.118.64/27', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('9.160.66.136/30', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('9.160.66.208/28', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('9.160.67.128/25', 'IPv4');
@@ -219,6 +224,12 @@ INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('7
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('70.156.174.64/26', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('70.156.175.0/24', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('70.157.170.64/28', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.145.20.40/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.145.66.32/27', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.145.145.176/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.145.146.64/27', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.145.146.152/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.145.146.192/27', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.155.32.32/27', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.155.32.64/26', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('72.155.33.0/24', 'IPv4');
@@ -355,7 +366,12 @@ INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('135.237.168.0/24', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('158.158.128.0/25', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('168.61.140.64/27', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.129.202.160/27', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.151.132.128/27', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.151.132.160/29', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.169.156.128/28', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.176.17.40/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.176.17.64/27', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.179.36.0/24', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.179.37.0/26', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter_ips` (`ip_address`, `ip_type`) VALUES ('172.184.92.0/22', 'IPv4');

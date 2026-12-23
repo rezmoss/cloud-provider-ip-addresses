@@ -69,7 +69,6 @@ INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('120.49.
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('120.49.64.0/19', 'IPv4');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('120.49.192.0/18', 'IPv4');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('120.49.196.0/22', 'IPv4');
-INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('120.49.248.0/21', 'IPv4');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('120.49.248.0/22', 'IPv4');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('120.49.252.0/22', 'IPv4');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('180.76.16.0/20', 'IPv4');
@@ -142,7 +141,5 @@ INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('240c:40
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('240c:4088::/32', 'IPv6');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('240c:408d:2000::/36', 'IPv6');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:4::/46', 'IPv6');
-INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:4::/47', 'IPv6');
-INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:6::/47', 'IPv6');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:1000::/47', 'IPv6');
 INSERT INTO `baidu_baidu-as38365_ips` (`ip_address`, `ip_type`) VALUES ('240c:409f:1002::/47', 'IPv6');

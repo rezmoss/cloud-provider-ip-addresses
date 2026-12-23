@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-22 02:20:15
+# Updated: 2026-12-23 02:18:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -25,6 +25,7 @@ ufw deny from 5.182.19.0/24
 ufw deny from 5.196.0.0/16
 ufw deny from 5.230.153.0/24
 ufw deny from 5.231.73.0/24
+ufw deny from 5.231.79.0/24
 ufw deny from 5.231.88.0/24
 ufw deny from 5.231.207.0/24
 ufw deny from 8.7.244.0/24
@@ -141,7 +142,6 @@ ufw deny from 51.241.47.0/24
 ufw deny from 51.254.0.0/15
 ufw deny from 54.36.0.0/14
 ufw deny from 57.128.0.0/14
-ufw deny from 62.76.224.0/24
 ufw deny from 62.84.161.0/24
 ufw deny from 62.122.126.0/24
 ufw deny from 62.144.36.0/24
@@ -187,7 +187,7 @@ ufw deny from 79.137.0.0/17
 ufw deny from 79.172.216.0/24
 ufw deny from 79.175.105.0/24
 ufw deny from 79.176.29.0/24
-ufw deny from 79.176.122.0/24
+ufw deny from 79.176.122.0/23
 ufw deny from 79.180.32.0/23
 ufw deny from 79.182.33.0/24
 ufw deny from 79.182.115.0/24
@@ -310,6 +310,7 @@ ufw deny from 108.186.89.0/24
 ufw deny from 109.65.19.0/24
 ufw deny from 109.65.29.0/24
 ufw deny from 109.66.59.0/24
+ufw deny from 109.66.133.0/24
 ufw deny from 109.105.195.0/24
 ufw deny from 109.110.184.0/24
 ufw deny from 109.122.15.0/24
@@ -331,6 +332,7 @@ ufw deny from 135.126.0.0/24
 ufw deny from 135.126.26.0/24
 ufw deny from 135.126.76.0/24
 ufw deny from 135.126.100.0/24
+ufw deny from 135.126.118.0/24
 ufw deny from 135.148.0.0/16
 ufw deny from 136.0.95.0/24
 ufw deny from 136.143.200.0/24
@@ -501,6 +503,7 @@ ufw deny from 176.97.209.0/24
 ufw deny from 176.105.231.0/24
 ufw deny from 177.111.0.0/19
 ufw deny from 177.111.111.0/24
+ufw deny from 177.122.168.0/22
 ufw deny from 177.177.242.0/24
 ufw deny from 178.32.0.0/15
 ufw deny from 178.83.45.0/24
@@ -580,6 +583,7 @@ ufw deny from 192.152.126.0/24
 ufw deny from 192.177.90.0/24
 ufw deny from 192.207.105.0/24
 ufw deny from 192.240.152.0/21
+ufw deny from 193.0.158.0/24
 ufw deny from 193.17.223.0/24
 ufw deny from 193.19.76.0/23
 ufw deny from 193.22.106.0/24
@@ -625,6 +629,7 @@ ufw deny from 199.195.140.0/23
 ufw deny from 199.204.24.0/24
 ufw deny from 199.235.0.0/23
 ufw deny from 199.235.161.0/24
+ufw deny from 201.4.30.0/24
 ufw deny from 201.24.196.0/24
 ufw deny from 201.50.22.0/24
 ufw deny from 202.2.60.0/22
@@ -648,6 +653,7 @@ ufw deny from 207.244.209.0/24
 ufw deny from 208.64.136.0/21
 ufw deny from 208.79.138.0/24
 ufw deny from 208.122.8.0/24
+ufw deny from 209.102.230.0/24
 ufw deny from 209.112.80.0/22
 ufw deny from 209.126.71.0/24
 ufw deny from 209.151.124.0/24
@@ -690,6 +696,7 @@ ufw deny from 2a03:bf80::/48
 ufw deny from 2a03:bf80:3::/48
 ufw deny from 2a03:bf80:4::/48
 ufw deny from 2a06:de00:de00::/48
+ufw deny from 2a09:54c5:f20::/43
 ufw deny from 2a0b:4e07:b80::/48
 ufw deny from 2a10:ccc0:ccc0::/47
 ufw deny from 2a10:fa80:16::/48

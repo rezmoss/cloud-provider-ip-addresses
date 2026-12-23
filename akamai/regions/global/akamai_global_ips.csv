@@ -149,7 +149,6 @@ ip_address,ip_type,service,region
 2.16.212.0/22,IPv4,akamai-as16625,global
 2.16.216.0/22,IPv4,akamai-as20940,global
 2.16.224.0/22,IPv4,akamai-as20940,global
-2.16.228.0/22,IPv4,akamai-as20940,global
 2.16.232.0/22,IPv4,akamai-as16625,global
 2.16.236.0/24,IPv4,akamai-as20940,global
 2.16.237.0/24,IPv4,akamai-as20940,global

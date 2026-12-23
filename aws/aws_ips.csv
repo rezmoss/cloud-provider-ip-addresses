@@ -4657,6 +4657,7 @@ ip_address,ip_type,service,region
 32.202.236.0/23,IPv4,AMAZON,us-east-1
 32.203.32.0/23,IPv4,AMAZON,us-east-1
 32.203.36.0/23,IPv4,AMAZON,us-east-1
+32.203.38.0/23,IPv4,EFS,us-east-1
 32.232.0.0/16,IPv4,AMAZON,ap-northeast-1
 32.236.0.0/15,IPv4,AMAZON,ap-southeast-2
 32.236.0.0/15,IPv4,EC2,ap-southeast-2

@@ -1,12 +1,13 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-17 02:16:22
+# Updated: 2026-12-23 02:16:00
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # iptables deny rules for azure
 
+iptables -A INPUT -s 9.140.0.0/17 -j DROP
 iptables -A INPUT -s 20.20.32.128/25 -j DROP
 iptables -A INPUT -s 20.20.88.0/24 -j DROP
 iptables -A INPUT -s 20.20.89.0/27 -j DROP

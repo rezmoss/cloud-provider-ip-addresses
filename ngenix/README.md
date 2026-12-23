@@ -1,6 +1,6 @@
 # NGENIX IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-22** · Total CIDRs: **13** · IPv4: **13** · IPv6: **0**
+> Last updated: **2026-12-23** · Total CIDRs: **13** · IPv4: **13** · IPv6: **0**
 
 Machine-readable, daily-updated, validated public IP ranges for **NGENIX**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

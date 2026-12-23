@@ -930,6 +930,18 @@
     "region": "northeurope"
   },
   {
+    "ip_address": "40.81.97.156/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northeurope",
+    "region": "northeurope"
+  },
+  {
+    "ip_address": "40.81.97.159/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northeurope",
+    "region": "northeurope"
+  },
+  {
     "ip_address": "40.85.0.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.northeurope",

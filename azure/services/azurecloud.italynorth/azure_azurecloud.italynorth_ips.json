@@ -372,7 +372,7 @@
     "region": "italynorth"
   },
   {
-    "ip_address": "40.120.135.120/31",
+    "ip_address": "40.120.135.120/30",
     "ip_type": "IPv4",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"
@@ -552,7 +552,7 @@
     "region": "italynorth"
   },
   {
-    "ip_address": "172.133.0.0/17",
+    "ip_address": "172.133.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"
@@ -708,7 +708,7 @@
     "region": "italynorth"
   },
   {
-    "ip_address": "2603:1061:100b:1b4::/64",
+    "ip_address": "2603:1061:100b:1b4::/63",
     "ip_type": "IPv6",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"

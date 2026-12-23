@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-17 02:16:34
+# Updated: 2026-12-23 02:16:14
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -30,6 +30,7 @@ ufw allow from 9.129.250.32/27
 ufw allow from 9.129.250.112/28
 ufw allow from 9.129.250.128/26
 ufw allow from 9.129.250.192/27
+ufw allow from 9.149.128.0/17
 ufw allow from 13.65.0.0/16
 ufw allow from 13.66.0.0/17
 ufw allow from 13.73.240.0/20
@@ -396,10 +397,9 @@ ufw allow from 57.150.62.0/23
 ufw allow from 57.150.156.0/23
 ufw allow from 57.150.204.0/23
 ufw allow from 57.157.76.0/24
-ufw allow from 57.157.77.0/26
-ufw allow from 57.157.77.64/27
-ufw allow from 57.157.77.96/29
-ufw allow from 57.157.77.104/30
+ufw allow from 57.157.77.0/25
+ufw allow from 57.157.77.128/28
+ufw allow from 57.157.77.144/29
 ufw allow from 57.163.10.0/23
 ufw allow from 57.163.68.0/23
 ufw allow from 57.171.7.0/24
@@ -578,9 +578,10 @@ ufw allow from 2603:1030:804:540::/58
 ufw allow from 2603:1030:804:580::/57
 ufw allow from 2603:1030:804:600::/57
 ufw allow from 2603:1030:804:680::/59
-ufw allow from 2603:1030:804:6a0::/62
-ufw allow from 2603:1030:804:6a4::/63
-ufw allow from 2603:1030:804:6a6::/64
+ufw allow from 2603:1030:804:6a0::/60
+ufw allow from 2603:1030:804:6b0::/61
+ufw allow from 2603:1030:804:6b8::/62
+ufw allow from 2603:1030:804:6bc::/64
 ufw allow from 2603:1030:805::/48
 ufw allow from 2603:1030:806::/47
 ufw allow from 2603:1030:809::/48

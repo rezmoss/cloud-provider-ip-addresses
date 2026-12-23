@@ -8,3 +8,7 @@ ip_address,ip_type,service,region
 130.213.129.0/25,IPv4,AzureSecurityCenter.EastUS2,eastus2
 130.213.129.128/27,IPv4,AzureSecurityCenter.EastUS2,eastus2
 135.237.168.0/24,IPv4,AzureSecurityCenter.EastUS2,eastus2
+172.151.132.128/27,IPv4,AzureSecurityCenter.EastUS2,eastus2
+172.151.132.160/29,IPv4,AzureSecurityCenter.EastUS2,eastus2
+172.176.17.40/29,IPv4,AzureSecurityCenter.EastUS2,eastus2
+172.176.17.64/27,IPv4,AzureSecurityCenter.EastUS2,eastus2

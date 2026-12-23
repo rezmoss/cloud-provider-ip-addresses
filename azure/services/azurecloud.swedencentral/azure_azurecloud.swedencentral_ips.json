@@ -24,6 +24,12 @@
     "region": "swedencentral"
   },
   {
+    "ip_address": "9.166.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.swedencentral",
+    "region": "swedencentral"
+  },
+  {
     "ip_address": "9.223.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.swedencentral",
@@ -924,6 +930,12 @@
     "region": "swedencentral"
   },
   {
+    "ip_address": "52.123.237.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.swedencentral",
+    "region": "swedencentral"
+  },
+  {
     "ip_address": "52.253.187.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.swedencentral",
@@ -960,13 +972,7 @@
     "region": "swedencentral"
   },
   {
-    "ip_address": "57.157.188.192/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.swedencentral",
-    "region": "swedencentral"
-  },
-  {
-    "ip_address": "57.157.188.196/31",
+    "ip_address": "57.157.188.192/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.swedencentral",
     "region": "swedencentral"
@@ -1327,6 +1333,12 @@
   },
   {
     "ip_address": "2603:1063:7::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.swedencentral",
+    "region": "swedencentral"
+  },
+  {
+    "ip_address": "2603:1063:55::/56",
     "ip_type": "IPv6",
     "service": "AzureCloud.swedencentral",
     "region": "swedencentral"

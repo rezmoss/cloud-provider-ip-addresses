@@ -39,10 +39,8 @@ INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.102.17.128/25', 'IPv4');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.102.18.0/26', 'IPv4');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.144.0/23', 'IPv4');
-INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.146.0/25', 'IPv4');
-INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.146.128/26', 'IPv4');
-INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.146.192/28', 'IPv4');
-INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.146.208/31', 'IPv4');
+INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.146.0/24', 'IPv4');
+INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('40.120.147.0/30', 'IPv4');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('48.208.40.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('48.212.43.0/24', 'IPv4');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('48.212.170.0/24', 'IPv4');
@@ -99,7 +97,9 @@ INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1008:c0::/58', 'IPv6');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1008:100::/58', 'IPv6');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1008:140::/59', 'IPv6');
-INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1008:160::/64', 'IPv6');
+INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1008:160::/60', 'IPv6');
+INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1008:170::/61', 'IPv6');
+INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1008:178::/63', 'IPv6');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1311:3400::/54', 'IPv6');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:13f1:3500::/56', 'IPv6');
 INSERT INTO `azure_azurecloud.spaincentral_ips` (`ip_address`, `ip_type`) VALUES ('2603:1061:1600:a0f0::/60', 'IPv6');

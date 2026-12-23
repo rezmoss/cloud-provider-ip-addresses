@@ -1,6 +1,6 @@
 # Vultr IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-22** · Total CIDRs: **498** · IPv4: **446** · IPv6: **52** · Regions: **35**
+> Last updated: **2026-12-23** · Total CIDRs: **498** · IPv4: **446** · IPv6: **52** · Regions: **35**
 
 Machine-readable, daily-updated, validated public IP ranges for **Vultr**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

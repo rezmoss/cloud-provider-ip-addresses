@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tor IP Ranges
-# Updated: 2026-12-22 02:24:28
+# Updated: 2026-12-23 02:20:56
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -32,7 +32,6 @@ ufw deny from 5.255.110.120/32
 ufw deny from 5.255.115.58/32
 ufw deny from 5.255.115.66/32
 ufw deny from 5.255.117.56/32
-ufw deny from 5.255.118.36/32
 ufw deny from 5.255.118.218/32
 ufw deny from 5.255.119.76/32
 ufw deny from 5.255.121.82/32
@@ -93,7 +92,6 @@ ufw deny from 37.228.129.189/32
 ufw deny from 37.228.129.191/32
 ufw deny from 37.228.129.241/32
 ufw deny from 37.252.189.216/32
-ufw deny from 43.132.169.64/32
 ufw deny from 44.30.4.69/32
 ufw deny from 45.9.148.50/32
 ufw deny from 45.9.156.22/32
@@ -191,6 +189,7 @@ ufw deny from 81.90.116.150/32
 ufw deny from 81.181.104.22/32
 ufw deny from 81.235.248.94/32
 ufw deny from 82.39.155.191/32
+ufw deny from 82.47.1.157/32
 ufw deny from 82.118.248.205/32
 ufw deny from 82.153.138.184/32
 ufw deny from 82.197.182.161/32
@@ -369,7 +368,6 @@ ufw deny from 138.226.243.223/32
 ufw deny from 139.99.8.57/32
 ufw deny from 139.99.172.11/32
 ufw deny from 139.162.208.30/32
-ufw deny from 140.233.190.47/32
 ufw deny from 141.76.72.140/32
 ufw deny from 141.98.11.62/32
 ufw deny from 141.239.158.222/32
@@ -405,7 +403,7 @@ ufw deny from 150.40.102.57/32
 ufw deny from 150.40.117.153/32
 ufw deny from 150.40.125.13/32
 ufw deny from 150.40.125.105/32
-ufw deny from 150.40.125.112/32
+ufw deny from 150.40.125.112/31
 ufw deny from 150.40.126.101/32
 ufw deny from 150.40.126.103/32
 ufw deny from 150.40.126.115/32
@@ -438,6 +436,7 @@ ufw deny from 162.208.127.115/32
 ufw deny from 162.210.173.17/32
 ufw deny from 162.216.18.62/32
 ufw deny from 162.251.5.152/32
+ufw deny from 162.254.84.125/32
 ufw deny from 163.172.108.242/32
 ufw deny from 165.73.242.163/32
 ufw deny from 165.154.241.8/32
@@ -586,6 +585,7 @@ ufw deny from 185.244.192.175/32
 ufw deny from 185.244.192.184/32
 ufw deny from 185.246.84.179/32
 ufw deny from 185.246.128.161/32
+ufw deny from 185.246.130.62/32
 ufw deny from 185.246.188.74/32
 ufw deny from 185.246.188.85/32
 ufw deny from 185.246.188.140/32
@@ -691,7 +691,7 @@ ufw deny from 198.98.62.158/32
 ufw deny from 198.144.178.155/32
 ufw deny from 198.167.206.141/32
 ufw deny from 198.167.206.157/32
-ufw deny from 198.167.206.208/32
+ufw deny from 198.167.206.183/32
 ufw deny from 199.19.77.18/32
 ufw deny from 200.122.181.2/32
 ufw deny from 203.55.81.1/32
@@ -751,3 +751,4 @@ ufw deny from 216.203.20.50/32
 ufw deny from 216.239.90.19/32
 ufw deny from 217.154.92.188/32
 ufw deny from 217.156.49.33/32
+ufw deny from 217.216.113.161/32

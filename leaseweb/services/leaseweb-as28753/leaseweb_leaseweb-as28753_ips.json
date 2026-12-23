@@ -954,12 +954,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2a13:18c6:66::/48",
-    "ip_type": "IPv6",
-    "service": "leaseweb-as28753",
-    "region": "global"
-  },
-  {
     "ip_address": "2a13:2cc0::/29",
     "ip_type": "IPv6",
     "service": "leaseweb-as28753",

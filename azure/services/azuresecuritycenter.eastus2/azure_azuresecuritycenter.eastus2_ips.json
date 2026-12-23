@@ -52,5 +52,29 @@
     "ip_type": "IPv4",
     "service": "AzureSecurityCenter.EastUS2",
     "region": "eastus2"
+  },
+  {
+    "ip_address": "172.151.132.128/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.EastUS2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "172.151.132.160/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.EastUS2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "172.176.17.40/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.EastUS2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "172.176.17.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.EastUS2",
+    "region": "eastus2"
   }
 ]

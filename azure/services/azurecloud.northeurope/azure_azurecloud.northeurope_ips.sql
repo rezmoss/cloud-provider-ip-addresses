@@ -161,6 +161,8 @@ INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES 
 INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.79.204.0/27', 'IPv4');
 INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.79.204.32/28', 'IPv4');
 INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.79.204.64/27', 'IPv4');
+INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.81.97.156/32', 'IPv4');
+INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.81.97.159/32', 'IPv4');
 INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.85.0.0/17', 'IPv4');
 INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.85.128.0/20', 'IPv4');
 INSERT INTO `azure_azurecloud.northeurope_ips` (`ip_address`, `ip_type`) VALUES ('40.87.128.0/19', 'IPv4');

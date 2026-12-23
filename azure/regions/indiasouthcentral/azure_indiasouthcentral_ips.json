@@ -150,6 +150,12 @@
     "region": "indiasouthcentral"
   },
   {
+    "ip_address": "52.123.231.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.indiasouthcentral",
+    "region": "indiasouthcentral"
+  },
+  {
     "ip_address": "57.157.92.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.indiasouthcentral",
@@ -1291,6 +1297,12 @@
   },
   {
     "ip_address": "2603:1061:2011:41::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.indiasouthcentral",
+    "region": "indiasouthcentral"
+  },
+  {
+    "ip_address": "2603:1063:50::/56",
     "ip_type": "IPv6",
     "service": "AzureCloud.indiasouthcentral",
     "region": "indiasouthcentral"

@@ -300,6 +300,12 @@
     "region": "australiacentral"
   },
   {
+    "ip_address": "52.123.232.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiacentral",
+    "region": "australiacentral"
+  },
+  {
     "ip_address": "52.143.219.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiacentral",
@@ -439,6 +445,12 @@
   },
   {
     "ip_address": "2603:1061:2011:23::/64",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiacentral",
+    "region": "australiacentral"
+  },
+  {
+    "ip_address": "2603:1063:51::/56",
     "ip_type": "IPv6",
     "service": "AzureCloud.australiacentral",
     "region": "australiacentral"

@@ -1212,6 +1212,18 @@
     "region": "westeurope"
   },
   {
+    "ip_address": "40.81.97.157/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "40.81.97.160/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
     "ip_address": "40.82.92.0/22",
     "ip_type": "IPv4",
     "service": "AzureCloud.westeurope",

@@ -1560,6 +1560,12 @@
     "region": "centraluseuap"
   },
   {
+    "ip_address": "52.123.239.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
+  },
+  {
     "ip_address": "52.141.224.0/20",
     "ip_type": "IPv4",
     "service": "AzureCloud.centraluseuap",
@@ -3595,6 +3601,12 @@
   },
   {
     "ip_address": "2603:1063:39::/48",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
+  },
+  {
+    "ip_address": "2603:1063:57::/56",
     "ip_type": "IPv6",
     "service": "AzureCloud.centraluseuap",
     "region": "centraluseuap"

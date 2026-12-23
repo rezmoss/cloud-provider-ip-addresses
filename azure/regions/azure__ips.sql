@@ -1747,6 +1747,7 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.208.127.52/31', 'I
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.208.127.54/32', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.208.127.240/29', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.208.161.160/27', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.208.161.200/29', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.208.164.80/30', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.208.183.168/29', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.208.183.192/28', 'IPv4');
@@ -3207,6 +3208,10 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('4.255.225.35/32', 'I
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.129.0.0/16', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.130.0.0/15', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.132.0.0/15', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.132.115.72/29', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.132.115.96/27', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.132.118.8/29', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.132.118.64/27', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.135.0.0/16', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.136.0.0/16', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('9.140.0.0/15', 'IPv4');
@@ -25995,6 +26000,8 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.123.198.0/23', 'I
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.123.200.0/23', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.123.204.0/22', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.123.208.0/20', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.123.230.0/23', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.123.232.0/21', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.125.128.0/20', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.125.144.0/20', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('52.136.0.0/13', 'IPv4');
@@ -31117,12 +31124,18 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.144.226.192/27', 
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.144.227.32/27', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.144.227.116/31', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.17.240/28', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.20.40/29', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.28.16/30', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.57.144/30', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.57.148/31', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.66.32/27', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.131.180/30', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.131.192/26', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.133.160/29', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.145.176/29', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.146.64/27', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.146.152/29', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.145.146.192/27', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.146.89.128/28', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.146.89.152/29', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('72.146.89.176/28', 'IPv4');
@@ -31596,6 +31609,7 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('74.151.94.64/26', 'I
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('74.151.95.145/32', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('74.151.95.146/31', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('74.151.95.148/30', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('74.151.101.0/26', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('74.151.220.48/28', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('74.151.220.116/30', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('74.151.220.120/29', 'IPv4');
@@ -35711,6 +35725,7 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.129.191.224/28',
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.129.194.0/24', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.129.195.0/25', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.129.196.164/30', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.129.202.160/27', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.130.108.120/30', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.130.109.0/26', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.130.109.192/29', 'IPv4');
@@ -35779,6 +35794,8 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.147.131.16/30', 
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.147.131.20/32', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.147.134.84/30', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.149.7.92/30', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.151.132.128/27', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.151.132.160/29', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.160.153.128/26', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.160.153.128/26', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.160.153.240/28', 'IPv4');
@@ -36132,6 +36149,8 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.175.178.152/30',
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.175.178.208/28', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.175.179.32/27', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.176.2.192/26', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.176.17.40/29', 'IPv4');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.176.17.64/27', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.177.185.228/32', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.178.4.32/27', 'IPv4');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('172.178.6.0/28', 'IPv4');
@@ -52661,6 +52680,15 @@ INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4b::/55', 
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4c::/55', 'IPv6');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4d::/56', 'IPv6');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4e::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:4f::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:50::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:51::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:52::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:53::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:54::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:55::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:56::/56', 'IPv6');
+INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:57::/56', 'IPv6');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:ff::/48', 'IPv6');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:100::/55', 'IPv6');
 INSERT INTO `azure__ips` (`ip_address`, `ip_type`) VALUES ('2603:1063:100:200::/56', 'IPv6');

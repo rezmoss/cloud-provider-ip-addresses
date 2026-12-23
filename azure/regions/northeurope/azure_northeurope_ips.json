@@ -546,6 +546,12 @@
     "region": "northeurope"
   },
   {
+    "ip_address": "4.208.161.200/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.NorthEurope",
+    "region": "northeurope"
+  },
+  {
     "ip_address": "4.209.3.192/26",
     "ip_type": "IPv4",
     "service": "PowerBI.NorthEurope",
@@ -3889,6 +3895,18 @@
   },
   {
     "ip_address": "40.79.204.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northeurope",
+    "region": "northeurope"
+  },
+  {
+    "ip_address": "40.81.97.156/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northeurope",
+    "region": "northeurope"
+  },
+  {
+    "ip_address": "40.81.97.159/32",
     "ip_type": "IPv4",
     "service": "AzureCloud.northeurope",
     "region": "northeurope"
@@ -7500,6 +7518,18 @@
     "region": "northeurope"
   },
   {
+    "ip_address": "72.145.20.40/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.NorthEurope",
+    "region": "northeurope"
+  },
+  {
+    "ip_address": "72.145.66.32/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.NorthEurope",
+    "region": "northeurope"
+  },
+  {
     "ip_address": "74.144.0.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.northeurope",
@@ -8223,6 +8253,12 @@
     "ip_address": "172.129.196.164/30",
     "ip_type": "IPv4",
     "service": "AzureArcInfrastructure.NorthEurope",
+    "region": "northeurope"
+  },
+  {
+    "ip_address": "172.129.202.160/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.NorthEurope",
     "region": "northeurope"
   },
   {

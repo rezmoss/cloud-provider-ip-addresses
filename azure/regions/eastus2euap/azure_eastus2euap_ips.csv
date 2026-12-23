@@ -508,6 +508,7 @@ ip_address,ip_type,service,region
 52.109.165.0/24,IPv4,AzureCloud.eastus2euap,eastus2euap
 52.111.208.0/24,IPv4,AzureCloud.eastus2euap,eastus2euap
 52.123.193.0/24,IPv4,AzureCloud.eastus2euap,eastus2euap
+52.123.238.0/24,IPv4,AzureCloud.eastus2euap,eastus2euap
 52.138.64.0/20,IPv4,AzureCloud.eastus2euap,eastus2euap
 52.138.70.82/32,IPv4,ServiceFabric.EastUS2EUAP,eastus2euap
 52.138.88.0/21,IPv4,AzureCloud.eastus2euap,eastus2euap
@@ -653,6 +654,8 @@ ip_address,ip_type,service,region
 57.157.50.234/31,IPv4,AzureCloud.eastus2euap,eastus2euap
 57.157.50.236/30,IPv4,AzureCloud.eastus2euap,eastus2euap
 57.157.50.248/31,IPv4,AzureCloud.eastus2euap,eastus2euap
+57.163.124.0/23,IPv4,AzureCloud.eastus2euap,eastus2euap
+57.163.124.0/23,IPv4,Storage.EastUS2EUAP,eastus2euap
 68.220.64.0/20,IPv4,AzureCloud.eastus2euap,eastus2euap
 68.220.80.0/21,IPv4,AzureCloud.eastus2euap,eastus2euap
 68.220.80.64/27,IPv4,Sql.EastUS2EUAP,eastus2euap
@@ -698,6 +701,7 @@ ip_address,ip_type,service,region
 74.151.95.145/32,IPv4,AzureArcInfrastructure.EastUS2EUAP,eastus2euap
 74.151.95.146/31,IPv4,AzureArcInfrastructure.EastUS2EUAP,eastus2euap
 74.151.95.148/30,IPv4,AzureArcInfrastructure.EastUS2EUAP,eastus2euap
+74.151.101.0/26,IPv4,PowerBI.EastUS2EUAP,eastus2euap
 104.44.95.208/28,IPv4,AzureCloud.eastus2euap,eastus2euap
 135.18.0.0/17,IPv4,AzureCloud.eastus2euap,eastus2euap
 135.130.25.0/25,IPv4,AzureCloud.eastus2euap,eastus2euap
@@ -1096,6 +1100,7 @@ ip_address,ip_type,service,region
 2603:1061:2010:1d::/117,IPv6,WindowsVirtualDesktop.EastUS2EUAP,eastus2euap
 2603:1061:2011:1d::/64,IPv6,AzureCloud.eastus2euap,eastus2euap
 2603:1063:26::/56,IPv6,AzureCloud.eastus2euap,eastus2euap
+2603:1063:56::/56,IPv6,AzureCloud.eastus2euap,eastus2euap
 2603:1063:126::/55,IPv6,AzureCloud.eastus2euap,eastus2euap
 2603:1063:126:200::/64,IPv6,AzureCloud.eastus2euap,eastus2euap
 2603:1063:226::/55,IPv6,AzureCloud.eastus2euap,eastus2euap

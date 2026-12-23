@@ -210,6 +210,12 @@
     "region": "denmarkeast"
   },
   {
+    "ip_address": "52.123.234.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.denmarkeast",
+    "region": "denmarkeast"
+  },
+  {
     "ip_address": "57.150.199.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.denmarkeast",

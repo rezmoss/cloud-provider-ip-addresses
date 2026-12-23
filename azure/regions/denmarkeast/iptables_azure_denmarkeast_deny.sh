@@ -1,6 +1,6 @@
 #!/bin/bash
 # Azure IP Ranges
-# Updated: 2026-12-17 02:16:38
+# Updated: 2026-12-23 02:16:17
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -42,6 +42,7 @@ iptables -A INPUT -s 52.106.184.64/27 -j DROP
 iptables -A INPUT -s 52.107.52.128/26 -j DROP
 iptables -A INPUT -s 52.108.156.0/24 -j DROP
 iptables -A INPUT -s 52.122.255.0/24 -j DROP
+iptables -A INPUT -s 52.123.234.0/24 -j DROP
 iptables -A INPUT -s 57.150.199.0/24 -j DROP
 iptables -A INPUT -s 57.150.200.0/22 -j DROP
 iptables -A INPUT -s 57.163.24.0/23 -j DROP

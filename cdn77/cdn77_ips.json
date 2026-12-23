@@ -672,6 +672,12 @@
     "region": "global"
   },
   {
+    "ip_address": "83.94.86.0/24",
+    "ip_type": "IPv4",
+    "service": "cdn77-as60068",
+    "region": "global"
+  },
+  {
     "ip_address": "84.17.34.0/24",
     "ip_type": "IPv4",
     "service": "cdn77-as60068",

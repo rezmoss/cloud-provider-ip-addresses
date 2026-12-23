@@ -666,6 +666,18 @@
     "region": "fi"
   },
   {
+    "ip_address": "48.102.38.0/23",
+    "ip_type": "IPv4",
+    "service": "play2go",
+    "region": "de"
+  },
+  {
+    "ip_address": "48.102.40.0/23",
+    "ip_type": "IPv4",
+    "service": "play2go",
+    "region": "nl"
+  },
+  {
     "ip_address": "48.102.136.0/24",
     "ip_type": "IPv4",
     "service": "play2go",

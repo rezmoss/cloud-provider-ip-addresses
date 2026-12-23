@@ -15942,6 +15942,18 @@
     "region": ""
   },
   {
+    "ip_address": "4.208.161.200/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "4.208.161.200/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.NorthEurope",
+    "region": "northeurope"
+  },
+  {
     "ip_address": "4.208.164.80/30",
     "ip_type": "IPv4",
     "service": "MicrosoftPurviewPolicyDistribution",
@@ -31938,6 +31950,54 @@
     "region": "centralus"
   },
   {
+    "ip_address": "9.132.115.72/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "9.132.115.72/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.CentralUS",
+    "region": "centralus"
+  },
+  {
+    "ip_address": "9.132.115.96/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "9.132.115.96/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.CentralUS",
+    "region": "centralus"
+  },
+  {
+    "ip_address": "9.132.118.8/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "9.132.118.8/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.CentralUS",
+    "region": "centralus"
+  },
+  {
+    "ip_address": "9.132.118.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "9.132.118.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.CentralUS",
+    "region": "centralus"
+  },
+  {
     "ip_address": "9.132.128.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus2",
@@ -31992,6 +32052,12 @@
     "region": ""
   },
   {
+    "ip_address": "9.140.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.chilec",
+    "region": "chilec"
+  },
+  {
     "ip_address": "9.141.0.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.germanywc",
@@ -32022,16 +32088,46 @@
     "region": ""
   },
   {
+    "ip_address": "9.143.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.japaneast",
+    "region": "japaneast"
+  },
+  {
     "ip_address": "9.149.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud",
     "region": ""
   },
   {
+    "ip_address": "9.149.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centralus",
+    "region": "centralus"
+  },
+  {
+    "ip_address": "9.149.128.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southcentralus",
+    "region": "southcentralus"
+  },
+  {
     "ip_address": "9.157.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud",
     "region": ""
+  },
+  {
+    "ip_address": "9.157.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus3",
+    "region": "westus3"
+  },
+  {
+    "ip_address": "9.157.128.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2",
+    "region": "eastus2"
   },
   {
     "ip_address": "9.158.0.0/15",
@@ -33714,10 +33810,34 @@
     "region": ""
   },
   {
+    "ip_address": "9.164.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus",
+    "region": "eastus"
+  },
+  {
+    "ip_address": "9.164.128.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northcentralus",
+    "region": "northcentralus"
+  },
+  {
     "ip_address": "9.166.0.0/15",
     "ip_type": "IPv4",
     "service": "AzureCloud",
     "region": ""
+  },
+  {
+    "ip_address": "9.166.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.swedencentral",
+    "region": "swedencentral"
+  },
+  {
+    "ip_address": "9.167.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.germanywc",
+    "region": "germanywc"
   },
   {
     "ip_address": "9.169.0.0/16",
@@ -33784,6 +33904,12 @@
     "ip_type": "IPv4",
     "service": "AzureCloud",
     "region": ""
+  },
+  {
+    "ip_address": "9.173.0.0/17",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.canadacentral",
+    "region": "canadacentral"
   },
   {
     "ip_address": "9.177.0.0/16",
@@ -216528,6 +216654,42 @@
     "region": "centralus"
   },
   {
+    "ip_address": "40.81.97.156/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northeurope",
+    "region": "northeurope"
+  },
+  {
+    "ip_address": "40.81.97.157/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "40.81.97.158/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus",
+    "region": "westus"
+  },
+  {
+    "ip_address": "40.81.97.159/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northeurope",
+    "region": "northeurope"
+  },
+  {
+    "ip_address": "40.81.97.160/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westeurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "40.81.97.161/32",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus",
+    "region": "westus"
+  },
+  {
     "ip_address": "40.81.112.0/20",
     "ip_type": "IPv4",
     "service": "AzureCloud.ukwest",
@@ -235152,7 +235314,7 @@
     "region": "italynorth"
   },
   {
-    "ip_address": "40.120.135.120/31",
+    "ip_address": "40.120.135.120/30",
     "ip_type": "IPv4",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"
@@ -235194,25 +235356,13 @@
     "region": "spaincentral"
   },
   {
-    "ip_address": "40.120.146.0/25",
+    "ip_address": "40.120.146.0/24",
     "ip_type": "IPv4",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
   },
   {
-    "ip_address": "40.120.146.128/26",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.spaincentral",
-    "region": "spaincentral"
-  },
-  {
-    "ip_address": "40.120.146.192/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.spaincentral",
-    "region": "spaincentral"
-  },
-  {
-    "ip_address": "40.120.146.208/31",
+    "ip_address": "40.120.147.0/30",
     "ip_type": "IPv4",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
@@ -236310,13 +236460,13 @@
     "region": "malaysiawest"
   },
   {
-    "ip_address": "40.120.170.64/30",
+    "ip_address": "40.120.170.64/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.malaysiawest",
     "region": "malaysiawest"
   },
   {
-    "ip_address": "40.120.170.68/31",
+    "ip_address": "40.120.170.72/30",
     "ip_type": "IPv4",
     "service": "AzureCloud.malaysiawest",
     "region": "malaysiawest"
@@ -236382,7 +236532,13 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "40.120.179.80/30",
+    "ip_address": "40.120.179.80/29",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiaeast",
+    "region": "australiaeast"
+  },
+  {
+    "ip_address": "40.120.179.88/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.australiaeast",
     "region": "australiaeast"
@@ -236406,19 +236562,13 @@
     "region": "canadacentral"
   },
   {
-    "ip_address": "40.120.186.128/29",
+    "ip_address": "40.120.186.128/27",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
     "region": "canadacentral"
   },
   {
-    "ip_address": "40.120.186.136/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.canadacentral",
-    "region": "canadacentral"
-  },
-  {
-    "ip_address": "40.120.186.140/31",
+    "ip_address": "40.120.186.160/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.canadacentral",
     "region": "canadacentral"
@@ -301476,6 +301626,78 @@
     "region": "swedensouth"
   },
   {
+    "ip_address": "52.123.230.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "52.123.230.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.belgiumcentral",
+    "region": "belgiumcentral"
+  },
+  {
+    "ip_address": "52.123.231.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.indiasouthcentral",
+    "region": "indiasouthcentral"
+  },
+  {
+    "ip_address": "52.123.232.0/21",
+    "ip_type": "IPv4",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "52.123.232.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiacentral",
+    "region": "australiacentral"
+  },
+  {
+    "ip_address": "52.123.233.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
+    "ip_address": "52.123.234.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.denmarkeast",
+    "region": "denmarkeast"
+  },
+  {
+    "ip_address": "52.123.235.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.austriaeast",
+    "region": "austriaeast"
+  },
+  {
+    "ip_address": "52.123.236.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.israelcentral",
+    "region": "israelcentral"
+  },
+  {
+    "ip_address": "52.123.237.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.swedencentral",
+    "region": "swedencentral"
+  },
+  {
+    "ip_address": "52.123.238.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2euap",
+    "region": "eastus2euap"
+  },
+  {
+    "ip_address": "52.123.239.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
+  },
+  {
     "ip_address": "52.125.128.0/20",
     "ip_type": "IPv4",
     "service": "AzureCloud",
@@ -344412,6 +344634,12 @@
     "region": "southeastus5"
   },
   {
+    "ip_address": "57.157.22.120/30",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastus5",
+    "region": "southeastus5"
+  },
+  {
     "ip_address": "57.157.24.0/23",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus3",
@@ -344430,25 +344658,19 @@
     "region": "eastus3"
   },
   {
-    "ip_address": "57.157.27.128/27",
+    "ip_address": "57.157.27.128/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus3",
     "region": "eastus3"
   },
   {
-    "ip_address": "57.157.27.160/28",
+    "ip_address": "57.157.27.192/27",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus3",
     "region": "eastus3"
   },
   {
-    "ip_address": "57.157.27.176/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.eastus3",
-    "region": "eastus3"
-  },
-  {
-    "ip_address": "57.157.27.184/31",
+    "ip_address": "57.157.27.224/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus3",
     "region": "eastus3"
@@ -344616,6 +344838,12 @@
     "region": "uksouth"
   },
   {
+    "ip_address": "57.157.41.100/31",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.uksouth",
+    "region": "uksouth"
+  },
+  {
     "ip_address": "57.157.44.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
@@ -344772,13 +345000,13 @@
     "region": "centralus"
   },
   {
-    "ip_address": "57.157.46.0/29",
+    "ip_address": "57.157.46.0/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
     "region": "centralus"
   },
   {
-    "ip_address": "57.157.46.8/30",
+    "ip_address": "57.157.46.16/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.centralus",
     "region": "centralus"
@@ -345252,7 +345480,13 @@
     "region": "germanywc"
   },
   {
-    "ip_address": "57.157.61.192/31",
+    "ip_address": "57.157.61.192/30",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.germanywc",
+    "region": "germanywc"
+  },
+  {
+    "ip_address": "57.157.61.196/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.germanywc",
     "region": "germanywc"
@@ -345312,25 +345546,19 @@
     "region": "southcentralus"
   },
   {
-    "ip_address": "57.157.77.0/26",
+    "ip_address": "57.157.77.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.southcentralus",
     "region": "southcentralus"
   },
   {
-    "ip_address": "57.157.77.64/27",
+    "ip_address": "57.157.77.128/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.southcentralus",
     "region": "southcentralus"
   },
   {
-    "ip_address": "57.157.77.96/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.southcentralus",
-    "region": "southcentralus"
-  },
-  {
-    "ip_address": "57.157.77.104/30",
+    "ip_address": "57.157.77.144/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.southcentralus",
     "region": "southcentralus"
@@ -345456,25 +345684,31 @@
     "region": "northeastus5"
   },
   {
-    "ip_address": "57.157.104.0/27",
+    "ip_address": "57.157.104.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus",
     "region": "eastus"
   },
   {
-    "ip_address": "57.157.104.32/28",
+    "ip_address": "57.157.104.128/28",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus",
     "region": "eastus"
   },
   {
-    "ip_address": "57.157.104.48/29",
+    "ip_address": "57.157.104.144/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus",
     "region": "eastus"
   },
   {
-    "ip_address": "57.157.104.56/30",
+    "ip_address": "57.157.104.152/30",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus",
+    "region": "eastus"
+  },
+  {
+    "ip_address": "57.157.104.156/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus",
     "region": "eastus"
@@ -345576,37 +345810,19 @@
     "region": "westus3"
   },
   {
-    "ip_address": "57.157.131.0/26",
+    "ip_address": "57.157.131.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus3",
     "region": "westus3"
   },
   {
-    "ip_address": "57.157.131.64/27",
+    "ip_address": "57.157.131.128/26",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus3",
     "region": "westus3"
   },
   {
-    "ip_address": "57.157.131.96/28",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westus3",
-    "region": "westus3"
-  },
-  {
-    "ip_address": "57.157.131.112/29",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westus3",
-    "region": "westus3"
-  },
-  {
-    "ip_address": "57.157.131.120/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westus3",
-    "region": "westus3"
-  },
-  {
-    "ip_address": "57.157.131.124/31",
+    "ip_address": "57.157.131.192/30",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus3",
     "region": "westus3"
@@ -345642,19 +345858,13 @@
     "region": "australiasoutheast"
   },
   {
-    "ip_address": "57.157.176.0/27",
+    "ip_address": "57.157.176.0/25",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus2",
     "region": "westus2"
   },
   {
-    "ip_address": "57.157.176.32/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.westus2",
-    "region": "westus2"
-  },
-  {
-    "ip_address": "57.157.176.36/31",
+    "ip_address": "57.157.176.128/31",
     "ip_type": "IPv4",
     "service": "AzureCloud.westus2",
     "region": "westus2"
@@ -345672,13 +345882,7 @@
     "region": "swedencentral"
   },
   {
-    "ip_address": "57.157.188.192/30",
-    "ip_type": "IPv4",
-    "service": "AzureCloud.swedencentral",
-    "region": "swedencentral"
-  },
-  {
-    "ip_address": "57.157.188.196/31",
+    "ip_address": "57.157.188.192/29",
     "ip_type": "IPv4",
     "service": "AzureCloud.swedencentral",
     "region": "swedencentral"
@@ -347782,6 +347986,78 @@
     "ip_type": "IPv4",
     "service": "Storage.WestUS3",
     "region": "westus3"
+  },
+  {
+    "ip_address": "57.163.124.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.eastus2euap",
+    "region": "eastus2euap"
+  },
+  {
+    "ip_address": "57.163.124.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.EastUS2EUAP",
+    "region": "eastus2euap"
+  },
+  {
+    "ip_address": "57.163.126.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus2",
+    "region": "westus2"
+  },
+  {
+    "ip_address": "57.163.126.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.WestUS2",
+    "region": "westus2"
+  },
+  {
+    "ip_address": "57.163.128.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus3",
+    "region": "westus3"
+  },
+  {
+    "ip_address": "57.163.128.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.WestUS3",
+    "region": "westus3"
+  },
+  {
+    "ip_address": "57.163.130.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastus5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "57.163.130.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.SoutheastUS5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "57.163.132.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastus5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "57.163.132.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.SoutheastUS5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "57.163.136.0/23",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.germanywc",
+    "region": "germanywc"
+  },
+  {
+    "ip_address": "57.163.136.0/23",
+    "ip_type": "IPv4",
+    "service": "Storage.GermanyWestCentral",
+    "region": "germanywc"
   },
   {
     "ip_address": "57.164.0.0/17",
@@ -363318,6 +363594,18 @@
     "region": ""
   },
   {
+    "ip_address": "72.145.20.40/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.20.40/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.NorthEurope",
+    "region": "northeurope"
+  },
+  {
     "ip_address": "72.145.28.16/30",
     "ip_type": "IPv4",
     "service": "AzureManagedGrafana",
@@ -363334,6 +363622,18 @@
     "ip_type": "IPv4",
     "service": "AzureStack",
     "region": ""
+  },
+  {
+    "ip_address": "72.145.66.32/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.66.32/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.NorthEurope",
+    "region": "northeurope"
   },
   {
     "ip_address": "72.145.128.0/18",
@@ -363363,6 +363663,54 @@
     "ip_address": "72.145.133.160/29",
     "ip_type": "IPv4",
     "service": "AzureAttestation.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "72.145.145.176/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.145.176/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "72.145.146.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.146.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "72.145.146.152/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.146.152/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.WestEurope",
+    "region": "westeurope"
+  },
+  {
+    "ip_address": "72.145.146.192/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "72.145.146.192/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.WestEurope",
     "region": "westeurope"
   },
   {
@@ -367578,7 +367926,7 @@
     "region": "australiaeast"
   },
   {
-    "ip_address": "74.148.0.0/17",
+    "ip_address": "74.148.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.austriaeast",
     "region": "austriaeast"
@@ -368058,6 +368406,18 @@
     "region": "eastus2euap"
   },
   {
+    "ip_address": "74.151.101.0/26",
+    "ip_type": "IPv4",
+    "service": "PowerBI",
+    "region": ""
+  },
+  {
+    "ip_address": "74.151.101.0/26",
+    "ip_type": "IPv4",
+    "service": "PowerBI.EastUS2EUAP",
+    "region": "eastus2euap"
+  },
+  {
     "ip_address": "74.151.128.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus",
@@ -368172,7 +368532,7 @@
     "region": ""
   },
   {
-    "ip_address": "74.152.0.0/17",
+    "ip_address": "74.152.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.belgiumcentral",
     "region": "belgiumcentral"
@@ -404076,6 +404436,12 @@
     "region": "westeurope"
   },
   {
+    "ip_address": "145.190.90.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.westus3",
+    "region": "westus3"
+  },
+  {
     "ip_address": "145.190.128.0/17",
     "ip_type": "IPv4",
     "service": "Storage",
@@ -405052,6 +405418,30 @@
     "ip_type": "IPv4",
     "service": "Storage.SouthCentralUS",
     "region": "southcentralus"
+  },
+  {
+    "ip_address": "145.190.214.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.northcentralus",
+    "region": "northcentralus"
+  },
+  {
+    "ip_address": "145.190.214.0/24",
+    "ip_type": "IPv4",
+    "service": "Storage.NorthCentralUS",
+    "region": "northcentralus"
+  },
+  {
+    "ip_address": "145.190.215.0/24",
+    "ip_type": "IPv4",
+    "service": "AzureCloud.southeastus5",
+    "region": "southeastus5"
+  },
+  {
+    "ip_address": "145.190.215.0/24",
+    "ip_type": "IPv4",
+    "service": "Storage.SoutheastUS5",
+    "region": "southeastus5"
   },
   {
     "ip_address": "145.191.0.0/17",
@@ -413256,6 +413646,18 @@
     "region": "northeurope"
   },
   {
+    "ip_address": "172.129.202.160/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "172.129.202.160/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.NorthEurope",
+    "region": "northeurope"
+  },
+  {
     "ip_address": "172.130.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.swedencentral",
@@ -413394,7 +413796,7 @@
     "region": "southeastus3"
   },
   {
-    "ip_address": "172.133.0.0/17",
+    "ip_address": "172.133.0.0/16",
     "ip_type": "IPv4",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"
@@ -414087,6 +414489,30 @@
     "ip_address": "172.151.128.0/17",
     "ip_type": "IPv4",
     "service": "AzureCloud.eastus2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "172.151.132.128/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "172.151.132.128/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.EastUS2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "172.151.132.160/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "172.151.132.160/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.EastUS2",
     "region": "eastus2"
   },
   {
@@ -417687,6 +418113,30 @@
     "ip_address": "172.176.2.192/26",
     "ip_type": "IPv4",
     "service": "PowerBI.EastUS2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "172.176.17.40/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "172.176.17.40/29",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.EastUS2",
+    "region": "eastus2"
+  },
+  {
+    "ip_address": "172.176.17.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter",
+    "region": ""
+  },
+  {
+    "ip_address": "172.176.17.64/27",
+    "ip_type": "IPv4",
+    "service": "AzureSecurityCenter.EastUS2",
     "region": "eastus2"
   },
   {
@@ -493116,19 +493566,13 @@
     "region": "centralus"
   },
   {
-    "ip_address": "2603:1030:9:900::/60",
+    "ip_address": "2603:1030:9:900::/59",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralus",
     "region": "centralus"
   },
   {
-    "ip_address": "2603:1030:9:910::/61",
-    "ip_type": "IPv6",
-    "service": "AzureCloud.centralus",
-    "region": "centralus"
-  },
-  {
-    "ip_address": "2603:1030:9:918::/62",
+    "ip_address": "2603:1030:9:920::/63",
     "ip_type": "IPv6",
     "service": "AzureCloud.centralus",
     "region": "centralus"
@@ -517788,19 +518232,25 @@
     "region": "southcentralus"
   },
   {
-    "ip_address": "2603:1030:804:6a0::/62",
+    "ip_address": "2603:1030:804:6a0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.southcentralus",
     "region": "southcentralus"
   },
   {
-    "ip_address": "2603:1030:804:6a4::/63",
+    "ip_address": "2603:1030:804:6b0::/61",
     "ip_type": "IPv6",
     "service": "AzureCloud.southcentralus",
     "region": "southcentralus"
   },
   {
-    "ip_address": "2603:1030:804:6a6::/64",
+    "ip_address": "2603:1030:804:6b8::/62",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.southcentralus",
+    "region": "southcentralus"
+  },
+  {
+    "ip_address": "2603:1030:804:6bc::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.southcentralus",
     "region": "southcentralus"
@@ -585066,7 +585516,19 @@
     "region": "spaincentral"
   },
   {
-    "ip_address": "2603:1061:1008:160::/64",
+    "ip_address": "2603:1061:1008:160::/60",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.spaincentral",
+    "region": "spaincentral"
+  },
+  {
+    "ip_address": "2603:1061:1008:170::/61",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.spaincentral",
+    "region": "spaincentral"
+  },
+  {
+    "ip_address": "2603:1061:1008:178::/63",
     "ip_type": "IPv6",
     "service": "AzureCloud.spaincentral",
     "region": "spaincentral"
@@ -585198,7 +585660,7 @@
     "region": "italynorth"
   },
   {
-    "ip_address": "2603:1061:100b:1b4::/64",
+    "ip_address": "2603:1061:100b:1b4::/63",
     "ip_type": "IPv6",
     "service": "AzureCloud.italynorth",
     "region": "italynorth"
@@ -585240,13 +585702,13 @@
     "region": "malaysiawest"
   },
   {
-    "ip_address": "2603:1061:100d:118::/63",
+    "ip_address": "2603:1061:100d:118::/62",
     "ip_type": "IPv6",
     "service": "AzureCloud.malaysiawest",
     "region": "malaysiawest"
   },
   {
-    "ip_address": "2603:1061:100d:11a::/64",
+    "ip_address": "2603:1061:100d:11c::/63",
     "ip_type": "IPv6",
     "service": "AzureCloud.malaysiawest",
     "region": "malaysiawest"
@@ -585576,13 +586038,13 @@
     "region": "southeastus5"
   },
   {
-    "ip_address": "2603:1061:1019:130::/63",
+    "ip_address": "2603:1061:1019:130::/62",
     "ip_type": "IPv6",
     "service": "AzureCloud.southeastus5",
     "region": "southeastus5"
   },
   {
-    "ip_address": "2603:1061:1019:132::/64",
+    "ip_address": "2603:1061:1019:134::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.southeastus5",
     "region": "southeastus5"
@@ -585606,19 +586068,19 @@
     "region": "eastus3"
   },
   {
-    "ip_address": "2603:1061:101a:1c0::/60",
+    "ip_address": "2603:1061:101a:1c0::/59",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus3",
     "region": "eastus3"
   },
   {
-    "ip_address": "2603:1061:101a:1d0::/61",
+    "ip_address": "2603:1061:101a:1e0::/60",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus3",
     "region": "eastus3"
   },
   {
-    "ip_address": "2603:1061:101a:1d8::/63",
+    "ip_address": "2603:1061:101a:1f0::/64",
     "ip_type": "IPv6",
     "service": "AzureCloud.eastus3",
     "region": "eastus3"
@@ -591754,6 +592216,114 @@
     "ip_type": "IPv6",
     "service": "AzureCloud.saudiarabiaeast",
     "region": "saudiarabiaeast"
+  },
+  {
+    "ip_address": "2603:1063:4f::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:4f::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.belgiumcentral",
+    "region": "belgiumcentral"
+  },
+  {
+    "ip_address": "2603:1063:50::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:50::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.indiasouthcentral",
+    "region": "indiasouthcentral"
+  },
+  {
+    "ip_address": "2603:1063:51::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:51::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiacentral",
+    "region": "australiacentral"
+  },
+  {
+    "ip_address": "2603:1063:52::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:52::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.australiacentral2",
+    "region": "australiacentral2"
+  },
+  {
+    "ip_address": "2603:1063:53::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:53::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.eastus3",
+    "region": "eastus3"
+  },
+  {
+    "ip_address": "2603:1063:54::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:54::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.austriaeast",
+    "region": "austriaeast"
+  },
+  {
+    "ip_address": "2603:1063:55::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:55::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.swedencentral",
+    "region": "swedencentral"
+  },
+  {
+    "ip_address": "2603:1063:56::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:56::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.eastus2euap",
+    "region": "eastus2euap"
+  },
+  {
+    "ip_address": "2603:1063:57::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud",
+    "region": ""
+  },
+  {
+    "ip_address": "2603:1063:57::/56",
+    "ip_type": "IPv6",
+    "service": "AzureCloud.centraluseuap",
+    "region": "centraluseuap"
   },
   {
     "ip_address": "2603:1063:ff::/48",

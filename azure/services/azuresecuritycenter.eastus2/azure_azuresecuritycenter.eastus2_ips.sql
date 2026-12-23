@@ -15,3 +15,7 @@ INSERT INTO `azure_azuresecuritycenter.eastus2_ips` (`ip_address`, `ip_type`) VA
 INSERT INTO `azure_azuresecuritycenter.eastus2_ips` (`ip_address`, `ip_type`) VALUES ('130.213.129.0/25', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter.eastus2_ips` (`ip_address`, `ip_type`) VALUES ('130.213.129.128/27', 'IPv4');
 INSERT INTO `azure_azuresecuritycenter.eastus2_ips` (`ip_address`, `ip_type`) VALUES ('135.237.168.0/24', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter.eastus2_ips` (`ip_address`, `ip_type`) VALUES ('172.151.132.128/27', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter.eastus2_ips` (`ip_address`, `ip_type`) VALUES ('172.151.132.160/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter.eastus2_ips` (`ip_address`, `ip_type`) VALUES ('172.176.17.40/29', 'IPv4');
+INSERT INTO `azure_azuresecuritycenter.eastus2_ips` (`ip_address`, `ip_type`) VALUES ('172.176.17.64/27', 'IPv4');

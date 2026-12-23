@@ -1,5 +1,5 @@
 # googleservices IP ranges - ipset restore format (hash:net)
-# Version: 32 | Generated: 2026-12-22 | Last changed: 2026-12-16
+# Version: 32 | Generated: 2026-12-23 | Last changed: 2026-12-16
 # IPv4: 299 merged subnets, 4820096 unique IPs
 # IPv6: 98 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

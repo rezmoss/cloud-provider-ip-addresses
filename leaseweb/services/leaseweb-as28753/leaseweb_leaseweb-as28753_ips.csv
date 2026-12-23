@@ -158,7 +158,6 @@ ip_address,ip_type,service,region
 2a10:68c7::/32,IPv6,leaseweb-as28753,global
 2a11:8880::/29,IPv6,leaseweb-as28753,global
 2a13:1380::/29,IPv6,leaseweb-as28753,global
-2a13:18c6:66::/48,IPv6,leaseweb-as28753,global
 2a13:2cc0::/29,IPv6,leaseweb-as28753,global
 2a13:2d40::/29,IPv6,leaseweb-as28753,global
 2a13:2dc0::/29,IPv6,leaseweb-as28753,global

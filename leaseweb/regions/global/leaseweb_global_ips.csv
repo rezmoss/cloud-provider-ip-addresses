@@ -329,7 +329,6 @@ ip_address,ip_type,service,region
 45.85.161.0/24,IPv4,leaseweb-as393886,global
 45.85.162.0/24,IPv4,leaseweb-as393886,global
 45.85.163.0/24,IPv4,leaseweb-as393886,global
-45.86.12.0/24,IPv4,leaseweb-as60781,global
 45.86.13.0/24,IPv4,leaseweb-as60781,global
 45.86.15.0/24,IPv4,leaseweb-as60781,global
 45.86.246.0/24,IPv4,leaseweb-as60781,global
@@ -1519,7 +1518,6 @@ ip_address,ip_type,service,region
 193.5.255.0/24,IPv4,leaseweb-as60781,global
 193.8.8.0/24,IPv4,leaseweb-as395954,global
 193.8.56.0/24,IPv4,leaseweb-as60781,global
-193.8.127.0/24,IPv4,leaseweb-as60781,global
 193.8.234.0/24,IPv4,leaseweb-as394380,global
 193.9.249.0/24,IPv4,leaseweb-as60781,global
 193.23.249.0/24,IPv4,leaseweb-as60781,global
@@ -1583,7 +1581,6 @@ ip_address,ip_type,service,region
 195.40.122.0/23,IPv4,leaseweb-as134351,global
 195.40.160.0/23,IPv4,leaseweb-as134351,global
 195.54.32.0/23,IPv4,leaseweb-as28753,global
-195.66.26.0/24,IPv4,leaseweb-as60781,global
 195.66.27.0/24,IPv4,leaseweb-as60781,global
 195.85.19.0/24,IPv4,leaseweb-as59253,global
 195.93.238.0/23,IPv4,leaseweb-as60781,global
@@ -1640,6 +1637,9 @@ ip_address,ip_type,service,region
 203.24.92.0/24,IPv4,leaseweb-as59253,global
 203.167.7.0/24,IPv4,leaseweb-as32613,global
 204.19.134.0/24,IPv4,leaseweb-as32613,global
+204.138.156.0/24,IPv4,leaseweb-as32613,global
+204.138.157.0/24,IPv4,leaseweb-as32613,global
+205.189.135.0/24,IPv4,leaseweb-as32613,global
 205.189.160.0/24,IPv4,leaseweb-as133752,global
 205.236.34.0/24,IPv4,leaseweb-as32613,global
 206.83.129.0/24,IPv4,leaseweb-as394380,global
@@ -1810,7 +1810,6 @@ ip_address,ip_type,service,region
 2a09:17c1:11::/48,IPv6,leaseweb-as60781,global
 2a09:17c1:22::/48,IPv6,leaseweb-as60781,global
 2a09:17c1:33::/48,IPv6,leaseweb-as60781,global
-2a09:17c2::/32,IPv6,leaseweb-as60781,global
 2a09:30c0::/29,IPv6,leaseweb-as7203,global
 2a09:43c0::/29,IPv6,leaseweb-as393886,global
 2a09:7300::/29,IPv6,leaseweb-as60781,global
@@ -2031,7 +2030,6 @@ ip_address,ip_type,service,region
 2a13:1480::/29,IPv6,leaseweb-as60781,global
 2a13:18c0:1::/48,IPv6,leaseweb-as30633,global
 2a13:18c6:a::/48,IPv6,leaseweb-as60781,global
-2a13:18c6:66::/48,IPv6,leaseweb-as28753,global
 2a13:2cc0::/29,IPv6,leaseweb-as28753,global
 2a13:2d40::/29,IPv6,leaseweb-as28753,global
 2a13:2dc0::/29,IPv6,leaseweb-as28753,global
