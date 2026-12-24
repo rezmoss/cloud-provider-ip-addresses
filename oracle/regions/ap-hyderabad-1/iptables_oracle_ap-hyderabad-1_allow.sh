@@ -1,6 +1,6 @@
 #!/bin/bash
 # Oracle IP Ranges
-# Updated: 2026-08-26 02:36:53
+# Updated: 2026-12-24 02:16:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -15,6 +15,7 @@ iptables -A INPUT -s 129.148.168.0/21 -j ACCEPT
 iptables -A INPUT -s 129.154.32.0/20 -j ACCEPT
 iptables -A INPUT -s 129.159.16.0/21 -j ACCEPT
 iptables -A INPUT -s 129.159.224.0/20 -j ACCEPT
+iptables -A INPUT -s 129.203.0.0/17 -j ACCEPT
 iptables -A INPUT -s 129.225.64.0/18 -j ACCEPT
 iptables -A INPUT -s 132.226.176.0/21 -j ACCEPT
 iptables -A INPUT -s 134.70.120.0/22 -j ACCEPT

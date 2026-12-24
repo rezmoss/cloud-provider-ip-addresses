@@ -6,6 +6,7 @@ CREATE TABLE IF NOT EXISTS `oracle_me-jeddah-1_ips` (
   PRIMARY KEY (`ip_address`)
 );
 
+INSERT INTO `oracle_me-jeddah-1_ips` (`ip_address`, `ip_type`) VALUES ('51.170.150.0/23', 'IPv4');
 INSERT INTO `oracle_me-jeddah-1_ips` (`ip_address`, `ip_type`) VALUES ('79.72.0.0/20', 'IPv4');
 INSERT INTO `oracle_me-jeddah-1_ips` (`ip_address`, `ip_type`) VALUES ('80.225.64.0/20', 'IPv4');
 INSERT INTO `oracle_me-jeddah-1_ips` (`ip_address`, `ip_type`) VALUES ('81.208.160.0/20', 'IPv4');

@@ -1,23 +1,23 @@
 {
   "provider": "oracle",
-  "version": 5,
-  "generated_date": "2026-12-23",
-  "last_changed_date": "2026-11-28",
+  "version": 6,
+  "generated_date": "2026-12-24",
+  "last_changed_date": "2026-12-24",
   "sources": [
     "https://docs.oracle.com/iaas/tools/public_ip_ranges.json"
   ],
   "ipv4": {
-    "cidrs": 1121,
-    "merged_cidrs": 812,
-    "addresses": 4589578
+    "cidrs": 1180,
+    "merged_cidrs": 868,
+    "addresses": 4914634
   },
   "ipv6": {
     "cidrs": 0,
     "merged_cidrs": 0,
     "addresses": 0
   },
-  "total_entries": 1121,
-  "content_sha256": "e78b9ad424d50ab875d298e4a046faf9bb4abd9abeecb4b8fc427af47cf284b1",
+  "total_entries": 1180,
+  "content_sha256": "6c8abc6e1afb50e206ef5ddfcb0ca751b69a4e0ae5565f7435b6b3a9aa80ed27",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

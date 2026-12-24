@@ -31,6 +31,7 @@ INSERT INTO `oracle_ap-mumbai-1_ips` (`ip_address`, `ip_type`) VALUES ('155.248.
 INSERT INTO `oracle_ap-mumbai-1_ips` (`ip_address`, `ip_type`) VALUES ('161.118.160.0/19', 'IPv4');
 INSERT INTO `oracle_ap-mumbai-1_ips` (`ip_address`, `ip_type`) VALUES ('168.110.240.0/22', 'IPv4');
 INSERT INTO `oracle_ap-mumbai-1_ips` (`ip_address`, `ip_type`) VALUES ('168.138.112.0/21', 'IPv4');
+INSERT INTO `oracle_ap-mumbai-1_ips` (`ip_address`, `ip_type`) VALUES ('170.198.0.0/16', 'IPv4');
 INSERT INTO `oracle_ap-mumbai-1_ips` (`ip_address`, `ip_type`) VALUES ('192.29.48.0/22', 'IPv4');
 INSERT INTO `oracle_ap-mumbai-1_ips` (`ip_address`, `ip_type`) VALUES ('192.29.160.0/21', 'IPv4');
 INSERT INTO `oracle_ap-mumbai-1_ips` (`ip_address`, `ip_type`) VALUES ('192.29.168.0/22', 'IPv4');

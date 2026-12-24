@@ -1,0 +1,56 @@
+[
+  {
+    "ip_address": "134.70.52.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN,OBJECT_STORAGE",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.128.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.160.0/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.160.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.161.192/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.162.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.164.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.172.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.176.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  }
+]

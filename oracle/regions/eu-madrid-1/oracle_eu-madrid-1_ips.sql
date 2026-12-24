@@ -20,3 +20,4 @@ INSERT INTO `oracle_eu-madrid-1_ips` (`ip_address`, `ip_type`) VALUES ('143.47.3
 INSERT INTO `oracle_eu-madrid-1_ips` (`ip_address`, `ip_type`) VALUES ('155.248.136.0/22', 'IPv4');
 INSERT INTO `oracle_eu-madrid-1_ips` (`ip_address`, `ip_type`) VALUES ('155.248.140.0/25', 'IPv4');
 INSERT INTO `oracle_eu-madrid-1_ips` (`ip_address`, `ip_type`) VALUES ('158.179.208.0/20', 'IPv4');
+INSERT INTO `oracle_eu-madrid-1_ips` (`ip_address`, `ip_type`) VALUES ('178.110.64.0/18', 'IPv4');

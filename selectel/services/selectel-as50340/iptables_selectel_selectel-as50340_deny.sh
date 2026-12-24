@@ -1,6 +1,6 @@
 #!/bin/bash
 # Selectel IP Ranges
-# Updated: 2026-12-21 02:24:54
+# Updated: 2026-12-24 02:23:09
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -55,6 +55,7 @@ iptables -A INPUT -s 45.8.248.0/22 -j DROP
 iptables -A INPUT -s 45.66.116.0/22 -j DROP
 iptables -A INPUT -s 45.80.128.0/22 -j DROP
 iptables -A INPUT -s 45.80.204.0/22 -j DROP
+iptables -A INPUT -s 45.82.12.0/24 -j DROP
 iptables -A INPUT -s 45.89.24.0/22 -j DROP
 iptables -A INPUT -s 45.89.188.0/23 -j DROP
 iptables -A INPUT -s 45.89.191.0/24 -j DROP

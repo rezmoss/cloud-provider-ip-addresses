@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tor IP Ranges
-# Updated: 2026-12-23 02:20:56
+# Updated: 2026-12-24 02:22:35
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -9,6 +9,7 @@
 
 ufw deny from 2.29.201.23/32
 ufw deny from 2.56.10.36/32
+ufw deny from 2.56.119.122/32
 ufw deny from 5.2.67.226/32
 ufw deny from 5.2.69.82/31
 ufw deny from 5.2.69.84/31
@@ -500,6 +501,7 @@ ufw deny from 179.43.178.83/32
 ufw deny from 179.43.182.58/32
 ufw deny from 179.43.182.232/32
 ufw deny from 180.149.44.204/32
+ufw deny from 180.149.45.204/32
 ufw deny from 180.150.226.99/32
 ufw deny from 185.11.139.198/32
 ufw deny from 185.34.33.2/32
@@ -548,6 +550,7 @@ ufw deny from 185.186.76.110/32
 ufw deny from 185.191.204.254/32
 ufw deny from 185.193.52.180/32
 ufw deny from 185.195.71.244/32
+ufw deny from 185.205.194.24/32
 ufw deny from 185.207.107.130/32
 ufw deny from 185.207.107.216/32
 ufw deny from 185.220.100.240/28
@@ -690,13 +693,12 @@ ufw deny from 198.98.61.60/32
 ufw deny from 198.98.62.158/32
 ufw deny from 198.144.178.155/32
 ufw deny from 198.167.206.141/32
-ufw deny from 198.167.206.157/32
 ufw deny from 198.167.206.183/32
+ufw deny from 198.167.206.212/32
 ufw deny from 199.19.77.18/32
 ufw deny from 200.122.181.2/32
 ufw deny from 203.55.81.1/32
 ufw deny from 203.55.81.2/32
-ufw deny from 203.202.232.160/32
 ufw deny from 204.8.96.64/28
 ufw deny from 204.8.96.80/29
 ufw deny from 204.8.96.88/31
@@ -724,7 +726,6 @@ ufw deny from 205.185.113.8/32
 ufw deny from 205.185.113.180/32
 ufw deny from 205.185.113.210/32
 ufw deny from 205.185.117.149/32
-ufw deny from 205.185.121.164/32
 ufw deny from 205.185.121.170/32
 ufw deny from 205.185.123.93/32
 ufw deny from 206.206.192.178/32

@@ -6,6 +6,7 @@ CREATE TABLE IF NOT EXISTS `oracle_us-phoenix-1_ips` (
   PRIMARY KEY (`ip_address`)
 );
 
+INSERT INTO `oracle_us-phoenix-1_ips` (`ip_address`, `ip_type`) VALUES ('128.89.0.0/16', 'IPv4');
 INSERT INTO `oracle_us-phoenix-1_ips` (`ip_address`, `ip_type`) VALUES ('129.146.0.0/21', 'IPv4');
 INSERT INTO `oracle_us-phoenix-1_ips` (`ip_address`, `ip_type`) VALUES ('129.146.8.0/22', 'IPv4');
 INSERT INTO `oracle_us-phoenix-1_ips` (`ip_address`, `ip_type`) VALUES ('129.146.12.128/25', 'IPv4');

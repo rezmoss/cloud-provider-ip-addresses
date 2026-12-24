@@ -8,6 +8,9 @@ CREATE TABLE IF NOT EXISTS `oracle_eu-milan-1_ips` (
 
 INSERT INTO `oracle_eu-milan-1_ips` (`ip_address`, `ip_type`) VALUES ('79.72.40.0/21', 'IPv4');
 INSERT INTO `oracle_eu-milan-1_ips` (`ip_address`, `ip_type`) VALUES ('80.225.80.0/20', 'IPv4');
+INSERT INTO `oracle_eu-milan-1_ips` (`ip_address`, `ip_type`) VALUES ('84.12.8.0/21', 'IPv4');
+INSERT INTO `oracle_eu-milan-1_ips` (`ip_address`, `ip_type`) VALUES ('84.12.16.0/20', 'IPv4');
+INSERT INTO `oracle_eu-milan-1_ips` (`ip_address`, `ip_type`) VALUES ('84.12.32.0/19', 'IPv4');
 INSERT INTO `oracle_eu-milan-1_ips` (`ip_address`, `ip_type`) VALUES ('89.168.16.0/20', 'IPv4');
 INSERT INTO `oracle_eu-milan-1_ips` (`ip_address`, `ip_type`) VALUES ('92.4.160.0/20', 'IPv4');
 INSERT INTO `oracle_eu-milan-1_ips` (`ip_address`, `ip_type`) VALUES ('92.4.232.0/23', 'IPv4');

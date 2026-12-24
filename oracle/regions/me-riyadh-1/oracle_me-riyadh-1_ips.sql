@@ -11,6 +11,7 @@ INSERT INTO `oracle_me-riyadh-1_ips` (`ip_address`, `ip_type`) VALUES ('79.76.20
 INSERT INTO `oracle_me-riyadh-1_ips` (`ip_address`, `ip_type`) VALUES ('84.8.64.0/22', 'IPv4');
 INSERT INTO `oracle_me-riyadh-1_ips` (`ip_address`, `ip_type`) VALUES ('84.8.68.0/25', 'IPv4');
 INSERT INTO `oracle_me-riyadh-1_ips` (`ip_address`, `ip_type`) VALUES ('84.8.72.0/22', 'IPv4');
+INSERT INTO `oracle_me-riyadh-1_ips` (`ip_address`, `ip_type`) VALUES ('84.8.80.0/23', 'IPv4');
 INSERT INTO `oracle_me-riyadh-1_ips` (`ip_address`, `ip_type`) VALUES ('84.8.88.128/25', 'IPv4');
 INSERT INTO `oracle_me-riyadh-1_ips` (`ip_address`, `ip_type`) VALUES ('84.8.96.0/19', 'IPv4');
 INSERT INTO `oracle_me-riyadh-1_ips` (`ip_address`, `ip_type`) VALUES ('84.13.128.0/18', 'IPv4');

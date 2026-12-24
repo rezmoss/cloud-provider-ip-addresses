@@ -210,12 +210,6 @@
     "region": "global"
   },
   {
-    "ip_address": "9.247.164.0/24",
-    "ip_type": "IPv4",
-    "service": "ovhcloud-as16276",
-    "region": "global"
-  },
-  {
     "ip_address": "9.247.181.0/24",
     "ip_type": "IPv4",
     "service": "ovhcloud-as16276",
@@ -733,12 +727,6 @@
   },
   {
     "ip_address": "45.66.83.0/24",
-    "ip_type": "IPv4",
-    "service": "ovhcloud-as16276",
-    "region": "global"
-  },
-  {
-    "ip_address": "45.81.240.0/24",
     "ip_type": "IPv4",
     "service": "ovhcloud-as16276",
     "region": "global"
@@ -1998,12 +1986,6 @@
     "region": "global"
   },
   {
-    "ip_address": "103.239.50.0/24",
-    "ip_type": "IPv4",
-    "service": "ovhcloud-as16276",
-    "region": "global"
-  },
-  {
     "ip_address": "103.244.227.0/24",
     "ip_type": "IPv4",
     "service": "ovhcloud-as16276",
@@ -2173,12 +2155,6 @@
   },
   {
     "ip_address": "109.176.153.0/24",
-    "ip_type": "IPv4",
-    "service": "ovhcloud-as16276",
-    "region": "global"
-  },
-  {
-    "ip_address": "109.229.223.0/24",
     "ip_type": "IPv4",
     "service": "ovhcloud-as16276",
     "region": "global"
@@ -3168,6 +3144,12 @@
     "region": "global"
   },
   {
+    "ip_address": "153.70.220.0/24",
+    "ip_type": "IPv4",
+    "service": "ovhcloud-as16276",
+    "region": "global"
+  },
+  {
     "ip_address": "153.76.180.0/24",
     "ip_type": "IPv4",
     "service": "ovhcloud-as16276",
@@ -3391,12 +3373,6 @@
   },
   {
     "ip_address": "164.37.209.0/24",
-    "ip_type": "IPv4",
-    "service": "ovhcloud-as16276",
-    "region": "global"
-  },
-  {
-    "ip_address": "164.40.185.0/24",
     "ip_type": "IPv4",
     "service": "ovhcloud-as16276",
     "region": "global"
@@ -3901,12 +3877,6 @@
   },
   {
     "ip_address": "185.251.234.0/24",
-    "ip_type": "IPv4",
-    "service": "ovhcloud-as16276",
-    "region": "global"
-  },
-  {
-    "ip_address": "185.252.161.0/24",
     "ip_type": "IPv4",
     "service": "ovhcloud-as16276",
     "region": "global"

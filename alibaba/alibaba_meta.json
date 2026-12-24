@@ -1,7 +1,7 @@
 {
   "provider": "alibaba",
   "version": 99,
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "last_changed_date": "2026-12-20",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"

@@ -1,12 +1,13 @@
 #!/bin/bash
 # Oracle IP Ranges
-# Updated: 2026-11-28 02:17:37
+# Updated: 2026-12-24 02:16:54
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
 # Updates daily at 02:00 UTC
 # UFW deny rules for oracle
 
+ufw deny from 51.170.192.0/18
 ufw deny from 79.76.96.0/19
 ufw deny from 89.168.64.0/18
 ufw deny from 92.4.240.0/20

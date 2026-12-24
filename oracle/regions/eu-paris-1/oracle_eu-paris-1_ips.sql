@@ -9,6 +9,8 @@ CREATE TABLE IF NOT EXISTS `oracle_eu-paris-1_ips` (
 INSERT INTO `oracle_eu-paris-1_ips` (`ip_address`, `ip_type`) VALUES ('79.76.18.0/23', 'IPv4');
 INSERT INTO `oracle_eu-paris-1_ips` (`ip_address`, `ip_type`) VALUES ('88.96.32.0/19', 'IPv4');
 INSERT INTO `oracle_eu-paris-1_ips` (`ip_address`, `ip_type`) VALUES ('89.168.32.0/19', 'IPv4');
+INSERT INTO `oracle_eu-paris-1_ips` (`ip_address`, `ip_type`) VALUES ('92.7.32.0/19', 'IPv4');
+INSERT INTO `oracle_eu-paris-1_ips` (`ip_address`, `ip_type`) VALUES ('92.7.64.0/18', 'IPv4');
 INSERT INTO `oracle_eu-paris-1_ips` (`ip_address`, `ip_type`) VALUES ('134.70.180.0/22', 'IPv4');
 INSERT INTO `oracle_eu-paris-1_ips` (`ip_address`, `ip_type`) VALUES ('140.91.80.0/23', 'IPv4');
 INSERT INTO `oracle_eu-paris-1_ips` (`ip_address`, `ip_type`) VALUES ('140.204.116.128/25', 'IPv4');

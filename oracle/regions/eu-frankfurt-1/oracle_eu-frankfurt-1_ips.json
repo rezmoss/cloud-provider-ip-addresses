@@ -1,5 +1,11 @@
 [
   {
+    "ip_address": "51.170.192.0/18",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-frankfurt-1"
+  },
+  {
     "ip_address": "79.76.96.0/19",
     "ip_type": "IPv4",
     "service": "OCI",

@@ -2,6 +2,36 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-24
+
+### tor
+- Added: 4 CIDRs
+- Removed: 3 CIDRs
+
+### selectel
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### ovhcloud
+- Added: 1 CIDRs
+- Removed: 6 CIDRs
+
+### aws
+- Added: 3 CIDRs
+- Removed: 0 CIDRs
+
+### oracle
+- Added: 60 CIDRs
+- Removed: 1 CIDRs
+
+### gcore
+- Added: 4 CIDRs
+- Removed: 2 CIDRs
+
+### yandex
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
 ## 2026-12-23
 
 ### akamai

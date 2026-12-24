@@ -51,6 +51,7 @@ INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.202.228.0/22', '
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.202.232.0/23', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.202.234.0/23', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.203.38.0/23', 'IPv4');
+INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.203.40.0/23', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('32.236.146.128/25', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('35.42.175.0/25', 'IPv4');
 INSERT INTO `aws_efs_ips` (`ip_address`, `ip_type`) VALUES ('35.42.228.0/22', 'IPv4');

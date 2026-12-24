@@ -6,9 +6,12 @@ CREATE TABLE IF NOT EXISTS `oracle_us-sanjose-1_ips` (
   PRIMARY KEY (`ip_address`)
 );
 
+INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('40.203.128.0/17', 'IPv4');
 INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('64.181.224.0/19', 'IPv4');
+INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('129.38.128.0/19', 'IPv4');
 INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('129.148.160.0/23', 'IPv4');
 INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('129.148.164.0/25', 'IPv4');
+INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('129.148.165.0/26', 'IPv4');
 INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('129.148.166.0/23', 'IPv4');
 INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('129.149.56.0/22', 'IPv4');
 INSERT INTO `oracle_us-sanjose-1_ips` (`ip_address`, `ip_type`) VALUES ('129.159.32.0/20', 'IPv4');

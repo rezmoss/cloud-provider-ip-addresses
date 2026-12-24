@@ -1,6 +1,6 @@
 # Akamai IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-23** · Total CIDRs: **10,750** · IPv4: **7,744** · IPv6: **3,006** · Services: **19** · Regions: **1**
+> Last updated: **2026-12-24** · Total CIDRs: **10,750** · IPv4: **7,744** · IPv6: **3,006** · Services: **19** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Akamai**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

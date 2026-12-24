@@ -2,6 +2,8 @@ ip_address,ip_type,service,region
 79.76.18.0/23,IPv4,OSN,eu-paris-1
 88.96.32.0/19,IPv4,OCI,eu-paris-1
 89.168.32.0/19,IPv4,OCI,eu-paris-1
+92.7.32.0/19,IPv4,OCI,eu-paris-1
+92.7.64.0/18,IPv4,OCI,eu-paris-1
 134.70.180.0/22,IPv4,"OSN,OBJECT_STORAGE",eu-paris-1
 140.91.80.0/23,IPv4,OSN,eu-paris-1
 140.204.116.128/25,IPv4,OSN,eu-paris-1

@@ -906,6 +906,12 @@
     "region": "global"
   },
   {
+    "ip_address": "45.82.12.0/24",
+    "ip_type": "IPv4",
+    "service": "selectel-as50340",
+    "region": "global"
+  },
+  {
     "ip_address": "45.89.24.0/22",
     "ip_type": "IPv4",
     "service": "selectel-as50340",

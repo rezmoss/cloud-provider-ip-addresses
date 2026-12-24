@@ -6,6 +6,12 @@
     "region": "ca-montreal-1"
   },
   {
+    "ip_address": "40.203.128.0/17",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "us-sanjose-1"
+  },
+  {
     "ip_address": "40.233.0.0/19",
     "ip_type": "IPv4",
     "service": "OCI",
@@ -36,6 +42,12 @@
     "region": "af-casablanca-1"
   },
   {
+    "ip_address": "51.170.150.0/23",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "me-jeddah-1"
+  },
+  {
     "ip_address": "51.170.152.0/21",
     "ip_type": "IPv4",
     "service": "OCI",
@@ -46,6 +58,12 @@
     "ip_type": "IPv4",
     "service": "OCI",
     "region": "eu-amsterdam-1"
+  },
+  {
+    "ip_address": "51.170.192.0/18",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-frankfurt-1"
   },
   {
     "ip_address": "62.115.179.220/31",
@@ -384,6 +402,12 @@
     "region": "me-riyadh-1"
   },
   {
+    "ip_address": "84.8.80.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "me-riyadh-1"
+  },
+  {
     "ip_address": "84.8.88.128/25",
     "ip_type": "IPv4",
     "service": "OSN",
@@ -460,6 +484,78 @@
     "ip_type": "IPv4",
     "service": "OCI",
     "region": "af-casablanca-1"
+  },
+  {
+    "ip_address": "84.8.224.0/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.8.224.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.8.225.192/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.8.226.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.8.228.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.8.232.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN,OBJECT_STORAGE",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.8.240.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.8.242.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.8.248.0/21",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-turin-1"
+  },
+  {
+    "ip_address": "84.12.8.0/21",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-milan-1"
+  },
+  {
+    "ip_address": "84.12.16.0/20",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-milan-1"
+  },
+  {
+    "ip_address": "84.12.32.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-milan-1"
   },
   {
     "ip_address": "84.12.64.0/18",
@@ -600,6 +696,12 @@
     "region": "af-casablanca-1"
   },
   {
+    "ip_address": "92.4.208.0/20",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-turin-1"
+  },
+  {
     "ip_address": "92.4.228.0/22",
     "ip_type": "IPv4",
     "service": "OSN",
@@ -672,16 +774,40 @@
     "region": "eu-frankfurt-1"
   },
   {
+    "ip_address": "92.7.32.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-paris-1"
+  },
+  {
+    "ip_address": "92.7.64.0/18",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-paris-1"
+  },
+  {
     "ip_address": "107.186.224.0/19",
     "ip_type": "IPv4",
     "service": "OSN",
     "region": "us-shawnee-1"
   },
   {
+    "ip_address": "128.89.0.0/16",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "us-phoenix-1"
+  },
+  {
     "ip_address": "129.38.64.0/18",
     "ip_type": "IPv4",
     "service": "OCI",
     "region": "sa-bogota-1"
+  },
+  {
+    "ip_address": "129.38.128.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "us-sanjose-1"
   },
   {
     "ip_address": "129.80.0.0/16",
@@ -883,6 +1009,12 @@
   },
   {
     "ip_address": "129.148.164.0/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "us-sanjose-1"
+  },
+  {
+    "ip_address": "129.148.165.0/26",
     "ip_type": "IPv4",
     "service": "OSN",
     "region": "us-sanjose-1"
@@ -1396,6 +1528,12 @@
     "ip_type": "IPv4",
     "service": "OCI",
     "region": "us-phoenix-1"
+  },
+  {
+    "ip_address": "129.203.0.0/17",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "ap-hyderabad-1"
   },
   {
     "ip_address": "129.203.128.0/17",
@@ -2010,6 +2148,12 @@
     "region": "eu-frankfurt-1"
   },
   {
+    "ip_address": "134.70.52.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN,OBJECT_STORAGE",
+    "region": "ap-pathumthani-2"
+  },
+  {
     "ip_address": "134.70.56.0/21",
     "ip_type": "IPv4",
     "service": "OSN,OBJECT_STORAGE",
@@ -2464,6 +2608,54 @@
     "ip_type": "IPv4",
     "service": "OCI",
     "region": "ap-mumbai-1"
+  },
+  {
+    "ip_address": "137.23.128.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.160.0/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.160.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.161.192/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.162.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.164.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.172.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
+  },
+  {
+    "ip_address": "137.23.176.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-pathumthani-2"
   },
   {
     "ip_address": "137.131.0.0/18",
@@ -3124,12 +3316,6 @@
     "ip_type": "IPv4",
     "service": "OSN",
     "region": "me-abudhabi-1"
-  },
-  {
-    "ip_address": "140.204.84.0/23",
-    "ip_type": "IPv4",
-    "service": "OCI",
-    "region": "eu-amsterdam-1"
   },
   {
     "ip_address": "140.204.86.128/25",
@@ -4194,6 +4380,54 @@
     "region": "ap-kulai-2"
   },
   {
+    "ip_address": "149.118.160.0/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-kulai-2"
+  },
+  {
+    "ip_address": "149.118.160.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-kulai-2"
+  },
+  {
+    "ip_address": "149.118.161.192/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-kulai-2"
+  },
+  {
+    "ip_address": "149.118.162.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-kulai-2"
+  },
+  {
+    "ip_address": "149.118.164.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-kulai-2"
+  },
+  {
+    "ip_address": "149.118.168.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN,OBJECT_STORAGE",
+    "region": "ap-kulai-2"
+  },
+  {
+    "ip_address": "149.118.172.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-kulai-2"
+  },
+  {
+    "ip_address": "149.118.178.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-kulai-2"
+  },
+  {
     "ip_address": "149.118.240.0/23",
     "ip_type": "IPv4",
     "service": "OSN",
@@ -4708,6 +4942,60 @@
     "ip_type": "IPv4",
     "service": "OSN",
     "region": "us-lenexa-1"
+  },
+  {
+    "ip_address": "157.137.64.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "us-columbus-1"
+  },
+  {
+    "ip_address": "157.137.96.0/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "us-columbus-1"
+  },
+  {
+    "ip_address": "157.137.96.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "us-columbus-1"
+  },
+  {
+    "ip_address": "157.137.97.192/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "us-columbus-1"
+  },
+  {
+    "ip_address": "157.137.98.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "us-columbus-1"
+  },
+  {
+    "ip_address": "157.137.100.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "us-columbus-1"
+  },
+  {
+    "ip_address": "157.137.104.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN,OBJECT_STORAGE",
+    "region": "us-columbus-1"
+  },
+  {
+    "ip_address": "157.137.108.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "us-columbus-1"
+  },
+  {
+    "ip_address": "157.137.112.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "us-columbus-1"
   },
   {
     "ip_address": "157.137.128.0/22",
@@ -5520,6 +5808,60 @@
     "region": "ap-chuncheon-1"
   },
   {
+    "ip_address": "168.110.128.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.160.0/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.160.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.161.192/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.162.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.164.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.168.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN,OBJECT_STORAGE",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.172.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.176.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
     "ip_address": "168.110.192.0/19",
     "ip_type": "IPv4",
     "service": "OCI",
@@ -5824,6 +6166,18 @@
     "ip_type": "IPv4",
     "service": "OCI",
     "region": "us-chicago-1"
+  },
+  {
+    "ip_address": "170.198.0.0/16",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "ap-mumbai-1"
+  },
+  {
+    "ip_address": "178.110.64.0/18",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-madrid-1"
   },
   {
     "ip_address": "192.9.128.0/19",

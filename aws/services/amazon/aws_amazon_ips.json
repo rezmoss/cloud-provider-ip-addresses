@@ -31188,6 +31188,18 @@
     "region": "us-gov-east-1"
   },
   {
+    "ip_address": "103.14.4.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "GLOBAL"
+  },
+  {
+    "ip_address": "103.14.5.0/24",
+    "ip_type": "IPv4",
+    "service": "AMAZON",
+    "region": "GLOBAL"
+  },
+  {
     "ip_address": "103.53.48.0/22",
     "ip_type": "IPv4",
     "service": "AMAZON",

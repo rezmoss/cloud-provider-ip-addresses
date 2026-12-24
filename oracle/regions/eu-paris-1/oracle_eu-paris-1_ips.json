@@ -18,6 +18,18 @@
     "region": "eu-paris-1"
   },
   {
+    "ip_address": "92.7.32.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-paris-1"
+  },
+  {
+    "ip_address": "92.7.64.0/18",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-paris-1"
+  },
+  {
     "ip_address": "134.70.180.0/22",
     "ip_type": "IPv4",
     "service": "OSN,OBJECT_STORAGE",

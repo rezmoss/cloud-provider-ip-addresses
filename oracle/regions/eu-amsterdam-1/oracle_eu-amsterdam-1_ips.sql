@@ -22,7 +22,6 @@ INSERT INTO `oracle_eu-amsterdam-1_ips` (`ip_address`, `ip_type`) VALUES ('140.9
 INSERT INTO `oracle_eu-amsterdam-1_ips` (`ip_address`, `ip_type`) VALUES ('140.204.36.128/25', 'IPv4');
 INSERT INTO `oracle_eu-amsterdam-1_ips` (`ip_address`, `ip_type`) VALUES ('140.204.38.128/25', 'IPv4');
 INSERT INTO `oracle_eu-amsterdam-1_ips` (`ip_address`, `ip_type`) VALUES ('140.204.40.128/25', 'IPv4');
-INSERT INTO `oracle_eu-amsterdam-1_ips` (`ip_address`, `ip_type`) VALUES ('140.204.84.0/23', 'IPv4');
 INSERT INTO `oracle_eu-amsterdam-1_ips` (`ip_address`, `ip_type`) VALUES ('141.144.192.0/19', 'IPv4');
 INSERT INTO `oracle_eu-amsterdam-1_ips` (`ip_address`, `ip_type`) VALUES ('141.148.224.0/19', 'IPv4');
 INSERT INTO `oracle_eu-amsterdam-1_ips` (`ip_address`, `ip_type`) VALUES ('143.47.176.0/20', 'IPv4');

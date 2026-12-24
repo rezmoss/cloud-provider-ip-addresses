@@ -15,7 +15,6 @@ ip_address,ip_type,service,region
 140.204.36.128/25,IPv4,OSN,eu-amsterdam-1
 140.204.38.128/25,IPv4,OSN,eu-amsterdam-1
 140.204.40.128/25,IPv4,OSN,eu-amsterdam-1
-140.204.84.0/23,IPv4,OCI,eu-amsterdam-1
 141.144.192.0/19,IPv4,OCI,eu-amsterdam-1
 141.148.224.0/19,IPv4,OCI,eu-amsterdam-1
 143.47.176.0/20,IPv4,OCI,eu-amsterdam-1

@@ -1,0 +1,56 @@
+[
+  {
+    "ip_address": "168.110.128.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.160.0/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.160.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.161.192/26",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.162.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.164.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.168.0/22",
+    "ip_type": "IPv4",
+    "service": "OSN,OBJECT_STORAGE",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.172.128/25",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  },
+  {
+    "ip_address": "168.110.176.0/23",
+    "ip_type": "IPv4",
+    "service": "OSN",
+    "region": "ap-chennai-1"
+  }
+]

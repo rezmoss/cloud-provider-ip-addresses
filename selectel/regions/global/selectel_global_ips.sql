@@ -285,6 +285,7 @@ INSERT INTO `selectel_global_ips` (`ip_address`, `ip_type`) VALUES ('45.66.116.0
 INSERT INTO `selectel_global_ips` (`ip_address`, `ip_type`) VALUES ('45.80.128.0/22', 'IPv4');
 INSERT INTO `selectel_global_ips` (`ip_address`, `ip_type`) VALUES ('45.80.204.0/22', 'IPv4');
 INSERT INTO `selectel_global_ips` (`ip_address`, `ip_type`) VALUES ('45.81.76.0/22', 'IPv4');
+INSERT INTO `selectel_global_ips` (`ip_address`, `ip_type`) VALUES ('45.82.12.0/24', 'IPv4');
 INSERT INTO `selectel_global_ips` (`ip_address`, `ip_type`) VALUES ('45.89.24.0/22', 'IPv4');
 INSERT INTO `selectel_global_ips` (`ip_address`, `ip_type`) VALUES ('45.89.24.0/23', 'IPv4');
 INSERT INTO `selectel_global_ips` (`ip_address`, `ip_type`) VALUES ('45.89.26.0/23', 'IPv4');

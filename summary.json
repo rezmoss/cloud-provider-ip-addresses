@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23T02:23:35.603299",
+  "generated": "2026-12-24T02:24:07.566890",
   "provider_count": 74,
-  "total_ipv4_addresses": 476801179,
-  "total_ipv6_addresses": 629614549159840038272232477880100,
-  "ipv4_space_coverage_pct": 11.1014,
+  "total_ipv4_addresses": 477126493,
+  "total_ipv6_addresses": 629614549159840038272232477880101,
+  "ipv4_space_coverage_pct": 11.109,
   "providers": {
     "cloudflare": {
       "ipv4_cidrs": 15,
@@ -15,10 +15,10 @@
       "regions": 0
     },
     "aws": {
-      "ipv4_cidrs": 10901,
+      "ipv4_cidrs": 10906,
       "ipv6_cidrs": 7092,
-      "total_cidrs": 17993,
-      "ipv4_addresses": 188825987,
+      "total_cidrs": 17998,
+      "ipv4_addresses": 188827523,
       "ipv6_addresses": 3669754085567648281526615932941,
       "services": 27,
       "regions": 43
@@ -60,13 +60,13 @@
       "regions": 14
     },
     "oracle": {
-      "ipv4_cidrs": 1121,
+      "ipv4_cidrs": 1180,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1121,
-      "ipv4_addresses": 4589578,
+      "total_cidrs": 1180,
+      "ipv4_addresses": 4914634,
       "ipv6_addresses": 0,
       "services": 3,
-      "regions": 57
+      "regions": 61
     },
     "fastly": {
       "ipv4_cidrs": 21,
@@ -321,10 +321,10 @@
       "regions": 1
     },
     "ovhcloud": {
-      "ipv4_cidrs": 789,
+      "ipv4_cidrs": 784,
       "ipv6_cidrs": 61,
-      "total_cidrs": 850,
-      "ipv4_addresses": 4684032,
+      "total_cidrs": 845,
+      "ipv4_addresses": 4682752,
       "ipv6_addresses": 318559207023372475310125613056,
       "services": 1,
       "regions": 1
@@ -384,10 +384,10 @@
       "regions": 1
     },
     "yandex": {
-      "ipv4_cidrs": 125,
+      "ipv4_cidrs": 124,
       "ipv6_cidrs": 34,
-      "total_cidrs": 159,
-      "ipv4_addresses": 466688,
+      "total_cidrs": 158,
+      "ipv4_addresses": 466432,
       "ipv6_addresses": 990401597386908419715462332416,
       "services": 6,
       "regions": 1
@@ -402,10 +402,10 @@
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1353,
+      "ipv4_cidrs": 1354,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1353,
-      "ipv4_addresses": 1353,
+      "total_cidrs": 1354,
+      "ipv4_addresses": 1354,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1
@@ -438,11 +438,11 @@
       "regions": 0
     },
     "gcore": {
-      "ipv4_cidrs": 978,
-      "ipv6_cidrs": 830,
-      "total_cidrs": 1808,
-      "ipv4_addresses": 978,
-      "ipv6_addresses": 830,
+      "ipv4_cidrs": 979,
+      "ipv6_cidrs": 831,
+      "total_cidrs": 1810,
+      "ipv4_addresses": 979,
+      "ipv6_addresses": 831,
       "services": 0,
       "regions": 0
     },
@@ -654,10 +654,10 @@
       "regions": 1
     },
     "selectel": {
-      "ipv4_cidrs": 1260,
+      "ipv4_cidrs": 1261,
       "ipv6_cidrs": 24,
-      "total_cidrs": 1284,
-      "ipv4_addresses": 1037056,
+      "total_cidrs": 1285,
+      "ipv4_addresses": 1037312,
       "ipv6_addresses": 420285479040665061844951498752,
       "services": 5,
       "regions": 1

@@ -12,6 +12,24 @@
     "region": "eu-milan-1"
   },
   {
+    "ip_address": "84.12.8.0/21",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-milan-1"
+  },
+  {
+    "ip_address": "84.12.16.0/20",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-milan-1"
+  },
+  {
+    "ip_address": "84.12.32.0/19",
+    "ip_type": "IPv4",
+    "service": "OCI",
+    "region": "eu-milan-1"
+  },
+  {
     "ip_address": "89.168.16.0/20",
     "ip_type": "IPv4",
     "service": "OCI",

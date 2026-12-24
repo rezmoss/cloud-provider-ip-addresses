@@ -1,23 +1,23 @@
 {
   "provider": "yandex",
-  "version": 21,
-  "generated_date": "2026-12-23",
-  "last_changed_date": "2026-11-26",
+  "version": 22,
+  "generated_date": "2026-12-24",
+  "last_changed_date": "2026-12-24",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 125,
+    "cidrs": 124,
     "merged_cidrs": 64,
-    "addresses": 438016
+    "addresses": 437760
   },
   "ipv6": {
     "cidrs": 34,
     "merged_cidrs": 7,
     "addresses": 871535175099119620741652283392
   },
-  "total_entries": 159,
-  "content_sha256": "72cf43e6997f8c3221b2d0ff82b92891f830df49b2a0853076ec9c618fc3170a",
+  "total_entries": 158,
+  "content_sha256": "c1e9cc0bafacb1656f557bbd9cf3fb997f427c0027c6fbd0b85bd29427598cdb",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }
