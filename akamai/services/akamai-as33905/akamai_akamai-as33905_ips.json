@@ -150,6 +150,12 @@
     "region": "global"
   },
   {
+    "ip_address": "23.63.98.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as33905",
+    "region": "global"
+  },
+  {
     "ip_address": "23.206.56.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as33905",

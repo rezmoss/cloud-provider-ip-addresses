@@ -1,7 +1,7 @@
 {
   "provider": "cdn77",
   "version": 2,
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "last_changed_date": "2026-12-23",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"

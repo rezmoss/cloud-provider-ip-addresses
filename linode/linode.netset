@@ -1,5 +1,5 @@
 # linode IP ranges - ipset restore format (hash:net)
-# Version: 13 | Generated: 2026-12-24 | Last changed: 2026-12-19
+# Version: 13 | Generated: 2026-12-25 | Last changed: 2026-12-19
 # IPv4: 241 merged subnets, 1393664 unique IPs
 # IPv6: 42 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

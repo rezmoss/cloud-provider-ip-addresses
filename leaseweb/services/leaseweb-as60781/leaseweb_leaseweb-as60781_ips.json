@@ -420,12 +420,6 @@
     "region": "global"
   },
   {
-    "ip_address": "45.145.15.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as60781",
-    "region": "global"
-  },
-  {
     "ip_address": "45.146.180.0/24",
     "ip_type": "IPv4",
     "service": "leaseweb-as60781",

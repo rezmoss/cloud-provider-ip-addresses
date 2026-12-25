@@ -336,12 +336,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2401:ce80:1001::/48",
-    "ip_type": "IPv6",
-    "service": "salesforce-as396417",
-    "region": "global"
-  },
-  {
     "ip_address": "2605:6180::/32",
     "ip_type": "IPv6",
     "service": "salesforce-as14340",

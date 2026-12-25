@@ -2046,6 +2046,7 @@ ip_address,ip_type,service,region
 23.197.76.0/24,IPv4,akamai-as20940,global
 23.197.79.0/24,IPv4,akamai-as20940,global
 23.197.80.0/24,IPv4,akamai-as20940,global
+23.197.81.0/24,IPv4,akamai-as20940,global
 23.197.84.0/24,IPv4,akamai-as20940,global
 23.197.85.0/24,IPv4,akamai-as20940,global
 23.197.86.0/24,IPv4,akamai-as20940,global

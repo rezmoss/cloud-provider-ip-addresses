@@ -62,6 +62,5 @@ INSERT INTO `salesforce_global_ips` (`ip_address`, `ip_type`) VALUES ('207.67.38
 INSERT INTO `salesforce_global_ips` (`ip_address`, `ip_type`) VALUES ('207.250.68.0/24', 'IPv4');
 INSERT INTO `salesforce_global_ips` (`ip_address`, `ip_type`) VALUES ('2401:ce80::/32', 'IPv6');
 INSERT INTO `salesforce_global_ips` (`ip_address`, `ip_type`) VALUES ('2401:ce80:1000::/48', 'IPv6');
-INSERT INTO `salesforce_global_ips` (`ip_address`, `ip_type`) VALUES ('2401:ce80:1001::/48', 'IPv6');
 INSERT INTO `salesforce_global_ips` (`ip_address`, `ip_type`) VALUES ('2605:6180::/32', 'IPv6');
 INSERT INTO `salesforce_global_ips` (`ip_address`, `ip_type`) VALUES ('2a03:5d60::/32', 'IPv6');

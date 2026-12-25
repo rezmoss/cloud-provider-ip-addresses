@@ -8961,6 +8961,7 @@ ip_address,ip_type,service,region
 83.160.241.0/25,IPv4,EFS,sa-west-1
 83.160.244.0/22,IPv4,EFS,sa-west-1
 83.161.62.0/23,IPv4,AMAZON,sa-west-1
+83.161.70.0/23,IPv4,AMAZON,sa-west-1
 83.162.0.0/15,IPv4,AMAZON,sa-west-1
 86.112.0.0/15,IPv4,AMAZON,eu-north-1
 86.112.0.0/15,IPv4,EC2,eu-north-1

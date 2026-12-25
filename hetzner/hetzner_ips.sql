@@ -510,6 +510,9 @@ INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('94.130.0.0/16', 'IP
 INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('95.216.0.0/16', 'IPv4');
 INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('95.217.0.0/16', 'IPv4');
 INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('116.202.0.0/16', 'IPv4');
+INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('116.202.0.0/17', 'IPv4');
+INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('116.202.128.0/17', 'IPv4');
+INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('116.202.219.0/24', 'IPv4');
 INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('116.203.0.0/16', 'IPv4');
 INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('128.140.0.0/17', 'IPv4');
 INSERT INTO `hetzner_ips` (`ip_address`, `ip_type`) VALUES ('135.181.0.0/16', 'IPv4');

@@ -31,6 +31,7 @@ INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('23.11
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('23.40.100.0/24', 'IPv4');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('23.40.244.0/24', 'IPv4');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('23.53.5.0/24', 'IPv4');
+INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('23.63.98.0/24', 'IPv4');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('23.206.56.0/24', 'IPv4');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('23.206.57.0/24', 'IPv4');
 INSERT INTO `akamai_akamai-as33905_ips` (`ip_address`, `ip_type`) VALUES ('23.206.58.0/24', 'IPv4');

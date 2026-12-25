@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-24 02:20:55
+# Updated: 2026-12-25 02:20:25
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -42,7 +42,6 @@ ufw allow from 8.33.128.0/21
 ufw allow from 8.33.136.0/23
 ufw allow from 9.247.103.0/24
 ufw allow from 9.247.181.0/24
-ufw allow from 9.247.185.0/24
 ufw allow from 13.141.69.0/24
 ufw allow from 15.204.0.0/16
 ufw allow from 15.235.0.0/16
@@ -84,6 +83,7 @@ ufw allow from 38.4.232.0/24
 ufw allow from 40.27.29.0/24
 ufw allow from 40.160.0.0/17
 ufw allow from 40.160.128.0/19
+ufw allow from 40.160.160.0/20
 ufw allow from 40.160.200.0/22
 ufw allow from 40.160.204.0/23
 ufw allow from 40.160.208.0/20
@@ -211,6 +211,7 @@ ufw allow from 82.41.134.0/24
 ufw allow from 82.47.63.0/24
 ufw allow from 82.47.98.0/24
 ufw allow from 82.47.158.0/24
+ufw allow from 82.47.166.0/24
 ufw allow from 82.47.180.0/24
 ufw allow from 82.117.230.0/23
 ufw allow from 82.117.245.0/24
@@ -224,6 +225,7 @@ ufw allow from 82.152.211.0/24
 ufw allow from 82.153.66.0/24
 ufw allow from 82.153.119.0/24
 ufw allow from 82.153.205.0/24
+ufw allow from 83.98.211.0/24
 ufw allow from 83.136.214.0/23
 ufw allow from 83.141.113.0/24
 ufw allow from 83.143.16.0/21
@@ -235,12 +237,10 @@ ufw allow from 85.118.167.0/24
 ufw allow from 85.217.144.0/23
 ufw allow from 86.54.26.0/24
 ufw allow from 86.54.42.0/24
-ufw allow from 86.107.51.0/24
 ufw allow from 87.76.140.0/24
 ufw allow from 87.76.147.0/24
 ufw allow from 87.76.182.0/24
 ufw allow from 87.76.189.0/24
-ufw allow from 87.83.14.0/24
 ufw allow from 87.86.181.0/24
 ufw allow from 87.98.128.0/17
 ufw allow from 87.229.22.0/24
@@ -251,7 +251,6 @@ ufw allow from 87.254.9.0/24
 ufw allow from 88.216.221.0/24
 ufw allow from 88.218.34.0/24
 ufw allow from 89.125.172.0/24
-ufw allow from 89.125.186.0/24
 ufw allow from 89.213.67.0/24
 ufw allow from 91.121.0.0/16
 ufw allow from 91.134.0.0/16
@@ -441,8 +440,8 @@ ufw allow from 151.247.192.0/24
 ufw allow from 151.247.205.0/24
 ufw allow from 152.228.128.0/17
 ufw allow from 153.52.116.0/24
+ufw allow from 153.70.144.0/24
 ufw allow from 153.70.220.0/24
-ufw allow from 153.76.180.0/24
 ufw allow from 153.76.203.0/24
 ufw allow from 155.117.5.0/24
 ufw allow from 155.117.6.0/24
@@ -478,7 +477,6 @@ ufw allow from 166.0.112.0/24
 ufw allow from 166.1.85.0/24
 ufw allow from 166.1.88.0/24
 ufw allow from 166.1.90.0/24
-ufw allow from 167.17.44.0/24
 ufw allow from 167.114.0.0/16
 ufw allow from 167.148.125.0/24
 ufw allow from 167.148.193.0/24
@@ -493,6 +491,7 @@ ufw allow from 168.245.185.0/24
 ufw allow from 169.40.32.0/24
 ufw allow from 172.82.188.0/24
 ufw allow from 172.83.186.0/24
+ufw allow from 172.83.191.0/24
 ufw allow from 172.83.201.0/24
 ufw allow from 176.31.0.0/16
 ufw allow from 176.97.209.0/24
@@ -518,7 +517,6 @@ ufw allow from 185.6.28.0/24
 ufw allow from 185.10.200.0/22
 ufw allow from 185.12.32.0/23
 ufw allow from 185.30.212.0/23
-ufw allow from 185.36.127.0/24
 ufw allow from 185.45.160.0/22
 ufw allow from 185.68.137.0/24
 ufw allow from 185.85.237.0/24
@@ -587,7 +585,6 @@ ufw allow from 193.70.0.0/17
 ufw allow from 193.93.254.0/24
 ufw allow from 193.149.28.0/22
 ufw allow from 193.243.147.0/24
-ufw allow from 194.58.67.0/24
 ufw allow from 194.61.44.0/24
 ufw allow from 194.76.36.0/23
 ufw allow from 194.76.173.0/24
@@ -624,6 +621,7 @@ ufw allow from 199.195.140.0/23
 ufw allow from 199.204.24.0/24
 ufw allow from 199.235.0.0/23
 ufw allow from 199.235.161.0/24
+ufw allow from 199.235.243.0/24
 ufw allow from 201.4.30.0/24
 ufw allow from 201.24.196.0/24
 ufw allow from 201.50.22.0/24
@@ -666,11 +664,13 @@ ufw allow from 213.177.172.0/24
 ufw allow from 213.186.32.0/19
 ufw allow from 213.251.128.0/18
 ufw allow from 216.9.164.0/24
+ufw allow from 216.41.157.0/24
 ufw allow from 216.122.123.0/24
 ufw allow from 216.183.120.0/24
 ufw allow from 216.203.15.0/24
 ufw allow from 216.247.96.0/24
 ufw allow from 217.11.174.0/24
+ufw allow from 217.60.70.0/24
 ufw allow from 217.60.196.0/24
 ufw allow from 217.182.0.0/16
 ufw allow from 217.216.128.0/24

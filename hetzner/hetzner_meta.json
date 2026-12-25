@@ -1,13 +1,13 @@
 {
   "provider": "hetzner",
-  "version": 16,
-  "generated_date": "2026-12-24",
-  "last_changed_date": "2026-12-17",
+  "version": 17,
+  "generated_date": "2026-12-25",
+  "last_changed_date": "2026-12-25",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 690,
+    "cidrs": 693,
     "merged_cidrs": 88,
     "addresses": 3663104
   },
@@ -16,8 +16,8 @@
     "merged_cidrs": 5,
     "addresses": 1426727104202220381450415374336
   },
-  "total_entries": 697,
-  "content_sha256": "a28a12e566c9f97d5fdae89b2de2057d29772b2e099a4e4218def750e0ad8386",
+  "total_entries": 700,
+  "content_sha256": "265bcb021f81a4aba9417483dca7ae8b48983b678d4fefb9b162fea29ff973e7",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

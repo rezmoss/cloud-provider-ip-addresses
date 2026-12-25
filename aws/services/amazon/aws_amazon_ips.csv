@@ -4911,6 +4911,7 @@ ip_address,ip_type,service,region
 83.160.102.0/23,IPv4,AMAZON,sa-west-1
 83.160.104.0/23,IPv4,AMAZON,sa-west-1
 83.161.62.0/23,IPv4,AMAZON,sa-west-1
+83.161.70.0/23,IPv4,AMAZON,sa-west-1
 83.162.0.0/15,IPv4,AMAZON,sa-west-1
 86.112.0.0/15,IPv4,AMAZON,eu-north-1
 87.238.80.0/21,IPv4,AMAZON,eu-west-1

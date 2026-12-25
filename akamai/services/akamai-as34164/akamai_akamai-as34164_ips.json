@@ -618,12 +618,6 @@
     "region": "global"
   },
   {
-    "ip_address": "95.101.138.0/23",
-    "ip_type": "IPv4",
-    "service": "akamai-as34164",
-    "region": "global"
-  },
-  {
     "ip_address": "104.73.162.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as34164",

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Salesforce IP Ranges
-# Updated: 2026-07-12 03:18:04
+# Updated: 2026-12-25 02:21:14
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -10,4 +10,4 @@
 ufw allow from 66.203.115.0/24
 ufw allow from 104.161.242.0/23
 ufw allow from 104.161.244.0/22
-ufw allow from 2401:ce80:1000::/47
+ufw allow from 2401:ce80:1000::/48

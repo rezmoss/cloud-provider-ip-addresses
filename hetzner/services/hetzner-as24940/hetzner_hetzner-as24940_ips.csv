@@ -36,6 +36,9 @@ ip_address,ip_type,service,region
 95.216.0.0/16,IPv4,hetzner-as24940,global
 95.217.0.0/16,IPv4,hetzner-as24940,global
 116.202.0.0/16,IPv4,hetzner-as24940,global
+116.202.0.0/17,IPv4,hetzner-as24940,global
+116.202.128.0/17,IPv4,hetzner-as24940,global
+116.202.219.0/24,IPv4,hetzner-as24940,global
 116.203.0.0/16,IPv4,hetzner-as24940,global
 128.140.0.0/17,IPv4,hetzner-as24940,global
 135.181.0.0/16,IPv4,hetzner-as24940,global

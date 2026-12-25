@@ -11,4 +11,3 @@ INSERT INTO `salesforce_salesforce-as396417_ips` (`ip_address`, `ip_type`) VALUE
 INSERT INTO `salesforce_salesforce-as396417_ips` (`ip_address`, `ip_type`) VALUES ('104.161.244.0/23', 'IPv4');
 INSERT INTO `salesforce_salesforce-as396417_ips` (`ip_address`, `ip_type`) VALUES ('104.161.246.0/23', 'IPv4');
 INSERT INTO `salesforce_salesforce-as396417_ips` (`ip_address`, `ip_type`) VALUES ('2401:ce80:1000::/48', 'IPv6');
-INSERT INTO `salesforce_salesforce-as396417_ips` (`ip_address`, `ip_type`) VALUES ('2401:ce80:1001::/48', 'IPv6');
