@@ -2,6 +2,8 @@ ip_address,ip_type,service,region
 46.174.140.0/24,IPv4,qrator-as200449,global
 46.174.141.0/24,IPv4,qrator-as200449,global
 46.174.142.0/23,IPv4,qrator-as211112,global
+62.144.45.0/24,IPv4,qrator-as209671,global
+82.41.184.0/24,IPv4,qrator-as209671,global
 83.147.21.0/24,IPv4,qrator-as209671,global
 109.248.238.0/24,IPv4,qrator-as211112,global
 151.244.91.0/24,IPv4,qrator-as209671,global

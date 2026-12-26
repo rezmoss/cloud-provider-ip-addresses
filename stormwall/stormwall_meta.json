@@ -1,7 +1,7 @@
 {
   "provider": "stormwall",
   "version": 13,
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "last_changed_date": "2026-12-19",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"

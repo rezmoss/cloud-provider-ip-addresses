@@ -1,7 +1,7 @@
 {
   "provider": "aws",
   "version": 156,
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "last_changed_date": "2026-12-25",
   "sources": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"

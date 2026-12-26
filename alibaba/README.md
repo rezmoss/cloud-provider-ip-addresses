@@ -1,6 +1,6 @@
 # Alibaba (Alibaba Cloud / Alibaba Group) IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-25** · Total CIDRs: **2,457** · IPv4: **2,185** · IPv6: **272** · Services: **3** · Regions: **1**
+> Last updated: **2026-12-26** · Total CIDRs: **2,457** · IPv4: **2,185** · IPv6: **272** · Services: **3** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Alibaba (Alibaba Cloud / Alibaba Group)**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

@@ -6,6 +6,8 @@ CREATE TABLE IF NOT EXISTS `qrator_qrator-as209671_ips` (
   PRIMARY KEY (`ip_address`)
 );
 
+INSERT INTO `qrator_qrator-as209671_ips` (`ip_address`, `ip_type`) VALUES ('62.144.45.0/24', 'IPv4');
+INSERT INTO `qrator_qrator-as209671_ips` (`ip_address`, `ip_type`) VALUES ('82.41.184.0/24', 'IPv4');
 INSERT INTO `qrator_qrator-as209671_ips` (`ip_address`, `ip_type`) VALUES ('83.147.21.0/24', 'IPv4');
 INSERT INTO `qrator_qrator-as209671_ips` (`ip_address`, `ip_type`) VALUES ('151.244.91.0/24', 'IPv4');
 INSERT INTO `qrator_qrator-as209671_ips` (`ip_address`, `ip_type`) VALUES ('163.5.133.0/24', 'IPv4');

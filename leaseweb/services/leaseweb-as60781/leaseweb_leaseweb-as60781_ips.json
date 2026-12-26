@@ -456,12 +456,6 @@
     "region": "global"
   },
   {
-    "ip_address": "45.151.103.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as60781",
-    "region": "global"
-  },
-  {
     "ip_address": "45.151.105.0/24",
     "ip_type": "IPv4",
     "service": "leaseweb-as60781",

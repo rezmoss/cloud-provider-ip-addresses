@@ -409,7 +409,6 @@ ip_address,ip_type,service,region
 45.147.103.0/24,IPv4,leaseweb-as395954,global
 45.147.180.0/22,IPv4,leaseweb-as60781,global
 45.148.7.0/24,IPv4,leaseweb-as32613,global
-45.151.103.0/24,IPv4,leaseweb-as60781,global
 45.151.105.0/24,IPv4,leaseweb-as60781,global
 45.151.107.0/24,IPv4,leaseweb-as60781,global
 45.152.197.0/24,IPv4,leaseweb-as27411,global

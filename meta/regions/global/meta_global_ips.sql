@@ -9,7 +9,6 @@ CREATE TABLE IF NOT EXISTS `meta_global_ips` (
 INSERT INTO `meta_global_ips` (`ip_address`, `ip_type`) VALUES ('31.13.24.0/21', 'IPv4');
 INSERT INTO `meta_global_ips` (`ip_address`, `ip_type`) VALUES ('31.13.64.0/18', 'IPv4');
 INSERT INTO `meta_global_ips` (`ip_address`, `ip_type`) VALUES ('31.13.69.0/24', 'IPv4');
-INSERT INTO `meta_global_ips` (`ip_address`, `ip_type`) VALUES ('31.13.71.0/24', 'IPv4');
 INSERT INTO `meta_global_ips` (`ip_address`, `ip_type`) VALUES ('31.13.72.0/24', 'IPv4');
 INSERT INTO `meta_global_ips` (`ip_address`, `ip_type`) VALUES ('31.13.73.0/24', 'IPv4');
 INSERT INTO `meta_global_ips` (`ip_address`, `ip_type`) VALUES ('31.13.76.0/24', 'IPv4');

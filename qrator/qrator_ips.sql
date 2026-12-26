@@ -9,6 +9,8 @@ CREATE TABLE IF NOT EXISTS `qrator_ips` (
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('46.174.140.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('46.174.141.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('46.174.142.0/23', 'IPv4');
+INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('62.144.45.0/24', 'IPv4');
+INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('82.41.184.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('83.147.21.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('109.248.238.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('151.244.91.0/24', 'IPv4');

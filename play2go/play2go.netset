@@ -1,5 +1,5 @@
 # play2go IP ranges - ipset restore format (hash:net)
-# Version: 24 | Generated: 2026-12-25 | Last changed: 2026-12-23
+# Version: 24 | Generated: 2026-12-26 | Last changed: 2026-12-23
 # IPv4: 107 merged subnets, 66816 unique IPs
 # IPv6: 0 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

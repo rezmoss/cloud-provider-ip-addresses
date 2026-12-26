@@ -1,6 +1,6 @@
 # Hetzner IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-25** · Total CIDRs: **700** · IPv4: **693** · IPv6: **7** · Services: **3** · Regions: **1**
+> Last updated: **2026-12-26** · Total CIDRs: **700** · IPv4: **693** · IPv6: **7** · Services: **3** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Hetzner**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

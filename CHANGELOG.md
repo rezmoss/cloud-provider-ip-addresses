@@ -2,6 +2,32 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-26
+
+### qrator
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### ovhcloud
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### leaseweb
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### zoho
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### tor
+- Added: 5 CIDRs
+- Removed: 8 CIDRs
+
+### meta
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
 ## 2026-12-25
 
 ### gcore

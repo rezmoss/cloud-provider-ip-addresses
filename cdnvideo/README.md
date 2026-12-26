@@ -1,6 +1,6 @@
 # CDNvideo IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-25** · Total CIDRs: **76** · IPv4: **66** · IPv6: **10** · Services: **1** · Regions: **1**
+> Last updated: **2026-12-26** · Total CIDRs: **76** · IPv4: **66** · IPv6: **10** · Services: **1** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **CDNvideo**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

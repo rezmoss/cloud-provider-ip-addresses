@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2026-12-25 02:20:25
+# Updated: 2026-12-26 02:17:31
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -40,7 +40,6 @@ iptables -A INPUT -s 8.30.208.0/21 -j DROP
 iptables -A INPUT -s 8.33.96.0/21 -j DROP
 iptables -A INPUT -s 8.33.128.0/21 -j DROP
 iptables -A INPUT -s 8.33.136.0/23 -j DROP
-iptables -A INPUT -s 9.247.103.0/24 -j DROP
 iptables -A INPUT -s 9.247.181.0/24 -j DROP
 iptables -A INPUT -s 13.141.69.0/24 -j DROP
 iptables -A INPUT -s 15.204.0.0/16 -j DROP

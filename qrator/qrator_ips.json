@@ -18,6 +18,18 @@
     "region": "global"
   },
   {
+    "ip_address": "62.144.45.0/24",
+    "ip_type": "IPv4",
+    "service": "qrator-as209671",
+    "region": "global"
+  },
+  {
+    "ip_address": "82.41.184.0/24",
+    "ip_type": "IPv4",
+    "service": "qrator-as209671",
+    "region": "global"
+  },
+  {
     "ip_address": "83.147.21.0/24",
     "ip_type": "IPv4",
     "service": "qrator-as209671",
