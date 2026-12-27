@@ -1,7 +1,7 @@
 {
   "provider": "qrator",
   "version": 2,
-  "generated_date": "2026-12-26",
+  "generated_date": "2026-12-27",
   "last_changed_date": "2026-12-26",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"

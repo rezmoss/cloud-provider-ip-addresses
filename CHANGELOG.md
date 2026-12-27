@@ -2,6 +2,32 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-27
+
+### tor
+- Added: 9 CIDRs
+- Removed: 13 CIDRs
+
+### alibaba
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### meta
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### zscaler
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### akamai
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### yandex
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
 ## 2026-12-26
 
 ### qrator

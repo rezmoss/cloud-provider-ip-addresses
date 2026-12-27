@@ -41,6 +41,7 @@ INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('111.
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('130.193.32.0/19', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('130.193.62.0/24', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('153.51.32.0/19', 'IPv4');
+INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('153.51.40.0/22', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('153.51.96.0/19', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('153.51.96.0/23', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('153.51.160.0/19', 'IPv4');

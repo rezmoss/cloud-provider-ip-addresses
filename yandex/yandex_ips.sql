@@ -95,6 +95,7 @@ INSERT INTO `yandex_ips` (`ip_address`, `ip_type`) VALUES ('130.193.62.0/24', 'I
 INSERT INTO `yandex_ips` (`ip_address`, `ip_type`) VALUES ('141.8.128.0/18', 'IPv4');
 INSERT INTO `yandex_ips` (`ip_address`, `ip_type`) VALUES ('141.8.134.0/24', 'IPv4');
 INSERT INTO `yandex_ips` (`ip_address`, `ip_type`) VALUES ('153.51.32.0/19', 'IPv4');
+INSERT INTO `yandex_ips` (`ip_address`, `ip_type`) VALUES ('153.51.40.0/22', 'IPv4');
 INSERT INTO `yandex_ips` (`ip_address`, `ip_type`) VALUES ('153.51.96.0/19', 'IPv4');
 INSERT INTO `yandex_ips` (`ip_address`, `ip_type`) VALUES ('153.51.96.0/23', 'IPv4');
 INSERT INTO `yandex_ips` (`ip_address`, `ip_type`) VALUES ('153.51.160.0/19', 'IPv4');

@@ -512,7 +512,6 @@ INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('165.225.96.0/23', '
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('165.225.98.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('165.225.99.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('165.225.102.0/24', 'IPv4');
-INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('165.225.104.0/23', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('165.225.104.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('165.225.105.0/24', 'IPv4');
 INSERT INTO `zscaler_ips` (`ip_address`, `ip_type`) VALUES ('165.225.106.0/23', 'IPv4');

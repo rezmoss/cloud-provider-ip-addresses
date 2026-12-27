@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-26T02:20:53.526800",
+  "generated": "2026-12-27T02:23:51.318479",
   "provider_count": 74,
-  "total_ipv4_addresses": 477211979,
-  "total_ipv6_addresses": 629614547950914218657603303173916,
+  "total_ipv4_addresses": 477213255,
+  "total_ipv6_addresses": 629614546741988399042974128467740,
   "ipv4_space_coverage_pct": 11.111,
   "providers": {
     "cloudflare": {
@@ -277,18 +277,18 @@
     },
     "meta": {
       "ipv4_cidrs": 341,
-      "ipv6_cidrs": 408,
-      "total_cidrs": 749,
+      "ipv6_cidrs": 407,
+      "total_cidrs": 748,
       "ipv4_addresses": 584192,
-      "ipv6_addresses": 119678820438569829779212599296,
+      "ipv6_addresses": 119677611512750215150037893120,
       "services": 3,
       "regions": 1
     },
     "alibaba": {
-      "ipv4_cidrs": 2185,
+      "ipv4_cidrs": 2187,
       "ipv6_cidrs": 272,
-      "total_cidrs": 2457,
-      "ipv4_addresses": 32494848,
+      "total_cidrs": 2459,
+      "ipv4_addresses": 32495360,
       "ipv6_addresses": 88513666651376365597706225188864,
       "services": 3,
       "regions": 1
@@ -339,10 +339,10 @@
       "regions": 1
     },
     "akamai": {
-      "ipv4_cidrs": 7743,
+      "ipv4_cidrs": 7744,
       "ipv6_cidrs": 3006,
-      "total_cidrs": 10749,
-      "ipv4_addresses": 21582544,
+      "total_cidrs": 10750,
+      "ipv4_addresses": 21582800,
       "ipv6_addresses": 23938041713587320323684052238336,
       "services": 19,
       "regions": 1
@@ -375,19 +375,19 @@
       "regions": 1
     },
     "zscaler": {
-      "ipv4_cidrs": 997,
+      "ipv4_cidrs": 996,
       "ipv6_cidrs": 81,
-      "total_cidrs": 1078,
-      "ipv4_addresses": 1101056,
+      "total_cidrs": 1077,
+      "ipv4_addresses": 1100544,
       "ipv6_addresses": 19519316283497802654805917696,
       "services": 3,
       "regions": 1
     },
     "yandex": {
-      "ipv4_cidrs": 124,
+      "ipv4_cidrs": 125,
       "ipv6_cidrs": 34,
-      "total_cidrs": 158,
-      "ipv4_addresses": 466432,
+      "total_cidrs": 159,
+      "ipv4_addresses": 467456,
       "ipv6_addresses": 990401597386908419715462332416,
       "services": 6,
       "regions": 1
@@ -402,10 +402,10 @@
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1345,
+      "ipv4_cidrs": 1341,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1345,
-      "ipv4_addresses": 1345,
+      "total_cidrs": 1341,
+      "ipv4_addresses": 1341,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1

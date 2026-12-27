@@ -342,6 +342,12 @@
     "region": "global"
   },
   {
+    "ip_address": "2.16.86.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as20940",
+    "region": "global"
+  },
+  {
     "ip_address": "2.16.88.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as20940",
