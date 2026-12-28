@@ -1,8 +1,8 @@
 {
   "provider": "akamai",
-  "version": 129,
-  "generated_date": "2026-12-27",
-  "last_changed_date": "2026-12-27",
+  "version": 130,
+  "generated_date": "2026-12-28",
+  "last_changed_date": "2026-12-28",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
@@ -12,12 +12,12 @@
     "addresses": 14647760
   },
   "ipv6": {
-    "cidrs": 3006,
+    "cidrs": 3004,
     "merged_cidrs": 243,
     "addresses": 23931416800095832155806662393856
   },
-  "total_entries": 10750,
-  "content_sha256": "b1faa675a1eae9882ce1635895b9a48fbb59b874b2c86ca50d0bb020c1662ead",
+  "total_entries": 10748,
+  "content_sha256": "1303211c5df19b9439f23b7946d485db4b4b3e044654ff33fdd6d91d9d34f32a",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

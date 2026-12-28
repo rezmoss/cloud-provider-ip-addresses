@@ -2,6 +2,24 @@
 
 Daily IP range changes across all providers.
 
+## 2026-12-28
+
+### aws
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### akamai
+- Added: 0 CIDRs
+- Removed: 2 CIDRs
+
+### tor
+- Added: 6 CIDRs
+- Removed: 5 CIDRs
+
+### megafoncdn
+- Added: 484 CIDRs
+- Removed: 0 CIDRs
+
 ## 2026-12-27
 
 ### tor

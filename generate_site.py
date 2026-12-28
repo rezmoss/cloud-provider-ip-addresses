@@ -32,6 +32,7 @@ PROVIDER_META = {
     "cloudflare":          {"name": "Cloudflare",           "group": "cdn",   "color": "#F38020"},
     "fastly":              {"name": "Fastly",               "group": "cdn",   "color": "#FF282D"},
     "ngenix":              {"name": "NGENIX",               "group": "cdn",   "color": "#6C2BD9"},
+    "megafoncdn":          {"name": "MegaFon CDN",          "group": "cdn",   "color": "#00B956"},
     "github":              {"name": "GitHub",               "group": "saas",  "color": "#6E7681"},
     "atlassian":           {"name": "Atlassian",            "group": "saas",  "color": "#0052CC"},
     "zoom":                {"name": "Zoom",                 "group": "saas",  "color": "#2D8CFF"},

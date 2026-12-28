@@ -5,28 +5,28 @@
 [![GitHub stars](https://img.shields.io/github/stars/rezmoss/cloud-provider-ip-addresses)](https://github.com/rezmoss/cloud-provider-ip-addresses/stargazers)
 [![GitHub license](https://img.shields.io/github/license/rezmoss/cloud-provider-ip-addresses)](https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE)
 ![Last Updated](https://img.shields.io/github/last-commit/rezmoss/cloud-provider-ip-addresses)
-![Providers](https://img.shields.io/badge/providers-74-blue)
+![Providers](https://img.shields.io/badge/providers-75-blue)
 ![Formats](https://img.shields.io/badge/formats-13+-green)
 ![Update](https://img.shields.io/badge/updated-daily%2002%3A00%20UTC-brightgreen)
 
-> **74 providers** | **13+ output formats** | **Merged/optimized CIDRs** | **Firewall-ready configs** | **Unified cross-provider dataset** | **Daily changelog** | **IP lookup tool** | **Go & JS client libraries**
+> **75 providers** | **13+ output formats** | **Merged/optimized CIDRs** | **Firewall-ready configs** | **Unified cross-provider dataset** | **Daily changelog** | **IP lookup tool** | **Go & JS client libraries**
 
 <!-- STATS_START -->
 <!-- This section is auto-updated by app.py on each run. Do not edit manually. -->
 
 ### Live Stats
 
-> Last updated: **2026-12-27** | Providers: **74** | Total CIDRs: **460,777** | IPv4 addresses: **477,213,255** | IPv4 space: **11.11%**
+> Last updated: **2026-12-28** | Providers: **75** | Total CIDRs: **461,258** | IPv4 addresses: **477,212,993** | IPv4 space: **11.11%**
 
 | Provider | IPv4 CIDRs | IPv6 CIDRs | Total CIDRs | IPv4 Addresses | Services | Regions |
 |----------|-----------|-----------|------------|---------------|----------|--------|
-| akamai | 7,744 | 3,006 | 10,750 | 21,582,800 | 19 | 1 |
+| akamai | 7,744 | 3,004 | 10,748 | 21,582,800 | 19 | 1 |
 | alibaba | 2,187 | 272 | 2,459 | 32,495,360 | 3 | 1 |
 | amazonbot | 3,131 | 0 | 3,131 | 3,131 | 3 | 0 |
 | apple_private_relay | 41,864 | 243,365 | 285,229 | 105,777 | 0 | 1284 |
 | applebot | 24 | 0 | 24 | 4,752 | 1 | 0 |
 | atlassian | 115 | 60 | 175 | 82,119 | 12 | 18 |
-| aws | 10,907 | 7,092 | 17,999 | 188,828,035 | 27 | 43 |
+| aws | 10,905 | 7,092 | 17,997 | 188,827,523 | 27 | 43 |
 | azure | 73,400 | 27,578 | 100,978 | 122,482,046 | 3398 | 79 |
 | backblaze | 26 | 60 | 86 | 9,472 | 2 | 1 |
 | baidu | 165 | 16 | 181 | 669,696 | 2 | 1 |
@@ -62,6 +62,7 @@
 | internetarchive | 12 | 1 | 13 | 9,216 | 2 | 1 |
 | leaseweb | 1,711 | 346 | 2,057 | 2,403,584 | 18 | 1 |
 | linode | 5,413 | 100 | 5,513 | 1,393,664 | 0 | 38 |
+| megafoncdn | 249 | 235 | 484 | 249 | 0 | 0 |
 | meta | 341 | 407 | 748 | 584,192 | 3 | 1 |
 | microsoft365 | 33 | 59 | 92 | 2,510,861 | 0 | 0 |
 | mullvad | 576 | 566 | 1,142 | 576 | 2 | 50 |
@@ -84,7 +85,7 @@
 | teamcity | 11 | 0 | 11 | 11 | 2 | 1 |
 | telegram | 9 | 5 | 14 | 11,008 | 0 | 0 |
 | tencent | 3,377 | 72 | 3,449 | 15,120,384 | 2 | 1 |
-| tor | 1,341 | 0 | 1,341 | 1,341 | 1 | 1 |
+| tor | 1,342 | 0 | 1,342 | 1,342 | 1 | 1 |
 | upcloud | 105 | 21 | 126 | 119,552 | 2 | 1 |
 | uptimerobot | 103 | 103 | 206 | 103 | 1 | 4 |
 | vkcloud | 45 | 0 | 45 | 48,128 | 2 | 1 |
@@ -151,7 +152,7 @@ There are other cloud IP range repos out there. Here's what makes this one diffe
 | Feature | This Repo | Others |
 |---------|-----------|--------|
 | Cloud providers | AWS, Azure, GCP, Cloudflare, DigitalOcean, Oracle, Fastly, GitHub, Linode, Vultr, Contabo, Play2Go, Selectel, VK Cloud, UpCloud, NHN Cloud, Hostway, Gabia + Apple Private Relay, Telegram | Varies |
-| CDN / storage / WAF | G-Core Labs, CacheFly, GoCache, Quic.cloud, Bunny CDN, CDN77, NGENIX, CDNvideo, EdgeCenter, Wasabi, Backblaze, Imperva, Sucuri, StormWall, Qrator Labs | Rare |
+| CDN / storage / WAF | G-Core Labs, CacheFly, GoCache, Quic.cloud, Bunny CDN, CDN77, NGENIX, CDNvideo, EdgeCenter, MegaFon CDN, Wasabi, Backblaze, Imperva, Sucuri, StormWall, Qrator Labs | Rare |
 | Bot/crawler IPs | GoogleBot, BingBot, GPTBot/ChatGPT, ClaudeBot, AppleBot, PerplexityBot, DuckDuckBot, Amazonbot, Common Crawl | Rare |
 | SaaS / Collaboration | Microsoft 365, Zoom, Atlassian (Jira, Confluence, Bitbucket, Trello, ...) | Very rare |
 | Output formats | 13+ (TXT, JSON, CSV, SQL, Nginx, Apache, iptables, nftables, UFW, HAProxy, Caddy, ipset, merged CIDRs) | Usually 1-3 |
@@ -275,6 +276,7 @@ curl -sLO https://github.com/rezmoss/cloud-provider-ip-addresses/releases/downlo
 | **Imperva** | IPv4 + IPv6 | — | Imperva cloud WAF / CDN IP feed |
 | **G-Core Labs** | IPv4 + IPv6 | — | G-Core CDN public IP list |
 | **NGENIX** | IPv4 | — | NGENIX published platform prefixes |
+| **MegaFon CDN** | IPv4 + IPv6 | — | MegaFon CDN public edge IP list |
 | **CacheFly** | IPv4 + IPv6 | — | CacheFly edge IP list |
 | **GoCache** | IPv4 + IPv6 | — | GoCache CDN IP list |
 | **Quic.cloud** | IPv4 + IPv6 | — | QUIC.cloud CDN IP list |
@@ -413,6 +415,7 @@ Each provider has its own page with quick-use snippets, sample CIDRs, and links 
 | **Internet Archive** | [`internetarchive/`](./internetarchive/) |
 | **Leaseweb** | [`leaseweb/`](./leaseweb/) |
 | **Linode (Akamai)** | [`linode/`](./linode/) |
+| **MegaFon CDN** | [`megafoncdn/`](./megafoncdn/) |
 | **Meta (Facebook / Instagram / WhatsApp)** | [`meta/`](./meta/) |
 | **Microsoft 365** | [`microsoft365/`](./microsoft365/) |
 | **Mullvad VPN** | [`mullvad/`](./mullvad/) |
@@ -788,6 +791,7 @@ cloud-provider-ip-addresses/
 ├── qrator/               (all formats + services; BGP/ASN-derived)
 ├── selectel/             (all formats + services; BGP/ASN-derived)
 ├── vkcloud/              (all formats + services; official VK Cloud IP pools + BGP for Kazakhstan)
+├── megafoncdn/           (all formats; official MegaFon CDN edge IP list)
 ├── all_providers/
 │   ├── all_providers.json / .csv
 │   ├── all_providers_ips.txt
@@ -984,6 +988,7 @@ curl -sL https://raw.githubusercontent.com/rezmoss/cloud-provider-ip-addresses/m
 | Qrator Labs | Y | Y | Y | — | Y | Y |
 | Selectel | Y | Y | Y | — | Y | Y |
 | VK Cloud | Y | — | Y | — | Y | Y |
+| MegaFon CDN | Y | — | — | — | Y | Y |
 
 ---
 
@@ -1057,6 +1062,7 @@ All IP range data is sourced from the official, publicly available endpoints pro
 - **Play2Go** — for publishing their IP ranges as an official RFC 8805 geofeed
 - **NGENIX** — for publishing their platform network prefixes in their public help center
 - **VK Cloud** — for publishing its public IP address pools in its networking documentation
+- **MegaFon CDN** — for publishing their CDN edge node IP addresses through a public API
 - **Perplexity AI (PerplexityBot)** — for making their bot and user-agent IP ranges publicly available
 - **DuckDuckGo (DuckDuckBot)** — for publishing their crawler IP ranges for webmasters
 - **Amazon (Amazonbot)** — for making their crawler and search bot IP ranges publicly available

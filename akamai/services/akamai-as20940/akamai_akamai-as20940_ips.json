@@ -24144,12 +24144,6 @@
     "region": "global"
   },
   {
-    "ip_address": "2600:1404:5c00::/48",
-    "ip_type": "IPv6",
-    "service": "akamai-as20940",
-    "region": "global"
-  },
-  {
     "ip_address": "2600:1404:6400::/48",
     "ip_type": "IPv6",
     "service": "akamai-as20940",

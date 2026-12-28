@@ -1,7 +1,7 @@
 {
   "provider": "linode",
   "version": 13,
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "last_changed_date": "2026-12-19",
   "sources": [
     "https://geoip.linode.com/"
