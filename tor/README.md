@@ -1,6 +1,6 @@
 # Tor Exit Nodes IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-28** · Total CIDRs: **1,342** · IPv4: **1,342** · IPv6: **0** · Services: **1** · Regions: **1**
+> Last updated: **2026-12-29** · Total CIDRs: **1,346** · IPv4: **1,346** · IPv6: **0** · Services: **1** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Tor Exit Nodes**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

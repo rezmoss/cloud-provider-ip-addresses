@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-28T02:26:41.653841",
+  "generated": "2026-12-29T02:58:37.160694",
   "provider_count": 75,
-  "total_ipv4_addresses": 477212993,
-  "total_ipv6_addresses": 629614544324136759813715779055623,
-  "ipv4_space_coverage_pct": 11.111,
+  "total_ipv4_addresses": 477218368,
+  "total_ipv6_addresses": 629615782264176045193990678179842,
+  "ipv4_space_coverage_pct": 11.1111,
   "providers": {
     "cloudflare": {
       "ipv4_cidrs": 15,
@@ -15,11 +15,11 @@
       "regions": 0
     },
     "aws": {
-      "ipv4_cidrs": 10905,
-      "ipv6_cidrs": 7092,
-      "total_cidrs": 17997,
-      "ipv4_addresses": 188827523,
-      "ipv6_addresses": 3669754085567648281526615932941,
+      "ipv4_cidrs": 10911,
+      "ipv6_cidrs": 7096,
+      "total_cidrs": 18007,
+      "ipv4_addresses": 188832643,
+      "ipv6_addresses": 3670992025606933661801515057165,
       "services": 27,
       "regions": 43
     },
@@ -339,10 +339,10 @@
       "regions": 1
     },
     "akamai": {
-      "ipv4_cidrs": 7744,
+      "ipv4_cidrs": 7746,
       "ipv6_cidrs": 3004,
-      "total_cidrs": 10748,
-      "ipv4_addresses": 21582800,
+      "total_cidrs": 10750,
+      "ipv4_addresses": 21583056,
       "ipv6_addresses": 23938039295735681094425702825984,
       "services": 19,
       "regions": 1
@@ -402,10 +402,10 @@
       "regions": 1
     },
     "tor": {
-      "ipv4_cidrs": 1342,
+      "ipv4_cidrs": 1346,
       "ipv6_cidrs": 0,
-      "total_cidrs": 1342,
-      "ipv4_addresses": 1342,
+      "total_cidrs": 1346,
+      "ipv4_addresses": 1346,
       "ipv6_addresses": 0,
       "services": 1,
       "regions": 1
@@ -672,11 +672,11 @@
       "regions": 1
     },
     "megafoncdn": {
-      "ipv4_cidrs": 249,
-      "ipv6_cidrs": 235,
-      "total_cidrs": 484,
-      "ipv4_addresses": 249,
-      "ipv6_addresses": 235,
+      "ipv4_cidrs": 244,
+      "ipv6_cidrs": 230,
+      "total_cidrs": 474,
+      "ipv4_addresses": 244,
+      "ipv6_addresses": 230,
       "services": 0,
       "regions": 0
     }

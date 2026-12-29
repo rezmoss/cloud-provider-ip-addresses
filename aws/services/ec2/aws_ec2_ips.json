@@ -3738,6 +3738,18 @@
     "region": "us-east-2"
   },
   {
+    "ip_address": "16.214.60.0/22",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "eu-central-1"
+  },
+  {
+    "ip_address": "16.214.64.0/22",
+    "ip_type": "IPv4",
+    "service": "EC2",
+    "region": "eu-south-2"
+  },
+  {
     "ip_address": "18.34.0.0/19",
     "ip_type": "IPv4",
     "service": "EC2",
@@ -11700,7 +11712,19 @@
     "region": "eusc-de-east-1"
   },
   {
+    "ip_address": "2001:3fc7:f200::/40",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "eusc-de-east-1"
+  },
+  {
     "ip_address": "2001:3fc7:f400::/40",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "eusc-de-east-1"
+  },
+  {
+    "ip_address": "2001:3fc7:f600::/40",
     "ip_type": "IPv6",
     "service": "EC2",
     "region": "eusc-de-east-1"

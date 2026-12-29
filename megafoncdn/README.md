@@ -1,6 +1,6 @@
 # MegaFon CDN IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-28** · Total CIDRs: **484** · IPv4: **249** · IPv6: **235**
+> Last updated: **2026-12-29** · Total CIDRs: **474** · IPv4: **244** · IPv6: **230**
 
 Machine-readable, daily-updated, validated public IP ranges for **MegaFon CDN**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

@@ -2856,12 +2856,6 @@
     "region": "global"
   },
   {
-    "ip_address": "23.46.48.0/23",
-    "ip_type": "IPv4",
-    "service": "akamai-as16625",
-    "region": "global"
-  },
-  {
     "ip_address": "23.46.64.0/21",
     "ip_type": "IPv4",
     "service": "akamai-as16625",

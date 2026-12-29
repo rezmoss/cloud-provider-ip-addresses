@@ -1,6 +1,6 @@
 #!/bin/bash
 # Megafoncdn IP Ranges
-# Updated: 2026-12-28 02:25:42
+# Updated: 2026-12-29 02:57:28
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -32,7 +32,8 @@ ufw allow from 5.188.121.172/31
 ufw allow from 5.188.121.175/32
 ufw allow from 5.188.121.176/32
 ufw allow from 5.188.121.178/31
-ufw allow from 5.188.121.180/30
+ufw allow from 5.188.121.180/32
+ufw allow from 5.188.121.182/31
 ufw allow from 5.188.121.184/31
 ufw allow from 5.188.121.192/30
 ufw allow from 5.188.121.196/31
@@ -77,9 +78,6 @@ ufw allow from 92.223.114.11/32
 ufw allow from 92.223.114.12/31
 ufw allow from 92.223.114.23/32
 ufw allow from 92.223.114.24/32
-ufw allow from 92.223.122.184/32
-ufw allow from 92.223.122.186/31
-ufw allow from 92.223.122.188/32
 ufw allow from 92.223.123.4/30
 ufw allow from 92.223.123.8/30
 ufw allow from 92.223.123.12/31
@@ -283,14 +281,12 @@ ufw allow from 2a11:27c0:1a1:2803::172/127
 ufw allow from 2a11:27c0:1a1:2803::175/128
 ufw allow from 2a11:27c0:1a1:2803::176/128
 ufw allow from 2a11:27c0:1a1:2803::178/127
-ufw allow from 2a11:27c0:1a1:2803::180/126
+ufw allow from 2a11:27c0:1a1:2803::180/128
+ufw allow from 2a11:27c0:1a1:2803::182/127
 ufw allow from 2a11:27c0:1a1:2803::184/127
 ufw allow from 2a11:27c0:1a1:2803::193/128
 ufw allow from 2a11:27c0:1a1:2803::194/126
 ufw allow from 2a11:27c0:1a1:2803::206/127
-ufw allow from 2a11:27c0:1b1:2801::184/128
-ufw allow from 2a11:27c0:1b1:2801::186/127
-ufw allow from 2a11:27c0:1b1:2801::188/128
 ufw allow from 2a11:27c0:1d1:2801::4/128
 ufw allow from 2a11:27c0:1d1:2801::10/128
 ufw allow from 2a11:27c0:1e1:2801::5/128

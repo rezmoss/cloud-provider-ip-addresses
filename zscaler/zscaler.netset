@@ -1,5 +1,5 @@
 # zscaler IP ranges - ipset restore format (hash:net)
-# Version: 70 | Generated: 2026-12-28 | Last changed: 2026-12-27
+# Version: 70 | Generated: 2026-12-29 | Last changed: 2026-12-27
 # IPv4: 144 merged subnets, 824320 unique IPs
 # IPv6: 37 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

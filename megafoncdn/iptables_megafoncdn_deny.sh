@@ -1,6 +1,6 @@
 #!/bin/bash
 # Megafoncdn IP Ranges
-# Updated: 2026-12-28 02:25:42
+# Updated: 2026-12-29 02:57:28
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -32,7 +32,8 @@ iptables -A INPUT -s 5.188.121.172/31 -j DROP
 iptables -A INPUT -s 5.188.121.175/32 -j DROP
 iptables -A INPUT -s 5.188.121.176/32 -j DROP
 iptables -A INPUT -s 5.188.121.178/31 -j DROP
-iptables -A INPUT -s 5.188.121.180/30 -j DROP
+iptables -A INPUT -s 5.188.121.180/32 -j DROP
+iptables -A INPUT -s 5.188.121.182/31 -j DROP
 iptables -A INPUT -s 5.188.121.184/31 -j DROP
 iptables -A INPUT -s 5.188.121.192/30 -j DROP
 iptables -A INPUT -s 5.188.121.196/31 -j DROP
@@ -77,9 +78,6 @@ iptables -A INPUT -s 92.223.114.11/32 -j DROP
 iptables -A INPUT -s 92.223.114.12/31 -j DROP
 iptables -A INPUT -s 92.223.114.23/32 -j DROP
 iptables -A INPUT -s 92.223.114.24/32 -j DROP
-iptables -A INPUT -s 92.223.122.184/32 -j DROP
-iptables -A INPUT -s 92.223.122.186/31 -j DROP
-iptables -A INPUT -s 92.223.122.188/32 -j DROP
 iptables -A INPUT -s 92.223.123.4/30 -j DROP
 iptables -A INPUT -s 92.223.123.8/30 -j DROP
 iptables -A INPUT -s 92.223.123.12/31 -j DROP
@@ -283,14 +281,12 @@ ip6tables -A INPUT -s 2a11:27c0:1a1:2803::172/127 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::175/128 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::176/128 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::178/127 -j DROP
-ip6tables -A INPUT -s 2a11:27c0:1a1:2803::180/126 -j DROP
+ip6tables -A INPUT -s 2a11:27c0:1a1:2803::180/128 -j DROP
+ip6tables -A INPUT -s 2a11:27c0:1a1:2803::182/127 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::184/127 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::193/128 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::194/126 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::206/127 -j DROP
-ip6tables -A INPUT -s 2a11:27c0:1b1:2801::184/128 -j DROP
-ip6tables -A INPUT -s 2a11:27c0:1b1:2801::186/127 -j DROP
-ip6tables -A INPUT -s 2a11:27c0:1b1:2801::188/128 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1d1:2801::4/128 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1d1:2801::10/128 -j DROP
 ip6tables -A INPUT -s 2a11:27c0:1e1:2801::5/128 -j DROP

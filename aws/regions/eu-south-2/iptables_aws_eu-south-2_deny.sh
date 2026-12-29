@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-09-24 02:25:03
+# Updated: 2026-12-29 02:33:43
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -18,6 +18,7 @@ iptables -A INPUT -s 15.193.148.0/22 -j DROP
 iptables -A INPUT -s 15.216.0.0/15 -j DROP
 iptables -A INPUT -s 16.15.12.0/22 -j DROP
 iptables -A INPUT -s 16.214.24.0/22 -j DROP
+iptables -A INPUT -s 16.214.64.0/22 -j DROP
 iptables -A INPUT -s 18.96.192.0/19 -j DROP
 iptables -A INPUT -s 18.100.0.0/15 -j DROP
 iptables -A INPUT -s 35.42.0.0/15 -j DROP

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-12-28 02:16:29
+# Updated: 2026-12-29 02:33:41
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -211,9 +211,8 @@ iptables -A INPUT -s 16.208.0.0/15 -j DROP
 iptables -A INPUT -s 16.214.0.0/21 -j DROP
 iptables -A INPUT -s 16.214.8.0/22 -j DROP
 iptables -A INPUT -s 16.214.16.0/20 -j DROP
-iptables -A INPUT -s 16.214.32.0/20 -j DROP
-iptables -A INPUT -s 16.214.48.0/21 -j DROP
-iptables -A INPUT -s 16.214.56.0/22 -j DROP
+iptables -A INPUT -s 16.214.32.0/19 -j DROP
+iptables -A INPUT -s 16.214.64.0/22 -j DROP
 iptables -A INPUT -s 18.34.0.0/19 -j DROP
 iptables -A INPUT -s 18.34.48.0/20 -j DROP
 iptables -A INPUT -s 18.34.72.0/21 -j DROP
@@ -758,7 +757,9 @@ ip6tables -A INPUT -s 2001:3fc7:3000::/40 -j DROP
 ip6tables -A INPUT -s 2001:3fc7:4800::/40 -j DROP
 ip6tables -A INPUT -s 2001:3fc7:5800::/40 -j DROP
 ip6tables -A INPUT -s 2001:3fc7:6800::/40 -j DROP
+ip6tables -A INPUT -s 2001:3fc7:f200::/40 -j DROP
 ip6tables -A INPUT -s 2001:3fc7:f400::/40 -j DROP
+ip6tables -A INPUT -s 2001:3fc7:f600::/40 -j DROP
 ip6tables -A INPUT -s 2001:3fc7:f800::/40 -j DROP
 ip6tables -A INPUT -s 2400:6500:ff00::/48 -j DROP
 ip6tables -A INPUT -s 2400:6700:ff00::/48 -j DROP

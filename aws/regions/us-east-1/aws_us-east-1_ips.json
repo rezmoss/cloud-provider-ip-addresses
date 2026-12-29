@@ -3300,6 +3300,18 @@
     "region": "us-east-1"
   },
   {
+    "ip_address": "32.203.44.0/23",
+    "ip_type": "IPv4",
+    "service": "EFS",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "32.203.46.0/23",
+    "ip_type": "IPv4",
+    "service": "EFS",
+    "region": "us-east-1"
+  },
+  {
     "ip_address": "34.192.0.0/12",
     "ip_type": "IPv4",
     "service": "AMAZON",

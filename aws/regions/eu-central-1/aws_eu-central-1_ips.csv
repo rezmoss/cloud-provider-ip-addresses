@@ -257,6 +257,8 @@ ip_address,ip_type,service,region
 16.15.20.0/22,IPv4,S3,eu-central-1
 16.214.28.0/22,IPv4,AMAZON,eu-central-1
 16.214.28.0/22,IPv4,EC2,eu-central-1
+16.214.60.0/22,IPv4,AMAZON,eu-central-1
+16.214.60.0/22,IPv4,EC2,eu-central-1
 18.89.0.0/18,IPv4,AMAZON,eu-central-1
 18.89.0.0/18,IPv4,EC2,eu-central-1
 18.96.32.0/19,IPv4,AMAZON,eu-central-1

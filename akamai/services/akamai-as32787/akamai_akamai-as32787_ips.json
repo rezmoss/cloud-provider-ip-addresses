@@ -1188,6 +1188,24 @@
     "region": "global"
   },
   {
+    "ip_address": "156.13.37.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as32787",
+    "region": "global"
+  },
+  {
+    "ip_address": "156.13.38.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as32787",
+    "region": "global"
+  },
+  {
+    "ip_address": "156.13.221.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as32787",
+    "region": "global"
+  },
+  {
     "ip_address": "156.13.222.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as32787",
