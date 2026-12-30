@@ -1,6 +1,6 @@
 #!/bin/bash
 # Selectel IP Ranges
-# Updated: 2026-12-24 02:23:09
+# Updated: 2026-12-30 02:20:55
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -79,7 +79,6 @@ ufw deny from 45.94.120.0/22
 ufw deny from 45.94.228.0/22
 ufw deny from 45.95.31.0/24
 ufw deny from 45.95.148.0/22
-ufw deny from 45.128.24.0/24
 ufw deny from 45.129.4.0/22
 ufw deny from 45.129.187.0/24
 ufw deny from 45.129.204.0/22
@@ -360,7 +359,7 @@ ufw deny from 217.150.205.0/24
 ufw deny from 217.150.206.0/24
 ufw deny from 217.168.240.0/21
 ufw deny from 2001:67c:6d0::/48
-ufw deny from 2a00:ab00::/32
+ufw deny from 2a00:ab00::/31
 ufw deny from 2a02:2101::/32
 ufw deny from 2a02:2102::/32
 ufw deny from 2a06:1301:4210::/48

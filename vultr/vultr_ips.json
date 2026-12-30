@@ -585,6 +585,11 @@
     "region": "BR-SP"
   },
   {
+    "ip_address": "64.177.216.0/21",
+    "ip_type": "IPv4",
+    "region": "MX-CMX"
+  },
+  {
     "ip_address": "64.177.224.0/20",
     "ip_type": "IPv4",
     "region": "US-GA"

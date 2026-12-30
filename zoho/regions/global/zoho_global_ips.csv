@@ -73,6 +73,10 @@ ip_address,ip_type,service,region
 160.32.188.0/23,IPv4,zoho-as214227,global
 165.173.128.0/23,IPv4,zoho-as2639,global
 165.173.152.0/21,IPv4,zoho-as141757,global
+165.173.152.0/23,IPv4,zoho-as141757,global
+165.173.154.0/23,IPv4,zoho-as141757,global
+165.173.156.0/23,IPv4,zoho-as141757,global
+165.173.158.0/23,IPv4,zoho-as141757,global
 165.173.160.0/23,IPv4,zoho-as139006,global
 165.173.164.0/24,IPv4,zoho-as401636,global
 165.173.165.0/24,IPv4,zoho-as401636,global
@@ -118,7 +122,6 @@ ip_address,ip_type,service,region
 169.148.168.0/23,IPv4,zoho-as139006,global
 169.148.170.0/23,IPv4,zoho-as139006,global
 169.148.172.0/23,IPv4,zoho-as56201,global
-169.148.173.0/24,IPv4,zoho-as56201,global
 169.148.174.0/23,IPv4,zoho-as56201,global
 169.148.176.0/23,IPv4,zoho-as56201,global
 169.148.178.0/23,IPv4,zoho-as56201,global

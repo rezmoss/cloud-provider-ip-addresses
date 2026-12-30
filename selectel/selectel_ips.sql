@@ -304,7 +304,6 @@ INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('45.94.122.0/23', '
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('45.94.228.0/22', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('45.95.31.0/24', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('45.95.148.0/22', 'IPv4');
-INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('45.128.24.0/24', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('45.129.4.0/22', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('45.129.187.0/24', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('45.129.204.0/22', 'IPv4');
@@ -962,6 +961,7 @@ INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('136.234.8.0/22', '
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('136.234.12.0/22', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('136.234.16.0/22', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('136.234.20.0/23', 'IPv4');
+INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('136.234.22.0/23', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('136.234.24.0/22', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('136.234.32.0/22', 'IPv4');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('136.234.36.0/22', 'IPv4');
@@ -1280,6 +1280,7 @@ INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('2a00:ab00:1100::/4
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('2a00:ab00:1200::/40', 'IPv6');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('2a00:ab00:1300::/40', 'IPv6');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('2a00:ab00:6000::/36', 'IPv6');
+INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('2a00:ab01::/32', 'IPv6');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('2a02:2101::/32', 'IPv6');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('2a02:2102::/32', 'IPv6');
 INSERT INTO `selectel_ips` (`ip_address`, `ip_type`) VALUES ('2a06:1301:4210::/48', 'IPv6');

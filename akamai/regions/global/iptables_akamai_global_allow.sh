@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-12-29 02:49:23
+# Updated: 2026-12-30 02:19:46
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -325,7 +325,10 @@ iptables -A INPUT -s 209.200.128.0/20 -j ACCEPT
 iptables -A INPUT -s 209.200.146.0/23 -j ACCEPT
 iptables -A INPUT -s 209.200.148.0/22 -j ACCEPT
 iptables -A INPUT -s 209.200.152.0/21 -j ACCEPT
-iptables -A INPUT -s 209.200.160.0/19 -j ACCEPT
+iptables -A INPUT -s 209.200.160.0/20 -j ACCEPT
+iptables -A INPUT -s 209.200.176.0/21 -j ACCEPT
+iptables -A INPUT -s 209.200.186.0/23 -j ACCEPT
+iptables -A INPUT -s 209.200.188.0/22 -j ACCEPT
 iptables -A INPUT -s 210.61.248.0/23 -j ACCEPT
 iptables -A INPUT -s 210.130.210.0/24 -j ACCEPT
 iptables -A INPUT -s 210.130.224.0/24 -j ACCEPT
@@ -537,7 +540,6 @@ ip6tables -A INPUT -s 2600:3c11::/32 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c12:100::/40 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c12:300::/40 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c12:400::/39 -j ACCEPT
-ip6tables -A INPUT -s 2600:3c12:600::/40 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c12:800::/37 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c12:8012::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c13::/32 -j ACCEPT
@@ -552,10 +554,8 @@ ip6tables -A INPUT -s 2600:3c1f:101::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c1f:106::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c1f:108::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:3c20::/32 -j ACCEPT
-ip6tables -A INPUT -s 2606:6c00::/48 -j ACCEPT
 ip6tables -A INPUT -s 2606:6c00:6::/48 -j ACCEPT
 ip6tables -A INPUT -s 2606:6c00:ff::/48 -j ACCEPT
-ip6tables -A INPUT -s 2606:6c00:100::/48 -j ACCEPT
 ip6tables -A INPUT -s 2606:6c00:104::/46 -j ACCEPT
 ip6tables -A INPUT -s 2606:6c00:108::/48 -j ACCEPT
 ip6tables -A INPUT -s 2606:6c00:120::/44 -j ACCEPT

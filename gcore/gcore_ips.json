@@ -440,6 +440,10 @@
     "ip_type": "IPv4"
   },
   {
+    "ip_address": "62.201.196.242/32",
+    "ip_type": "IPv4"
+  },
+  {
     "ip_address": "62.209.27.232/32",
     "ip_type": "IPv4"
   },
@@ -4441,6 +4445,10 @@
   },
   {
     "ip_address": "2a02:a58:11:30::2/128",
+    "ip_type": "IPv6"
+  },
+  {
+    "ip_address": "2a02:b60:42:8::242/128",
     "ip_type": "IPv6"
   },
   {

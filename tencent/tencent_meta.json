@@ -1,23 +1,23 @@
 {
   "provider": "tencent",
-  "version": 66,
-  "generated_date": "2026-12-29",
-  "last_changed_date": "2026-12-19",
+  "version": 67,
+  "generated_date": "2026-12-30",
+  "last_changed_date": "2026-12-30",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
-    "cidrs": 3377,
-    "merged_cidrs": 237,
-    "addresses": 8440064
+    "cidrs": 3378,
+    "merged_cidrs": 236,
+    "addresses": 8448256
   },
   "ipv6": {
     "cidrs": 72,
     "merged_cidrs": 16,
     "addresses": 99405134443632498519390027776
   },
-  "total_entries": 3449,
-  "content_sha256": "68a6417dab11b5e2f6b6951015d4305bfccea9bd74320e1f325ee94359c6a59a",
+  "total_entries": 3450,
+  "content_sha256": "e970046d734ffb0b3a6c7c9866964bcd3a40c294736e9c99a2d3a0c36a6684bf",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

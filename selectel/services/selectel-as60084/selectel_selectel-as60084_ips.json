@@ -22,5 +22,11 @@
     "ip_type": "IPv4",
     "service": "selectel-as60084",
     "region": "global"
+  },
+  {
+    "ip_address": "2a00:ab01::/32",
+    "ip_type": "IPv6",
+    "service": "selectel-as60084",
+    "region": "global"
   }
 ]

@@ -1,7 +1,7 @@
 # mullvad IP ranges - ipset restore format (hash:net)
-# Version: 50 | Generated: 2026-12-29 | Last changed: 2026-12-17
-# IPv4: 558 merged subnets, 576 unique IPs
-# IPv6: 566 merged subnets
+# Version: 51 | Generated: 2026-12-30 | Last changed: 2026-12-30
+# IPv4: 551 merged subnets, 569 unique IPs
+# IPv6: 560 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < mullvad.netset
@@ -340,12 +340,6 @@ add mullvad_v4 146.70.134.2/32
 add mullvad_v4 146.70.141.154/32
 add mullvad_v4 146.70.141.194/32
 add mullvad_v4 146.70.144.34/32
-add mullvad_v4 146.70.165.2/32
-add mullvad_v4 146.70.165.66/32
-add mullvad_v4 146.70.165.130/32
-add mullvad_v4 146.70.165.194/32
-add mullvad_v4 146.70.166.130/32
-add mullvad_v4 146.70.166.194/32
 add mullvad_v4 146.70.168.66/32
 add mullvad_v4 146.70.168.130/32
 add mullvad_v4 146.70.168.194/32
@@ -560,7 +554,6 @@ add mullvad_v4 194.127.199.62/32
 add mullvad_v4 194.127.199.93/32
 add mullvad_v4 195.47.194.131/32
 add mullvad_v4 195.47.194.161/32
-add mullvad_v4 212.103.48.226/32
 add mullvad_v4 213.232.112.3/32
 add mullvad_v4 213.232.112.166/32
 add mullvad_v4 213.232.112.209/32
@@ -1104,12 +1097,6 @@ add mullvad_v6 2a0d:5600:d:42::f001/128
 add mullvad_v6 2a0d:5600:d:43::f001/128
 add mullvad_v6 2a0d:5600:13:67::a01f/128
 add mullvad_v6 2a0d:5600:13:c47::a02f/128
-add mullvad_v6 2a0d:5600:24:2b6::f001/128
-add mullvad_v6 2a0d:5600:24:2b7::f001/128
-add mullvad_v6 2a0d:5600:24:2b8::f001/128
-add mullvad_v6 2a0d:5600:24:2b9::f001/128
-add mullvad_v6 2a0d:5600:24:2c2::f001/128
-add mullvad_v6 2a0d:5600:24:2c3::f001/128
 add mullvad_v6 2a0d:5600:24:136a::f001/128
 add mullvad_v6 2a0d:5600:24:1372::f001/128
 add mullvad_v6 2a0d:5600:24:1374::f001/128

@@ -119,7 +119,6 @@ ip_address,ip_type,service,region
 57.144.226.0/23,IPv4,meta-as32934,global
 57.144.230.0/23,IPv4,meta-as32934,global
 57.144.232.0/23,IPv4,meta-as32934,global
-57.144.234.0/23,IPv4,meta-as32934,global
 57.144.236.0/23,IPv4,meta-as32934,global
 57.144.238.0/23,IPv4,meta-as32934,global
 57.144.242.0/23,IPv4,meta-as32934,global

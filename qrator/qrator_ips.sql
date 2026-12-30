@@ -12,6 +12,7 @@ INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('46.174.142.0/23', 'I
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('62.144.45.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('82.41.184.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('83.147.21.0/24', 'IPv4');
+INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('85.8.223.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('109.248.238.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('151.244.91.0/24', 'IPv4');
 INSERT INTO `qrator_ips` (`ip_address`, `ip_type`) VALUES ('163.5.133.0/24', 'IPv4');

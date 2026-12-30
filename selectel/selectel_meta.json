@@ -1,23 +1,23 @@
 {
   "provider": "selectel",
-  "version": 2,
-  "generated_date": "2026-12-29",
-  "last_changed_date": "2026-12-24",
+  "version": 3,
+  "generated_date": "2026-12-30",
+  "last_changed_date": "2026-12-30",
   "sources": [
     "BGP announced prefixes via RIPE NCC RIPEstat"
   ],
   "ipv4": {
     "cidrs": 1261,
-    "merged_cidrs": 352,
-    "addresses": 611584
+    "merged_cidrs": 351,
+    "addresses": 611328
   },
   "ipv6": {
-    "cidrs": 24,
+    "cidrs": 25,
     "merged_cidrs": 12,
-    "addresses": 412238868785310090058107191296
+    "addresses": 491467031299574427651651141632
   },
-  "total_entries": 1285,
-  "content_sha256": "5358cdde51ef3f6d3d8883d4fc55a78b3a91e4498290fa29955a9466ab2cdcd1",
+  "total_entries": 1286,
+  "content_sha256": "570b85ebddc9e52cb56c59e59411baee85245140c902299547504113f2cbe8ad",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

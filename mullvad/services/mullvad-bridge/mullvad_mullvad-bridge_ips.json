@@ -60,12 +60,6 @@
     "region": "fi"
   },
   {
-    "ip_address": "212.103.48.226/32",
-    "ip_type": "IPv4",
-    "service": "mullvad-bridge",
-    "region": "us"
-  },
-  {
     "ip_address": "217.138.199.106/32",
     "ip_type": "IPv4",
     "service": "mullvad-bridge",

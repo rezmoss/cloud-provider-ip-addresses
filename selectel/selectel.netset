@@ -1,6 +1,6 @@
 # selectel IP ranges - ipset restore format (hash:net)
-# Version: 2 | Generated: 2026-12-29 | Last changed: 2026-12-24
-# IPv4: 352 merged subnets, 611584 unique IPs
+# Version: 3 | Generated: 2026-12-30 | Last changed: 2026-12-30
+# IPv4: 351 merged subnets, 611328 unique IPs
 # IPv6: 12 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -80,7 +80,6 @@ add selectel_v4 45.94.120.0/22
 add selectel_v4 45.94.228.0/22
 add selectel_v4 45.95.31.0/24
 add selectel_v4 45.95.148.0/22
-add selectel_v4 45.128.24.0/24
 add selectel_v4 45.129.4.0/22
 add selectel_v4 45.129.187.0/24
 add selectel_v4 45.129.204.0/22
@@ -363,7 +362,7 @@ add selectel_v4 217.168.240.0/21
 create selectel_v6 hash:net family inet6 hashsize 4096 maxelem 1048576 -exist
 flush selectel_v6
 add selectel_v6 2001:67c:6d0::/48
-add selectel_v6 2a00:ab00::/32
+add selectel_v6 2a00:ab00::/31
 add selectel_v6 2a02:2101::/32
 add selectel_v6 2a02:2102::/32
 add selectel_v6 2a06:1301:4210::/48

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-12-29 02:49:21
+# Updated: 2026-12-30 02:19:44
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -325,7 +325,10 @@ ufw deny from 209.200.128.0/20
 ufw deny from 209.200.146.0/23
 ufw deny from 209.200.148.0/22
 ufw deny from 209.200.152.0/21
-ufw deny from 209.200.160.0/19
+ufw deny from 209.200.160.0/20
+ufw deny from 209.200.176.0/21
+ufw deny from 209.200.186.0/23
+ufw deny from 209.200.188.0/22
 ufw deny from 210.61.248.0/23
 ufw deny from 210.130.210.0/24
 ufw deny from 210.130.224.0/24
@@ -537,7 +540,6 @@ ufw deny from 2600:3c11::/32
 ufw deny from 2600:3c12:100::/40
 ufw deny from 2600:3c12:300::/40
 ufw deny from 2600:3c12:400::/39
-ufw deny from 2600:3c12:600::/40
 ufw deny from 2600:3c12:800::/37
 ufw deny from 2600:3c12:8012::/48
 ufw deny from 2600:3c13::/32
@@ -552,10 +554,8 @@ ufw deny from 2600:3c1f:101::/48
 ufw deny from 2600:3c1f:106::/48
 ufw deny from 2600:3c1f:108::/48
 ufw deny from 2600:3c20::/32
-ufw deny from 2606:6c00::/48
 ufw deny from 2606:6c00:6::/48
 ufw deny from 2606:6c00:ff::/48
-ufw deny from 2606:6c00:100::/48
 ufw deny from 2606:6c00:104::/46
 ufw deny from 2606:6c00:108::/48
 ufw deny from 2606:6c00:120::/44

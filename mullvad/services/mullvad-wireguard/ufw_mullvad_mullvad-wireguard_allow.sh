@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-12-17 02:22:28
+# Updated: 2026-12-30 02:20:19
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -335,12 +335,6 @@ ufw allow from 146.70.132.2/32
 ufw allow from 146.70.134.2/32
 ufw allow from 146.70.141.194/32
 ufw allow from 146.70.144.34/32
-ufw allow from 146.70.165.2/32
-ufw allow from 146.70.165.66/32
-ufw allow from 146.70.165.130/32
-ufw allow from 146.70.165.194/32
-ufw allow from 146.70.166.130/32
-ufw allow from 146.70.166.194/32
 ufw allow from 146.70.168.66/32
 ufw allow from 146.70.168.130/32
 ufw allow from 146.70.168.194/32
@@ -1087,12 +1081,6 @@ ufw allow from 2a0d:5600:d:42::f001/128
 ufw allow from 2a0d:5600:d:43::f001/128
 ufw allow from 2a0d:5600:13:67::a01f/128
 ufw allow from 2a0d:5600:13:c47::a02f/128
-ufw allow from 2a0d:5600:24:2b6::f001/128
-ufw allow from 2a0d:5600:24:2b7::f001/128
-ufw allow from 2a0d:5600:24:2b8::f001/128
-ufw allow from 2a0d:5600:24:2b9::f001/128
-ufw allow from 2a0d:5600:24:2c2::f001/128
-ufw allow from 2a0d:5600:24:2c3::f001/128
 ufw allow from 2a0d:5600:24:136a::f001/128
 ufw allow from 2a0d:5600:24:1372::f001/128
 ufw allow from 2a0d:5600:24:1374::f001/128

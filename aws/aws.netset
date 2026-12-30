@@ -1,7 +1,7 @@
 # aws IP ranges - ipset restore format (hash:net)
-# Version: 158 | Generated: 2026-12-29 | Last changed: 2026-12-29
-# IPv4: 1770 merged subnets, 102004977 unique IPs
-# IPv6: 2370 merged subnets
+# Version: 159 | Generated: 2026-12-30 | Last changed: 2026-12-30
+# IPv4: 1771 merged subnets, 102005233 unique IPs
+# IPv6: 2372 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < aws.netset
@@ -14,6 +14,7 @@ add aws_v4 1.178.8.0/22
 add aws_v4 1.178.16.0/20
 add aws_v4 1.178.64.0/23
 add aws_v4 1.178.72.0/21
+add aws_v4 1.178.86.0/24
 add aws_v4 1.178.88.0/21
 add aws_v4 1.178.100.0/22
 add aws_v4 1.178.172.0/23
@@ -3528,6 +3529,7 @@ add aws_v6 2606:7b40:1a47:c000::/60
 add aws_v6 2606:7b40:1a49::/60
 add aws_v6 2606:7b40:1a49:340::/60
 add aws_v6 2606:7b40:1a4c::/60
+add aws_v6 2606:7b40:1a4c:200::/60
 add aws_v6 2606:7b40:1a4c:330::/60
 add aws_v6 2606:7b40:1a4c:340::/60
 add aws_v6 2606:7b40:1a4c:c000::/60
@@ -3629,6 +3631,7 @@ add aws_v6 2606:7b40:f000:1600::/55
 add aws_v6 2606:8140:100::/40
 add aws_v6 2606:8140:200::/40
 add aws_v6 2606:8140:400::/39
+add aws_v6 2606:8140:600::/40
 add aws_v6 2606:8140:900::/40
 add aws_v6 2620:107:3000::/47
 add aws_v6 2620:107:3002::/64

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Mullvad IP Ranges
-# Updated: 2026-06-25 03:23:37
+# Updated: 2026-12-30 02:20:19
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -17,7 +17,6 @@ ufw allow from 185.65.134.116/32
 ufw allow from 185.242.4.34/32
 ufw allow from 193.32.127.117/32
 ufw allow from 193.138.7.132/32
-ufw allow from 212.103.48.226/32
 ufw allow from 217.138.199.106/32
 ufw allow from 217.138.213.18/32
 ufw allow from 2001:ac8:40:22::bb01/128

@@ -192,12 +192,6 @@
     "region": "global"
   },
   {
-    "ip_address": "23.55.49.0/24",
-    "ip_type": "IPv4",
-    "service": "akamai-as24319",
-    "region": "global"
-  },
-  {
     "ip_address": "23.55.105.0/24",
     "ip_type": "IPv4",
     "service": "akamai-as24319",

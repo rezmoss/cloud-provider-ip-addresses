@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-12-29 02:49:22
+# Updated: 2026-12-30 02:19:45
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -1391,9 +1391,9 @@ iptables -A INPUT -s 184.27.220.0/22 -j DROP
 iptables -A INPUT -s 184.27.224.0/20 -j DROP
 iptables -A INPUT -s 184.27.244.0/22 -j DROP
 iptables -A INPUT -s 184.28.0.0/22 -j DROP
-iptables -A INPUT -s 184.28.8.0/21 -j DROP
+iptables -A INPUT -s 184.28.8.0/22 -j DROP
 iptables -A INPUT -s 184.28.18.0/23 -j DROP
-iptables -A INPUT -s 184.28.32.0/22 -j DROP
+iptables -A INPUT -s 184.28.32.0/23 -j DROP
 iptables -A INPUT -s 184.28.38.0/23 -j DROP
 iptables -A INPUT -s 184.28.42.0/23 -j DROP
 iptables -A INPUT -s 184.28.48.0/23 -j DROP
@@ -1438,7 +1438,6 @@ iptables -A INPUT -s 184.29.108.0/22 -j DROP
 iptables -A INPUT -s 184.29.112.0/20 -j DROP
 iptables -A INPUT -s 184.29.160.0/19 -j DROP
 iptables -A INPUT -s 184.29.192.0/18 -j DROP
-iptables -A INPUT -s 184.30.8.0/21 -j DROP
 iptables -A INPUT -s 184.30.24.0/22 -j DROP
 iptables -A INPUT -s 184.30.28.0/23 -j DROP
 iptables -A INPUT -s 184.30.32.0/21 -j DROP
@@ -1469,7 +1468,7 @@ iptables -A INPUT -s 184.51.122.0/23 -j DROP
 iptables -A INPUT -s 184.51.132.0/22 -j DROP
 iptables -A INPUT -s 184.51.208.0/22 -j DROP
 iptables -A INPUT -s 184.51.224.0/20 -j DROP
-iptables -A INPUT -s 184.84.32.0/19 -j DROP
+iptables -A INPUT -s 184.84.32.0/20 -j DROP
 iptables -A INPUT -s 184.84.80.0/20 -j DROP
 iptables -A INPUT -s 184.84.184.0/22 -j DROP
 iptables -A INPUT -s 184.84.192.0/21 -j DROP
@@ -1477,7 +1476,6 @@ iptables -A INPUT -s 184.84.204.0/22 -j DROP
 iptables -A INPUT -s 184.84.234.0/23 -j DROP
 iptables -A INPUT -s 184.85.32.0/19 -j DROP
 iptables -A INPUT -s 184.85.64.0/19 -j DROP
-iptables -A INPUT -s 184.85.112.0/20 -j DROP
 iptables -A INPUT -s 184.85.128.0/19 -j DROP
 iptables -A INPUT -s 184.85.176.0/20 -j DROP
 iptables -A INPUT -s 184.85.228.0/22 -j DROP

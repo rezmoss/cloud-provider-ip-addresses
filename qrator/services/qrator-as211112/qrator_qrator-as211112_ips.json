@@ -6,6 +6,12 @@
     "region": "global"
   },
   {
+    "ip_address": "85.8.223.0/24",
+    "ip_type": "IPv4",
+    "service": "qrator-as211112",
+    "region": "global"
+  },
+  {
     "ip_address": "109.248.238.0/24",
     "ip_type": "IPv4",
     "service": "qrator-as211112",

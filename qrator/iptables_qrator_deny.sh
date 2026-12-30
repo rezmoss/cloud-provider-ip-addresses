@@ -1,6 +1,6 @@
 #!/bin/bash
 # Qrator IP Ranges
-# Updated: 2026-12-26 02:19:45
+# Updated: 2026-12-30 02:20:52
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -11,6 +11,7 @@ iptables -A INPUT -s 46.174.140.0/22 -j DROP
 iptables -A INPUT -s 62.144.45.0/24 -j DROP
 iptables -A INPUT -s 82.41.184.0/24 -j DROP
 iptables -A INPUT -s 83.147.21.0/24 -j DROP
+iptables -A INPUT -s 85.8.223.0/24 -j DROP
 iptables -A INPUT -s 109.248.238.0/24 -j DROP
 iptables -A INPUT -s 151.244.91.0/24 -j DROP
 iptables -A INPUT -s 163.5.133.0/24 -j DROP

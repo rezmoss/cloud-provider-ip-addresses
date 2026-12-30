@@ -1,6 +1,6 @@
 # qrator IP ranges - ipset restore format (hash:net)
-# Version: 2 | Generated: 2026-12-29 | Last changed: 2026-12-26
-# IPv4: 10 merged subnets, 6144 unique IPs
+# Version: 3 | Generated: 2026-12-30 | Last changed: 2026-12-30
+# IPv4: 11 merged subnets, 6400 unique IPs
 # IPv6: 16 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -12,6 +12,7 @@ add qrator_v4 46.174.140.0/22
 add qrator_v4 62.144.45.0/24
 add qrator_v4 82.41.184.0/24
 add qrator_v4 83.147.21.0/24
+add qrator_v4 85.8.223.0/24
 add qrator_v4 109.248.238.0/24
 add qrator_v4 151.244.91.0/24
 add qrator_v4 163.5.133.0/24

@@ -3,3 +3,4 @@ ip_address,ip_type,service,region
 91.200.149.0/24,IPv4,selectel-as60084,global
 92.255.9.0/24,IPv4,selectel-as60084,global
 92.255.11.0/24,IPv4,selectel-as60084,global
+2a00:ab01::/32,IPv6,selectel-as60084,global

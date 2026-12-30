@@ -16,7 +16,6 @@ INSERT INTO `mullvad_mullvad-bridge_ips` (`ip_address`, `ip_type`) VALUES ('185.
 INSERT INTO `mullvad_mullvad-bridge_ips` (`ip_address`, `ip_type`) VALUES ('185.242.4.34/32', 'IPv4');
 INSERT INTO `mullvad_mullvad-bridge_ips` (`ip_address`, `ip_type`) VALUES ('193.32.127.117/32', 'IPv4');
 INSERT INTO `mullvad_mullvad-bridge_ips` (`ip_address`, `ip_type`) VALUES ('193.138.7.132/32', 'IPv4');
-INSERT INTO `mullvad_mullvad-bridge_ips` (`ip_address`, `ip_type`) VALUES ('212.103.48.226/32', 'IPv4');
 INSERT INTO `mullvad_mullvad-bridge_ips` (`ip_address`, `ip_type`) VALUES ('217.138.199.106/32', 'IPv4');
 INSERT INTO `mullvad_mullvad-bridge_ips` (`ip_address`, `ip_type`) VALUES ('217.138.213.18/32', 'IPv4');
 INSERT INTO `mullvad_mullvad-bridge_ips` (`ip_address`, `ip_type`) VALUES ('2001:ac8:40:22::bb01/128', 'IPv6');

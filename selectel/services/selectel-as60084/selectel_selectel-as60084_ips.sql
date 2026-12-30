@@ -10,3 +10,4 @@ INSERT INTO `selectel_selectel-as60084_ips` (`ip_address`, `ip_type`) VALUES ('9
 INSERT INTO `selectel_selectel-as60084_ips` (`ip_address`, `ip_type`) VALUES ('91.200.149.0/24', 'IPv4');
 INSERT INTO `selectel_selectel-as60084_ips` (`ip_address`, `ip_type`) VALUES ('92.255.9.0/24', 'IPv4');
 INSERT INTO `selectel_selectel-as60084_ips` (`ip_address`, `ip_type`) VALUES ('92.255.11.0/24', 'IPv4');
+INSERT INTO `selectel_selectel-as60084_ips` (`ip_address`, `ip_type`) VALUES ('2a00:ab01::/32', 'IPv6');

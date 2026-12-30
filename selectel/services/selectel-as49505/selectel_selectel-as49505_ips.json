@@ -840,12 +840,6 @@
     "region": "global"
   },
   {
-    "ip_address": "45.128.24.0/24",
-    "ip_type": "IPv4",
-    "service": "selectel-as49505",
-    "region": "global"
-  },
-  {
     "ip_address": "45.129.4.0/22",
     "ip_type": "IPv4",
     "service": "selectel-as49505",
@@ -2965,6 +2959,12 @@
   },
   {
     "ip_address": "136.234.20.0/23",
+    "ip_type": "IPv4",
+    "service": "selectel-as49505",
+    "region": "global"
+  },
+  {
+    "ip_address": "136.234.22.0/23",
     "ip_type": "IPv4",
     "service": "selectel-as49505",
     "region": "global"

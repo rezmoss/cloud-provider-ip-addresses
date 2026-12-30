@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-10-29 02:24:29
+# Updated: 2026-12-30 02:19:45
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -37,7 +37,6 @@ iptables -A INPUT -s 23.52.138.0/24 -j DROP
 iptables -A INPUT -s 23.53.9.0/24 -j DROP
 iptables -A INPUT -s 23.53.249.0/24 -j DROP
 iptables -A INPUT -s 23.54.146.0/24 -j DROP
-iptables -A INPUT -s 23.55.49.0/24 -j DROP
 iptables -A INPUT -s 23.55.105.0/24 -j DROP
 iptables -A INPUT -s 23.57.10.0/24 -j DROP
 iptables -A INPUT -s 23.58.83.0/24 -j DROP

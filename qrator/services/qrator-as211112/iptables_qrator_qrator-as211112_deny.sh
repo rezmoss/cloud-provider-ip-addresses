@@ -1,6 +1,6 @@
 #!/bin/bash
 # Qrator IP Ranges
-# Updated: 2026-12-21 02:24:51
+# Updated: 2026-12-30 02:20:52
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -8,6 +8,7 @@
 # iptables deny rules for qrator
 
 iptables -A INPUT -s 46.174.142.0/23 -j DROP
+iptables -A INPUT -s 85.8.223.0/24 -j DROP
 iptables -A INPUT -s 109.248.238.0/24 -j DROP
 iptables -A INPUT -s 199.104.34.0/23 -j DROP
 ip6tables -A INPUT -s 2a14:d580::/32 -j DROP

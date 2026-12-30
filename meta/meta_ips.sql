@@ -126,7 +126,6 @@ INSERT INTO `meta_ips` (`ip_address`, `ip_type`) VALUES ('57.144.222.0/23', 'IPv
 INSERT INTO `meta_ips` (`ip_address`, `ip_type`) VALUES ('57.144.226.0/23', 'IPv4');
 INSERT INTO `meta_ips` (`ip_address`, `ip_type`) VALUES ('57.144.230.0/23', 'IPv4');
 INSERT INTO `meta_ips` (`ip_address`, `ip_type`) VALUES ('57.144.232.0/23', 'IPv4');
-INSERT INTO `meta_ips` (`ip_address`, `ip_type`) VALUES ('57.144.234.0/23', 'IPv4');
 INSERT INTO `meta_ips` (`ip_address`, `ip_type`) VALUES ('57.144.236.0/23', 'IPv4');
 INSERT INTO `meta_ips` (`ip_address`, `ip_type`) VALUES ('57.144.238.0/23', 'IPv4');
 INSERT INTO `meta_ips` (`ip_address`, `ip_type`) VALUES ('57.144.242.0/23', 'IPv4');

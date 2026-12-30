@@ -146,7 +146,6 @@ INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('4
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('45.94.122.0/23', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('45.94.228.0/22', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('45.95.148.0/22', 'IPv4');
-INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('45.128.24.0/24', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('45.129.4.0/22', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('45.129.204.0/22', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('45.131.40.0/22', 'IPv4');
@@ -501,6 +500,7 @@ INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('136.234.12.0/22', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('136.234.16.0/22', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('136.234.20.0/23', 'IPv4');
+INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('136.234.22.0/23', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('136.234.24.0/22', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('136.234.32.0/22', 'IPv4');
 INSERT INTO `selectel_selectel-as49505_ips` (`ip_address`, `ip_type`) VALUES ('136.234.36.0/22', 'IPv4');
