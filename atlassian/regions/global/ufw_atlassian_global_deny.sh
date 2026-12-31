@@ -1,6 +1,6 @@
 #!/bin/bash
 # Atlassian IP Ranges
-# Updated: 2026-10-13 02:41:44
+# Updated: 2026-12-31 02:18:49
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -10,6 +10,11 @@
 ufw deny from 13.35.248.0/24
 ufw deny from 13.227.180.0/24
 ufw deny from 13.227.213.0/24
+ufw deny from 24.110.111.205/32
+ufw deny from 24.110.111.206/31
+ufw deny from 24.110.111.208/30
+ufw deny from 24.110.111.212/31
+ufw deny from 24.110.111.214/32
 ufw deny from 34.209.119.136/32
 ufw deny from 34.212.5.76/32
 ufw deny from 34.213.22.229/32

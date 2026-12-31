@@ -1,6 +1,6 @@
 #!/bin/bash
 # Aws IP Ranges
-# Updated: 2026-10-31 02:15:36
+# Updated: 2026-12-31 02:15:41
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -252,6 +252,7 @@ ip6tables -A INPUT -s 2606:f40:a200::/40 -j DROP
 ip6tables -A INPUT -s 2606:f40:fff6::/47 -j DROP
 ip6tables -A INPUT -s 2606:7b40:10ff:c0::/59 -j DROP
 ip6tables -A INPUT -s 2606:7b40:1a45:c000::/60 -j DROP
+ip6tables -A INPUT -s 2606:7b40:1a45:c320::/60 -j DROP
 ip6tables -A INPUT -s 2606:7b40:1a45:c340::/60 -j DROP
 ip6tables -A INPUT -s 2606:7b40:1b05:c000::/55 -j DROP
 ip6tables -A INPUT -s 2606:7b40:1dd4:5c00::/60 -j DROP

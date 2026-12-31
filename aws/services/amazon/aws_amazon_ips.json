@@ -52404,10 +52404,22 @@
     "region": "ap-northeast-1"
   },
   {
+    "ip_address": "2606:7b40:1a45:c320::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "ap-northeast-1"
+  },
+  {
     "ip_address": "2606:7b40:1a45:c340::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "ap-northeast-1"
+  },
+  {
+    "ip_address": "2606:7b40:1a46:4320::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "ap-northeast-3"
   },
   {
     "ip_address": "2606:7b40:1a46:4340::/60",
@@ -52422,6 +52434,12 @@
     "region": "ap-south-1"
   },
   {
+    "ip_address": "2606:7b40:1a46:8320::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "ap-south-1"
+  },
+  {
     "ip_address": "2606:7b40:1a46:c000::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
@@ -52429,6 +52447,12 @@
   },
   {
     "ip_address": "2606:7b40:1a47:4000::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "ap-southeast-2"
+  },
+  {
+    "ip_address": "2606:7b40:1a47:4320::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "ap-southeast-2"
@@ -52452,6 +52476,12 @@
     "region": "sa-east-1"
   },
   {
+    "ip_address": "2606:7b40:1a49:320::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "sa-east-1"
+  },
+  {
     "ip_address": "2606:7b40:1a49:340::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
@@ -52465,6 +52495,12 @@
   },
   {
     "ip_address": "2606:7b40:1a4c:200::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "eu-central-1"
+  },
+  {
+    "ip_address": "2606:7b40:1a4c:320::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "eu-central-1"
@@ -52500,6 +52536,12 @@
     "region": "eu-west-1"
   },
   {
+    "ip_address": "2606:7b40:1a4d:4320::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "eu-west-1"
+  },
+  {
     "ip_address": "2606:7b40:1a4d:4340::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
@@ -52507,6 +52549,12 @@
   },
   {
     "ip_address": "2606:7b40:1a4d:8000::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "eu-west-2"
+  },
+  {
+    "ip_address": "2606:7b40:1a4d:8320::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "eu-west-2"
@@ -52524,6 +52572,12 @@
     "region": "eu-west-3"
   },
   {
+    "ip_address": "2606:7b40:1a4d:c320::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "eu-west-3"
+  },
+  {
     "ip_address": "2606:7b40:1a4d:c340::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
@@ -52531,6 +52585,12 @@
   },
   {
     "ip_address": "2606:7b40:1a4e::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "ca-central-1"
+  },
+  {
+    "ip_address": "2606:7b40:1a4e:320::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "ca-central-1"
@@ -52549,6 +52609,12 @@
   },
   {
     "ip_address": "2606:7b40:1a4f::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "2606:7b40:1a4f:320::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "us-east-1"
@@ -52591,6 +52657,12 @@
   },
   {
     "ip_address": "2606:7b40:1a4f:8000::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "us-west-1"
+  },
+  {
+    "ip_address": "2606:7b40:1a4f:8320::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",
     "region": "us-west-1"

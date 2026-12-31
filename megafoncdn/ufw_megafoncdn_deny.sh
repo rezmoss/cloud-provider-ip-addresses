@@ -1,6 +1,6 @@
 #!/bin/bash
 # Megafoncdn IP Ranges
-# Updated: 2026-12-29 02:57:28
+# Updated: 2026-12-31 02:22:22
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -101,7 +101,6 @@ ufw deny from 98.158.98.226/32
 ufw deny from 103.242.74.225/32
 ufw deny from 103.242.74.226/32
 ufw deny from 109.200.129.18/31
-ufw deny from 138.204.14.150/32
 ufw deny from 176.56.179.177/32
 ufw deny from 176.56.179.178/32
 ufw deny from 176.222.188.242/32
@@ -159,7 +158,6 @@ ufw deny from 220.158.132.70/32
 ufw deny from 2401:47c0:1201:ff08::1/128
 ufw deny from 2401:47c0:1201:ff08::2/128
 ufw deny from 2401:47c0:1501:ff04::1/128
-ufw deny from 2803:c240:1301:ff01::1/128
 ufw deny from 2a00:1248:2102:1::2/128
 ufw deny from 2a00:1248:4480:1::12/128
 ufw deny from 2a00:1248:500a:1::32/128

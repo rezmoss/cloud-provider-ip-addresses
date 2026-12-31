@@ -164,7 +164,6 @@ INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('103.242.74.225/3
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('103.242.74.226/32', 'IPv4');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('109.200.129.18/32', 'IPv4');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('109.200.129.19/32', 'IPv4');
-INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('138.204.14.150/32', 'IPv4');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('176.56.179.177/32', 'IPv4');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('176.56.179.178/32', 'IPv4');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('176.222.188.242/32', 'IPv4');
@@ -253,7 +252,6 @@ INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('220.158.132.70/3
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('2401:47c0:1201:ff08::1/128', 'IPv6');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('2401:47c0:1201:ff08::2/128', 'IPv6');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('2401:47c0:1501:ff04::1/128', 'IPv6');
-INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('2803:c240:1301:ff01::1/128', 'IPv6');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('2a00:1248:2102:1::2/128', 'IPv6');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('2a00:1248:4480:1::12/128', 'IPv6');
 INSERT INTO `megafoncdn_ips` (`ip_address`, `ip_type`) VALUES ('2a00:1248:500a:1::32/128', 'IPv6');

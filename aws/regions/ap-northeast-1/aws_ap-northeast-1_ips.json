@@ -3810,6 +3810,18 @@
     "region": "ap-northeast-1"
   },
   {
+    "ip_address": "2606:7b40:1a45:c320::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "ap-northeast-1"
+  },
+  {
+    "ip_address": "2606:7b40:1a45:c320::/60",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "ap-northeast-1"
+  },
+  {
     "ip_address": "2606:7b40:1a45:c340::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",

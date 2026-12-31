@@ -12684,6 +12684,18 @@
     "region": "us-east-1"
   },
   {
+    "ip_address": "2606:7b40:1a4f:320::/60",
+    "ip_type": "IPv6",
+    "service": "AMAZON",
+    "region": "us-east-1"
+  },
+  {
+    "ip_address": "2606:7b40:1a4f:320::/60",
+    "ip_type": "IPv6",
+    "service": "EC2",
+    "region": "us-east-1"
+  },
+  {
     "ip_address": "2606:7b40:1a4f:340::/60",
     "ip_type": "IPv6",
     "service": "AMAZON",

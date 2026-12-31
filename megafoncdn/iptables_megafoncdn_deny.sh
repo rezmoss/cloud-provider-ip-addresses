@@ -1,6 +1,6 @@
 #!/bin/bash
 # Megafoncdn IP Ranges
-# Updated: 2026-12-29 02:57:28
+# Updated: 2026-12-31 02:22:22
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -101,7 +101,6 @@ iptables -A INPUT -s 98.158.98.226/32 -j DROP
 iptables -A INPUT -s 103.242.74.225/32 -j DROP
 iptables -A INPUT -s 103.242.74.226/32 -j DROP
 iptables -A INPUT -s 109.200.129.18/31 -j DROP
-iptables -A INPUT -s 138.204.14.150/32 -j DROP
 iptables -A INPUT -s 176.56.179.177/32 -j DROP
 iptables -A INPUT -s 176.56.179.178/32 -j DROP
 iptables -A INPUT -s 176.222.188.242/32 -j DROP
@@ -159,7 +158,6 @@ iptables -A INPUT -s 220.158.132.70/32 -j DROP
 ip6tables -A INPUT -s 2401:47c0:1201:ff08::1/128 -j DROP
 ip6tables -A INPUT -s 2401:47c0:1201:ff08::2/128 -j DROP
 ip6tables -A INPUT -s 2401:47c0:1501:ff04::1/128 -j DROP
-ip6tables -A INPUT -s 2803:c240:1301:ff01::1/128 -j DROP
 ip6tables -A INPUT -s 2a00:1248:2102:1::2/128 -j DROP
 ip6tables -A INPUT -s 2a00:1248:4480:1::12/128 -j DROP
 ip6tables -A INPUT -s 2a00:1248:500a:1::32/128 -j DROP

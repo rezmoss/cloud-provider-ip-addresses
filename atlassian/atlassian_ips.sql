@@ -28,6 +28,11 @@ INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('18.246.31.208/28'
 INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('18.246.31.224/28', 'IPv4');
 INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('18.246.188.0/25', 'IPv4');
 INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('18.246.188.32/28', 'IPv4');
+INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.205/32', 'IPv4');
+INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.206/31', 'IPv4');
+INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.208/30', 'IPv4');
+INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.212/31', 'IPv4');
+INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.214/32', 'IPv4');
 INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('34.196.8.197/32', 'IPv4');
 INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('34.199.54.113/32', 'IPv4');
 INSERT INTO `atlassian_ips` (`ip_address`, `ip_type`) VALUES ('34.209.119.136/32', 'IPv4');

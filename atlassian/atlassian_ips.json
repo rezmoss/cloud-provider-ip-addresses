@@ -132,6 +132,36 @@
     "region": "us-west-2"
   },
   {
+    "ip_address": "24.110.111.205/32",
+    "ip_type": "IPv4",
+    "service": "email",
+    "region": "global"
+  },
+  {
+    "ip_address": "24.110.111.206/31",
+    "ip_type": "IPv4",
+    "service": "email",
+    "region": "global"
+  },
+  {
+    "ip_address": "24.110.111.208/30",
+    "ip_type": "IPv4",
+    "service": "email",
+    "region": "global"
+  },
+  {
+    "ip_address": "24.110.111.212/31",
+    "ip_type": "IPv4",
+    "service": "email",
+    "region": "global"
+  },
+  {
+    "ip_address": "24.110.111.214/32",
+    "ip_type": "IPv4",
+    "service": "email",
+    "region": "global"
+  },
+  {
     "ip_address": "34.196.8.197/32",
     "ip_type": "IPv4",
     "service": "bitbucket",

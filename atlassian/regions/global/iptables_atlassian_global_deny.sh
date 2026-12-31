@@ -1,6 +1,6 @@
 #!/bin/bash
 # Atlassian IP Ranges
-# Updated: 2026-10-13 02:41:44
+# Updated: 2026-12-31 02:18:49
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -10,6 +10,11 @@
 iptables -A INPUT -s 13.35.248.0/24 -j DROP
 iptables -A INPUT -s 13.227.180.0/24 -j DROP
 iptables -A INPUT -s 13.227.213.0/24 -j DROP
+iptables -A INPUT -s 24.110.111.205/32 -j DROP
+iptables -A INPUT -s 24.110.111.206/31 -j DROP
+iptables -A INPUT -s 24.110.111.208/30 -j DROP
+iptables -A INPUT -s 24.110.111.212/31 -j DROP
+iptables -A INPUT -s 24.110.111.214/32 -j DROP
 iptables -A INPUT -s 34.209.119.136/32 -j DROP
 iptables -A INPUT -s 34.212.5.76/32 -j DROP
 iptables -A INPUT -s 34.213.22.229/32 -j DROP

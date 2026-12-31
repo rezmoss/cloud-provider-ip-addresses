@@ -1788,12 +1788,6 @@
     "region": "global"
   },
   {
-    "ip_address": "37.114.63.5/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
     "ip_address": "37.187.5.192/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
@@ -1903,18 +1897,6 @@
   },
   {
     "ip_address": "45.12.3.80/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
-    "ip_address": "45.13.225.69/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
-    "ip_address": "45.13.225.78/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"
@@ -2100,7 +2082,25 @@
     "region": "global"
   },
   {
+    "ip_address": "45.84.107.76/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
     "ip_address": "45.84.107.100/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
+    "ip_address": "45.84.107.182/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
+    "ip_address": "45.84.107.198/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"
@@ -2143,6 +2143,12 @@
   },
   {
     "ip_address": "45.133.73.14/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
+    "ip_address": "45.133.73.18/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"
@@ -2311,12 +2317,6 @@
   },
   {
     "ip_address": "62.83.158.107/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
-    "ip_address": "62.84.172.195/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"
@@ -2826,12 +2826,6 @@
     "region": "global"
   },
   {
-    "ip_address": "91.219.237.39/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
     "ip_address": "92.118.39.123/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
@@ -3049,12 +3043,6 @@
   },
   {
     "ip_address": "102.130.127.117/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
-    "ip_address": "102.135.10.34/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"
@@ -3690,6 +3678,12 @@
     "region": "global"
   },
   {
+    "ip_address": "107.175.123.194/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
     "ip_address": "107.175.202.162/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
@@ -3858,6 +3852,12 @@
     "region": "global"
   },
   {
+    "ip_address": "109.234.74.119/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
     "ip_address": "109.237.27.11/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
@@ -3985,12 +3985,6 @@
   },
   {
     "ip_address": "143.20.185.77/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
-    "ip_address": "143.105.25.54/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"
@@ -4158,6 +4152,12 @@
     "region": "global"
   },
   {
+    "ip_address": "148.227.86.67/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
     "ip_address": "149.202.79.101/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
@@ -4285,12 +4285,6 @@
   },
   {
     "ip_address": "152.53.32.167/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
-    "ip_address": "152.53.55.140/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"
@@ -7182,7 +7176,7 @@
     "region": "global"
   },
   {
-    "ip_address": "198.167.206.209/32",
+    "ip_address": "198.167.206.247/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"
@@ -8040,12 +8034,6 @@
     "region": "global"
   },
   {
-    "ip_address": "213.210.4.3/32",
-    "ip_type": "IPv4",
-    "service": "tor-exit",
-    "region": "global"
-  },
-  {
     "ip_address": "216.73.159.75/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
@@ -8070,7 +8058,19 @@
     "region": "global"
   },
   {
+    "ip_address": "217.86.157.186/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
     "ip_address": "217.154.92.188/32",
+    "ip_type": "IPv4",
+    "service": "tor-exit",
+    "region": "global"
+  },
+  {
+    "ip_address": "217.156.49.33/32",
     "ip_type": "IPv4",
     "service": "tor-exit",
     "region": "global"

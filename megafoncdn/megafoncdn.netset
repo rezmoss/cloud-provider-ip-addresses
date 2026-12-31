@@ -1,7 +1,7 @@
 # megafoncdn IP ranges - ipset restore format (hash:net)
-# Version: 2 | Generated: 2026-12-30 | Last changed: 2026-12-29
-# IPv4: 149 merged subnets, 244 unique IPs
-# IPv6: 148 merged subnets
+# Version: 3 | Generated: 2026-12-31 | Last changed: 2026-12-31
+# IPv4: 148 merged subnets, 243 unique IPs
+# IPv6: 147 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
 # Load with: sudo ipset restore -! < megafoncdn.netset
@@ -102,7 +102,6 @@ add megafoncdn_v4 98.158.98.226/32
 add megafoncdn_v4 103.242.74.225/32
 add megafoncdn_v4 103.242.74.226/32
 add megafoncdn_v4 109.200.129.18/31
-add megafoncdn_v4 138.204.14.150/32
 add megafoncdn_v4 176.56.179.177/32
 add megafoncdn_v4 176.56.179.178/32
 add megafoncdn_v4 176.222.188.242/32
@@ -162,7 +161,6 @@ flush megafoncdn_v6
 add megafoncdn_v6 2401:47c0:1201:ff08::1/128
 add megafoncdn_v6 2401:47c0:1201:ff08::2/128
 add megafoncdn_v6 2401:47c0:1501:ff04::1/128
-add megafoncdn_v6 2803:c240:1301:ff01::1/128
 add megafoncdn_v6 2a00:1248:2102:1::2/128
 add megafoncdn_v6 2a00:1248:4480:1::12/128
 add megafoncdn_v6 2a00:1248:500a:1::32/128

@@ -3936,6 +3936,12 @@
     "region": "global"
   },
   {
+    "ip_address": "82.25.53.0/24",
+    "ip_type": "IPv4",
+    "service": "leaseweb-as205544",
+    "region": "global"
+  },
+  {
     "ip_address": "82.25.166.0/23",
     "ip_type": "IPv4",
     "service": "leaseweb-as394380",
@@ -10561,6 +10567,24 @@
   },
   {
     "ip_address": "2a01:b2e0::/29",
+    "ip_type": "IPv6",
+    "service": "leaseweb-as60781",
+    "region": "global"
+  },
+  {
+    "ip_address": "2a01:e540:200::/40",
+    "ip_type": "IPv6",
+    "service": "leaseweb-as60781",
+    "region": "global"
+  },
+  {
+    "ip_address": "2a01:e541:2000::/36",
+    "ip_type": "IPv6",
+    "service": "leaseweb-as60781",
+    "region": "global"
+  },
+  {
+    "ip_address": "2a01:e542:2000::/36",
     "ip_type": "IPv6",
     "service": "leaseweb-as60781",
     "region": "global"

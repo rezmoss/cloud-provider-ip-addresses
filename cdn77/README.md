@@ -1,6 +1,6 @@
 # CDN77 IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-30** · Total CIDRs: **517** · IPv4: **436** · IPv6: **81** · Services: **1** · Regions: **1**
+> Last updated: **2026-12-31** · Total CIDRs: **517** · IPv4: **436** · IPv6: **81** · Services: **1** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **CDN77**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

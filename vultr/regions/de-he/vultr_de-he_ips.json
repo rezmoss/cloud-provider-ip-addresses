@@ -30,6 +30,11 @@
     "region": "DE-HE"
   },
   {
+    "ip_address": "64.177.192.0/20",
+    "ip_type": "IPv4",
+    "region": "DE-HE"
+  },
+  {
     "ip_address": "80.240.16.0/20",
     "ip_type": "IPv4",
     "region": "DE-HE"

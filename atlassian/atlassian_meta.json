@@ -1,23 +1,23 @@
 {
   "provider": "atlassian",
-  "version": 4,
-  "generated_date": "2026-12-30",
-  "last_changed_date": "2026-11-03",
+  "version": 5,
+  "generated_date": "2026-12-31",
+  "last_changed_date": "2026-12-31",
   "sources": [
     "https://ip-ranges.atlassian.com"
   ],
   "ipv4": {
-    "cidrs": 115,
-    "merged_cidrs": 75,
-    "addresses": 77619
+    "cidrs": 120,
+    "merged_cidrs": 80,
+    "addresses": 77629
   },
   "ipv6": {
     "cidrs": 60,
     "merged_cidrs": 14,
     "addresses": 4951760526076402573787529216
   },
-  "total_entries": 175,
-  "content_sha256": "f68143962cd87ba5501ac5cb647602663cb8d381bd010265eac0b99c6143864b",
+  "total_entries": 180,
+  "content_sha256": "73899eba5710ea2071b3f78b3b35164b822f1d506b5759376fa454139189d9db",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

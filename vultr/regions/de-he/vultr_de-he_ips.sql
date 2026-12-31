@@ -12,6 +12,7 @@ INSERT INTO `vultr_de-he_ips` (`ip_address`, `ip_type`) VALUES ('45.76.80.0/20',
 INSERT INTO `vultr_de-he_ips` (`ip_address`, `ip_type`) VALUES ('45.77.52.0/22', 'IPv4');
 INSERT INTO `vultr_de-he_ips` (`ip_address`, `ip_type`) VALUES ('45.77.64.0/22', 'IPv4');
 INSERT INTO `vultr_de-he_ips` (`ip_address`, `ip_type`) VALUES ('45.77.140.0/22', 'IPv4');
+INSERT INTO `vultr_de-he_ips` (`ip_address`, `ip_type`) VALUES ('64.177.192.0/20', 'IPv4');
 INSERT INTO `vultr_de-he_ips` (`ip_address`, `ip_type`) VALUES ('80.240.16.0/20', 'IPv4');
 INSERT INTO `vultr_de-he_ips` (`ip_address`, `ip_type`) VALUES ('95.179.160.0/20', 'IPv4');
 INSERT INTO `vultr_de-he_ips` (`ip_address`, `ip_type`) VALUES ('95.179.240.0/20', 'IPv4');

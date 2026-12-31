@@ -9,6 +9,11 @@ CREATE TABLE IF NOT EXISTS `atlassian_global_ips` (
 INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('13.35.248.0/24', 'IPv4');
 INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('13.227.180.0/24', 'IPv4');
 INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('13.227.213.0/24', 'IPv4');
+INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.205/32', 'IPv4');
+INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.206/31', 'IPv4');
+INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.208/30', 'IPv4');
+INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.212/31', 'IPv4');
+INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('24.110.111.214/32', 'IPv4');
 INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('34.209.119.136/32', 'IPv4');
 INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('34.212.5.76/32', 'IPv4');
 INSERT INTO `atlassian_global_ips` (`ip_address`, `ip_type`) VALUES ('34.213.22.229/32', 'IPv4');

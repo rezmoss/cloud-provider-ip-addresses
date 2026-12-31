@@ -3084,6 +3084,7 @@ ip_address,ip_type,service,region
 23.223.194.0/24,IPv4,akamai-as20940,global
 23.223.195.0/24,IPv4,akamai-as20940,global
 23.223.198.0/24,IPv4,akamai-as20940,global
+23.223.199.0/24,IPv4,akamai-as20940,global
 23.223.200.0/23,IPv4,akamai-as20940,global
 23.223.203.0/24,IPv4,akamai-as20940,global
 23.223.208.0/24,IPv4,akamai-as20940,global
@@ -3903,6 +3904,8 @@ ip_address,ip_type,service,region
 184.87.196.0/24,IPv4,akamai-as20940,global
 185.225.250.0/24,IPv4,akamai-as20940,global
 187.210.208.0/24,IPv4,akamai-as20940,global
+187.210.209.0/24,IPv4,akamai-as20940,global
+187.210.210.0/23,IPv4,akamai-as20940,global
 189.247.167.0/24,IPv4,akamai-as20940,global
 189.247.204.0/23,IPv4,akamai-as20940,global
 189.247.206.0/24,IPv4,akamai-as20940,global
@@ -3912,6 +3915,7 @@ ip_address,ip_type,service,region
 189.247.214.0/24,IPv4,akamai-as20940,global
 189.247.216.0/24,IPv4,akamai-as20940,global
 189.247.220.0/24,IPv4,akamai-as20940,global
+189.254.81.0/24,IPv4,akamai-as20940,global
 190.94.188.0/24,IPv4,akamai-as20940,global
 190.98.153.0/24,IPv4,akamai-as20940,global
 190.98.160.0/24,IPv4,akamai-as20940,global
@@ -4577,7 +4581,10 @@ ip_address,ip_type,service,region
 2600:14e1:44::/48,IPv6,akamai-as20940,global
 2620:11b:d021::/48,IPv6,akamai-as20940,global
 2800:280:4001::/48,IPv6,akamai-as20940,global
+2806:1030:cefe::/48,IPv6,akamai-as20940,global
 2806:1070:cefe::/48,IPv6,akamai-as20940,global
+2806:1080:cefe::/48,IPv6,akamai-as20940,global
+2806:10b0:cefe::/48,IPv6,akamai-as20940,global
 2a02:26f0::/32,IPv6,akamai-as20940,global
 2a02:26f0:2c::/48,IPv6,akamai-as20940,global
 2a02:26f0:2d::/48,IPv6,akamai-as20940,global

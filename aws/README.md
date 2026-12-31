@@ -1,6 +1,6 @@
 # Amazon Web Services IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-30** · Total CIDRs: **18,013** · IPv4: **10,913** · IPv6: **7,100** · Services: **27** · Regions: **43**
+> Last updated: **2026-12-31** · Total CIDRs: **18,037** · IPv4: **10,913** · IPv6: **7,124** · Services: **27** · Regions: **43**
 
 Machine-readable, daily-updated, validated public IP ranges for **Amazon Web Services**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

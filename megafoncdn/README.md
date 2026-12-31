@@ -1,6 +1,6 @@
 # MegaFon CDN IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2026-12-30** · Total CIDRs: **474** · IPv4: **244** · IPv6: **230**
+> Last updated: **2026-12-31** · Total CIDRs: **472** · IPv4: **243** · IPv6: **229**
 
 Machine-readable, daily-updated, validated public IP ranges for **MegaFon CDN**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.
@@ -32,7 +32,7 @@ Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and
 103.242.74.226/32
 109.200.129.18/32
 109.200.129.19/32
-138.204.14.150/32
+176.222.188.242/32
 ```
 
 ## Why these ranges change

@@ -1,6 +1,6 @@
 # ovhcloud IP ranges - ipset restore format (hash:net)
-# Version: 167 | Generated: 2026-12-30 | Last changed: 2026-12-30
-# IPv4: 671 merged subnets, 4650752 unique IPs
+# Version: 168 | Generated: 2026-12-31 | Last changed: 2026-12-31
+# IPv4: 672 merged subnets, 4651008 unique IPs
 # IPv6: 20 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -508,6 +508,7 @@ add ovhcloud_v4 178.83.143.0/24
 add ovhcloud_v4 178.83.162.0/24
 add ovhcloud_v4 178.83.197.0/24
 add ovhcloud_v4 178.92.120.0/24
+add ovhcloud_v4 178.93.223.0/24
 add ovhcloud_v4 178.93.247.0/24
 add ovhcloud_v4 178.94.22.0/24
 add ovhcloud_v4 178.94.251.0/24
