@@ -1,5 +1,5 @@
 # gcore IP ranges - ipset restore format (hash:net)
-# Version: 106 | Generated: 2026-12-31 | Last changed: 2026-12-31
+# Version: 106 | Generated: 2027-01-01 | Last changed: 2026-12-31
 # IPv4: 559 merged subnets, 969 unique IPs
 # IPv6: 450 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

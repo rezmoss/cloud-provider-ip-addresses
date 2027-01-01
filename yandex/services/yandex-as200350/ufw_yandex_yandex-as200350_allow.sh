@@ -1,6 +1,6 @@
 #!/bin/bash
 # Yandex IP Ranges
-# Updated: 2026-11-10 02:22:43
+# Updated: 2027-01-01 02:23:56
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -17,12 +17,10 @@ ufw allow from 62.84.112.0/20
 ufw allow from 81.26.176.0/20
 ufw allow from 84.201.128.0/18
 ufw allow from 84.252.128.0/20
-ufw allow from 89.104.112.0/23
 ufw allow from 89.169.128.0/18
 ufw allow from 89.232.188.0/23
 ufw allow from 92.255.1.0/24
 ufw allow from 92.255.3.0/24
-ufw allow from 92.255.13.0/24
 ufw allow from 92.255.15.0/24
 ufw allow from 93.77.160.0/19
 ufw allow from 103.76.52.0/22

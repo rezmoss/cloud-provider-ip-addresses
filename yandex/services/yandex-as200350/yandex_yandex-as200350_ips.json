@@ -114,12 +114,6 @@
     "region": "global"
   },
   {
-    "ip_address": "89.104.112.0/23",
-    "ip_type": "IPv4",
-    "service": "yandex-as200350",
-    "region": "global"
-  },
-  {
     "ip_address": "89.169.128.0/18",
     "ip_type": "IPv4",
     "service": "yandex-as200350",
@@ -145,12 +139,6 @@
   },
   {
     "ip_address": "92.255.3.0/24",
-    "ip_type": "IPv4",
-    "service": "yandex-as200350",
-    "region": "global"
-  },
-  {
-    "ip_address": "92.255.13.0/24",
     "ip_type": "IPv4",
     "service": "yandex-as200350",
     "region": "global"

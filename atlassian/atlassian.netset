@@ -1,5 +1,5 @@
 # atlassian IP ranges - ipset restore format (hash:net)
-# Version: 5 | Generated: 2026-12-31 | Last changed: 2026-12-31
+# Version: 5 | Generated: 2027-01-01 | Last changed: 2026-12-31
 # IPv4: 80 merged subnets, 77629 unique IPs
 # IPv6: 14 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

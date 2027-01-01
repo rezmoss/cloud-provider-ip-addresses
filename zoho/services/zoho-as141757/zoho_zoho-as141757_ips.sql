@@ -8,7 +8,6 @@ CREATE TABLE IF NOT EXISTS `zoho_zoho-as141757_ips` (
 
 INSERT INTO `zoho_zoho-as141757_ips` (`ip_address`, `ip_type`) VALUES ('103.163.152.0/23', 'IPv4');
 INSERT INTO `zoho_zoho-as141757_ips` (`ip_address`, `ip_type`) VALUES ('103.163.153.0/24', 'IPv4');
-INSERT INTO `zoho_zoho-as141757_ips` (`ip_address`, `ip_type`) VALUES ('165.173.152.0/21', 'IPv4');
 INSERT INTO `zoho_zoho-as141757_ips` (`ip_address`, `ip_type`) VALUES ('165.173.152.0/23', 'IPv4');
 INSERT INTO `zoho_zoho-as141757_ips` (`ip_address`, `ip_type`) VALUES ('165.173.154.0/23', 'IPv4');
 INSERT INTO `zoho_zoho-as141757_ips` (`ip_address`, `ip_type`) VALUES ('165.173.156.0/23', 'IPv4');

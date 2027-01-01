@@ -1,6 +1,6 @@
 # aws IP ranges - ipset restore format (hash:net)
-# Version: 160 | Generated: 2026-12-31 | Last changed: 2026-12-31
-# IPv4: 1771 merged subnets, 102005233 unique IPs
+# Version: 161 | Generated: 2027-01-01 | Last changed: 2027-01-01
+# IPv4: 1772 merged subnets, 102005249 unique IPs
 # IPv6: 2383 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: CC0-1.0 | Updated daily at 02:00 UTC
@@ -1336,6 +1336,7 @@ add aws_v4 69.107.12.0/24
 add aws_v4 69.107.13.0/25
 add aws_v4 69.107.13.128/27
 add aws_v4 69.107.13.192/27
+add aws_v4 69.107.13.224/28
 add aws_v4 69.230.192.0/18
 add aws_v4 69.231.128.0/18
 add aws_v4 69.234.192.0/18

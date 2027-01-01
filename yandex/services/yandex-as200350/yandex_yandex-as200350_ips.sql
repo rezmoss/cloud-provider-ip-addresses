@@ -25,13 +25,11 @@ INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('84.2
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('84.201.184.0/22', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('84.201.188.0/23', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('84.252.128.0/20', 'IPv4');
-INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('89.104.112.0/23', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('89.169.128.0/18', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('89.232.188.0/24', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('89.232.189.0/24', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('92.255.1.0/24', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('92.255.3.0/24', 'IPv4');
-INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('92.255.13.0/24', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('92.255.15.0/24', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('93.77.160.0/19', 'IPv4');
 INSERT INTO `yandex_yandex-as200350_ips` (`ip_address`, `ip_type`) VALUES ('93.77.168.0/22', 'IPv4');

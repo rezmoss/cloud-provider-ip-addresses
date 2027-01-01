@@ -33,6 +33,7 @@ ip_address,ip_type,service,region
 174.141.228.0/22,IPv4,leaseweb-as32613,global
 174.141.232.0/23,IPv4,leaseweb-as32613,global
 174.142.0.0/16,IPv4,leaseweb-as32613,global
+177.29.238.0/24,IPv4,leaseweb-as32613,global
 178.93.238.0/24,IPv4,leaseweb-as32613,global
 184.107.0.0/16,IPv4,leaseweb-as32613,global
 184.107.228.0/22,IPv4,leaseweb-as32613,global

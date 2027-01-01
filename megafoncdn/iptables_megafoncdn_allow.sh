@@ -1,6 +1,6 @@
 #!/bin/bash
 # Megafoncdn IP Ranges
-# Updated: 2026-12-31 02:22:22
+# Updated: 2027-01-01 02:24:45
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -33,8 +33,6 @@ iptables -A INPUT -s 5.188.121.175/32 -j ACCEPT
 iptables -A INPUT -s 5.188.121.176/32 -j ACCEPT
 iptables -A INPUT -s 5.188.121.178/31 -j ACCEPT
 iptables -A INPUT -s 5.188.121.180/32 -j ACCEPT
-iptables -A INPUT -s 5.188.121.182/31 -j ACCEPT
-iptables -A INPUT -s 5.188.121.184/31 -j ACCEPT
 iptables -A INPUT -s 5.188.121.192/30 -j ACCEPT
 iptables -A INPUT -s 5.188.121.196/31 -j ACCEPT
 iptables -A INPUT -s 5.188.121.206/31 -j ACCEPT
@@ -280,8 +278,6 @@ ip6tables -A INPUT -s 2a11:27c0:1a1:2803::175/128 -j ACCEPT
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::176/128 -j ACCEPT
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::178/127 -j ACCEPT
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::180/128 -j ACCEPT
-ip6tables -A INPUT -s 2a11:27c0:1a1:2803::182/127 -j ACCEPT
-ip6tables -A INPUT -s 2a11:27c0:1a1:2803::184/127 -j ACCEPT
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::193/128 -j ACCEPT
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::194/126 -j ACCEPT
 ip6tables -A INPUT -s 2a11:27c0:1a1:2803::206/127 -j ACCEPT

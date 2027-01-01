@@ -438,12 +438,6 @@
     "region": "global"
   },
   {
-    "ip_address": "165.173.152.0/21",
-    "ip_type": "IPv4",
-    "service": "zoho-as141757",
-    "region": "global"
-  },
-  {
     "ip_address": "165.173.152.0/23",
     "ip_type": "IPv4",
     "service": "zoho-as141757",

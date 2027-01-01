@@ -204,6 +204,12 @@
     "region": "global"
   },
   {
+    "ip_address": "177.29.238.0/24",
+    "ip_type": "IPv4",
+    "service": "leaseweb-as32613",
+    "region": "global"
+  },
+  {
     "ip_address": "178.93.238.0/24",
     "ip_type": "IPv4",
     "service": "leaseweb-as32613",

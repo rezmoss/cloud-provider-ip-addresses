@@ -199,6 +199,15 @@ INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('1
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.40.0/21', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.40.0/22', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.44.0/22', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.48.0/22', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.48.0/23', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.50.0/23', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.52.0/22', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.52.0/23', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.54.0/23', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.56.0/22', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.56.0/23', 'IPv4');
+INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.58.0/23', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.64.0/18', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.64.0/19', 'IPv4');
 INSERT INTO `ibmcloud_ibmcloud-as36351_ips` (`ip_address`, `ip_type`) VALUES ('169.38.96.0/19', 'IPv4');

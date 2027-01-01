@@ -3404,6 +3404,7 @@ ip_address,ip_type,service,region
 96.17.194.0/24,IPv4,akamai-as20940,global
 96.17.206.0/24,IPv4,akamai-as20940,global
 96.17.207.0/24,IPv4,akamai-as20940,global
+103.186.105.0/24,IPv4,akamai-as20940,global
 103.238.148.0/22,IPv4,akamai-as20940,global
 104.64.0.0/10,IPv4,akamai-as20940,global
 104.69.222.0/24,IPv4,akamai-as20940,global

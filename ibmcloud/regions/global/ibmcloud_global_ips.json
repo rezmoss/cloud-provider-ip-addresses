@@ -1158,6 +1158,60 @@
     "region": "global"
   },
   {
+    "ip_address": "169.38.48.0/22",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
+    "ip_address": "169.38.48.0/23",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
+    "ip_address": "169.38.50.0/23",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
+    "ip_address": "169.38.52.0/22",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
+    "ip_address": "169.38.52.0/23",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
+    "ip_address": "169.38.54.0/23",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
+    "ip_address": "169.38.56.0/22",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
+    "ip_address": "169.38.56.0/23",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
+    "ip_address": "169.38.58.0/23",
+    "ip_type": "IPv4",
+    "service": "ibmcloud-as36351",
+    "region": "global"
+  },
+  {
     "ip_address": "169.38.64.0/18",
     "ip_type": "IPv4",
     "service": "ibmcloud-as36351",

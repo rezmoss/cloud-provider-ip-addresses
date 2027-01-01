@@ -1,5 +1,5 @@
 # vultr IP ranges - ipset restore format (hash:net)
-# Version: 24 | Generated: 2026-12-31 | Last changed: 2026-12-31
+# Version: 24 | Generated: 2027-01-01 | Last changed: 2026-12-31
 # IPv4: 123 merged subnets, 1064704 unique IPs
 # IPv6: 21 merged subnets
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses

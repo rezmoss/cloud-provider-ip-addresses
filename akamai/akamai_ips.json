@@ -33714,6 +33714,12 @@
     "region": "global"
   },
   {
+    "ip_address": "103.186.105.0/24",
+    "ip_type": "IPv4",
+    "service": "akamai-as20940",
+    "region": "global"
+  },
+  {
     "ip_address": "103.238.148.0/22",
     "ip_type": "IPv4",
     "service": "akamai-as20940",

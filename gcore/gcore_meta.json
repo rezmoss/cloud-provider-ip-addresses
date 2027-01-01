@@ -1,7 +1,7 @@
 {
   "provider": "gcore",
   "version": 106,
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "last_changed_date": "2026-12-31",
   "sources": [
     "https://api.gcore.com/cdn/public-ip-list"
