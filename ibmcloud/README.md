@@ -1,6 +1,6 @@
 # IBM Cloud (SoftLayer) IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2027-01-01** · Total CIDRs: **422** · IPv4: **349** · IPv6: **73** · Services: **1** · Regions: **1**
+> Last updated: **2027-01-02** · Total CIDRs: **422** · IPv4: **349** · IPv6: **73** · Services: **1** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **IBM Cloud (SoftLayer)**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

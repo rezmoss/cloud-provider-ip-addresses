@@ -1,6 +1,6 @@
 # Qrator Labs IP Ranges (Auto-Updated Daily)
 
-> Last updated: **2027-01-01** · Total CIDRs: **36** · IPv4: **20** · IPv6: **16** · Services: **3** · Regions: **1**
+> Last updated: **2027-01-02** · Total CIDRs: **36** · IPv4: **20** · IPv6: **16** · Services: **3** · Regions: **1**
 
 Machine-readable, daily-updated, validated public IP ranges for **Qrator Labs**.
 Drop-in firewall configs for nginx, iptables, nftables, HAProxy, Caddy, UFW, and Apache.

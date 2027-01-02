@@ -17,7 +17,6 @@ INSERT INTO `rackspace_rackspace-as12200_ips` (`ip_address`, `ip_type`) VALUES (
 INSERT INTO `rackspace_rackspace-as12200_ips` (`ip_address`, `ip_type`) VALUES ('174.143.80.0/24', 'IPv4');
 INSERT INTO `rackspace_rackspace-as12200_ips` (`ip_address`, `ip_type`) VALUES ('192.65.36.0/24', 'IPv4');
 INSERT INTO `rackspace_rackspace-as12200_ips` (`ip_address`, `ip_type`) VALUES ('199.253.202.0/23', 'IPv4');
-INSERT INTO `rackspace_rackspace-as12200_ips` (`ip_address`, `ip_type`) VALUES ('199.253.204.0/23', 'IPv4');
 INSERT INTO `rackspace_rackspace-as12200_ips` (`ip_address`, `ip_type`) VALUES ('204.9.96.0/24', 'IPv4');
 INSERT INTO `rackspace_rackspace-as12200_ips` (`ip_address`, `ip_type`) VALUES ('205.143.66.0/24', 'IPv4');
 INSERT INTO `rackspace_rackspace-as12200_ips` (`ip_address`, `ip_type`) VALUES ('208.95.152.0/22', 'IPv4');

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Rackspace IP Ranges
-# Updated: 2026-11-12 02:21:54
+# Updated: 2027-01-02 02:20:41
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -17,7 +17,6 @@ ufw allow from 171.33.145.0/24
 ufw allow from 174.143.80.0/24
 ufw allow from 192.65.36.0/24
 ufw allow from 199.253.202.0/23
-ufw allow from 199.253.204.0/23
 ufw allow from 204.9.96.0/24
 ufw allow from 205.143.66.0/24
 ufw allow from 208.95.152.0/22

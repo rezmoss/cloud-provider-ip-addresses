@@ -1,6 +1,6 @@
 #!/bin/bash
 # Akamai IP Ranges
-# Updated: 2026-12-25 02:20:50
+# Updated: 2027-01-02 02:20:04
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -17,7 +17,6 @@ iptables -A INPUT -s 23.11.40.0/23 -j ACCEPT
 iptables -A INPUT -s 23.40.100.0/24 -j ACCEPT
 iptables -A INPUT -s 23.40.244.0/24 -j ACCEPT
 iptables -A INPUT -s 23.53.5.0/24 -j ACCEPT
-iptables -A INPUT -s 23.63.98.0/24 -j ACCEPT
 iptables -A INPUT -s 23.206.56.0/21 -j ACCEPT
 iptables -A INPUT -s 104.94.220.0/22 -j ACCEPT
 iptables -A INPUT -s 104.96.176.0/22 -j ACCEPT
@@ -39,6 +38,5 @@ ip6tables -A INPUT -s 2600:1480:8000::/40 -j ACCEPT
 ip6tables -A INPUT -s 2600:1480:a000::/40 -j ACCEPT
 ip6tables -A INPUT -s 2600:1480:c000::/40 -j ACCEPT
 ip6tables -A INPUT -s 2600:1480:e000::/40 -j ACCEPT
-ip6tables -A INPUT -s 2600:14c0:8::/48 -j ACCEPT
 ip6tables -A INPUT -s 2600:14e1::/43 -j ACCEPT
 ip6tables -A INPUT -s 2600:14e1:20::/45 -j ACCEPT

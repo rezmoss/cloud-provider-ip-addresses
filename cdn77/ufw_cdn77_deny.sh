@@ -1,6 +1,6 @@
 #!/bin/bash
 # Cdn77 IP Ranges
-# Updated: 2027-01-01 02:24:36
+# Updated: 2027-01-02 02:21:20
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -52,7 +52,7 @@ ufw deny from 79.127.216.0/21
 ufw deny from 79.127.224.0/19
 ufw deny from 83.94.68.0/24
 ufw deny from 83.94.71.0/24
-ufw deny from 83.94.72.0/24
+ufw deny from 83.94.72.0/23
 ufw deny from 83.94.74.0/24
 ufw deny from 83.94.76.0/24
 ufw deny from 83.94.78.0/24

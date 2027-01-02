@@ -1,6 +1,6 @@
 #!/bin/bash
 # Alibaba IP Ranges
-# Updated: 2026-12-30 02:18:51
+# Updated: 2027-01-02 02:18:19
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -198,7 +198,6 @@ ufw deny from 223.6.6.0/24
 ufw deny from 2400:3200::/48
 ufw deny from 2400:3200:baba::/48
 ufw deny from 2400:b200:4100::/46
-ufw deny from 2401:8680:4102::/48
 ufw deny from 2401:b180:4100::/48
 ufw deny from 2404:2280:1000::/36
 ufw deny from 2404:2280:2000::/35

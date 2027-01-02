@@ -11,3 +11,4 @@ INSERT INTO `yandex_yandex-as202611_ips` (`ip_address`, `ip_type`) VALUES ('91.1
 INSERT INTO `yandex_yandex-as202611_ips` (`ip_address`, `ip_type`) VALUES ('92.255.13.0/24', 'IPv4');
 INSERT INTO `yandex_yandex-as202611_ips` (`ip_address`, `ip_type`) VALUES ('185.32.184.0/23', 'IPv4');
 INSERT INTO `yandex_yandex-as202611_ips` (`ip_address`, `ip_type`) VALUES ('2a0b:1440::/32', 'IPv6');
+INSERT INTO `yandex_yandex-as202611_ips` (`ip_address`, `ip_type`) VALUES ('2a0b:1447:20::/44', 'IPv6');

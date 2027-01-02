@@ -1,6 +1,4 @@
 ip_address,ip_type,service,region
-23.19.52.0/24,IPv4,leaseweb-as19148,global
-23.19.53.0/24,IPv4,leaseweb-as19148,global
 23.19.108.0/22,IPv4,leaseweb-as19148,global
 23.19.132.0/22,IPv4,leaseweb-as19148,global
 23.19.144.0/22,IPv4,leaseweb-as19148,global

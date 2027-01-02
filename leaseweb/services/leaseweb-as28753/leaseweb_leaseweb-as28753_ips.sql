@@ -7,6 +7,8 @@ CREATE TABLE IF NOT EXISTS `leaseweb_leaseweb-as28753_ips` (
 );
 
 INSERT INTO `leaseweb_leaseweb-as28753_ips` (`ip_address`, `ip_type`) VALUES ('5.61.32.0/20', 'IPv4');
+INSERT INTO `leaseweb_leaseweb-as28753_ips` (`ip_address`, `ip_type`) VALUES ('23.19.52.0/24', 'IPv4');
+INSERT INTO `leaseweb_leaseweb-as28753_ips` (`ip_address`, `ip_type`) VALUES ('23.19.53.0/24', 'IPv4');
 INSERT INTO `leaseweb_leaseweb-as28753_ips` (`ip_address`, `ip_type`) VALUES ('31.56.138.0/24', 'IPv4');
 INSERT INTO `leaseweb_leaseweb-as28753_ips` (`ip_address`, `ip_type`) VALUES ('31.57.43.0/24', 'IPv4');
 INSERT INTO `leaseweb_leaseweb-as28753_ips` (`ip_address`, `ip_type`) VALUES ('31.57.76.0/24', 'IPv4');

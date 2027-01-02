@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ovhcloud IP Ranges
-# Updated: 2027-01-01 02:21:38
+# Updated: 2027-01-02 02:18:47
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -75,7 +75,6 @@ ufw allow from 31.99.205.0/24
 ufw allow from 37.59.0.0/16
 ufw allow from 37.60.48.0/20
 ufw allow from 37.187.0.0/16
-ufw allow from 37.221.79.0/24
 ufw allow from 37.235.154.0/24
 ufw allow from 37.235.245.0/24
 ufw allow from 38.4.232.0/24
@@ -186,7 +185,6 @@ ufw allow from 79.176.122.0/23
 ufw allow from 79.180.32.0/23
 ufw allow from 79.182.115.0/24
 ufw allow from 79.182.137.0/24
-ufw allow from 80.86.211.0/24
 ufw allow from 80.87.206.0/24
 ufw allow from 80.240.94.0/24
 ufw allow from 81.168.32.0/24
@@ -321,7 +319,6 @@ ufw allow from 135.125.0.0/16
 ufw allow from 135.126.0.0/24
 ufw allow from 135.126.26.0/24
 ufw allow from 135.126.76.0/24
-ufw allow from 135.126.100.0/24
 ufw allow from 135.126.118.0/24
 ufw allow from 135.148.0.0/16
 ufw allow from 136.0.95.0/24
@@ -689,7 +686,6 @@ ufw allow from 2a03:bf80:3::/48
 ufw allow from 2a03:bf80:4::/48
 ufw allow from 2a06:de00:de00::/48
 ufw allow from 2a09:54c5:f20::/43
-ufw allow from 2a0b:4e07:b80::/48
 ufw allow from 2a10:ccc0:ccc0::/47
 ufw allow from 2a10:fa80:16::/48
 ufw allow from 2a13:9500:203::/48

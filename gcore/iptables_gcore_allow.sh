@@ -1,6 +1,6 @@
 #!/bin/bash
 # Gcore IP Ranges
-# Updated: 2026-12-31 02:20:00
+# Updated: 2027-01-02 02:20:57
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -337,7 +337,6 @@ iptables -A INPUT -s 92.223.124.12/31 -j ACCEPT
 iptables -A INPUT -s 92.223.124.14/32 -j ACCEPT
 iptables -A INPUT -s 92.223.124.16/31 -j ACCEPT
 iptables -A INPUT -s 92.223.124.18/32 -j ACCEPT
-iptables -A INPUT -s 92.223.124.21/32 -j ACCEPT
 iptables -A INPUT -s 92.223.124.22/31 -j ACCEPT
 iptables -A INPUT -s 92.223.124.24/29 -j ACCEPT
 iptables -A INPUT -s 92.223.124.32/32 -j ACCEPT
@@ -757,7 +756,6 @@ ip6tables -A INPUT -s 2a03:90c0:41:2801::10/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:41:2801::14/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:41:2801::16/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:41:2801::18/128 -j ACCEPT
-ip6tables -A INPUT -s 2a03:90c0:41:2801::21/128 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:41:2801::22/127 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:41:2801::24/126 -j ACCEPT
 ip6tables -A INPUT -s 2a03:90c0:41:2801::28/127 -j ACCEPT

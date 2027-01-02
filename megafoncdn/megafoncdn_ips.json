@@ -644,14 +644,6 @@
     "ip_type": "IPv4"
   },
   {
-    "ip_address": "178.176.131.66/32",
-    "ip_type": "IPv4"
-  },
-  {
-    "ip_address": "178.176.131.67/32",
-    "ip_type": "IPv4"
-  },
-  {
     "ip_address": "178.176.131.130/32",
     "ip_type": "IPv4"
   },
@@ -1101,14 +1093,6 @@
   },
   {
     "ip_address": "2a03:9d40:2102:ff04::2/128",
-    "ip_type": "IPv6"
-  },
-  {
-    "ip_address": "2a03:d000:2120::2/128",
-    "ip_type": "IPv6"
-  },
-  {
-    "ip_address": "2a03:d000:2120::3/128",
     "ip_type": "IPv6"
   },
   {

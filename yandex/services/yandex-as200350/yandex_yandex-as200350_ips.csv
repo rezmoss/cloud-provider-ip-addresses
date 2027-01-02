@@ -52,6 +52,5 @@ ip_address,ip_type,service,region
 213.165.200.0/21,IPv4,yandex-as200350,global
 217.28.224.0/20,IPv4,yandex-as200350,global
 217.198.168.0/21,IPv4,yandex-as200350,global
-2a0b:1447:20::/44,IPv6,yandex-as200350,global
 2a0d:d6c0::/32,IPv6,yandex-as200350,global
 2a0d:d6c1::/32,IPv6,yandex-as200350,global

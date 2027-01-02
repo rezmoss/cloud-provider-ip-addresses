@@ -114,6 +114,7 @@ INSERT INTO `cdn77_cdn77-as60068_ips` (`ip_address`, `ip_type`) VALUES ('79.127.
 INSERT INTO `cdn77_cdn77-as60068_ips` (`ip_address`, `ip_type`) VALUES ('83.94.68.0/24', 'IPv4');
 INSERT INTO `cdn77_cdn77-as60068_ips` (`ip_address`, `ip_type`) VALUES ('83.94.71.0/24', 'IPv4');
 INSERT INTO `cdn77_cdn77-as60068_ips` (`ip_address`, `ip_type`) VALUES ('83.94.72.0/24', 'IPv4');
+INSERT INTO `cdn77_cdn77-as60068_ips` (`ip_address`, `ip_type`) VALUES ('83.94.73.0/24', 'IPv4');
 INSERT INTO `cdn77_cdn77-as60068_ips` (`ip_address`, `ip_type`) VALUES ('83.94.74.0/24', 'IPv4');
 INSERT INTO `cdn77_cdn77-as60068_ips` (`ip_address`, `ip_type`) VALUES ('83.94.76.0/24', 'IPv4');
 INSERT INTO `cdn77_cdn77-as60068_ips` (`ip_address`, `ip_type`) VALUES ('83.94.78.0/24', 'IPv4');

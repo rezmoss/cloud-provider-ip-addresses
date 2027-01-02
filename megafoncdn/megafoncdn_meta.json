@@ -1,23 +1,23 @@
 {
   "provider": "megafoncdn",
-  "version": 4,
-  "generated_date": "2027-01-01",
-  "last_changed_date": "2027-01-01",
+  "version": 5,
+  "generated_date": "2027-01-02",
+  "last_changed_date": "2027-01-02",
   "sources": [
     "https://api.lk.cdn.megafon.ru/cdn/public_ips_list"
   ],
   "ipv4": {
-    "cidrs": 239,
-    "merged_cidrs": 146,
-    "addresses": 239
+    "cidrs": 237,
+    "merged_cidrs": 145,
+    "addresses": 237
   },
   "ipv6": {
-    "cidrs": 225,
-    "merged_cidrs": 145,
-    "addresses": 225
+    "cidrs": 223,
+    "merged_cidrs": 144,
+    "addresses": 223
   },
-  "total_entries": 464,
-  "content_sha256": "0ad81fd396820aaca4bd11a18c4f97350358fecd89aa50f5f6b41bedd4295897",
+  "total_entries": 460,
+  "content_sha256": "1429aa6bbed25b72f0aa8da7ea2eb19d2d0f7c136614f76d42f4d6c1091fc6d0",
   "license": "CC0-1.0",
   "license_url": "https://github.com/rezmoss/cloud-provider-ip-addresses/blob/main/LICENSE"
 }

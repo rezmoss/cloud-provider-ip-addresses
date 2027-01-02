@@ -1,6 +1,6 @@
 #!/bin/bash
 # Rackspace IP Ranges
-# Updated: 2026-09-05 02:29:12
+# Updated: 2027-01-02 02:20:41
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -159,7 +159,6 @@ iptables -A INPUT -s 199.180.184.0/22 -j ACCEPT
 iptables -A INPUT -s 199.182.60.0/23 -j ACCEPT
 iptables -A INPUT -s 199.204.136.0/22 -j ACCEPT
 iptables -A INPUT -s 199.253.200.0/22 -j ACCEPT
-iptables -A INPUT -s 199.253.204.0/23 -j ACCEPT
 iptables -A INPUT -s 202.168.208.0/21 -j ACCEPT
 iptables -A INPUT -s 203.60.0.0/17 -j ACCEPT
 iptables -A INPUT -s 204.9.96.0/24 -j ACCEPT

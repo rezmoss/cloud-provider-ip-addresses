@@ -10,7 +10,6 @@ ip_address,ip_type,service,region
 174.143.80.0/24,IPv4,rackspace-as12200,global
 192.65.36.0/24,IPv4,rackspace-as12200,global
 199.253.202.0/23,IPv4,rackspace-as12200,global
-199.253.204.0/23,IPv4,rackspace-as12200,global
 204.9.96.0/24,IPv4,rackspace-as12200,global
 205.143.66.0/24,IPv4,rackspace-as12200,global
 208.95.152.0/22,IPv4,rackspace-as12200,global

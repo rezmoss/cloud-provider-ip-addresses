@@ -1,6 +1,6 @@
 #!/bin/bash
 # Yandex IP Ranges
-# Updated: 2027-01-01 02:23:56
+# Updated: 2027-01-02 02:20:50
 # Source: https://github.com/rezmoss/cloud-provider-ip-addresses
 # License: https://github.com/rezmoss/cloud-provider-ip-addresses/LICENSE
 # This file is generated automatically. Do not edit it directly.
@@ -39,5 +39,4 @@ iptables -A INPUT -s 213.130.80.0/21 -j ACCEPT
 iptables -A INPUT -s 213.165.192.0/19 -j ACCEPT
 iptables -A INPUT -s 217.28.224.0/20 -j ACCEPT
 iptables -A INPUT -s 217.198.168.0/21 -j ACCEPT
-ip6tables -A INPUT -s 2a0b:1447:20::/44 -j ACCEPT
 ip6tables -A INPUT -s 2a0d:d6c0::/31 -j ACCEPT

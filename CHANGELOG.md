@@ -2,6 +2,48 @@
 
 Daily IP range changes across all providers.
 
+## 2027-01-02
+
+### gcore
+- Added: 0 CIDRs
+- Removed: 2 CIDRs
+
+### tor
+- Added: 9 CIDRs
+- Removed: 8 CIDRs
+
+### cdn77
+- Added: 1 CIDRs
+- Removed: 0 CIDRs
+
+### akamai
+- Added: 0 CIDRs
+- Removed: 2 CIDRs
+
+### alibaba
+- Added: 0 CIDRs
+- Removed: 2 CIDRs
+
+### rackspace
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
+### play2go
+- Added: 2 CIDRs
+- Removed: 0 CIDRs
+
+### megafoncdn
+- Added: 0 CIDRs
+- Removed: 4 CIDRs
+
+### ovhcloud
+- Added: 0 CIDRs
+- Removed: 4 CIDRs
+
+### leaseweb
+- Added: 0 CIDRs
+- Removed: 1 CIDRs
+
 ## 2027-01-01
 
 ### cdn77

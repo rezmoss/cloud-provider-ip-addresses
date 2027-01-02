@@ -1,17 +1,5 @@
 [
   {
-    "ip_address": "23.19.52.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as19148",
-    "region": "global"
-  },
-  {
-    "ip_address": "23.19.53.0/24",
-    "ip_type": "IPv4",
-    "service": "leaseweb-as19148",
-    "region": "global"
-  },
-  {
     "ip_address": "23.19.108.0/22",
     "ip_type": "IPv4",
     "service": "leaseweb-as19148",
